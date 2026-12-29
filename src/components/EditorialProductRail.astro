@@ -1,0 +1,48 @@
+---
+/**
+ * Bloc RXM 1–3 produits pour pages éditoriales sans carte affiliée (layouts ArticleTemplateShell).
+ */
+import ComparisonTable from './ComparisonTable.astro';
+import { marketFromPathname } from '../lib/amazonMarket.mjs';
+
+interface Props {
+	productIds: string[];
+	title?: string;
+	lang?: string;
+}
+
+const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const market = marketFromPathname(pathname);
+const locale =
+	Astro.props.lang ||
+	(market === 'de' ? 'de' : market === 'it' ? 'it' : market === 'es' ? 'es' : market === 'fr' ? 'fr' : 'en');
+
+const TITLES: Record<string, string> = {
+	fr: 'Matériel utile pour ce sujet',
+	en: 'Useful gear for this topic',
+	de: 'Passende Produkte zum Thema',
+	it: 'Prodotti utili per questo argomento',
+	es: 'Productos útiles para este tema',
+	nl: 'Geschikt materiaal bij dit onderwerp',
+};
+
+const { productIds, title = TITLES[locale] || TITLES.fr } = Astro.props;
+const ids = (productIds || []).filter(Boolean).slice(0, 3);
+---
+
+{ids.length > 0 && (
+	<section class="editorial-product-rail rx rxm-card" aria-label={title} data-pagefind-ignore="all">
+		<h2 class="rx-h3 rxm-h3 editorial-product-rail__title">{title}</h2>
+		<ComparisonTable variant="cards" flat={true} products={ids} market={market} locale={locale} />
+	</section>
+)}
+
+<style>
+	.editorial-product-rail {
+		margin: 2rem 0 1.5rem;
+		padding: 1.1rem 1rem 1.25rem;
+	}
+	.editorial-product-rail__title {
+		margin: 0 0 1rem;
+	}
+</style>

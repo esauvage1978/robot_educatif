@@ -68,10 +68,11 @@ const HOME_DESCRIPTION =
 		<link rel="preload" as="image" href={withBase("/images/editorial/re-hero-projet-800.webp")} imagesrcset={["480","800","1200"].map((w) => `${withBase(`/images/editorial/re-hero-projet-${w}.webp`)} ${w}w`).join(", ")} imagesizes="(min-width: 960px) 520px, 92vw" fetchpriority="high" />
 		<style>body { background: var(--re-bg); }</style>
 	</head>
-	<body>
+	<body class="rxm rxm-accueil">
 		<Header />
 		<main class="home">
 			<HomeRefonte
+				useHero2
 				lang="fr"
 				h1="Le bon robot éducatif,"
 				h1Em="choisi selon l'âge"

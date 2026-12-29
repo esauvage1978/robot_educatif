@@ -1,0 +1,65 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import PageColumns from '../components/PageColumns.astro';
+import { breadcrumbAriaForLang, utilityCrumbsForPath } from '../lib/utilityPageShell.mjs';
+import { detectContentLang } from '../lib/maillageLocales.mjs';
+import '../styles/utility-page.css';
+
+interface Props {
+	title: string;
+	description: string;
+	lang?: string;
+	updated?: string;
+	/** contact | legal */
+	variant?: 'contact' | 'legal';
+	/** true = le layout affiche le H1 (pages MD) ; false = le slot contient déjà le H1 */
+	layoutTitle?: boolean;
+	crumbs?: { label: string; href?: string }[];
+}
+
+const props = Astro.props;
+const fm = props.frontmatter ?? {};
+const title = props.title ?? fm.title;
+const description = props.description ?? fm.description;
+const updated = props.updated ?? fm.updated;
+const variant = props.variant ?? fm.variant ?? 'legal';
+const layoutTitle = props.layoutTitle ?? fm.layoutTitle ?? true;
+
+const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const lang = props.lang ?? fm.lang ?? detectContentLang(pathname);
+const crumbs = props.crumbs ?? utilityCrumbsForPath(pathname, title);
+const breadcrumbAria = breadcrumbAriaForLang(lang);
+const bodyClass =
+	variant === 'contact' ? 'utility-page utility-page--contact contact-page' : 'utility-page utility-page--legal legal-doc';
+---
+
+<!doctype html>
+<html lang={lang}>
+	<head>
+		<BaseHead title={title} description={description} />
+	</head>
+	<body class="rxm catalog-pilot rxm-layout">
+		<Header />
+		<main>
+			<PageColumns sommaire={false} readAlso={false}>
+				<Breadcrumb items={crumbs} ariaLabel={breadcrumbAria} />
+				<div class={bodyClass}>
+					{layoutTitle && <h1>{title}</h1>}
+					{updated && (
+						<p class="legal-meta">
+							<time>{updated}</time>
+						</p>
+					)}
+					<div class:list={[layoutTitle && 'utility-md-body']}>
+						<slot />
+					</div>
+				</div>
+			</PageColumns>
+		</main>
+		<Footer />
+		<slot name="scripts" />
+	</body>
+</html>

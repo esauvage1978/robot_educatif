@@ -109,8 +109,8 @@ En algunas versiones y dispositivos, mBlock ofrece un paso a **Python** (un leng
 
 Cuando el entorno está claro, aquí tienes dos robots que se usan a menudo con mBlock 5. Los rangos de precio cambian: consulta la ficha del día. **IoT** significa aquí «objetos conectados» (proyectos que pasan por la red Wi‑Fi, por ejemplo).
 
-- **Makeblock mBot2** — 10–14 años · Scratch y Python · placa CyberPi con pantalla en color · Wi‑Fi y proyectos conectados · muy adecuado para aprender mBlock 5. [Amazon.es](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)
-- **Makeblock CyberPi** — desde 10 años · Scratch y Python · placa programable versátil con pantalla integrada, Wi‑Fi y varios sensores · solo la placa, útil para proyectos conectados con mBlock. [Amazon.es](https://www.amazon.es/dp/B0BBZY9L59?tag=roboteducat07-21)
+- **Makeblock mBot2** — 10–14 años · Scratch y Python · placa CyberPi con pantalla en color · Wi‑Fi y proyectos conectados · muy adecuado para aprender mBlock 5. [Amazon.es](/go/az-es-05d92338de/)
+- **Makeblock CyberPi** — desde 10 años · Scratch y Python · placa programable versátil con pantalla integrada, Wi‑Fi y varios sensores · solo la placa, útil para proyectos conectados con mBlock. [Amazon.es](/go/az-es-2bf324ef3f/)
 
 ## 9. Conexión con el robot: qué comprobar
 
@@ -155,7 +155,7 @@ La **interfaz** (escenario, bloques, zona de scripts) se parece entre **[mBlock 
 
 ## Enlaces Amazon (afiliación)
 
-- [Makeblock mBot](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
+- [Makeblock mBot](/go/az-es-03f6bf6325/)
 
 *Enlaces de afiliados Amazon.es — comisión posible en compras elegibles.*
 

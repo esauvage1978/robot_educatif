@@ -7,8 +7,6 @@ articleTheme: refonte
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
-import QuickAnswer from '../../../components/article/QuickAnswer.astro';
-import TestedProductCard from '../../../components/article/TestedProductCard.astro';
 import InTheBox from '../../../components/article/InTheBox.astro';
 import ProtocolBadges from '../../../components/article/ProtocolBadges.astro';
 
@@ -30,7 +28,7 @@ Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra 
 
 *Prova iniziata il 3 novembre 2026.*
 
-<TestedProductCard lang="it" transparency="Athom mi ha mandato questo Homey Pro senza farmelo pagare, perché lo provassi a casa. Scrivo quello che trovo. Non è una pubblicità." />
+<p class="gt-section-intro">Athom mi ha mandato questo Homey Pro senza farmelo pagare, perché lo provassi a casa. Scrivo quello che trovo. Non è una pubblicità.</p>
 
 <InTheBox lang="it" items={['Hub Homey Pro', 'Guida rapida (QR setup.homey.app)', 'Alimentatore e cavo']}>
   <strong>L'adattatore Ethernet non è nella scatola.</strong> Per il cavo di rete serve l'USB-C ufficiale. Il Wi-Fi basta per iniziare.

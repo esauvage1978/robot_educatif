@@ -69,7 +69,7 @@ Dieses Tutorial gehört zu unserem [Smart-Home-Hub](/de/smart-home/) mit [Zigbee
 </table>
 </div>
 
-Suche: <a href="/go/az-de-a088cd7919/" rel="sponsored nofollow noopener">ESP32-C6 bei Amazon.de</a>, [BME280 Modul](https://www.amazon.de/dp/B01M8KJ3VY?tag=roboteducat00-21) (Werbelinks).
+Suche: <a href="/go/az-de-a088cd7919/" rel="sponsored nofollow noopener">ESP32-C6 bei Amazon.de</a>, [BME280 Modul](/go/az-de-67f7299405/) (Werbelinks).
 
 ## ESPHome in Home Assistant
 

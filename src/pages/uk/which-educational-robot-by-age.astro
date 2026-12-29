@@ -1,0 +1,68 @@
+---
+import RobotToolLayoutI18n from '../../layouts/RobotToolLayoutI18n.astro';
+import RobotAgeQuiz from '../../components/RobotAgeQuiz.astro';
+import { QUIZ_PAGE_EN } from '../../data/robotAgeQuiz.en.mjs';
+import { ROBOT_TOOL_PATHS } from '../../lib/robotToolPaths.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+const lang = 'uk';
+const pubDate = new Date('2026-11-03T00:00:00Z');
+---
+
+<RobotToolLayoutI18n
+	title={QUIZ_PAGE_EN.title}
+	description={QUIZ_PAGE_EN.description}
+	lang={lang}
+	pubDate={pubDate}
+	articlePath={ROBOT_TOOL_PATHS.whichRobot.uk}
+	hubLabel="Buying guides"
+	hubPath="/uk/best-programmable-robot-for-kids/"
+	heroImage="/images/models/makeblock-mbot2.webp"
+	faqSchema={[
+		{
+			question: 'Does a young child need a screen?',
+			answer: 'Not before about 6 or 7 if you want logic without a tablet.',
+		},
+		{
+			question: 'Scratch or Python?',
+			answer: 'Scratch blocks from about age 8; Python from 10–11 with support.',
+		},
+	]}
+>
+	<p set:html={QUIZ_PAGE_EN.intro.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, t, u) => `<a href="${withBase(u)}">${t}</a>`)} />
+	<RobotAgeQuiz lang="uk" />
+	<h2>Match each age band to a longer guide</h2>
+	<table>
+		<thead>
+			<tr><th>Age</th><th>Guide</th><th>Example</th></tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>4–6</td>
+				<td><a href={withBase('/en/best-robot-for-a-4-year-old/')}>Robot from age 4</a></td>
+				<td>Tale-Bot, Code &amp; Go</td>
+			</tr>
+			<tr>
+				<td>7–9</td>
+				<td><a href={withBase('/en/best-robot-for-an-8-year-old/')}>Guide for age 8</a></td>
+				<td>Codey Rocky, ELEGOO Penguin</td>
+			</tr>
+			<tr>
+				<td>10–13</td>
+				<td>
+					<a href={withBase('/en/best-robot-for-a-10-year-old/')}>Guide for age 10</a>
+					· <a href={withBase('/en/mbot-vs-mbot2/')}>mBot vs mBot2</a>
+				</td>
+				<td>mBot2, CyberPi</td>
+			</tr>
+			<tr>
+				<td>14+</td>
+				<td>
+					<a href={withBase('/en/best-robot-for-a-12-year-old/')}>Guide for age 12</a>
+					· <a href={withBase('/en/arduino-robot-kit-for-kids/')}>Arduino kit</a>
+				</td>
+				<td>ELEGOO, Raspberry Pi</td>
+			</tr>
+		</tbody>
+	</table>
+</RobotToolLayoutI18n>

@@ -17,8 +17,8 @@ const PRICE_DROPS = {
 const HUB = {
 	fr: '/domotique/',
 	en: '/en/smart-home/',
-	uk: '/uk/smart-home/',
-	ca: '/ca/smart-home/',
+	uk: '/en/smart-home/',
+	ca: '/en/smart-home/',
 	de: '/de/smart-home/',
 	it: '/it/domotica/',
 	es: '/es/domotica/',
@@ -39,8 +39,8 @@ const CONFIG = {
 const ESP32 = {
 	fr: '/domotique/rubrique/esp32/',
 	en: '/en/smart-home/esp32-smart-home-project-ideas/',
-	uk: '/uk/smart-home/esp32-smart-home-project-ideas/',
-	ca: '/ca/smart-home/esp32-smart-home-project-ideas/',
+	uk: '/en/smart-home/esp32-smart-home-project-ideas/',
+	ca: '/en/smart-home/esp32-smart-home-project-ideas/',
 	de: '/de/smart-home/esp32-smart-home-projektideen/',
 	it: '/it/domotica/progetti-esp32-domotica/',
 	es: '/es/domotica/proyectos-esp32-domotica/',
@@ -180,7 +180,7 @@ const TEXT = {
 		exploreLead: 'Guides, comparisons and tutorials step by step.',
 		exploreItems: [
 			{ kicker: 'Age', title: 'Guides by age', text: 'The right robot for your child’s age.', href: '#par-age', img: 'age-5-7', icon: 'robot' },
-			{ kicker: 'Compare', title: 'Robot comparisons', text: 'Choose before you buy.', href: '/en/best-programmable-robot-child-2026/', img: 'projet-mbot', icon: 'code' },
+			{ kicker: 'Compare', title: 'Robot comparisons', text: 'Choose before you buy.', href: '/en/best-programmable-robot-for-kids/', img: 'projet-mbot', icon: 'code' },
 			{ kicker: 'Home', title: 'Smart home projects', text: 'Home Assistant, sensors, automations.', href: '/domotique/configurateur-projet-domotique/', img: 'domotique', icon: 'home', edRatio: '4/3' },
 			{ kicker: 'ESP32', title: 'ESP32 tutorials', text: 'ESP32, ESPHome and DIY.', href: '/en/smart-home/esp32-smart-home-project-ideas/', img: '/images/products/esp32-c6-devkitc.webp', icon: 'chip', productImg: true },
 		],

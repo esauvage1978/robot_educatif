@@ -225,7 +225,7 @@ No — suele encajar **10–12** años.
 
 ## Para seguir leyendo
 
-Guías [5](/es/robot-programable-5-anos/) … [12](/es/robot-programable-12-anos/) años, [marca Makeblock](/es/marca-makeblock/), [10 proyectos mBot gratis](/es/10-proyectos-mbot-gratis-clase/).
+Guías [5](/es/robot-programable-5-anos/) … [12](/es/robot-programable-12-anos/) años, [marca Makeblock](/es/marca-makeblock/), [10 proyectos mBot gratis](/es/10-proyectos-mbot-gratis-clase/). Presupuesto ajustado: [robot educativo menos de 100 €](/es/robot-educativo-menos-de-100-euros/).
 
 *Socio Amazon — comisión posible en compras cualificadas, sin coste extra para ti.*
 

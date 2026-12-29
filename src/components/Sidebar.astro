@@ -65,7 +65,7 @@ const readAlso = variant === 'guide' ? resolveRelatedThumbs(relatedLinks, pathna
 							{item.imgSrc && (
 								<img
 									src={withBase(item.imgSrc)}
-									alt=""
+									alt={item.imgAlt || item.title}
 									width="112"
 									height="84"
 									loading="lazy"

@@ -109,8 +109,8 @@ Bei manchen Versionen und Geräten bietet mBlock einen Weg zu **Python** (einer 
 
 Wenn die Umgebung klar ist, hier zwei Roboter, die oft mit mBlock 5 verwendet werden. Preisspannen ändern sich: Prüfen Sie die aktuelle Produktseite. **IoT** bedeutet hier „vernetzte Geräte“ (Projekte, die zum Beispiel über das Wi‑Fi-Netz laufen).
 
-- **Makeblock mBot2** — 10–14 Jahre · Scratch und Python · CyberPi-Platine mit Farbbildschirm · Wi‑Fi und vernetzte Projekte · gut geeignet, um mBlock 5 zu lernen. [Amazon.de](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21)
-- **Makeblock CyberPi** — ab 10 Jahren · Scratch und Python · vielseitige programmierbare Platine mit Bildschirm, Wi‑Fi und mehreren Sensoren · nur die Platine, nützlich für vernetzte Projekte mit mBlock. [Amazon.de](https://www.amazon.de/dp/B0BBZY9L59?tag=roboteducat00-21)
+- **Makeblock mBot2** — 10–14 Jahre · Scratch und Python · CyberPi-Platine mit Farbbildschirm · Wi‑Fi und vernetzte Projekte · gut geeignet, um mBlock 5 zu lernen. [Amazon.de](/go/az-de-4ea6c3bb28/)
+- **Makeblock CyberPi** — ab 10 Jahren · Scratch und Python · vielseitige programmierbare Platine mit Bildschirm, Wi‑Fi und mehreren Sensoren · nur die Platine, nützlich für vernetzte Projekte mit mBlock. [Amazon.de](/go/az-de-6cf37824d2/)
 
 ## 9. Verbindung zum Roboter: was Sie prüfen sollten
 
@@ -155,7 +155,7 @@ Die **Oberfläche** (Bühne, Blöcke, Skriptbereich) ähnelt sich bei **[mBlock 
 
 ## Amazon-Links (Affiliate)
 
-- [Makeblock mBot](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
+- [Makeblock mBot](/go/az-de-022942ee9b/)
 
 *Amazon-Partner — Provision bei berechtigten Käufen möglich.*
 

@@ -333,7 +333,7 @@ export function getSidebarGuideNav(pathname) {
 export const NOEL_GUIDE_PATH = {
 	fr: '/robot-educatif-cadeau-noel-2026/',
 	en: '/en/educational-robot-christmas-gifts-2026/',
-	us: '/us/educational-robot-christmas-gifts-2026/',
+	us: '/en/educational-robot-christmas-gifts-2026/',
 	uk: '/uk/educational-robot-christmas-gifts-2026/',
 	ca: '/ca/educational-robot-christmas-gifts-2026/',
 	de: '/de/lernroboter-weihnachtsgeschenke-2026/',

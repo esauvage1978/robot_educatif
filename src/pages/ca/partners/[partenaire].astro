@@ -1,0 +1,9 @@
+---
+import PageFiche from '../../../components/partenaires/PageFiche.astro';
+import { PUBLIES, slugsPourLocale } from '../../../data/partenaires/registre.mjs';
+export function getStaticPaths() {
+	return slugsPourLocale('ca', PUBLIES).map((partenaire) => ({ params: { partenaire } }));
+}
+const slug = Astro.params.partenaire ?? '';
+---
+<PageFiche lang="ca" slug={slug} />

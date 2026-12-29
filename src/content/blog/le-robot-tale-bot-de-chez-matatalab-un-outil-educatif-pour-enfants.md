@@ -121,7 +121,7 @@ Matatalab présente aussi l’entreprise et la gamme sur la page [Matatalab, une
 
 Ce n’est pas le prix de demain. Le bouton ouvre la même fiche pour voir le montant du jour.
 
-<p style="margin:1rem 0;"><a href="https://www.amazon.fr/dp/B0CZ6R182M?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank"><strong>Consulter le prix du Tale-Bot Pro</strong></a> · <a href="https://www.matatalab.com/" target="_blank" rel="noopener">Site Matatalab</a></p>
+<p style="margin:1rem 0;"><a href="/go/az-fr-27156032d5/" rel="sponsored nofollow noopener" target="_blank"><strong>Consulter le prix du Tale-Bot Pro</strong></a> · <a href="https://www.matatalab.com/" target="_blank" rel="noopener">Site Matatalab</a></p>
 
 *Partenaire Amazon — commission possible sur les achats éligibles, sans surcoût.*
 

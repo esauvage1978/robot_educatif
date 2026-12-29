@@ -218,7 +218,7 @@ Controlla che il blocco che abbassa la penna («abbassa penna») venga eseguito 
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Domande frequenti</h2>
 <div class="ac-grid">
-<a href="/it/corso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Corso Python</h3></a><a href="/it/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
+<a href="/it/miglior-robot-educativo-2027/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Corso Python</h3></a><a href="/it/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
 </div>
 </section>
 <aside class="rx-follow"><h3>Resta in tema</h3><p>Tutorial robotica, Python e domotica su Robot Éducatif.</p></aside>

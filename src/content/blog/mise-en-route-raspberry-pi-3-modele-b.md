@@ -226,8 +226,8 @@ Une fois la **base système** stable, vous pouvez enchaîner vers des **projets 
 
 Le tutoriel ci-dessus part d'un **Raspberry Pi 3 Modèle B** déjà en main. Deux fiches du relevé Amazon.fr du 9 novembre 2026, 6 h 14 :
 
-- [Raspberry Pi 5 4 Go](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21) — 140,82 €. C'est la carte actuelle si vous partez de zéro, pas un Pi 3 et pas une carte mémoire. Le choix 4 Go ou 8 Go est dans [quelle mémoire pour le Pi 5](/raspberry-pi-5-quelle-version-memoire-acheter/).
-- [Alimentation officielle 5 V 2,5 A micro-USB pour le Raspberry Pi 3](https://www.amazon.fr/dp/B01CO1HZJ6?tag=manuso06-21) — 20,99 €. Elle sert au Pi 3 de ce tutoriel. Le Pi 5 utilise une autre alimentation, 27 W en USB-C, décrite sur [la page Raspberry Pi](https://www.raspberrypi.com/products/27w-power-supply/).
+- [Raspberry Pi 5 4 Go](/go/az-fr-03bbe7f3f8/) — 140,82 €. C'est la carte actuelle si vous partez de zéro, pas un Pi 3 et pas une carte mémoire. Le choix 4 Go ou 8 Go est dans [quelle mémoire pour le Pi 5](/raspberry-pi-5-quelle-version-memoire-acheter/).
+- [Alimentation officielle 5 V 2,5 A micro-USB pour le Raspberry Pi 3](/go/az-fr-52910c69ac/) — 20,99 €. Elle sert au Pi 3 de ce tutoriel. Le Pi 5 utilise une autre alimentation, 27 W en USB-C, décrite sur [la page Raspberry Pi](https://www.raspberrypi.com/products/27w-power-supply/).
 
 Aucune carte microSD ni aucun livre n'a de fiche vérifiée ici. *Partenaire Amazon — commission possible sur un achat éligible.*
 

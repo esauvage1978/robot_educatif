@@ -32,7 +32,7 @@ Cerchi un <strong>robot mBot</strong> per un primo contatto con la robotica? L�
 
 > <strong>Attenzione al modello</strong> — Questo articolo parla dell’<strong>mBot classico</strong> (scheda <strong>mCore</strong>, connettori <strong>RJ25</strong>). L’<strong>mBot2</strong> è un’altra generazione (scheda <strong>CyberPi</strong>, bus <strong>mBuild</strong>). I link d’acquisto qui sotto portano alla ricerca dell’<strong>mBot classico</strong>. Per confrontare i due: [mBot vs mBot2](/it/mbot-vs-mbot2/).
 
-Puoi vedere il prezzo del giorno sulla scheda [mBot Makeblock su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) (link di affiliazione). I prezzi cambiano: verifica la scheda prima di acquistare.
+Puoi vedere il prezzo del giorno sulla scheda [mBot Makeblock su Amazon.it](/go/az-it-0ad7cc089e/) (link di affiliazione). I prezzi cambiano: verifica la scheda prima di acquistare.
 
 Per inquadrare l’mBot nella robotica educativa e nel coding a scuola: la voce [Coding su Wikipedia](https://it.wikipedia.org/wiki/Coding).
 
@@ -150,7 +150,7 @@ Verifica il <strong>dispositivo giusto</strong> in mBlock e la <strong>connessio
 
 ### Dove comprare l’mBot classico (non l’mBot2)?
 
-Su Amazon il link prodotto seguito per l’<strong>mBot classico</strong> è questo: [mBot Makeblock su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21). Leggi il <strong>titolo dell’annuncio</strong> (mBot / mBot2) e le foto prima di ordinare, e confronta i venditori.
+Su Amazon il link prodotto seguito per l’<strong>mBot classico</strong> è questo: [mBot Makeblock su Amazon.it](/go/az-it-0ad7cc089e/). Leggi il <strong>titolo dell’annuncio</strong> (mBot / mBot2) e le foto prima di ordinare, e confronta i venditori.
 
 ## Per andare oltre
 

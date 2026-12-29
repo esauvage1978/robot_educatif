@@ -125,7 +125,7 @@ Abbiamo ricevuto il Tale-Bot Pro gratuitamente da Matatalab, senza alcuna condiz
 
 Il prezzo varia a seconda dei periodi e dei venditori: consulta il prezzo indicato sulla scheda Amazon il giorno in cui ordini. Se preferisci acquistare dal produttore, guarda il negozio ufficiale sul [sito di Matatalab](https://www.matatalab.com/) (il negozio online oggi si chiama MatataStudio), che indica una garanzia limitata di un anno, descritta nella nostra [pagina sul marchio Matatalab](/it/marchio-matatalab/).
 
-[Vedi il Tale-Bot Pro su Amazon.it](https://www.amazon.it/dp/B09LYTM5BC?tag=roboteducat0f-21)
+[Vedi il Tale-Bot Pro su Amazon.it](/go/az-it-29f91e5a8e/)
 
 *Link di affiliazione: se acquisti tramite questo link, il sito riceve una piccola commissione, senza costi aggiuntivi per te. Prima di ordinare, confronta foto e nome dell’annuncio con il Tale-Bot <strong>Pro</strong>.*
 
@@ -133,8 +133,8 @@ Il prezzo varia a seconda dei periodi e dei venditori: consulta il prezzo indica
 
 Il Tale-Bot Pro non è l’unico robot che permette di programmare senza schermo. Ecco altre due idee, descritte più in dettaglio nella guida al [robot programmabile per 6 anni](/it/robot-programmabile-6-anni/):
 
-- <strong>Botley 2.0 (Learning Resources)</strong>: si comanda con un telecomando a frecce, senza app né tablet. Può seguire una linea nera e rilevare un ostacolo, il che introduce l’idea di condizione («se incontro un ostacolo, allora giro»). È pensato per bambini dai 5 anni. [Vedi Botley 2.0 su Amazon.it](https://www.amazon.it/dp/B083T5G5ZK?tag=roboteducat0f-21) · [tutte le offerte Botley 2.0](https://www.amazon.it/dp/B083T5G5ZK?tag=roboteducat0f-21).
-- <strong>Code & Go Robot Mouse (Learning Resources)</strong>: un gioco da tavolo con labirinto, muri, tunnel e carte sfida, in cui il topo si programma con i pulsanti sulla schiena. È una soluzione economica e ideale per giocare in più bambini. [Vedi Code & Go Robot Mouse su Amazon.it](https://www.amazon.it/dp/B01A5YMCH4?tag=roboteducat0f-21).
+- <strong>Botley 2.0 (Learning Resources)</strong>: si comanda con un telecomando a frecce, senza app né tablet. Può seguire una linea nera e rilevare un ostacolo, il che introduce l’idea di condizione («se incontro un ostacolo, allora giro»). È pensato per bambini dai 5 anni. [Vedi Botley 2.0 su Amazon.it](/go/az-it-0a1e5ad4b1/) · [tutte le offerte Botley 2.0](/go/az-it-0a1e5ad4b1/).
+- <strong>Code & Go Robot Mouse (Learning Resources)</strong>: un gioco da tavolo con labirinto, muri, tunnel e carte sfida, in cui il topo si programma con i pulsanti sulla schiena. È una soluzione economica e ideale per giocare in più bambini. [Vedi Code & Go Robot Mouse su Amazon.it](/go/az-it-0671e9bd00/).
 
 Scegli il Tale-Bot Pro se tuo figlio ama le storie e i personaggi, Botley se vuoi sfide più logiche e il topo Code & Go se cerchi un regalo a basso costo da condividere tra fratelli e sorelle. Quando tuo figlio avrà voglia di programmare sullo schermo con blocchi colorati, l’[mBot](/it/mbot-il-mio-primo-robot-educativo/) è un passo naturale, verso gli 8 o 9 anni.
 
@@ -164,7 +164,7 @@ Il robot ci è sembrato ben progettato per l’uso di un bambino di 4 anni, ma i
 
 ### Quanto costa il Tale-Bot Pro?
 
-Il prezzo cambia a seconda dei venditori e dei periodi. Consultalo sulla [scheda Amazon.it del Tale-Bot Pro](https://www.amazon.it/dp/B09LYTM5BC?tag=roboteducat0f-21) o sul negozio ufficiale prima di ordinare.
+Il prezzo cambia a seconda dei venditori e dei periodi. Consultalo sulla [scheda Amazon.it del Tale-Bot Pro](/go/az-it-29f91e5a8e/) o sul negozio ufficiale prima di ordinare.
 
 *Partner Amazon — può essere versata una commissione sugli acquisti idonei, senza costi aggiuntivi per te.*
 

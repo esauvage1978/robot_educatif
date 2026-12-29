@@ -5,6 +5,7 @@ import Header from './Header.astro';
 import PageColumns from './PageColumns.astro';
 import catalogue from '../data/accessoires-catalogue.json';
 import prix from '../data/prix-amazon.json';
+import { amazonDpUrl } from '../lib/amazonMarket.mjs';
 
 const p = Astro.url.pathname;
 const lang = p.startsWith('/uk/') ? 'uk' : p.startsWith('/ca/') ? 'ca' : p.startsWith('/de/') ? 'de' : p.startsWith('/it/') ? 'it' : p.startsWith('/es/') ? 'es' : p.startsWith('/en/') ? 'en' : 'fr';
@@ -134,10 +135,9 @@ function prixDuJour(entree?: { prix?: string; releve?: string; releveIso?: strin
   if (!Number.isFinite(age) || age < 0 || age > PRIX_JOUR_MS) return '';
   return entree.prix;
 }
-const hote = lang === 'de' ? 'www.amazon.de' : lang === 'it' ? 'www.amazon.it' : lang === 'es' ? 'www.amazon.es' : lang === 'ca' ? 'www.amazon.ca' : lang === 'en' ? 'www.amazon.com' : lang === 'fr' ? 'www.amazon.fr' : 'www.amazon.co.uk';
-const tg = lang === 'de' ? 'robotedude-21' : lang === 'it' ? 'roboteduit-21' : lang === 'es' ? 'robotedues-21' : lang === 'ca' ? 'roboteduca-20' : lang === 'en' ? 'roboteduus-20' : lang === 'fr' ? 'robotedu-21' : lang === 'uk' ? 'roboteduuk-21' : 'roboteduuk-21';
-const ficheDp = (asin: string) =>
-	`https://${hote}/dp/${encodeURIComponent(asin)}?tag=${encodeURIComponent(tg)}`;
+const marketId =
+	lang === 'de' ? 'de' : lang === 'it' ? 'it' : lang === 'es' ? 'es' : lang === 'ca' ? 'ca' : lang === 'en' ? 'us' : lang === 'fr' ? 'fr' : 'uk';
+const ficheDp = (asin: string) => amazonDpUrl(asin, marketId);
 const cartes = catalogue.items.flatMap((a) => {
   const fiche = fiches[a.asin];
   const marche = marcheId ? fiche?.marches?.[marcheId] : undefined;

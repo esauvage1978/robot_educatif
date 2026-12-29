@@ -39,7 +39,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 </ul>
 </section>
 
-*Also available in [French](/domotique/home-assistant-zigbee2mqtt-ou-zha/). Canadian readers: same content on `/ca/smart-home/` with [Amazon.ca buying links](/en/best-programmable-robot-for-kids/).*
+*Also available in [French](/domotique/home-assistant-zigbee2mqtt-ou-zha/). Canadian readers: same content on `/en/smart-home/` with [Amazon.ca buying links](/en/best-programmable-robot-for-kids/).*
 
 You plugged a **Zigbee** (low-power 2.4 GHz mesh radio for sensors and bulbs) **USB stick** into your Pi or Home Assistant Green and Home Assistant offers **ZHA** or **Zigbee2MQTT**. Both run your sensors, plugs and bulbs—but differently. This guide follows the [ZHA integration docs](https://www.home-assistant.io/integrations/zha/) and [Zigbee2MQTT getting started](https://www.zigbee2mqtt.io/guide/getting-started/) (November 2026). We did not benchmark speed or range—no invented performance numbers.
 

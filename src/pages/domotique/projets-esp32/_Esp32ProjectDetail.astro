@@ -5,6 +5,7 @@
  */
 import ProductBox from '../../../components/ProductBox.astro';
 import { amazonSearchUrl } from '../../../lib/amazonAffiliate.mjs';
+import { marketFromPathname } from '../../../lib/amazonMarket.mjs';
 import { domotiquePath } from '../../../lib/domotiqueI18n.mjs';
 import { withBase } from '../../../lib/siteUrl';
 import { ESP32_HUB_PATHS, ESP32_TUTORIALS, listProjects, tutorialPath } from '../../../data/esp32Projects/index.mjs';
@@ -26,24 +27,39 @@ const boardBox = BOARD_BOX[lang];
 
 const wiringCaption = `${ui.wiringTitle} : ${loc.h1}`;
 const principleCaption = `${ui.principleTitle} : ${loc.h1}`;
-const wiringMarkup = wiringSvg({
-	esp32Label: project.wiring.esp32Label ?? 'ESP32-C6 DevKitC-1',
-	sensorLabel: project.wiring.sensorName[lang],
-	pins: (project.wiring.pinsByLang?.[lang] ?? project.wiring.pins).map((pin: any) => ({
-		...pin,
-		device: pin.device?.[lang] ?? pin.device,
-	})),
-	caption: wiringCaption,
-	legend: ui.legend,
-});
-const principleMarkup = principleSvg({ boxes: project.wiring.principleBoxes[lang], caption: principleCaption });
+const diagramImages = project.wiring?.diagramImages;
+const diagramAlt = project.wiring?.diagramAlt?.[lang];
+const useRasterSchemas = Boolean(diagramImages?.gpio && diagramImages?.workflow);
+let wiringMarkup = '';
+let principleMarkup = '';
+if (!useRasterSchemas) {
+	wiringMarkup = wiringSvg({
+		esp32Label: project.wiring.esp32Label ?? 'ESP32-C6 DevKitC-1',
+		sensorLabel: project.wiring.sensorName[lang],
+		pins: (project.wiring.pinsByLang?.[lang] ?? project.wiring.pins).map((pin: any) => ({
+			...pin,
+			device: pin.device?.[lang] ?? pin.device,
+		})),
+		caption: wiringCaption,
+		legend: ui.legend,
+	});
+	principleMarkup = principleSvg({ boxes: project.wiring.principleBoxes[lang], caption: principleCaption });
+}
+const workflowCaption = diagramAlt?.workflowCaption ?? principleCaption;
 
 const searchQuery = project.searchQueries?.[lang] ?? '';
 const searchUrl = searchQuery ? amazonSearchUrl(lang, searchQuery) : '';
 const boardGuideHref = domotiquePath(lang === 'fr' ? 'fr' : lang, BOARD_GUIDE_SLUG_FR) ?? `/domotique/${BOARD_GUIDE_SLUG_FR}/`;
+const affiliateMarket = marketFromPathname(Astro.url.pathname);
+const goShopLabel = { fr: 'Voir sur Amazon', en: 'See on Amazon', de: 'Bei Amazon ansehen', it: 'Vedi su Amazon', es: 'Ver en Amazon' }[lang];
 const materialSearchUrl = (row: any) => {
 	const q = row.searchQuery || (row.q ? searchQuery : '');
 	return q ? amazonSearchUrl(lang, q) : '';
+};
+const materialShopHref = (row: any) => {
+	const goId = row.goIds?.[affiliateMarket] ?? row.goIds?.[lang];
+	if (goId) return withBase(`/go/${goId}/`);
+	return materialSearchUrl(row);
 };
 
 const tutorials = loc.relatedTutorialIds
@@ -262,14 +278,45 @@ const updatedLabel = new Date(`${PROJECTS_DATE}T00:00:00Z`).toLocaleDateString(
 	}
 
 	<h2 id="schemas">{ui.hSchemas}</h2>
-	<figure class="esp-schema">
-		<figcaption>{wiringCaption}</figcaption>
-		<Fragment set:html={wiringMarkup} />
-	</figure>
-	<figure class="esp-schema">
-		<figcaption>{principleCaption}</figcaption>
-		<Fragment set:html={principleMarkup} />
-	</figure>
+	{
+		useRasterSchemas ? (
+			<>
+				<figure class="esp-schema esp-schema--raster">
+					<figcaption>{wiringCaption}</figcaption>
+					<img
+						src={withBase(diagramImages.gpio)}
+						alt={diagramAlt?.gpio ?? wiringCaption}
+						width="1600"
+						height="900"
+						loading="lazy"
+						decoding="async"
+					/>
+				</figure>
+				<figure class="esp-schema esp-schema--raster">
+					<figcaption>{workflowCaption}</figcaption>
+					<img
+						src={withBase(diagramImages.workflow)}
+						alt={diagramAlt?.workflow ?? workflowCaption}
+						width="1600"
+						height="900"
+						loading="lazy"
+						decoding="async"
+					/>
+				</figure>
+			</>
+		) : (
+			<>
+				<figure class="esp-schema">
+					<figcaption>{wiringCaption}</figcaption>
+					<Fragment set:html={wiringMarkup} />
+				</figure>
+				<figure class="esp-schema">
+					<figcaption>{principleCaption}</figcaption>
+					<Fragment set:html={principleMarkup} />
+				</figure>
+			</>
+		)
+	}
 
 	<h2 id="materiel">{ui.hMaterials}</h2>
 	<p>{ui.boardIntro} <a href={withBase(boardGuideHref)}>{ui.boardGuide}</a></p>
@@ -297,8 +344,9 @@ const updatedLabel = new Date(`${PROJECTS_DATE}T00:00:00Z`).toLocaleDateString(
 		<tbody>
 			{
 				loc.materials.map((row: any) => {
-					const rowUrl = materialSearchUrl(row);
+					const rowUrl = materialShopHref(row);
 					const rowQuery = row.searchQuery || (row.q ? searchQuery : '');
+					const isGo = rowUrl.includes('/go/');
 					return (
 						<tr>
 							<td data-label={ui.thItem}>{row.name}</td>
@@ -309,7 +357,7 @@ const updatedLabel = new Date(`${PROJECTS_DATE}T00:00:00Z`).toLocaleDateString(
 									<>
 										{' '}
 										<a href={rowUrl} rel="sponsored nofollow noopener" target="_blank">
-											{ui.searchLead} « {rowQuery} » {ui.searchSuffix}
+											{isGo ? goShopLabel : `${ui.searchLead} « ${rowQuery} » ${ui.searchSuffix}`}
 										</a>
 									</>
 								)}
@@ -332,13 +380,27 @@ const updatedLabel = new Date(`${PROJECTS_DATE}T00:00:00Z`).toLocaleDateString(
 		</thead>
 		<tbody>
 			{
-				loc.smallMaterials.map((row: any) => (
-					<tr>
-						<td data-label={ui.thItem}>{row.name}</td>
-						<td data-label={ui.thQty}>{row.qty}</td>
-						<td data-label={ui.thNote}>{row.note}</td>
-					</tr>
-				))
+				loc.smallMaterials.map((row: any) => {
+					const rowUrl = materialShopHref(row);
+					const isGo = rowUrl.includes('/go/');
+					return (
+						<tr>
+							<td data-label={ui.thItem}>{row.name}</td>
+							<td data-label={ui.thQty}>{row.qty}</td>
+							<td data-label={ui.thNote}>
+								{row.note}
+								{rowUrl && (
+									<>
+										{' '}
+										<a href={rowUrl} rel="sponsored nofollow noopener" target="_blank">
+											{isGo ? goShopLabel : goShopLabel}
+										</a>
+									</>
+								)}
+							</td>
+						</tr>
+					);
+				})
 			}
 		</tbody>
 	</table>
@@ -544,6 +606,14 @@ const updatedLabel = new Date(`${PROJECTS_DATE}T00:00:00Z`).toLocaleDateString(
 		width: 100%;
 		max-width: 480px;
 		height: auto;
+	}
+	.esp-schema--raster img {
+		display: block;
+		width: 100%;
+		max-width: none;
+		height: auto;
+		border-radius: 12px;
+		border: 1px solid #e2e8f0;
 	}
 	.esp-step {
 		margin: 1.25rem 0;

@@ -4,7 +4,8 @@ import DomotiqueEssentials2026 from './DomotiqueEssentials2026.astro';
 
 const raw = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const path = raw.endsWith('/') ? raw : `${raw}/`;
-const hubs = new Set(['/en/smart-home/', '/de/smart-home/', '/it/domotica/', '/es/domotica/']);
+/** Hubs repris en RXM (ProductBox) — ne plus injecter l’ancien bandeau Essentials. */
+const hubs = new Set([]);
 ---
 
 {hubs.has(path) && <DomotiqueEssentials2026 />}

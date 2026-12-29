@@ -2,14 +2,14 @@
  * Slugs du pilier « Débuter en domotique » (FR → locales).
  * Utilisé pour DOMOTIQUE_SLUGS, hreflang et pages connexes.
  */
-export const PILIER_FR_SLUG = 'debuter-en-domotique-guide-complet';
+export const PILIER_FR_SLUG = 'debuter-domotique-par-ou-commencer';
 
 export const DEBUTER_DOMOTIQUE_SLUGS = {
-	'debuter-en-domotique-guide-complet': {
-		en: 'begin-smart-home-complete-guide',
-		de: 'smart-home-einstieg-kompletter-leitfaden',
-		it: 'iniziare-domotica-guida-completa',
-		es: 'empezar-domotica-guia-completa',
+	'debuter-domotique-par-ou-commencer': {
+		en: 'getting-started',
+		de: 'einstieg',
+		it: 'come-iniziare',
+		es: 'como-empezar',
 	},
 	'quelle-box-domotique-choisir-debutant': {
 		en: 'which-smart-home-hub-for-beginners',
@@ -46,8 +46,8 @@ export const DEBUTER_DOMOTIQUE_SLUGS = {
 /** Chemins absolus FR des pages du pilier (et pages intégrées). */
 export const PILIER_LINKS_FR = {
 	pilier: {
-		href: '/domotique/debuter-en-domotique-guide-complet/',
-		label: 'Débuter en domotique : le guide complet',
+		href: '/domotique/debuter-domotique-par-ou-commencer/',
+		label: 'Débuter en domotique : par où commencer',
 	},
 	parOuCommencer: {
 		href: '/domotique/debuter-domotique-par-ou-commencer/',

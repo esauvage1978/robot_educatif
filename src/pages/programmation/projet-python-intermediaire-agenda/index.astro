@@ -41,6 +41,21 @@ const fallbackAgenda: SeriesHubFallbackLesson[] = [
 		desc: 'requirements.txt ou pyproject, entrée console, README, idées d’extensions (export ICS, rappels) ; 12 exercices.',
 	},
 ];
+
+const faqSchema = [
+	{
+		question: 'Faut-il connaître pytest avant l’agenda CLI ?',
+		answer: 'La partie 4 introduit pytest pas à pas ; les parties 1 à 3 suffisent pour démarrer le code métier.',
+	},
+	{
+		question: 'Où sont stockés les événements de l’agenda ?',
+		answer: 'Dans un fichier JSON local (par défaut dans le dossier utilisateur), lu et écrit avec pathlib.',
+	},
+	{
+		question: 'Durée indicative du projet agenda ?',
+		answer: '6 à 10 heures pour les six chapitres, en suivant l’ordre du hub.',
+	},
+];
 ---
 
 <ProgrammationSeriesHub
@@ -50,6 +65,7 @@ const fallbackAgenda: SeriesHubFallbackLesson[] = [
 	breadcrumbLast="Projet Agenda CLI"
 	pageTitle="Projet — Agenda personnel (CLI)"
 	fallbackLessons={fallbackAgenda}
+	faqSchema={faqSchema}
 >
 	<p>
 		<strong>Réponse directe</strong> — Vous allez construire un <strong>agenda en ligne de commande</strong> (

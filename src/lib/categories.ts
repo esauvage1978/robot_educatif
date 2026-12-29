@@ -4,6 +4,13 @@ import { articleSlugFromId } from './articleSlug';
  * Catégories d’articles : libellé affiché → segment d’URL stable (sans accents, kebab-case).
  */
 
+/** Hubs canoniques pour étiquettes sans page /categorie/{slug}/ publiée. */
+const CATEGORY_HREF_BY_SLUG: Record<string, string> = {
+	domotique: '/domotique/',
+	capteurs: '/categorie/capteur/',
+	esp32: '/domotique/projets-esp32-domotique/',
+};
+
 export function categoryToSlug(label: string): string {
 	const s = label
 		.trim()
@@ -13,6 +20,12 @@ export function categoryToSlug(label: string): string {
 		.replace(/[^a-z0-9]+/g, '-')
 		.replace(/^-+|-+$/g, '');
 	return s || 'categorie';
+}
+
+/** Lien interne d’une étiquette de catégorie (évite les hubs /categorie/ non publiés). */
+export function categoryHref(label: string): string {
+	const slug = categoryToSlug(label);
+	return CATEGORY_HREF_BY_SLUG[slug] ?? `/categorie/${slug}/`;
 }
 
 export type CategoryIndexEntry = {

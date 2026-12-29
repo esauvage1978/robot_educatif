@@ -94,9 +94,9 @@ Non : la CyberPi est une **carte Makeblock** avec écosystème mBlock — proche
 
 ## Liens Amazon (affiliation)
 
-- [Raspberry Pi kit débutant](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21)
-- [Robot kit programmable Python ado](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21)
-- [Carte micro SD Raspberry Pi](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21)
+- [Raspberry Pi kit débutant](/go/az-fr-03bbe7f3f8/)
+- [Robot kit programmable Python ado](/go/az-be-07d440958e/)
+- [Carte micro SD Raspberry Pi](/go/az-fr-03bbe7f3f8/)
 
 *Partenaire Amazon — commission possible sur achats éligibles.*
 

@@ -2,6 +2,21 @@
 import ProgrammationSeriesHub from '../../../components/ProgrammationSeriesHub.astro';
 import { withBase } from '../../../lib/siteUrl';
 import { SITE_TITLE } from '../../../consts';
+
+const faqSchema = [
+	{
+		question: 'Combien de chapitres compte la série Puissance 4 ?',
+		answer: 'Six parties, du cahier des charges (grille 6×7) au jeu complet jouable dans le terminal.',
+	},
+	{
+		question: 'Faut-il Pygame pour Puissance 4 ?',
+		answer: 'Non : tout se joue en texte dans le terminal, comme pour le pendu ou la bataille navale.',
+	},
+	{
+		question: 'Quels prérequis Python ?',
+		answer: 'Listes 2D, boucles et conditions — leçons listes, boucles et if/else du parcours Python débutant.',
+	},
+];
 ---
 
 <ProgrammationSeriesHub
@@ -10,7 +25,11 @@ import { SITE_TITLE } from '../../../consts';
 	series="Puissance 4"
 	breadcrumbLast="Puissance 4"
 	pageTitle="Puissance 4 en Python"
+	faqSchema={faqSchema}
 >
+	<blockquote class="geo-direct" style="margin: 0 0 1.25rem; padding: 1rem 1.15rem; border-left: 4px solid #0d9488; background: #f0fdfa; line-height: 1.55;">
+		<strong>Réponse directe (novembre 2026)</strong> — Vous codez un <strong>Puissance 4</strong> (Connect Four) en <strong>Python 3</strong> dans le terminal : grille 6×7, gravité des jetons, deux joueurs, détection de <strong>quatre alignés</strong>. Série de <strong>six leçons</strong>, 5 à 8 h selon le rythme. Prérequis : listes, boucles et conditions.
+	</blockquote>
 	<p>
 		Sur <strong>{SITE_TITLE}</strong>, cette série <em>Puissance 4</em> met en pratique le Python du site (console, sans Pygame).
 		Dernière relecture : <strong>17 novembre 2026</strong>. Variante du « connect four » : deux joueurs laissent tomber des jetons dans des <strong>colonnes</strong> ; le premier
@@ -27,15 +46,12 @@ import { SITE_TITLE } from '../../../consts';
 		<img src={withBase('/images/blog-thumbnails/python-puissance-4-1-cahier-grille.webp')} alt="Grille Puissance 4 en console Python" width="640" height="360" loading="eager" />
 	</p>
 	<p>
-		Pour aller plus loin hors Puissance 4 : <a href={withBase('/programmation/morpion/')}>Morpion en Python</a>,{' '}
+		Pour aller plus loin hors Puissance 4 : <a href={withBase('/programmation/pendu/')}>Morpion en Python</a>,{' '}
 		<a href={withBase('/activite-scratch-le-carre/')}>première boucle Scratch</a> et{' '}
 		<a href={withBase('/meilleur-robot-programmable-enfant-2026/')}>guides robots 2026</a>.
 	</p>
-	<h2>FAQ rapide</h2>
-	<h3>Combien de chapitres ?</h3>
-	<p>Six, du cahier des charges au jeu complet en terminal.</p>
-	<h3>Faut-il Pygame ?</h3>
-	<p>Non : tout se joue dans le <strong>terminal</strong> (fenêtre texte).</p>
-	<h3>Et après ?</h3>
-	<p>Enchaîne sur <a href={withBase('/python-erreurs-debogage/')}>déboguer son code Python</a> ou la série <a href={withBase('/programmation/bataille-navale/')}>Bataille navale</a>.</p>
+	<p>
+		Ensuite : <a href={withBase('/python-erreurs-debogage/')}>déboguer son code Python</a> ou la série{' '}
+		<a href={withBase('/programmation/bataille-navale/')}>Bataille navale</a>.
+	</p>
 </ProgrammationSeriesHub>

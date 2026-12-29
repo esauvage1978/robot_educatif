@@ -56,7 +56,7 @@ export const EN_ASIDE_HUB_LINKS = [
 	{ href: '/en/scratch-school-home-getting-started/', title: 'Scratch at school or home' },
 	{ href: '/en/smart-home/', title: 'Smart home hub' },
 	{ href: '/en/smart-home/getting-started/', title: 'Smart home for beginners' },
-	{ href: '/en/smart-home/begin-smart-home-complete-guide/', title: 'Begin smart home: complete guide' },
+	{ href: '/en/smart-home/getting-started/', title: 'Smart home for beginners: where to start' },
 	{ href: '/en/smart-home/first-smart-home-devices-to-buy/', title: 'First smart home devices to buy' },
 	{ href: '/en/smart-home/first-smart-home-automations/', title: 'First smart home automations' },
 	{ href: '/en/smart-home/which-smart-home-hub-for-beginners/', title: 'Which smart home hub for beginners?' },

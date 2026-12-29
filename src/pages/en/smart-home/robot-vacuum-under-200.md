@@ -18,7 +18,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home</a> · Robot vacuum under $200</nav>
 
-*Also available in [French](/domotique/robot-aspirateur-moins-de-200-euros/) and [Canada (CAD bands)](/ca/smart-home/robot-vacuum-under-200/).*
+*Also available in [French](/domotique/robot-aspirateur-moins-de-200-euros/) and [Canada (CAD bands)](/en/smart-home/robot-vacuum-under-200/).*
 
 <section class="gt-answer">
 <div class="gt-answer__body">

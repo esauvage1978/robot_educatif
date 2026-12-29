@@ -2,8 +2,18 @@ import { DOMOTIQUE_SLUGS, domotiquePath, frDomotiquePath } from './domotiqueI18n
 import { buildErrorCatalogLangPairs } from '../data/unifiedErrorCatalog.mjs';
 import { SMART_HOME_TOOL_LANG_PAIRS } from './smartHomeToolPaths.mjs';
 import { ROBOT_TOOL_LANG_PAIRS } from './robotToolPaths.mjs';
-import { PAIRES_PARTENAIRES } from '../data/partenaires/registre.mjs';
+import { PAIRES_PARTENAIRES, PUBLIES, slugsPourLocale } from '../data/partenaires/registre.mjs';
+import { redirectsPartenairesVersMarche } from '../data/partenaires/partenairesMarcheRedirects.mjs';
+
+const PARTNER_PATH_REDIRECTS = redirectsPartenairesVersMarche();
+
+function resolvePartnerRedirect(path) {
+	if (!path) return path;
+	const n = path.endsWith('/') ? path : `${path}/`;
+	return PARTNER_PATH_REDIRECTS[n] || n;
+}
 import { SECTION_INDEX_LANG_PAIRS, SECTION_INDEX_PATHS } from '../data/domotiqueSectionIndexes.mjs';
+import { esp32ProjectLangPairs } from '../data/esp32Projects/index.mjs';
 
 /** en-US pointe vers la même URL que en (/en/) — déclaré dans le head et le sitemap. */
 export const OMIT_US_HREFLANG = false;
@@ -122,6 +132,7 @@ const STATIC_LANG_PAIRS = [
 		de: '/de/lernroboter-5-jahre/',
 		it: '/it/robot-programmabile-5-anni/',
 		es: '/es/robot-programable-5-anos/',
+		nl: '/nl/beste-educatieve-robot-5-jaar/',
 	},
 	{
 		fr: '/robots-educatifs-4-7-ans/',
@@ -479,8 +490,8 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/unboxing-kit-electrohobby-esp32/',
 		en: '/en/smart-home/electrohobby-esp32-kit-unboxing/',
-		uk: '/uk/smart-home/electrohobby-esp32-kit-unboxing/',
-		ca: '/ca/smart-home/electrohobby-esp32-kit-unboxing/',
+		uk: '/en/smart-home/electrohobby-esp32-kit-unboxing/',
+		ca: '/en/smart-home/electrohobby-esp32-kit-unboxing/',
 		de: '/de/smart-home/electrohobby-esp32-kit-auspacken/',
 		it: '/it/domotica/unboxing-kit-electrohobby-esp32/',
 		es: '/es/domotica/unboxing-kit-electrohobby-esp32/',
@@ -489,8 +500,8 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/porte-garage-connectee-nodon-homey/',
 		en: '/en/smart-home/garage-door-nodon-relay-homey/',
-		uk: '/uk/smart-home/garage-door-nodon-relay-homey/',
-		ca: '/ca/smart-home/garage-door-nodon-relay-homey/',
+		uk: '/en/smart-home/garage-door-nodon-relay-homey/',
+		ca: '/en/smart-home/garage-door-nodon-relay-homey/',
 		de: '/de/smart-home/garagentor-nodon-relais-homey/',
 		it: '/it/domotica/porta-garage-rele-nodon-homey/',
 		es: '/es/domotica/puerta-garaje-rele-nodon-homey/',
@@ -499,8 +510,8 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/agent-ia-homey-cle-api-advanced-flow/',
 		en: '/en/smart-home/ai-agent-homey-api-key-advanced-flow/',
-		uk: '/uk/smart-home/ai-agent-homey-api-key-advanced-flow/',
-		ca: '/ca/smart-home/ai-agent-homey-api-key-advanced-flow/',
+		uk: '/en/smart-home/ai-agent-homey-api-key-advanced-flow/',
+		ca: '/en/smart-home/ai-agent-homey-api-key-advanced-flow/',
 		de: '/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/',
 		it: '/it/domotica/agente-ia-homey-chiave-api-advanced-flow/',
 		es: '/es/domotica/agente-ia-homey-clave-api-advanced-flow/',
@@ -509,8 +520,8 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/',
 		en: '/en/smart-home/gmktec-m6-ultra-home-assistant-server/',
-		uk: '/uk/smart-home/gmktec-m6-ultra-home-assistant-server/',
-		ca: '/ca/smart-home/gmktec-m6-ultra-home-assistant-server/',
+		uk: '/en/smart-home/gmktec-m6-ultra-home-assistant-server/',
+		ca: '/en/smart-home/gmktec-m6-ultra-home-assistant-server/',
 		de: '/de/smart-home/gmktec-m6-ultra-home-assistant-server/',
 		it: '/it/domotica/test-gmktec-m6-ultra-server-domotica-home-assistant/',
 		es: '/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/',
@@ -519,8 +530,8 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/installer-heatzy-pilote-radiateur-fil-pilote/',
 		en: '/en/smart-home/install-heatzy-pilote-pilot-wire-radiator/',
-		uk: '/uk/smart-home/install-heatzy-pilote-pilot-wire-radiator/',
-		ca: '/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/',
+		uk: '/en/smart-home/install-heatzy-pilote-pilot-wire-radiator/',
+		ca: '/en/smart-home/install-heatzy-pilote-pilot-wire-radiator/',
 		de: '/de/smart-home/heatzy-pilote-installieren-steuerdraht-heizkoerper/',
 		it: '/it/domotica/installare-heatzy-pilote-radiatore-filo-pilota/',
 		es: '/es/domotica/instalar-heatzy-pilote-radiador-hilo-piloto/',
@@ -529,8 +540,8 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/heatzy-pilote-vs-heatzy-pilote-pro-comparatif/',
 		en: '/en/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
-		uk: '/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
-		ca: '/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
+		uk: '/en/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
+		ca: '/en/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
 		de: '/de/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
 		it: '/it/domotica/heatzy-pilote-vs-heatzy-pilote-pro/',
 		es: '/es/domotica/heatzy-pilote-vs-heatzy-pilote-pro/',
@@ -539,8 +550,8 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/test-heatzy-pilote-pro-fil-pilote-homey/',
 		en: '/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/',
-		uk: '/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/',
-		ca: '/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/',
+		uk: '/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/',
+		ca: '/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/',
 		de: '/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/',
 		it: '/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/',
 		es: '/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/',
@@ -549,8 +560,8 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/home-assistant-vs-homey-pro-comparatif/',
 		en: '/en/smart-home/home-assistant-vs-homey-pro/',
-		uk: '/uk/smart-home/home-assistant-vs-homey-pro/',
-		ca: '/ca/smart-home/home-assistant-vs-homey-pro/',
+		uk: '/en/smart-home/home-assistant-vs-homey-pro/',
+		ca: '/en/smart-home/home-assistant-vs-homey-pro/',
 		de: '/de/smart-home/home-assistant-vs-homey-pro/',
 		it: '/it/domotica/home-assistant-vs-homey-pro/',
 		es: '/es/domotica/home-assistant-vs-homey-pro/',
@@ -559,12 +570,22 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/homey-pro-vs-homey-pro-mini-comparatif/',
 		en: '/en/smart-home/homey-pro-vs-homey-pro-mini/',
-		uk: '/uk/smart-home/homey-pro-vs-homey-pro-mini/',
-		ca: '/ca/smart-home/homey-pro-vs-homey-pro-mini/',
+		uk: '/en/smart-home/homey-pro-vs-homey-pro-mini/',
+		ca: '/en/smart-home/homey-pro-vs-homey-pro-mini/',
 		de: '/de/smart-home/homey-pro-vs-homey-pro-mini/',
 		it: '/it/domotica/homey-pro-vs-homey-pro-mini/',
 		es: '/es/domotica/homey-pro-vs-homey-pro-mini/',
 		nl: '/nl/homey-pro-vs-homey-pro-mini/',
+	},
+	{
+		fr: '/domotique/testeur-portee-zigbee-homey-pro-esp32-c6/',
+		en: '/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/',
+		uk: '/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/',
+		ca: '/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/',
+		de: '/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/',
+		it: '/it/domotica/tester-portata-zigbee-homey-pro-esp32-c6/',
+		es: '/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/',
+		nl: '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/',
 	},
 	{ fr: '/partenariat/', en: '/about/' },
 	{ fr: '/categorie/', en: '/en/buying-guides/' },
@@ -575,7 +596,7 @@ const EN_RATTACHEES = [
 	{ fr: '/categorie/guide/', en: '/en/buying-guides/' },
 	{ fr: '/categorie/comparatif/', en: '/en/comparisons/' },
 	{ fr: '/telecharger-mblock-5-gratuit-guide-2026/', en: '/en/download-mblock-5-free/', de: '/de/mblock-5-kostenlos-herunterladen/' },
-	{ fr: '/robot-moins-de-100-euros/', en: '/en/educational-robot-under-100/' },
+	{ fr: '/robot-moins-de-100-euros/', en: '/en/educational-robot-under-100/', es: '/es/robot-educativo-menos-de-100-euros/' },
 	{ fr: '/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/', en: '/en/makeblock-cyberpi-overview/', de: '/de/makeblock-cyberpi-ueberblick/', it: '/it/makeblock-cyberpi-panoramica/' },
 	{ fr: '/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/', en: '/en/matatalab-tale-bot-educational-robot/', de: '/de/matatalab-tale-bot-lernroboter/', it: '/it/matatalab-tale-bot-robot-educativo/' },
 	{ fr: '/mblock-en-ligne-programmer-sans-installer/', en: '/en/mblock-online-no-install/', de: '/de/mblock-online-ohne-installation/', it: '/it/mblock-online-senza-installazione/' },
@@ -834,7 +855,7 @@ export const DE_PAGES = [
 	{ href: '/de/smart-home/erste-smart-home-geraete-kaufen/', fr: '/domotique/premiers-appareils-domotique-acheter/', title: 'Erste Smart-Home-Geräte kaufen' },
 	{ href: '/de/smart-home/garagentor-vernetzt/', fr: '/domotique/projets/porte-garage-connectee/', title: 'Garagentor vernetzen' },
 	{ href: '/de/smart-home/smart-home-anfaengerfehler-faq/', fr: '/domotique/erreurs-debutant-domotique-faq/', title: 'Smart-Home-Anfängerfehler (FAQ)' },
-	{ href: '/de/smart-home/smart-home-einstieg-kompletter-leitfaden/', fr: '/domotique/debuter-en-domotique-guide-complet/', title: 'Smart Home Einstieg: kompletter Leitfaden' },
+	{ href: '/de/smart-home/einstieg/', fr: '/domotique/debuter-domotique-par-ou-commencer/', title: 'Smart Home Einstieg: kompletter Leitfaden' },
 	{ href: '/de/smart-home/smart-home-glossar/', fr: '/domotique/glossaire-domotique/', title: 'Smart-Home-Glossar' },
 	{ href: '/de/smart-home/welche-smart-home-zentrale-fuer-einsteiger/', fr: '/domotique/quelle-box-domotique-choisir-debutant/', title: 'Welche Smart-Home-Zentrale für Einsteiger?' },
 	{ href: '/de/lernroboter-4-jahre/', fr: '/robot-enfant-4-ans/', title: 'Lernroboter ab 4 Jahren' },
@@ -918,7 +939,7 @@ export const IT_PAGES = [
 	{ href: '/it/domotica/porta-garage-rele-nodon-homey/', fr: '/domotique/porte-garage-connectee-nodon-homey/', title: 'Porta del garage connessa: relè NodOn e Homey Pro' },
 	{ href: '/it/domotica/errori-principianti-domotica-faq/', fr: '/domotique/erreurs-debutant-domotique-faq/', title: 'Errori principianti domotica (FAQ)' },
 	{ href: '/it/domotica/glossario-domotica/', fr: '/domotique/glossaire-domotique/', title: 'Glossario domotica' },
-	{ href: '/it/domotica/iniziare-domotica-guida-completa/', fr: '/domotique/debuter-en-domotique-guide-complet/', title: 'Iniziare domotica: guida completa' },
+	{ href: '/it/domotica/come-iniziare/', fr: '/domotique/debuter-domotique-par-ou-commencer/', title: 'Iniziare domotica: guida completa' },
 	{ href: '/it/domotica/porta-garage-connessa/', fr: '/domotique/projets/porte-garage-connectee/', title: 'Porta garage connessa' },
 	{ href: '/it/domotica/prime-automazioni-domotica/', fr: '/domotique/premieres-automatisations-domotique/', title: 'Prime automazioni domotica' },
 	{ href: '/it/domotica/primi-dispositivi-domotica-da-comprare/', fr: '/domotique/premiers-appareils-domotique-acheter/', title: 'Primi dispositivi domotica da comprare' },
@@ -988,6 +1009,7 @@ export const ES_PAGES = [
 	{ href: '/es/black-friday/', fr: '/black-friday/', title: 'Black Friday 2026: robots educativos y domótica' },
 	{ href: '/es/regalo-navidad-robot-educativo-2026/', fr: '/robot-educatif-cadeau-noel-2026/', title: 'Regalo Navidad 2026: robots educativos programables' },
 	{ href: '/es/mejor-robot-programable-para-ninos/', fr: '/meilleur-robot-programmable-enfant-2026/', title: 'Mejor robot programable para niños: cómo elegir según la edad' },
+	{ href: '/es/robot-educativo-menos-de-100-euros/', fr: '/robot-moins-de-100-euros/', title: 'Robot educativo menos de 100 €: guía 2026' },
 	{ href: '/es/equipo-robotica-para-inquilinos/', fr: '/equipement-robotique-locataire/', title: 'Equipo de robótica para inquilinos: qué elegir sin taller' },
 	{ href: '/es/kit-robot-arduino-para-ninos/', fr: '/meilleur-robot-educatif-arduino-kit-choisir/', title: 'Kit de robot Arduino para niños: cómo elegirlo' },
 	{ href: '/es/unboxing-osoyoo-sport-car-v1/', fr: '/unboxing-osoyoo-sport-car-v1-arduino/', title: 'Unboxing OSOYOO Sport Car V1.0: batería incluida y 6 lecciones gratis' },
@@ -1018,7 +1040,7 @@ export const ES_PAGES = [
 	{ href: '/es/unboxing-arduino-alvik-puesta-en-marcha/', fr: '/deballage-arduino-alvik-mise-en-route/', title: 'Unboxing Arduino Alvik: touch pad, batería y primeros pasos (parte 1)' },
 	{ href: '/es/thymio-3-opinion-precio-vs-mbot2/', fr: '/thymio-3-avis-prix-vs-mbot2/', title: 'Thymio 3: opinión y precio vs mBot2' },
 	{ href: '/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/', fr: '/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives/', title: 'mBot3: rumores de lanzamiento y alternativas' },
-	{ href: '/es/domotica/empezar-domotica-guia-completa/', fr: '/domotique/debuter-en-domotique-guide-complet/', title: 'Empezar en domótica: guía completa' },
+	{ href: '/es/domotica/como-empezar/', fr: '/domotique/debuter-domotique-par-ou-commencer/', title: 'Empezar en domótica: guía completa' },
 	{ href: '/es/domotica/errores-principiante-domotica-faq/', fr: '/domotique/erreurs-debutant-domotique-faq/', title: 'Errores de principiante en domótica (FAQ)' },
 	{ href: '/es/domotica/glosario-domotica/', fr: '/domotique/glossaire-domotique/', title: 'Glosario domótica' },
 	{ href: '/es/domotica/primeras-automatizaciones-domotica/', fr: '/domotique/premieres-automatisations-domotique/', title: 'Primeras automatizaciones domótica' },
@@ -1075,7 +1097,7 @@ export const LANG_PAIRS = fusionnerPaires(
 		...PAIRES_PARTENAIRES,
 		...SECTION_INDEX_LANG_PAIRS,
 	],
-	[...EN_RATTACHEES, ...CATALOG_LANG_PAIRS, ...buildErrorCatalogLangPairs()],
+	[...EN_RATTACHEES, ...CATALOG_LANG_PAIRS, ...buildErrorCatalogLangPairs(), ...esp32ProjectLangPairs()],
 );
 
 export const langOf = (p) => {
@@ -1095,14 +1117,53 @@ export function frPathToFrCa(frPath) {
 	return frPath.startsWith('/') ? `/fr-ca${frPath}` : `/fr-ca/${frPath}`;
 }
 
+function enPartnerSlug(enPath) {
+	const m = /^\/en\/partners\/([^/]+)\/$/.exec(enPath);
+	return m ? m[1] : null;
+}
+
+/** UK/CA ne reçoivent pas de miroir EN si la fiche partenaire n’est pas publiée sur ce marché (évite hreflang → 301). */
+function mayMirrorEnPartnerTo(locale, enPath) {
+	const slug = enPartnerSlug(enPath);
+	if (!slug) return true;
+	return slugsPourLocale(locale, PUBLIES).includes(slug);
+}
+
+/** Lien pour le sélecteur de langue : pas de fallback UK/CA sur fiches partenaires EN seules. */
+export function switcherHrefForLocale(pair, loc) {
+	if (!pair) return null;
+	if (pair[loc]) return pair[loc];
+	if ((loc === 'uk' || loc === 'ca') && pair.en && mayMirrorEnPartnerTo(loc, pair.en)) {
+		return pair.en.replace(/^\/en\//, `/${loc}/`);
+	}
+	return null;
+}
+
 export function expandLangPair(pair) {
 	if (!pair) return null;
 	const x = { ...pair };
-	if (x.en && !x.uk) x.uk = x.en.replace(/^\/en\//, '/uk/');
-	if (x.en && !x.ca) x.ca = x.en.replace(/^\/en\//, '/ca/');
+	if (x.en && !x.uk && mayMirrorEnPartnerTo('uk', x.en)) {
+		x.uk = x.en.replace(/^\/en\//, '/uk/');
+	}
+	if (x.en && !x.ca && mayMirrorEnPartnerTo('ca', x.en)) {
+		x.ca = x.en.replace(/^\/en\//, '/ca/');
+	}
 	if (!OMIT_US_HREFLANG && x.en && !x.us) x.us = x.en;
-	if (x.fr && !x.frCa) x.frCa = frPathToFrCa(x.fr);
+	if (x.fr && !x.frCa) {
+		x.frCa = x.fr.startsWith('/partenaires/') ? x.fr : frPathToFrCa(x.fr);
+	}
+	for (const key of Object.keys(x)) {
+		if (typeof x[key] === 'string') x[key] = resolvePartnerRedirect(x[key]);
+	}
 	return x;
+}
+
+/** Lien canonique pour le sélecteur en-US (évite /us/ qui redirige en 301). */
+export function canonicalEnUsHref(pair, enHref = '/en/') {
+	const expanded = expandLangPair(pair);
+	if (expanded?.us) return expanded.us;
+	if (expanded?.en) return expanded.en;
+	return enHref;
 }
 
 export function findPair(pathname) {
@@ -1125,7 +1186,7 @@ export function findPair(pathname) {
 			x.us === p ||
 			x.frCa === p,
 	);
-	if (direct) return direct;
+	if (direct) return expandLangPair(direct);
 	if (p.startsWith('/uk/') || p === '/uk/') {
 		const enP = p.replace(/^\/uk(\/|$)/, '/en$1');
 		const found = LANG_PAIRS.find((x) => x.en === enP);
@@ -1136,7 +1197,7 @@ export function findPair(pathname) {
 		const found = LANG_PAIRS.find((x) => x.en === enP);
 		if (found) return expandLangPair(found);
 	}
-	if (p.startsWith('/us/') || p === '/us/') {
+	if (p.startsWith('/en/') || p === '/en/') {
 		const enP = p.replace(/^\/us(\/|$)/, '/en$1');
 		const found = LANG_PAIRS.find((x) => x.en === enP);
 		if (found) return expandLangPair(found);

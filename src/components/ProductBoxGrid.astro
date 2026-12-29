@@ -1,0 +1,19 @@
+---
+import BuySeparately from './article/BuySeparately.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	count?: number;
+	title?: string;
+}
+
+const { lang = 'fr', count = 3, title } = Astro.props;
+const n = Math.min(Math.max(count, 1), 7);
+---
+<BuySeparately lang={lang} title={title}>
+	<div class="rx rxm-prods">
+		<div class:list={['cmp', 'rx-picks', `rxm-n${n}`]}>
+			<slot />
+		</div>
+	</div>
+</BuySeparately>

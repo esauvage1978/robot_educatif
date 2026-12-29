@@ -1,5 +1,9 @@
 ---
-layout: ../../layouts/EnPost.astro
+layout: ../../layouts/GuideMdxPage.astro
+lang: en
+homeHref: /en/
+market: us
+pubDate: 2026-03-15
 title: "10 free mBot classroom projects (PDF worksheets + solutions)"
 description: "10 progressive mBot activities for upper primary and lower secondary: duration, skills and challenge for each session, free PDF pupil sheets and mBlock solutions."
 updated: "19 December 2026"

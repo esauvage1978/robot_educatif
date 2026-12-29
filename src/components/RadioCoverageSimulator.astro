@@ -10,7 +10,7 @@ const ui = COVERAGE_UI[lang] || COVERAGE_UI.fr;
 const uiJson = JSON.stringify(ui);
 ---
 
-<div class="rcs" data-rcs data-ui={uiJson}>
+<div class="rcs" data-rcs data-ui={uiJson} tabindex="0">
 	<p class="rcs-hint">{ui.hint}</p>
 
 	<div class="rcs-toolbar">
@@ -68,7 +68,7 @@ const uiJson = JSON.stringify(ui);
 				<option value="glass">{ui.materials.glass}</option>
 			</select>
 		</label>
-		<button type="button" class="rcs-tool rcs-tool--danger" data-rcs-delete>{ui.delete}</button>
+		<button type="button" class="rcs-tool rcs-tool--danger" data-rcs-delete title={ui.deleteHint}>{ui.delete}</button>
 	</div>
 
 	<div class="rcs-canvas-wrap">
@@ -98,6 +98,10 @@ const uiJson = JSON.stringify(ui);
 </div>
 
 <style>
+	.rcs:focus {
+		outline: 2px solid rgba(15, 118, 110, 0.45);
+		outline-offset: 2px;
+	}
 	.rcs {
 		margin: 1.25rem 0 2rem;
 		padding: 1rem 1.1rem 1.25rem;

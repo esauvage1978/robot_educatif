@@ -106,10 +106,10 @@ L’articolo [presentazione mBot](/it/mbot-il-mio-primo-robot-educativo/) comple
 
 ## Link Amazon (ricerca affiliata)
 
-- [mBot Makeblock su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
-- [mBot2 Makeblock su Amazon.it](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21)
-- [Accessori mBot / Makeblock](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
-- [Libro Scratch / robotica per bambini](https://www.amazon.it/dp/B07KG4JHBH?tag=roboteducat0f-21)
+- [mBot Makeblock su Amazon.it](/go/az-it-0ad7cc089e/)
+- [mBot2 Makeblock su Amazon.it](/go/az-it-069dc3af6b/)
+- [Accessori mBot / Makeblock](/go/az-it-0ad7cc089e/)
+- [Libro Scratch / robotica per bambini](/go/az-it-2277f68154/)
 
 *Partner Amazon — può essere versata una commissione sugli acquisti idonei, <strong>senza costi aggiuntivi</strong> per te. I link aprono pagine prodotto o di ricerca: confronta venditori, recensioni e condizioni prima del carrello.*
 
@@ -127,7 +127,7 @@ L’articolo [presentazione mBot](/it/mbot-il-mio-primo-robot-educativo/) comple
 - Pro: montaggio in circa 15 minuti; programmazione a blocchi intuitiva; compatibile Scratch e Arduino; molti sensori inclusi
 - Badge: <strong>Scelta migliore dagli 8 anni</strong> (criterio: età + blocchi Scratch + budget)
 
-[Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) — verifica il prezzo del giorno.
+[Amazon.it](/go/az-it-0ad7cc089e/) — verifica il prezzo del giorno.
 
 <strong>Ideale per</strong>: primo robot programmabile, famiglia, club, primaria/media.
 
@@ -139,7 +139,7 @@ L’articolo [presentazione mBot](/it/mbot-il-mio-primo-robot-educativo/) comple
 - Pro: scheda CyberPi con schermo a colori; compatibile Python e Scratch; Wi-Fi e IoT (Internet delle cose) integrati; molto espandibile con estensioni mBuild
 - Badge: <strong>Evoluzione Python</strong> (criterio: percorso pluriennale + codice a testo)
 
-[Amazon.it](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21) — verifica il prezzo del giorno.
+[Amazon.it](/go/az-it-069dc3af6b/) — verifica il prezzo del giorno.
 
 <strong>Ideale per</strong>: progetto su 2–3 anni, Python, medie/superiori, programmazione testuale.
 

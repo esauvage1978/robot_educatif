@@ -4,8 +4,10 @@ import { MARKET_CONFIG, amazonListingUrl, marketFromPathname } from '../lib/amaz
 import { amazonOffer, amazonSnapshot, priceMarket } from '../lib/amazonPriceStore.mjs';
 import { withBase } from '../lib/siteUrl';
 import { productAffiliateHref } from '../lib/productGoUrl.mjs';
+import { resolveProductOffers } from '../lib/productOffersResolver.mjs';
 import { productCutoutRel } from '../lib/productCutout.mjs';
-import Button from './Button.astro';
+import { hasNumericPriceLabel } from '../lib/productDisplayPrice.mjs';
+import RxmProductPick from './RxmProductPick.astro';
 
 interface Props {
 	id?: string;
@@ -29,10 +31,12 @@ interface Props {
 	lang?: string;
 	ages?: string;
 	languages?: string[];
-	/** `stack` : carte étroite (grille). `row` : carte pleine largeur. */
-	layout?: 'row' | 'stack';
+	/** `row` : une fiche pleine largeur. `pick` : cellule pour ProductBoxGrid. `stack` : variante empilée legacy. */
+	layout?: 'row' | 'stack' | 'pick';
 	/** Priorise `/images/products/` au lieu de l’image Amazon distante. */
 	preferLocalImage?: boolean;
+	/** Ancre sur la fiche (ex. fiche-tale-bot-pro). */
+	anchorId?: string;
 }
 
 const {
@@ -58,6 +62,7 @@ const {
 	languages: propLanguages,
 	layout = 'row',
 	preferLocalImage = false,
+	anchorId = '',
 } = Astro.props;
 
 const UI = {
@@ -228,17 +233,27 @@ const amazonUrl = productAffiliateHref({
 });
 const toHref = (href: string) => (href.startsWith('/') ? withBase(href) : href);
 
-const showFrPartners = affiliateMarket === 'fr';
-const culturaUrl = marketCfg.showCultura
-	? (propCulturaUrl !== undefined ? propCulturaUrl : (fromCatalog?.culturaUrl || ''))
-	: '';
-const partnerUrl = showFrPartners
-	? propPartnerUrl !== undefined
-		? propPartnerUrl
-		: product.partnerUrl || ''
-	: '';
+const offersBundle = resolveProductOffers({
+	productId: pidForGo,
+	market: affiliateMarket,
+	catalogRow: fromCatalog || product,
+	asin: finalAsin,
+	searchQuery,
+});
+
+const culturaUrl =
+	marketCfg.showCultura && affiliateMarket === 'fr'
+		? propCulturaUrl !== undefined
+			? propCulturaUrl
+			: fromCatalog?.culturaUrl || ''
+		: '';
+const legacyPartnerUrl =
+	propPartnerUrl !== undefined ? propPartnerUrl : product.partnerUrl || '';
 const partnerLabel = propPartnerLabel || product.partnerLabel || ui.maker;
-const partnerIsSponsored = partnerSponsored ?? sponsoredUrl(partnerUrl);
+const resolvedPartners = offersBundle.partners;
+const partnerUrl = resolvedPartners[0]?.href || (legacyPartnerUrl.startsWith('/go/') ? legacyPartnerUrl : '');
+const partnerIsSponsored =
+	partnerSponsored ?? resolvedPartners[0]?.sponsored ?? sponsoredUrl(partnerUrl);
 
 const placeholderPrice = (value: string) =>
 	!value || /vérifier|voir prix|see today|to check|tagespreis|precio del día|prezzo del giorno|consultar el precio|consulter le prix/i.test(value);
@@ -327,368 +342,114 @@ const primary: ShopLink | null = amazonUrl
 				: null;
 
 const extras: ShopLink[] = [];
-if (culturaUrl && primary?.href !== culturaUrl) extras.push({ href: culturaUrl, label: 'Cultura', sponsored: true });
-if (partnerUrl && primary?.href !== partnerUrl) extras.push({ href: partnerUrl, label: partnerLabel, sponsored: partnerIsSponsored });
+const amazonHrefNorm = amazonUrl ? toHref(amazonUrl) : '';
+for (const pt of resolvedPartners) {
+	const href = pt.href.startsWith('/') ? toHref(pt.href) : pt.href;
+	if (href && href !== amazonHrefNorm && href !== primary?.href) {
+		extras.push({ href, label: pt.label, sponsored: pt.sponsored ?? true });
+	}
+}
+if (culturaUrl && primary?.href !== culturaUrl && !extras.some((e) => e.href === culturaUrl)) {
+	extras.push({ href: culturaUrl, label: 'Cultura', sponsored: true });
+}
+if (
+	partnerUrl &&
+	primary?.href !== partnerUrl &&
+	!extras.some((e) => e.href === (partnerUrl.startsWith('/') ? toHref(partnerUrl) : partnerUrl))
+) {
+	extras.push({ href: partnerUrl, label: partnerLabel, sponsored: partnerIsSponsored });
+}
 if (officialUrl && primary?.href !== officialUrl) extras.push({ href: officialUrl, label: ui.official, sponsored: false });
+
+const rxmChecks = [
+	...(showProsCons ? prosList : []),
+	...(showProsCons ? consList.map((c) => `⚠ ${c}`) : []),
+];
+const rxmPrice =
+	priceMode === 'amount' && hasNumericPriceLabel(priceValue)
+		? priceValue
+		: priceMode === 'phrase' && hasNumericPriceLabel(priceValue)
+			? priceValue
+			: '';
+const rxmWhen = rxmPrice && checkedOn ? checkedOn : '';
+const rxmPartners = extras.slice(0, 2).map((shop) => ({
+	href: shop.href,
+	label: shop.label,
+	go: shop.href.includes('/go/') ? 'partner' : '',
+	rel: shop.sponsored ? sponsoredRel : plainRel,
+}));
+const amazonHrefResolved = primary?.href || toHref(amazonUrl);
+const amazonLabelResolved = primary?.label || ui.amazon;
 
 ---
 
-<article class:list={['product-box', layout === 'stack' && 'is-stack']}>
-	<div class:list={['product-stage', (cutoutRel || layout === 'stack') && 're-product-cutout']}>
-		{primary ? (
-			<a href={primary.href} target="_blank" rel={primary.sponsored ? sponsoredRel : plainRel} aria-label={primary.label}>
-				<img src={imageSrc} alt={displayName} width="176" height="176" loading="lazy" decoding="async" />
-			</a>
-		) : (
-			<img src={imageSrc} alt={displayName} width="176" height="176" loading="lazy" decoding="async" />
-		)}
-	</div>
-	<div class="product-body">
-		<div class="product-top">
-			<div class="product-copy">
-				{badgeText && <p class="product-badge">{badgeText}</p>}
-				<h3 class="product-title">
-					{primary ? (
-						<a href={primary.href} target="_blank" rel={primary.sponsored ? sponsoredRel : plainRel} class="product-title-link">{displayName}</a>
-					) : (
-						displayName
-					)}
-				</h3>
-				{descText && <p class="product-desc">{descText}</p>}
-				{metaBits.length > 0 && <p class="product-meta">{metaBits.join(' · ')}</p>}
-			</div>
-			<div class="product-price" data-mode={priceMode}>
-				{priceMode === 'amount' && <span class="product-price-kicker">{ui.indicative}</span>}
-				{priceMode === 'unavailable' && <span class="product-price-kicker">{ui.unavailable}</span>}
-				{priceValue && <strong class:list={['product-price-value', priceMode === 'phrase' && 'is-phrase']}>{priceValue}</strong>}
-				{checkedOn && <span class="product-price-date">{checkedOn}</span>}
-			</div>
-		</div>
-
-		{showProsCons && prosList.length > 0 && (
-			<ul class="pros" aria-label={ui.pros}>
-				{prosList.map((pro) => <li>{pro}</li>)}
-			</ul>
-		)}
-
-		{showProsCons && consList.length > 0 && (
-			<div class="cons">
-				<h4>{ui.cons}</h4>
-				<ul>
-					{consList.map((con) => <li>{con}</li>)}
-				</ul>
-			</div>
-		)}
-
-		<div class="product-foot">
-			{primary && (
-				<div class="product-cta-group">
-					{primary.href === amazonUrl ? (
-						<Button href={amazonUrl} variant="amazon" target="_blank" rel={sponsoredRel} data-go="amazon">
-							{primary.label} →
-						</Button>
-					) : (
-						<a
-							class="product-primary"
-							href={primary.href}
-							target="_blank"
-							rel={primary.sponsored ? sponsoredRel : plainRel}
-							data-go={primary.href.includes('/go/') ? 'amazon' : undefined}
-						>
-							{primary.label} →
-						</a>
-					)}
-				</div>
-			)}
-
-			{extras.length > 0 && (
-				<p class="product-also">
-					{extras.some((shop) => shop.href !== officialUrl) && <span>{ui.also}</span>}
-					{extras.map((shop, index) => (
-						<>
-							{index > 0 && <span class="product-also-dot" aria-hidden="true">·</span>}
-							<a class="product-alt-link" href={shop.href} target="_blank" rel={shop.sponsored ? sponsoredRel : plainRel}>{shop.label}</a>
-						</>
-					))}
-				</p>
-			)}
+{layout === 'pick' ? (
+	<RxmProductPick
+		anchorId={anchorId}
+		brand=""
+		name={displayName}
+		badge={badgeText}
+		image={imageSrc}
+		imageAlt={displayName}
+		imageHref={primary?.href || imageSrc}
+		imageRel={primary?.sponsored ? sponsoredRel : plainRel}
+		meta={metaBits.join(' · ') || descText}
+		checks={rxmChecks}
+		price={rxmPrice}
+		when={rxmWhen}
+		amazonHref={amazonHrefResolved}
+		amazonLabel={amazonLabelResolved}
+		amazonRel={sponsoredRel}
+		partners={rxmPartners}
+		variant={true}
+	/>
+) : layout === 'row' ? (
+	<div class="rx rxm-prods product-box-rxm-host">
+		<div class="cmp rx-picks rxm-n1">
+			<RxmProductPick
+				anchorId={anchorId}
+				brand=""
+				name={displayName}
+				badge={badgeText}
+				image={imageSrc}
+				imageAlt={displayName}
+				imageHref={primary?.href || imageSrc}
+				imageRel={primary?.sponsored ? sponsoredRel : plainRel}
+				meta={metaBits.join(' · ') || descText}
+				checks={rxmChecks}
+				price={rxmPrice}
+				when={rxmWhen}
+				amazonHref={amazonHrefResolved}
+				amazonLabel={amazonLabelResolved}
+				amazonRel={sponsoredRel}
+				partners={rxmPartners}
+			/>
 		</div>
 	</div>
-</article>
+) : (
+	<RxmProductPick
+		anchorId={anchorId}
+		brand=""
+		name={displayName}
+		badge={badgeText}
+		image={imageSrc}
+		imageAlt={displayName}
+		imageHref={primary?.href || imageSrc}
+		imageRel={primary?.sponsored ? sponsoredRel : plainRel}
+		meta={metaBits.join(' · ') || descText}
+		checks={rxmChecks}
+		price={rxmPrice}
+		when={rxmWhen}
+		amazonHref={amazonHrefResolved}
+		amazonLabel={amazonLabelResolved}
+		amazonRel={sponsoredRel}
+		partners={rxmPartners}
+		variant={true}
+	/>
+)}
 
 <style>
-	.product-box {
-		display: flex;
-		gap: 1.15rem;
-		align-items: center;
-		margin: 1.35rem 0 1.6rem;
-		padding: 1rem;
-		background: #fff;
-		border: 1px solid #e5edf3;
-		border-left: 4px solid #0f766e;
-		border-radius: 18px;
-		box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
-	}
-	.product-stage {
-		flex: 0 0 176px;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		background: #f4f7fb;
-		border-radius: 14px;
-		padding: 0.85rem;
-	}
-	.product-stage a {
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		width: 100%;
-		height: 100%;
-	}
-	.product-stage img {
-		width: 100%;
-		height: 148px;
-		object-fit: contain;
-	}
-	.product-body {
-		flex: 1;
-		min-width: 0;
-		display: flex;
-		flex-direction: column;
-	}
-	.product-top {
-		display: flex;
-		justify-content: space-between;
-		gap: 1rem;
-		align-items: flex-start;
-	}
-	.product-copy {
-		min-width: 0;
-	}
-	.product-badge {
-		display: inline-flex;
-		margin: 0 0 0.35rem;
-		padding: 0.15rem 0.55rem;
-		border-radius: 999px;
-		background: #e6f6f4;
-		color: #0f766e;
-		font-size: 0.75rem;
-		font-weight: 700;
-		letter-spacing: 0.01em;
-	}
-	.product-title {
-		margin: 0;
-		font-size: 1.35rem;
-		line-height: 1.25;
-		font-weight: 800;
-		color: #0f172a;
-	}
-	.product-title-link {
-		color: inherit;
-		text-decoration: none;
-	}
-	.product-title-link:hover {
-		color: #0f766e;
-	}
-	.product-desc {
-		margin: 0.35rem 0 0;
-		color: #475569;
-		font-size: 0.98rem;
-		line-height: 1.45;
-	}
-	.product-meta {
-		margin: 0.35rem 0 0;
-		color: #64748b;
-		font-size: 0.82rem;
-	}
-	.product-price {
-		flex: 0 0 auto;
-		text-align: right;
-		min-width: 7.5rem;
-	}
-	.product-price-kicker,
-	.product-price-date {
-		display: block;
-		color: #64748b;
-		font-size: 0.75rem;
-		font-weight: 600;
-		line-height: 1.3;
-	}
-	.product-price-value {
-		display: block;
-		margin: 0.1rem 0;
-		color: #0f172a;
-		font-size: 1.55rem;
-		line-height: 1.1;
-		font-weight: 800;
-		letter-spacing: -0.02em;
-	}
-	.product-price-value.is-phrase {
-		font-size: 1rem;
-		line-height: 1.3;
-		font-weight: 700;
-		letter-spacing: 0;
-		max-width: 11rem;
-	}
-	.pros {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.35rem 0.9rem;
-		margin: 0.85rem 0 0;
-		padding: 0;
-		list-style: none;
-	}
-	.pros li {
-		display: flex;
-		align-items: flex-start;
-		gap: 0.4rem;
-		margin: 0;
-		color: #1e293b;
-		font-size: 0.92rem;
-		line-height: 1.35;
-	}
-	.pros li::before {
-		content: "";
-		flex: 0 0 0.45rem;
-		width: 0.45rem;
-		height: 0.45rem;
-		margin-top: 0.4rem;
-		border-radius: 99px;
-		background: #0f766e;
-	}
-	.cons {
-		margin-top: 0.8rem;
-		padding-left: 0.75rem;
-		border-left: 3px solid #fdba74;
-	}
-	.cons h4 {
-		margin: 0 0 0.3rem;
-		color: #9a3412;
-		font-size: 0.82rem;
-	}
-	.cons ul {
-		margin: 0;
-		padding-left: 1.1rem;
-	}
-	.cons li {
-		margin: 0.15rem 0;
-		font-size: 0.88rem;
-	}
-	.product-foot {
-		margin-top: 0.95rem;
-	}
-	.product-cta-group {
-		margin-top: 0;
-	}
-	.product-box.is-stack {
-		flex-direction: column;
-		align-items: stretch;
-		margin: 0;
-	}
-	.product-box.is-stack .product-stage,
-	.product-box .product-stage.re-product-cutout {
-		flex: none;
-		width: 100%;
-		background: transparent;
-		border: none;
-		border-radius: 0;
-		padding: 0.5rem 0.75rem 0.15rem;
-	}
-	.product-box.is-stack .product-stage img,
-	.product-box .product-stage.re-product-cutout img {
-		height: 240px;
-		max-height: 260px;
-		filter: drop-shadow(0 12px 24px rgba(16, 28, 50, 0.18));
-	}
-	.product-box.is-stack .product-body {
-		flex: 1;
-	}
-	.product-box.is-stack .product-top {
-		flex-direction: column;
-	}
-	.product-box.is-stack .product-price,
-	.product-box.is-stack .product-price-value.is-phrase {
-		text-align: left;
-		max-width: none;
-	}
-	.product-box.is-stack .product-foot {
-		margin-top: auto;
-		padding-top: 0.95rem;
-	}
-	.product-box.is-stack .pros {
-		flex-direction: column;
-		align-items: flex-start;
-		gap: 0.2rem;
-	}
-	.product-box.is-stack .product-cta-group :global(.ui-btn),
-	.product-box.is-stack .product-primary {
-		width: 100%;
-	}
-	.product-primary {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		min-height: 2.7rem;
-		padding: 0.65rem 1.15rem;
-		border-radius: 8px;
-		background: #0f766e;
-		color: #fff !important;
-		font-weight: 700;
-		text-decoration: none !important;
-	}
-	.product-primary:hover {
-		background: #115e59;
-		color: #fff !important;
-		text-decoration: none !important;
-	}
-	.product-also {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 0.35rem 0.45rem;
-		margin: 0.55rem 0 0;
-		color: #64748b;
-		font-size: 0.84rem;
-	}
-	.product-also-dot {
-		color: #94a3b8;
-	}
-
-	@media (max-width: 640px) {
-		.product-box {
-			flex-direction: column;
-			align-items: stretch;
-			gap: 0.9rem;
-		}
-		.product-stage {
-			flex-basis: auto;
-			width: auto;
-			align-self: center;
-			min-height: 0;
-			max-width: 100%;
-		}
-		.product-stage img {
-			width: auto;
-			max-width: 100%;
-			height: auto;
-			max-height: 180px;
-		}
-		.product-box.is-stack .product-stage img,
-		.product-box .product-stage.re-product-cutout img {
-			max-height: 240px;
-			width: 100%;
-		}
-		.product-top {
-			flex-direction: column;
-		}
-		.product-price,
-		.product-price-value.is-phrase {
-			text-align: left;
-			max-width: none;
-		}
-		.product-cta-group :global(.ui-btn),
-		.product-primary {
-			width: 100%;
-		}
+	.product-box-rxm-host {
+		margin: 1.25rem 0 1.75rem;
 	}
 </style>

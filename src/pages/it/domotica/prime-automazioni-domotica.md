@@ -154,7 +154,7 @@ Questo esempio non è stato eseguito sulla vostra installazione. Dopo averlo ada
 
 Un'automazione deve rispondere a un solo bisogno, non a tre. Datele un nome chiaro, del tipo «Avviso finestra soggiorno con termosifone», per ritrovarla fra sei mesi. Provatela prima con una semplice notifica prima di affidarle un'azione più pesante, come spegnere il riscaldamento. E per le soglie di consumo della lavatrice, misurate prima di impostare.
 
-Per proseguire il percorso, passate agli [errori dei principianti](/it/domotica/errori-principianti-domotica-faq/) o tornate alla [guida completa](/it/domotica/iniziare-domotica-guida-completa/).
+Per proseguire il percorso, passate agli [errori dei principianti](/it/domotica/errori-principianti-domotica-faq/) o tornate alla [guida completa](/it/domotica/come-iniziare/).
 
 ## Domande frequenti
 
@@ -168,7 +168,7 @@ Per questi dieci esempi sì: producono lo stesso risultato. I dettagli cambiano 
 Le cause più frequenti sono un sensore troppo lontano dal resto della rete radio, una pila scarica o una condizione troppo rigida. Guardate lo storico degli stati del dispositivo e la qualità del collegamento radio.
 
 **Dove trovo altre idee di progetto?**
-Nei nostri [progetti ESP32](/it/domotica/progetti-esp32-domotica/) e nella [guida completa per iniziare](/it/domotica/iniziare-domotica-guida-completa/), che mostra l'intero percorso.
+Nei nostri [progetti ESP32](/it/domotica/progetti-esp32-domotica/) e nella [guida completa per iniziare](/it/domotica/come-iniziare/), che mostra l'intero percorso.
 
 ---
 

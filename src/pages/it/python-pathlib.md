@@ -72,7 +72,7 @@ if p.is_file():
 
 ## 4. Percorrere una cartella e pattern (`glob`)
 
-<strong>`iterdir()`</strong> elenca i <strong>figli diretti</strong> di una directory. <strong>`glob("</strong>/*.py")`<strong> o </strong>`rglob("*.py")`<strong> applicano </strong>pattern** ricorsivi — pratici per trattare tutti i file di un tipo senza scrivere un loop `os.walk` manuale.
+<strong>`iterdir()`</strong> elenca i <strong>figli diretti</strong> di una directory. <strong>`glob("**/*.py")`</strong> e <strong>`rglob("*.py")`</strong> applicano <strong>pattern</strong> ricorsivi — pratici per trattare tutti i file di un tipo senza scrivere un loop `os.walk` manuale.
 
 ```python
 for child in Path(".").iterdir():

@@ -200,5 +200,44 @@ export const PRODUCT_GO_BY_MARKET = {
     "ca": "/go/az-ca-5e68de934f/",
     "us": "/go/az-us-5d0ef9ff1c/",
     "nl": "/go/az-nl-aa1091e9fa/"
+  },
+  "esp32-c6-devkitc": {
+    "fr": "/go/az-fr-11e25c280d/",
+    "de": "/go/az-de-9e3a6b6179/",
+    "es": "/go/az-es-221f1f1ecb/",
+    "it": "/go/az-it-020e47fe31/",
+    "uk": "/go/az-gb-2f6b31ae5a/",
+    "ca": "/go/az-ca-45c26f8d92/",
+    "us": "/go/az-us-640fafff7a/"
+  },
+  "waveshare-esp32-c6-lcd-147": {
+      "fr": "/go/az-fr-1dcffd0dc8/",
+      "de": "/go/az-de-c6c1161475/",
+      "it": "/go/az-it-86319ca586/",
+      "es": "/go/az-es-47fdbf095e/",
+      "uk": "/go/az-gb-67ecbb2b48/",
+      "us": "/go/az-us-b9264625c3/",
+      "ca": "/go/az-ca-97d5910206/",
+      "nl": "/go/az-nl-f15e76f7fe/"
+  },
+  "nous-a1z": {
+      "fr": "/go/az-fr-998f813ae9/",
+      "de": "/go/az-de-403147c94a/",
+      "it": "/go/az-it-bb6e227b71/",
+      "es": "/go/az-es-aacec8c5b2/",
+      "uk": "/go/az-gb-d5084e94c7/",
+      "us": "/go/az-us-3236d716f4/",
+      "ca": "/go/az-ca-c4b024edff/",
+      "nl": "/go/az-nl-8f4b916aba/"
+  },
+  "homey-pro-2026-agent": {
+      "fr": "/go/az-fr-35b5bf2089/",
+      "de": "/go/az-de-d49d030c31/",
+      "it": "/go/az-it-1bd7f0d5ca/",
+      "es": "/go/az-es-00ea0335fc/",
+      "uk": "/go/az-gb-bcb1779c7c/",
+      "us": "/go/az-us-4f078a2730/",
+      "ca": "/go/az-ca-728227289d/",
+      "nl": "/go/az-nl-0da8b2dc78/"
   }
 };

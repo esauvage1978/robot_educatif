@@ -111,6 +111,7 @@ Pi GPIO is **3.3 V**—power the breakout at **3.3 V** unless the board docs gua
 
 ## Pi prep (Bookworm)
 
+```bash
 sudo apt update
 sudo apt install -y python3-venv python3-gpiozero python3-lgpio i2c-tools
 sudo raspi-config nonint do_i2c 0
@@ -120,6 +121,7 @@ mkdir -p ~/capteurs && cd ~/capteurs
 python3 -m venv --system-site-packages venv
 source venv/bin/activate
 pip install adafruit-circuitpython-scd4x paho-mqtt
+```
 
 Full script: download [`co2_scd41_mqtt.py`](/code/raspberry-pi/co2_scd41_mqtt.py).
 

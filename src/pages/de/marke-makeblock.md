@@ -39,7 +39,7 @@ faqSchema:
 
 <p><em>Aktualisiert am 17. November 2026.</em></p>
 
-<p>Makeblock (mBot, mBot2, Codey Rocky, CyberPi) ist die Marke, über die wir am meisten schreiben. Hub: <a href="/de/kategorie/mbot/">mBot-Aktivitäten</a> · <a href="/de/marken/">alle Marken</a> · Französisch: <a hreflang="fr" href="/marque-makeblock/">Marque Makeblock (FR)</a>.</p>
+<p>Makeblock (mBot, mBot2, Codey Rocky, CyberPi) ist die Marke, über die wir am meisten schreiben. Hub: <a href="/categorie/mbot/">mBot-Aktivitäten</a> · <a href="/de/marken/">alle Marken</a> · Französisch: <a hreflang="fr" href="/marque-makeblock/">Marque Makeblock (FR)</a>.</p>
 
 <h2 id="ratgeber">Unsere Makeblock-Ratgeber</h2>
 <ul>

@@ -34,6 +34,22 @@ export const MAILLAGE_EXCLUDE_PATHS = new Set([
 	'/contact/',
 ]);
 
+const PARTNER_HUB_PREFIXES = [
+	'/partenaires/',
+	'/en/partners/',
+	'/uk/partners/',
+	'/ca/partners/',
+	'/de/partner/',
+	'/it/partner/',
+	'/es/socios/',
+	'/nl/partners/',
+];
+
+export function isPartnerHubPath(urlPath) {
+	const p = urlPath.endsWith('/') ? urlPath : `${urlPath}/`;
+	return PARTNER_HUB_PREFIXES.some((prefix) => p === prefix || p.startsWith(prefix));
+}
+
 export function detectContentLang(urlPath) {
 	const m = urlPath.match(/^\/(en|de|it|es|nl|uk|ca)(\/|$)/);
 	if (m) return m[1] === 'uk' || m[1] === 'ca' ? m[1] : m[1];

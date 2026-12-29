@@ -27,6 +27,7 @@
 .catalog-pilot .ph2{margin-top:0}
 .catalog-pilot .gt-body__main,.catalog-pilot .gt-prose,.catalog-pilot .article-content{max-width:var(--prose)}
 .catalog-pilot .gt-body__main.wide{max-width:none}
+.catalog-pilot .guide-tpl .gt-body__main .gt-readalso-slot,.catalog-pilot .guide-tpl .gt-body__main .gt-engage,.catalog-pilot .guide-tpl .gt-body__main .gt-engage__row,.catalog-pilot .guide-tpl .gt-body__main .gt-engage .sbv,.catalog-pilot .guide-tpl .gt-body__main .gt-engage .follow-block{width:100%;max-width:none;box-sizing:border-box}
 .catalog-pilot .ph-head{background:radial-gradient(600px 260px at 50% 0, #22386b, transparent 70%), var(--ink);border-radius:var(--r-lg);color:#fff;grid-template-columns:1fr;align-items:center;gap:0;margin-bottom:1.25rem;padding:22px 30px;display:grid;position:relative;overflow:hidden}
 .catalog-pilot .ph-head .ttl{text-align:center}
 .catalog-pilot .ph-head h1{color:#fff;font-family:"Montserrat", var(--f-head);margin:0;font-size:clamp(1.55rem,3.4vw,2.35rem);font-weight:900;line-height:1.08}
@@ -1380,7 +1381,8 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
 .rx .rxm-pts .gt-point__icon svg{width:22px;height:22px}
 .rx .rxm-pts .gt-point__title{font:800 1.1rem/1.2 var(--f-head);color:var(--ink);margin:10px 0 6px}
 .rx .rxm-pts .gt-point__text{font-size:.95rem;line-height:1.55;color:var(--text);margin:0}
-.rx .rxm-pts .gt-points__list{margin-top:16px;display:grid;gap:10px}
+/* Liste repliable legacy : masquée dans RXM (grille seule, réf. guide 5 ans). */
+.rx .rxm-pts .gt-points__list{display:none!important}
 @media (max-width:700px){.rx .rxm-pts .gt-points__grid{grid-template-columns:1fr}}
 .rx .rxm-noimg{grid-template-columns:1fr!important}
 .catalog-pilot .gt-body__main .rxm-h3{font:800 1.35rem/1.15 "Baloo 2","Fredoka","Nunito",system-ui,sans-serif;color:#101c32;margin:24px 0 12px}

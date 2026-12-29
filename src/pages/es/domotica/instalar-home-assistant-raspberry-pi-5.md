@@ -70,13 +70,13 @@ En 2026, **Home Assistant en Raspberry Pi 5** se instala con **Raspberry Pi Imag
 </tr>
 <tr>
 <td data-label="Componente"><span class="td-val"><strong>SONOFF ZBDongle-E</strong></span></td>
-<td data-label="Notas"><span class="td-val">Zigbee ZHA/Z2M (<a href="https://www.amazon.es/dp/B0B6P22YJC?tag=roboteducat07-21" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E">Amazon.es</a>)</span></td>
+<td data-label="Notas"><span class="td-val">Zigbee ZHA/Z2M (<a href="/go/az-es-2035357ee8/" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E">Amazon.es</a>)</span></td>
 </tr>
 </tbody>
 </table>
 </div>
 
-Enlaces: [Pi 5 4 GB](https://www.amazon.es/dp/B0CK3L9WD3?tag=roboteducat07-21), [fuente 27 W](https://www.amazon.es/dp/B0CM46P7MC?tag=roboteducat07-21), SanDisk 64 GB.
+Enlaces: [Pi 5 4 GB](/go/az-es-18bd34bb34/), [fuente 27 W](/go/az-es-150e21b778/), SanDisk 64 GB.
 
 **NVMe (opcional)**: HAT M.2 oficial + SSD 256 GB (Crucial P3). ~5× más rápido y fiable que SD para escrituras intensas de HA.
 

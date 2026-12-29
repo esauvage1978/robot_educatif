@@ -3,7 +3,7 @@ import type { GuideTemplate } from '../../types';
 export const mbot2VsSpheroNl: GuideTemplate = {
 	breadcrumb: [
 		{ label: 'Home', href: '/nl/' },
-		{ label: 'Comparisons', href: '/nl/comparisons/' },
+		{ label: 'Comparisons', href: '/nl/beste-programmeerbare-robot-voor-kinderen/' },
 		{ label: 'mBot2 vs Sphero BOLT+' },
 	],
 	h1: 'mBot2 vs Sphero BOLT+: which programmable robot should you buy in 2026?',
@@ -43,7 +43,7 @@ export const mbot2VsSpheroNl: GuideTemplate = {
 			icon: 'screen',
 			title: 'Software ecosystem',
 			text:
-				'Both use <strong>blocks</strong>, but mBot2 lives in <strong>mBlock 5</strong> (firmware, Python, IoT). Sphero uses <strong>Sphero Edu</strong> around the sphere — see <a href="/nl/mblock-software-which-to-choose/">which mBlock software to choose</a> for Makeblock.',
+				'Both use <strong>blocks</strong>, but mBot2 lives in <strong>mBlock 5</strong> (firmware, Python, IoT). Sphero uses <strong>Sphero Edu</strong> around the sphere — see <a href="/nl/mblock-software-welke-kiezen/">which mBlock software to choose</a> for Makeblock.',
 		},
 		{
 			icon: 'battery',
@@ -106,32 +106,32 @@ export const mbot2VsSpheroNl: GuideTemplate = {
 		{
 			question: 'Do both work on tablets?',
 			answerHtml:
-				'Mobile apps exist for both; for mBot2 firmware, the <strong>desktop app</strong> is most reliable — see <a href="/nl/mblock-software-which-to-choose/">our software guide</a>.',
+				'Mobile apps exist for both; for mBot2 firmware, the <strong>desktop app</strong> is most reliable — see <a href="/nl/mblock-software-welke-kiezen/">our software guide</a>.',
 		},
 	],
 	readAlsoTitle: 'Read also',
 	readAlso: [
 		{
 			title: 'mBot vs mBot2',
-			href: '/nl/mbot-vs-mbot2/',
+			href: '/en/mbot-vs-mbot2/',
 			text: 'If you are still choosing between Makeblock generations.',
 			image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp',
 		},
 		{
 			title: 'Best robot for a 10-year-old',
-			href: '/nl/best-robot-for-a-10-year-old/',
+			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
 			text: 'More age-matched ideas around mBot2.',
 			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-10-ans-guide-achat.webp',
 		},
 		{
 			title: 'Which mBlock software?',
-			href: '/nl/mblock-software-which-to-choose/',
+			href: '/nl/mblock-software-welke-kiezen/',
 			text: 'App, browser or Python to connect mBot2.',
 			image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp',
 		},
 		{
 			title: 'Programmable robot guide 2026',
-			href: '/nl/best-programmable-robot-for-kids/',
+			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
 			text: 'Overview by age band.',
 			image: '/images/blog-thumbnails/meilleur-robot-programmable-enfant-2026.webp',
 		},

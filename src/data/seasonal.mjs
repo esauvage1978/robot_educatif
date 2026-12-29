@@ -11,4 +11,4 @@ export function activeSeason(now = new Date()) {
 }
 
 /** Accueils : la mise en avant saisonnière est intégrée à la page, pas de bandeau en plus. */
-export const HOME_PATHS = new Set(['/', '/en/', '/uk/', '/ca/', '/us/', '/de/', '/it/', '/es/', '/nl/']);
+export const HOME_PATHS = new Set(['/', '/en/', '/uk/', '/ca/', '/en/', '/de/', '/it/', '/es/', '/nl/']);

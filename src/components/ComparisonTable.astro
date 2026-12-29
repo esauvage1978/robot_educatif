@@ -104,12 +104,14 @@ const priceLabel = (p: any) => {
 const displayName = (p: any) => p.shortName || p.name;
 
 const showCultura = cfg.showCultura;
-const showPartner = market === 'fr';
+const showPartner = true;
 ---
 
 {flat && variant === 'cards' ? (
 <Fragment>
 		{title && <h4>{title}</h4>}
+		<div class="rx rxm-prods">
+			<div class:list={['cmp', 'rx-picks', `rxm-n${products.length}`]}>
 		{products.map((product) => {
 		const langs = Array.isArray(product.languages)
 			? product.languages
@@ -135,6 +137,8 @@ const showPartner = market === 'fr';
 			/>
 		);
 	})}
+			</div>
+		</div>
 	{title && priceMentionText && <p class="amazon-price-mention">{priceMentionText}</p>}
 </Fragment>
 ) : (<div
@@ -143,7 +147,11 @@ const showPartner = market === 'fr';
 >
 	{title && <h3 class="comparison-title">{title}</h3>}
 
-	<div class="comparison-cards" aria-label={title || 'Comparatif produits'}>
+	<div class="rx rxm-prods">
+		<div
+			class:list={['cmp', variant === 'cards' ? 'rx-picks' : 'rx-cmp5', `rxm-n${products.length}`]}
+			aria-label={title || 'Comparatif produits'}
+		>
 		{products.map((product) => {
 			const langs = Array.isArray(product.languages)
 				? product.languages
@@ -169,6 +177,7 @@ const showPartner = market === 'fr';
 				/>
 			);
 		})}
+		</div>
 	</div>
 
 	{variant !== 'cards' && (

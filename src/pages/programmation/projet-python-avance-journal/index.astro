@@ -44,6 +44,23 @@ const fallbackJournal: SeriesHubFallbackLesson[] = [
 		desc: 'pyproject.toml, setuptools, entrée journal-stats, README, tests et publication ; 12 exercices.',
 	},
 ];
+
+const faqSchema = [
+	{
+		question: 'Faut-il connaître asyncio avant ce projet journal ?',
+		answer:
+			'Les parties 1 à 3 restent accessibles après le parcours intermédiaire ; la partie 4 introduit asyncio sur des fichiers log réels.',
+	},
+	{
+		question: 'Combien de temps pour livrer l’analyseur de journal ?',
+		answer: 'Prévoyez 8 à 12 heures pour les six parties, en testant chaque module avant de passer à la suite.',
+	},
+	{
+		question: 'Quels fichiers log peut-on analyser ?',
+		answer:
+			'Tout fichier texte ligne par ligne (logs applicatifs, access.log simplifié). Le tutoriel fournit des exemples téléchargeables.',
+	},
+];
 ---
 
 <ProgrammationSeriesHub
@@ -53,9 +70,10 @@ const fallbackJournal: SeriesHubFallbackLesson[] = [
 	breadcrumbLast="Projet Journal CLI"
 	pageTitle="Projet — Analyseur de journal (CLI)"
 	fallbackLessons={fallbackJournal}
+	faqSchema={faqSchema}
 >
 	<p>
-		<strong>Réponse rapide</strong> — Vous construisez un outil en ligne de commande qui lit des fichiers <strong>log</strong> (journaux
+		<strong>Réponse directe (novembre 2026)</strong> — Vous construisez un outil en ligne de commande qui lit des fichiers <strong>log</strong> (journaux
 		texte), calcule des statistiques et peut traiter plusieurs fichiers en parallèle. Ce hub regroupe les <strong>six parties</strong>{' '}
 		du parcours ; prérequis : <a href={withBase('/programmation/python-intermediaire/')}>Python intermédiaire</a> et{' '}
 		<a href={withBase('/programmation/python-avance/')}>Python avancé</a>.
@@ -69,7 +87,7 @@ const fallbackJournal: SeriesHubFallbackLesson[] = [
 	</p>
 	<p>
 		Maillage : <a href={withBase('/programmation/')}>hub programmation</a> ·{' '}
-		<a href={withBase('/programmation/projet-inter-agenda-cli/')}>projet Agenda CLI</a> (autre parcours guidé) ·{' '}
+		<a href={withBase('/programmation/projet-python-intermediaire-agenda/')}>projet Agenda CLI</a> (autre parcours guidé) ·{' '}
 		<a href={withBase('/python-inter-modules-imports/')}>modules et imports</a> ·{' '}
 		<a href={withBase('/python-inter-regex-re/')}>expressions régulières</a>.
 	</p>

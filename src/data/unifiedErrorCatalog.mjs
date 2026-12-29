@@ -1077,11 +1077,11 @@ export const ERROR_PAGE_LOCALES = {
 		lang: 'uk',
 		layoutLang: 'en',
 		homeHref: '/uk/',
-		hubHref: '/uk/smart-home/',
+		hubHref: '/en/smart-home/',
 		hubLabel: 'Smart home',
-		errorHubHref: '/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		errorHubHref: '/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
 		errorHubLabel: 'Error codes',
-		articlePrefix: '/uk/smart-home/error/',
+		articlePrefix: '/en/smart-home/error/',
 		homeName: 'Home',
 		ui: {
 			answer30: 'The answer in 30 seconds',
@@ -1104,11 +1104,11 @@ export const ERROR_PAGE_LOCALES = {
 		lang: 'ca',
 		layoutLang: 'en',
 		homeHref: '/ca/',
-		hubHref: '/ca/smart-home/',
+		hubHref: '/en/smart-home/',
 		hubLabel: 'Smart home',
-		errorHubHref: '/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		errorHubHref: '/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
 		errorHubLabel: 'Error codes',
-		articlePrefix: '/ca/smart-home/error/',
+		articlePrefix: '/en/smart-home/error/',
 		homeName: 'Home',
 		ui: {
 			answer30: 'The answer in 30 seconds',
@@ -1371,27 +1371,27 @@ function buildReadAlsoLinks(locale) {
 	const { lang, ui, errorHubHref, hubHref } = locale;
 	const dongle = {
 		fr: '/domotique/meilleur-dongle-zigbee-home-assistant/',
-		en: '/en/smart-home/best-zigbee-usb-stick-home-assistant/',
+		en: '/en/smart-home/best-zigbee-dongle-home-assistant/',
 		de: '/de/smart-home/bester-zigbee-stick-home-assistant/',
 		es: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
-		it: '/it/domotica/miglior-dongle-zigbee-home-assistant/',
-		nl: '/nl/smart-home/beste-zigbee-dongle-home-assistant/',
+		it: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
+		nl: '/en/smart-home/best-zigbee-dongle-home-assistant/',
 	}[lang];
 	const beginner = {
-		fr: '/domotique/debuter-en-domotique-guide-complet/',
-		en: '/en/smart-home/smart-home-beginner-guide/',
-		de: '/de/smart-home/smart-home-einstieg/',
-		es: '/es/domotica/empezar-domotica-guia-completa/',
-		it: '/it/domotica/iniziare-domotica-guida-completa/',
-		nl: '/nl/smart-home/smart-home-beginnen/',
+		fr: '/domotique/debuter-domotique-par-ou-commencer/',
+		en: '/en/smart-home/getting-started/',
+		de: '/de/smart-home/einstieg/',
+		es: '/es/domotica/como-empezar/',
+		it: '/it/domotica/come-iniziare/',
+		nl: '/en/smart-home/getting-started/',
 	}[lang];
 	const prog = {
 		fr: '/programmation/',
-		en: '/en/programming/',
-		de: '/de/programmierung/',
-		es: '/es/programacion/',
-		it: '/it/programmazione/',
-		nl: '/nl/programmeren/',
+		en: '/en/learn-to-code/',
+		de: '/de/arduino/',
+		es: '/es/mejor-robot-programable-para-ninos/',
+		it: '/it/miglior-robot-educativo-2027/',
+		nl: '/en/learn-to-code/',
 	}[lang];
 	return [
 		{

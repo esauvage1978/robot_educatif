@@ -114,9 +114,9 @@ Per confrontare anche l’app tablet <strong>mBlock Blockly</strong> e l’edito
 
 I robot educativi Makeblock si programmano da `ide.mblock.cc`. Verifica nome della scheda e prezzo del giorno prima dell’acquisto:
 
-- <strong>[Makeblock mBot (circa 8–12 anni)](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)</strong> — classico delle scuole · blocchi Scratch e Arduino · [vedi prezzo su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
-- <strong>[Makeblock mBot2 CyberPi (circa 10–14 anni)](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21)</strong> — schermo a colori, Wi‑Fi, batteria · blocchi e Python
-- <strong>[Makeblock Codey Rocky (circa 6–12 anni)](https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21)</strong> — pronto all’uso, matrice LED · Scratch e Python
+- <strong>[Makeblock mBot (circa 8–12 anni)](/go/az-it-0ad7cc089e/)</strong> — classico delle scuole · blocchi Scratch e Arduino · [vedi prezzo su Amazon.it](/go/az-it-0ad7cc089e/)
+- <strong>[Makeblock mBot2 CyberPi (circa 10–14 anni)](/go/az-it-069dc3af6b/)</strong> — schermo a colori, Wi‑Fi, batteria · blocchi e Python
+- <strong>[Makeblock Codey Rocky (circa 6–12 anni)](/go/az-it-9e9361d066/)</strong> — pronto all’uso, matrice LED · Scratch e Python
 
 <h2 id="faq">7. FAQ — mBlock online</h2>
 
@@ -161,19 +161,19 @@ Live è ideale per la prima lezione. Upload è l’obiettivo quando il programma
 
 Classico delle scuole · blocchi Scratch e poi Arduino. Controlla che l’annuncio sia il kit educativo Bluetooth/USB, non solo una scheda di ricambio.
 
-- [Amazon.it — verifica prezzo](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
+- [Amazon.it — verifica prezzo](/go/az-it-0ad7cc089e/)
 
 ### Makeblock mBot2 CyberPi (circa 10–14 anni)
 
 Schermo a colori, Wi‑Fi, batteria · blocchi e Python. Ideale quando un solo robot deve crescere con lo studente.
 
-- [Amazon.it — verifica prezzo](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21)
+- [Amazon.it — verifica prezzo](/go/az-it-069dc3af6b/)
 
 ### Makeblock Codey Rocky (circa 6–12 anni)
 
 Pronto all’uso · matrice LED espressiva · Scratch e Python.
 
-- [Codey Rocky su Amazon.it — 147,90 € il 9 novembre 2026](https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21)
+- [Codey Rocky su Amazon.it — 147,90 € il 9 novembre 2026](/go/az-it-9e9361d066/)
 
 Guide correlate: [Quale software mBlock](/it/software-mblock-quale-scegliere/), [Primi passi mBlock 5](/it/primi-passi-mblock-5/), [Problemi Bluetooth](/it/mblock-bluetooth-problemi/).
 

@@ -69,9 +69,9 @@ export const haVsHomeyProIt: GuideTemplate = {
 	],
 	readAlsoTitle: 'Read also',
 	readAlso: [
-		{ title: 'HA, Jeedom or Homey', href: '/it/domotica/home-assistant-jeedom-homey-which-hub/', text: 'Hub landscape.', image: '/images/domotique/homey/homey-pro-boite.webp' },
-		{ title: 'Getting started', href: '/it/domotica/getting-started/', text: 'First sensors and protocols.', image: '/images/products/home-assistant-green.webp' },
-		{ title: 'Homey Pro unboxing', href: '/it/domotica/homey-pro-unboxing-setup/', text: 'Our setup diary.', image: '/images/models/homey-pro-2026.webp' },
+		{ title: 'HA, Jeedom or Homey', href: '/it/domotica/home-assistant-jeedom-homey-quale-sistema/', text: 'Hub landscape.', image: '/images/domotique/homey/homey-pro-boite.webp' },
+		{ title: 'Getting started', href: '/it/domotica/come-iniziare/', text: 'First sensors and protocols.', image: '/images/products/home-assistant-green.webp' },
+		{ title: 'Homey Pro unboxing', href: '/it/domotica/test-homey-pro-unboxing-installazione/', text: 'Our setup diary.', image: '/images/models/homey-pro-2026.webp' },
 		{ title: 'Green vs Pi 5', href: '/it/domotica/home-assistant-green-vs-raspberry-pi-5/', text: 'Hardware to run HA.', image: '/images/products/home-assistant-green.webp' },
 	],
 };

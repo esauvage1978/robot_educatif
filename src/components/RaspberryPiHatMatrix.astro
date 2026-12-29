@@ -23,7 +23,7 @@ function buyUrl(row) {
 			<select data-phm-pi="">
 <option value="all">Tous (vue complète)</option>
 				{PI_MODELS.map((p) => (
-					<option value="{p.id}">{p.label}</option>
+					<option value={p.id}>{p.label}</option>
 				))}
 			</select>
 </label>
@@ -32,7 +32,7 @@ function buyUrl(row) {
 			<select data-phm-cat="">
 <option value="all">Toutes</option>
 				{Object.entries(HAT_CATEGORIES).map(([id, label]) => (
-					<option value="{id}">{label}</option>
+					<option value={id}>{label}</option>
 				))}
 			</select>
 </label>
@@ -44,27 +44,27 @@ function buyUrl(row) {
 <th>Équipement</th>
 <th>Catégorie</th>
 					{PI_MODELS.map((p) => (
-						<th data-phm-col="{p.id}">{p.label}</th>
+						<th data-phm-col={p.id}>{p.label}</th>
 					))}
 					<th>Ressource</th>
 </tr>
 </thead>
 <tbody>
 				{HAT_ROWS.map((row) => (
-					<tr data-cat="{row.category}" data-phm-row="">
+					<tr data-cat={row.category} data-phm-row="">
 <td>
 <strong>{row.name}</strong>
 							{row.note && <p class="phm-note">{row.note}</p>}
 						</td>
 <td>{HAT_CATEGORIES[row.category]}</td>
 						{PI_MODELS.map((p) => (
-							<td data-phm-cell="{p.id}" data-status="{row.models[p.id]}">
+							<td data-phm-cell={p.id} data-status={row.models[p.id]}>
 								{statusLabel(row.models[p.id])}
 							</td>
 						))}
 						<td class="phm-links">
-							{row.guide && <a href="{withBase(row.guide)}">Tutoriel</a>}
-							<a href="{buyUrl(row)}" rel="noopener noreferrer sponsored" target="_blank">Amazon</a>
+							{row.guide && <a href={withBase(row.guide)}>Tutoriel</a>}
+							<a href={buyUrl(row)} rel="noopener noreferrer sponsored" target="_blank">Amazon</a>
 </td>
 </tr>
 				))}

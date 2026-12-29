@@ -71,7 +71,7 @@ faqSchema:
 
 Entre le **[Raspberry Pi](/marque-raspberry-pi/) 3 Modèle B**, le **Pi 4 Modèle B** et le **Pi 5**, l’écart n’est pas qu’une question de **prix** : **USB 3**, **Ethernet véritablement gigabit**, **double sortie vidéo**, puis sur le Pi 5 **PCIe** et des **barrettes jusqu’à 16 Go**, changent la faisabilité de beaucoup de projets. Ce comparatif résume les **fiches techniques**, donne des **fourchettes de prix** indicatives et aide à **trancher** selon votre scénario.
 
-**En bref :** le **Pi 5** est le meilleur choix pour un nouveau projet (bien plus rapide, PCIe, jusqu'à 16 Go de RAM), le **Pi 4** reste valable si vous le trouvez moins cher, et le **Pi 3** ne se justifie que pour des projets très légers ou si vous en avez déjà un. Voir les prix du moment : [Raspberry Pi 5](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21), Raspberry Pi 4, kits Raspberry Pi 5 (liens affiliés Amazon). Pour un premier projet d'enfant, un [kit robot Arduino](/meilleur-robot-educatif-arduino-kit-choisir/) est souvent plus simple ; voir aussi nos guides [robot pour 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/) et [robot pour 12 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/).
+**En bref :** le **Pi 5** est le meilleur choix pour un nouveau projet (bien plus rapide, PCIe, jusqu'à 16 Go de RAM), le **Pi 4** reste valable si vous le trouvez moins cher, et le **Pi 3** ne se justifie que pour des projets très légers ou si vous en avez déjà un. Voir les prix du moment : [Raspberry Pi 5](/go/az-fr-03bbe7f3f8/), Raspberry Pi 4, kits Raspberry Pi 5 (liens affiliés Amazon). Pour un premier projet d'enfant, un [kit robot Arduino](/meilleur-robot-educatif-arduino-kit-choisir/) est souvent plus simple ; voir aussi nos guides [robot pour 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/) et [robot pour 12 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/).
 
 ## 1. La gamme en un clin d’œil
 
@@ -241,8 +241,8 @@ Les prix des Raspberry Pi **bougent souvent** (ruptures, marges revendeur, TVA, 
 
 ## Liens Amazon (affiliation)
 
-- [Raspberry Pi 5, 4 Go](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21), 140,82 € le 9 novembre 2026
-- [Raspberry Pi 5, 8 Go](https://www.amazon.fr/dp/B0CK2FCG1K?tag=manuso06-21), 209,09 € le même jour
+- [Raspberry Pi 5, 4 Go](/go/az-fr-03bbe7f3f8/), 140,82 € le 9 novembre 2026
+- [Raspberry Pi 5, 8 Go](/go/az-fr-4b367caf26/), 209,09 € le même jour
 - [Raspberry Pi 4 Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), page officielle : aucune carte Pi 4 n'est dans le relevé Amazon.fr du 9 novembre 2026
 - [Alimentation officielle 27 W](https://www.raspberrypi.com/products/27w-power-supply/)
 

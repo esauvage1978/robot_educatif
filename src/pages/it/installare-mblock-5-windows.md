@@ -55,7 +55,7 @@ faqSchema:
 - <strong>Su PC:</strong> scarica gratis l’applicazione su [mblock.cc](https://www.mblock.cc/en-us/download/), poi segui questa guida per Windows 10 o 11.
 - <strong>Primo progetto in 2 minuti:</strong> scegliete il Panda, trascinate «quando si clicca la bandiera verde» poi «dire Ciao!», e cliccate la bandiera verde.
 
-<strong>Il robot più semplice da pilotare con mBlock:</strong> il [Makeblock mBot2 con scheda CyberPi](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21) (link affiliato Amazon.it), programmabile a blocchi e poi in Python. Per scegliere secondo l’età: [robot per 8 anni](/it/robot-programmabile-8-anni/), [robot per 10 anni](/it/robot-programmabile-10-anni/), [kit robot Arduino](/it/kit-robot-arduino-per-bambini/).
+<strong>Il robot più semplice da pilotare con mBlock:</strong> il [Makeblock mBot2 con scheda CyberPi](/go/az-it-069dc3af6b/) (link affiliato Amazon.it), programmabile a blocchi e poi in Python. Per scegliere secondo l’età: [robot per 8 anni](/it/robot-programmabile-8-anni/), [robot per 10 anni](/it/robot-programmabile-10-anni/), [kit robot Arduino](/it/kit-robot-arduino-per-bambini/).
 
 </div>
 
@@ -70,7 +70,7 @@ faqSchema:
 
 mBlock esiste anche per <strong>macOS</strong>, <strong>iOS</strong>, <strong>Android</strong>, <strong>Linux</strong> e <strong>Chromebook</strong> — qui trattiamo solo <strong>Windows</strong>. Impossibile installare software sulla macchina? <strong>mBlock online</strong> funziona nel browser: vedi la guida per [programmare con mBlock online senza installare nulla](/it/mblock-online-senza-installazione/).
 
-Una volta fatta l’installazione, potrai programmare un robot come l’<strong>[mBot](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)</strong> (link Amazon affiliato).
+Una volta fatta l’installazione, potrai programmare un robot come l’<strong>[mBot](/go/az-it-0ad7cc089e/)</strong> (link Amazon affiliato).
 
 ## Prima di iniziare (prerequisiti)
 

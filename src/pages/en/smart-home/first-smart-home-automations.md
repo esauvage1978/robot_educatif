@@ -180,7 +180,7 @@ This example has not been run on your installation. After adapting it, use the c
 
 An automation should answer a single need, not three. Give it a meaningful name, such as "Living room window alert with radiator", so you can find it again in six months. Test it first with a simple notification before entrusting it with a heavier action, like cutting the heating. And for the washing machine consumption thresholds, measure before you set them.
 
-To continue the path, move on to the [beginner mistakes](/en/smart-home/smart-home-beginner-mistakes-faq/) or go back to the [complete guide](/en/smart-home/begin-smart-home-complete-guide/).
+To continue the path, move on to the [beginner mistakes](/en/smart-home/smart-home-beginner-mistakes-faq/) or go back to the [complete guide](/en/smart-home/getting-started/).
 
 <h2 id="faq">FAQ</h2>
 
@@ -194,7 +194,7 @@ For these ten examples, yes: they produce the same result. Details differ for ph
 The most common causes are a sensor too far from the rest of your radio network, a weak battery, or a condition that is too strict. Look at the device's state history and the quality of the radio link.
 
 **Where can I find more project ideas?**
-In our [ESP32 project ideas](/en/smart-home/esp32-smart-home-project-ideas/) and in the [complete beginner guide](/en/smart-home/begin-smart-home-complete-guide/), which maps the whole path.
+In our [ESP32 project ideas](/en/smart-home/esp32-smart-home-project-ideas/) and in the [complete beginner guide](/en/smart-home/getting-started/), which maps the whole path.
 
 ---
 

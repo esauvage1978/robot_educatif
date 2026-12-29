@@ -1,23 +1,43 @@
 ---
-import DomotiquePost from './DomotiquePost.astro';
-import DomotiqueHubProductRail from '../components/DomotiqueHubProductRail.astro';
+/**
+ * Hubs rubrique domotique / smart home (fichiers .md sous rubrique/ ou en/smart-home/).
+ * Coque RXM native : GuideArticleLayout + blocs guide depuis domotique-rubriques.ts.
+ */
+import GuideArticleLayout from './GuideArticleLayout.astro';
+import { domotiqueRubriqueGuide } from '../data/guideTemplates/domotique-rubriques';
 
 const fm = Astro.props.frontmatter ?? Astro.props;
-const { title, description, category, lang = 'fr', faqSchema = [] } = fm;
+const category = fm.category as 'debuter' | 'home-assistant' | 'esp32' | 'guides-achat';
+const lang = fm.lang === 'en' ? 'en' : 'fr';
+const title = fm.title as string;
+const description = fm.description as string;
 const pubDate = new Date(fm.pubDate ?? '2026-10-23');
-const updatedDate = fm.updatedDate ? new Date(fm.updatedDate) : new Date('2026-11-18T12:00:00+01:00');
-const showAffiliate = category === 'guides-achat' || category === 'robots-aspirateurs';
+const updatedDate = fm.updatedDate ? new Date(fm.updatedDate) : pubDate;
+const faqSchema = (fm.faqSchema ?? []) as { question: string; answer: string }[];
+
+const articlePath = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const normalizedPath = articlePath.endsWith('/') ? articlePath : `${articlePath}/`;
+const articleSlug = `domotique-rubrique-${category}${lang === 'en' ? '-en' : ''}`;
+const homeHref = lang === 'en' ? '/en/' : '/';
+
+const guide = domotiqueRubriqueGuide(category, lang, { title, description, faqSchema });
+const hero = typeof fm.heroImage === 'string' && fm.heroImage.trim() ? fm.heroImage.trim() : guide.illustration.src;
+guide.illustration = { ...guide.illustration, src: hero };
 ---
-<DomotiquePost
-	title={title}
-	description={description}
-	pubDate={pubDate}
-	updatedDate={updatedDate}
-	category={category}
-	articleSlug="domotique-hub"
-	hubContentIllustration={false}
-	faqSchema={faqSchema}
+<GuideArticleLayout
+	guide={guide}
+	{title}
+	{description}
+	{pubDate}
+	{updatedDate}
+	{articleSlug}
+	articlePath={normalizedPath}
+	{lang}
+	{homeHref}
+	domotiqueSubnavCategory={lang === 'fr' ? category : undefined}
+	rubriqueProseOnly={true}
+	rubriqueShellBlocks={true}
+	proseExtraClass="gt-prose--rxm-host"
 >
-	{showAffiliate && <DomotiqueHubProductRail category={category} lang={lang} />}
 	<slot />
-</DomotiquePost>
+</GuideArticleLayout>

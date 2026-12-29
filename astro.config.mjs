@@ -11,58 +11,25 @@ import { rehypePrependBaseForPublicImages } from './src/rehype/rehype-prepend-ba
 import { rehypeImageSize } from './src/lib/rehype-image-size.mjs';
 import { rehypeFaqSchema } from './src/rehype/rehype-faq-schema.mjs';
 import { rehypeFaqAccordion } from './src/rehype/rehype-faq-accordion.mjs';
+import { rehypeRxmTables } from './src/rehype/rehype-rxm-tables.mjs';
+import { rehypeDedupeQuickAnswer } from './src/rehype/rehype-dedupe-quick-answer.mjs';
+import { rehypeRxmPricePlaceholder } from './src/rehype/rehype-rxm-price-placeholder.mjs';
+import { rehypeStripLegacyProseChrome } from './src/rehype/rehype-strip-legacy-prose-chrome.mjs';
+import { rehypePromoteLegacyRxmBlocks } from './src/rehype/rehype-promote-legacy-rxm-blocks.mjs';
 import { remarkReadingTime } from './src/lib/remark-reading-time.mjs';
+import { remarkFlagRxmAnswerHero } from './src/lib/remark-flag-rxm-answer-hero.mjs';
 import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
+import { vitePluginDevGoRedirect } from './src/vite/dev-go-redirect.mjs';
+import { vitePluginDevPagefind } from './src/vite/dev-pagefind.mjs';
 import { buildSitemapMetadata } from './src/lib/sitemapMetadata.mjs';
 import { isSearchPagePath } from './src/lib/siteSearch.mjs';
 import { excludeFromSitemap } from './src/lib/sitemapExclude.mjs';
-
+import { SITEMAP_REDIRECTED_PATHS } from './src/lib/sitemapRedirectedPaths.mjs';
 // Build metadata synchronously at config time
 const { articleDates, latestDate, domotiqueLatest } = buildSitemapMetadata();
 
-// URLs redirected via .htaccess (301) — exclude from sitemap
-const redirectedPaths = new Set([
-	'/activite-mbot-mesure-des-distances/',
-	'/meilleur-robot-programmable-enfants-2026/',
-	'/installer-mblock-windows-11-guide-facile/',
-	'/projets-mbot-classe/',
-	'/robot-par-age/',
-	'/robots-budget/',
-	'/10-projets-mbot-classe-faciles/',
-	'/meilleur-robot-programmable-2026/',
-	'/quel-acheter-enfant-5-ans-guide-achat/',
-	'/quel-acheter-enfant-10-ans-guide-achat/',
-	'/mbot-vs-mbot2-comparaison-des-robots-educatifs-for-enfants/',
-	'/activite-mbot-faire-colignoter-les-leds/',
-	'/kit-robot-arduino-enfant/',
-	'/domotique/codes-erreurs-domotique/',
-	'/domotique/pieces-detachees-sav-domotique/',
-	'/outils/quel-robot-educatif-choisir/',
-	'/domotique/100-projets-domotique-utiles-2026/',
-	'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/',
-	'/domotique/automatiser-porte-garage-homey/',
-	'/domotique/suivre-consommation-electrique-prise-connectee/',
-	'/domotique/volet-roulant-sans-neutral/',
-	'/python-listes-et-boucles-for/',
-	'/meilleur-robot-educatif-6-ans/',
-	'/robot-enfant-6-ans/',
-	'/en/robot-for-8-year-old/',
-	'/en/robot-for-10-year-old/',
-	'/en/robot-for-12-year-old/',
-	'/en/best-screen-free-coding-toys/',
-	'/en/smart-home/esp32-smart-home-projects/',
-	'/uk/smart-home/esp32-smart-home-projects/',
-	'/ca/smart-home/esp32-smart-home-projects/',
-	'/partenaires/gotodirect/',
-	'/en/partners/gotodirect/',
-	'/uk/partners/gotodirect/',
-	'/ca/partners/gotodirect/',
-	'/de/partner/gotodirect/',
-	'/it/partner/gotodirect/',
-	'/es/socios/gotodirect/',
-	'/nl/partners/gotodirect/',
-]);
+const redirectedPaths = SITEMAP_REDIRECTED_PATHS;
 
 // https://astro.build/config
 // ASTRO_BASE : sous-dossier WAMP uniquement (npm run dev:wamp / build:wamp).
@@ -84,7 +51,7 @@ export default defineConfig({
 		'/de/lernroboter-finden/': '/de/lernroboter-finder/',
 		'/nl/educatieve-robot-kiezen/': '/nl/educatieve-robot-kiezer/',
 		'/domotique/100-projets-domotique-utiles-2026/': '/domotique/configurateur-projet-domotique/',
-		'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/': '/domotique/debuter-en-domotique-guide-complet/',
+		'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/': '/domotique/debuter-domotique-par-ou-commencer/',
 		'/domotique/automatiser-porte-garage-homey/': '/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/',
 		'/domotique/suivre-consommation-electrique-prise-connectee/': '/domotique/projets/suivi-consommation-electrique/',
 		'/domotique/volet-roulant-sans-neutral/': '/domotique/projets/volet-roulant-connecte/',
@@ -103,9 +70,35 @@ export default defineConfig({
 		'/it/partner/gotodirect/': '/it/partner/',
 		'/es/socios/gotodirect/': '/es/socios/',
 		'/nl/partners/gotodirect/': '/nl/partners/',
+		'/domotique/debuter-en-domotique-guide-complet/': '/domotique/debuter-domotique-par-ou-commencer/',
+		'/fr-ca/domotique/debuter-en-domotique-guide-complet/':
+			'/fr-ca/domotique/debuter-domotique-par-ou-commencer/',
+		'/nl/zigbee-bereik-tester-homey-pro-esp32-c6/': '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/',
+		'/en/smart-home/begin-smart-home-complete-guide/': '/en/smart-home/getting-started/',
+		'/uk/smart-home/begin-smart-home-complete-guide/': '/uk/smart-home/getting-started/',
+		'/ca/smart-home/begin-smart-home-complete-guide/': '/ca/smart-home/getting-started/',
+		'/de/smart-home/smart-home-einstieg-kompletter-leitfaden/': '/de/smart-home/einstieg/',
+		'/it/domotica/iniziare-domotica-guida-completa/': '/it/domotica/come-iniziare/',
+		'/es/domotica/empezar-domotica-guia-completa/': '/es/domotica/como-empezar/',
 	},
 	integrations: [
-		mdx(),
+		mdx({
+			remarkPlugins: [remarkReadingTime, remarkFlagRxmAnswerHero],
+			rehypePlugins: [
+				rehypeRepairMarkdownLinks,
+				rehypeAmazonExternalLinks,
+				rehypePrependBaseForPublicImages,
+				rehypePrependBaseForInternalLinks,
+				rehypeImageSize,
+				rehypeFaqSchema,
+				rehypeFaqAccordion,
+				rehypeRxmTables,
+				rehypeDedupeQuickAnswer,
+				rehypePromoteLegacyRxmBlocks,
+				rehypeStripLegacyProseChrome,
+				rehypeRxmPricePlaceholder,
+			],
+		}),
 		sitemap({
 			filter: (page) => {
 				const url = new URL(page);
@@ -178,11 +171,24 @@ export default defineConfig({
 		inlineStylesheets: 'always',
 	},
 	markdown: {
-		remarkPlugins: [remarkReadingTime],
-		rehypePlugins: [rehypeRepairMarkdownLinks, rehypeAmazonExternalLinks, rehypePrependBaseForPublicImages, rehypePrependBaseForInternalLinks, rehypeImageSize, rehypeFaqSchema, rehypeFaqAccordion],
+		remarkPlugins: [remarkReadingTime, remarkFlagRxmAnswerHero],
+		rehypePlugins: [
+			rehypeRepairMarkdownLinks,
+			rehypeAmazonExternalLinks,
+			rehypePrependBaseForPublicImages,
+			rehypePrependBaseForInternalLinks,
+			rehypeImageSize,
+			rehypeFaqSchema,
+			rehypeFaqAccordion,
+			rehypeRxmTables,
+			rehypeDedupeQuickAnswer,
+			rehypePromoteLegacyRxmBlocks,
+			rehypeStripLegacyProseChrome,
+			rehypeRxmPricePlaceholder,
+		],
 	},
 	vite: {
-		plugins: [vitePluginDevWampUrlMirror()],
+		plugins: [vitePluginDevWampUrlMirror(), vitePluginDevGoRedirect(), vitePluginDevPagefind()],
 		server: { strictPort: true },
 		preview: { strictPort: true },
 	},

@@ -143,11 +143,45 @@ function searchToDpIfPossible(url) {
 	}
 }
 
+/** Clé stable hors paramètre tag (tag affilié migré ou HTML legacy). */
+function amazonLogicalKey(url) {
+	try {
+		const u = new URL(url);
+		const host = u.hostname.toLowerCase();
+		if (!AMAZON_HOST.test(host)) return null;
+		const asin = u.pathname.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i)?.[1];
+		if (asin) return `${host}/dp/${asin.toUpperCase()}`;
+		if (/\/gp\/browse\.html/i.test(u.pathname)) {
+			const node = u.searchParams.get('node');
+			if (node) return `${host}/browse/${node}`;
+		}
+		const k = u.searchParams.get('k');
+		if (k && /\/s\b/i.test(u.pathname)) {
+			return `${host}/search/${decodeURIComponent(k).trim().toLowerCase()}`;
+		}
+	} catch {
+		/* ignore */
+	}
+	return null;
+}
+
+/** Index host+ASIN (ou recherche) → id pour éviter les collisions tag legacy vs tag canonique. */
+const amazonKeyToId = new Map();
+for (const [id, e] of table) {
+	if (!e?.url) continue;
+	const key = amazonLogicalKey(e.url);
+	if (key && !amazonKeyToId.has(key)) amazonKeyToId.set(key, id);
+}
+
 function take(url, repaired) {
 	url = searchToDpIfPossible(normalizeAmazon(trimLooseUrl(url)));
 	const c = classify(url);
   if (!c) return null;
   let id = urlToId.get(url);
+  if (!id) {
+    const logKey = amazonLogicalKey(url);
+    if (logKey) id = amazonKeyToId.get(logKey);
+  }
   if (!id) {
     id = idFor(c.prefix, url);
     const leg = table.get(id);
@@ -181,13 +215,34 @@ function take(url, repaired) {
       stats[c.merchant]++;
       return id;
     }
+    const sameAmazon =
+      amazonLogicalKey(prev.url) && amazonLogicalKey(prev.url) === amazonLogicalKey(url);
+    if (sameAmazon) {
+      usedIds.add(id);
+      urlToId.set(url, id);
+      const logKey = amazonLogicalKey(url);
+      if (logKey) amazonKeyToId.set(logKey, id);
+      const row = { ...prev, url, merchant: c.merchant, country: c.country };
+      if (c.tag) row.tag = c.tag;
+      table.set(id, row);
+      if (repaired) stats.repaired++;
+      stats[c.merchant]++;
+      return id;
+    }
     stats.collisions++;
     console.error('[go-links] COLLISION ' + id);
     return null;
   }
   usedIds.add(id);
   if (!prev) urlToId.set(url, id);
+  const logKeyNew = amazonLogicalKey(url);
+  if (logKeyNew) amazonKeyToId.set(logKeyNew, id);
   if (!prev) table.set(id, { url, merchant: c.merchant, country: c.country, ...(c.tag ? { tag: c.tag } : {}), ...(c.mid ? { mid: c.mid, dest: c.dest, affid: c.affid } : {}) });
+  else if (prev.url !== url) {
+    const row = { ...prev, url };
+    if (c.tag) row.tag = c.tag;
+    table.set(id, row);
+  }
   if (repaired) stats.repaired++;
   stats[c.merchant]++;
   return id;

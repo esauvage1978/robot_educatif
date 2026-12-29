@@ -1,5 +1,6 @@
 ---
 import { withBase } from '../lib/siteUrl';
+import { authorPhotoAlt } from '../lib/rxmImageAlt.mjs';
 
 const labels = {
 	fr: { by: 'Par', role: 'Éditeur de ROBOT éducatif', read: 'min de lecture', updated: 'Mis à jour le' },
@@ -18,9 +19,12 @@ interface Props {
 	dateText?: string;
 	updated?: boolean;
 	minutes?: number;
+	/** Ligne compacte pour le bandeau RXM (.ph-head .by). */
+	variant?: 'default' | 'rxm';
 }
 
-const { lang = 'fr', date, dateText, updated = false, minutes } = Astro.props;
+const { lang = 'fr', date, dateText, updated = false, minutes, variant = 'default' } = Astro.props;
+const aboutHref = withBase(lang === 'fr' ? '/about/' : '/en/about/');
 const L = labels[lang] ?? labels.fr;
 const formatted = date
 	? date.toLocaleDateString(locales[lang] ?? 'fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
@@ -29,32 +33,58 @@ const when = formatted ? (updated ? `${L.updated} ${formatted}` : formatted) : '
 const shownMinutes = typeof minutes === 'number' && minutes > 0 ? minutes : undefined;
 ---
 
-<div class="article-byline" data-pagefind-ignore="all">
-	<img
-		class="article-byline__photo"
-		src={withBase('/images/authors/emmanuel-sauvage.webp')}
-		alt=""
-		width="56"
-		height="56"
-	/>
-	<div class="article-byline__text">
-		<p class="article-byline__name">
-			{L.by} <a href={withBase('/about/')}>Emmanuel Sauvage</a>
-		</p>
-		<p class="article-byline__role">{L.role}</p>
-		<p class="article-byline__meta">
-			{when && <span>{when}</span>}
-			<span class="article-byline__read" data-label={L.read} data-minutes={shownMinutes ?? ''} hidden={!shownMinutes && !when}>
-				{when && <span class="article-byline__sep" aria-hidden="true">·</span>}
-				<svg class="article-byline__clock" viewBox="0 0 24 24" aria-hidden="true">
-					<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
-					<path d="M12 8.2V12l2.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
-				</svg>
-				<span class="article-byline__minutes">{shownMinutes ? `${shownMinutes} ${L.read}` : ''}</span>
-			</span>
-		</p>
+{variant === 'rxm' ? (
+	<span class="article-byline article-byline--rxm" data-pagefind-ignore="all">
+		<span class="article-byline__line">
+			<a href={aboutHref}>Emmanuel Sauvage</a>
+			<span class="rxm-role">, {L.role}</span>
+			{when && (
+				<>
+					{' · '}
+					<span>{when}</span>
+				</>
+			)}
+			{(shownMinutes || !when) && (
+				<span
+					class="article-byline__read"
+					data-label={L.read}
+					data-minutes={shownMinutes ?? ''}
+					hidden={!shownMinutes && !!when}
+				>
+					{(when || shownMinutes) && ' · '}
+					<span class="article-byline__minutes">{shownMinutes ? `${shownMinutes} ${L.read}` : ''}</span>
+				</span>
+			)}
+		</span>
+	</span>
+) : (
+	<div class="article-byline" data-pagefind-ignore="all">
+		<img
+			class="article-byline__photo"
+			src={withBase('/images/authors/emmanuel-sauvage.webp')}
+			alt={authorPhotoAlt(lang)}
+			width="56"
+			height="56"
+		/>
+		<div class="article-byline__text">
+			<p class="article-byline__name">
+				{L.by} <a href={aboutHref}>Emmanuel Sauvage</a>
+			</p>
+			<p class="article-byline__role">{L.role}</p>
+			<p class="article-byline__meta">
+				{when && <span>{when}</span>}
+				<span class="article-byline__read" data-label={L.read} data-minutes={shownMinutes ?? ''} hidden={!shownMinutes && !when}>
+					{when && <span class="article-byline__sep" aria-hidden="true">·</span>}
+					<svg class="article-byline__clock" viewBox="0 0 24 24" aria-hidden="true">
+						<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+						<path d="M12 8.2V12l2.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+					</svg>
+					<span class="article-byline__minutes">{shownMinutes ? `${shownMinutes} ${L.read}` : ''}</span>
+				</span>
+			</p>
+		</div>
 	</div>
-</div>
+)}
 
 <script>
 	const nodes = document.querySelectorAll<HTMLElement>('.article-byline__read');

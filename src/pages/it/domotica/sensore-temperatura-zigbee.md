@@ -24,7 +24,7 @@ Un **sensore temperatura Zigbee** monitora ogni stanza, automatizza il riscaldam
 
 Compatibile ZHA e Zigbee2MQTT.
 
-Link Amazon.it: [SONOFF SNZB-02D](https://www.amazon.it/dp/B0BYZP8NK2?tag=roboteducat0f-21), [confezione da 2](https://www.amazon.it/dp/B0BZCV658S?tag=roboteducat0f-21).
+Link Amazon.it: [SONOFF SNZB-02D](/go/az-it-7f717fd97d/), [confezione da 2](/go/az-it-8e763ad6d8/).
 
 ## Tabella comparativa
 

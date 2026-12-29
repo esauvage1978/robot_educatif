@@ -3,6 +3,18 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { amazonDpUrl, MARKET_CONFIG } from './amazonMarket.mjs';
 import { catalogForMarket } from './marketProducts.mjs';
+import { productAffiliateHref } from './productGoUrl.mjs';
+import { resolveAmazonPriceForProduct } from './productAmazonPrice.mjs';
+
+const BRAND_PREFIX =
+	/^(Makeblock|LEGO|ELEGOO|Sphero|Learning Resources|SunFounder|BBC|Roborock|Raspberry Pi|Matatalab|Botley)/i;
+
+function brandLabelFromName(name) {
+	const m = String(name || '').match(BRAND_PREFIX);
+	if (m) return m[1];
+	const first = String(name || '').split(/\s+/)[0];
+	return first && first.length > 2 ? first : '';
+}
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -63,12 +75,15 @@ function cardFromCatalogEntry(key, p, market, locale, universe) {
 	if (!tags.length && langs.some((l) => /arduino/i.test(l))) tags.push('arduino');
 	if (/(assembl|montage|monter|aufbau|montaggio|montaje|build)/.test(prosText)) tags.push('build');
 	if (/(écran|screen|bildschirm|schermo|pantalla)/.test(prosText) && !/(sans écran|screen-free|bildschirmfrei|senza schermo|sin pantalla)/.test(prosText)) tags.push('screen');
-	const price = cfg.showPrices ? p.priceRange || '' : '';
+	const priceInfo = cfg.showPrices ? resolveAmazonPriceForProduct(market, key) : null;
+	const price = priceInfo?.label || '';
+	const fallbackHref = amazonDpUrl(p.asin, market);
 	return {
 		key,
 		universe,
+		brand: brandLabelFromName(p.shortName || p.name),
 		name: p.shortName || p.name,
-		href: amazonDpUrl(p.asin, market),
+		href: productAffiliateHref({ productId: key, market, fallbackHref }),
 		rel: 'sponsored nofollow noopener',
 		image: localRaster ? `/${localRel}` : p.imageAmazon,
 		ages,
@@ -77,7 +92,7 @@ function cardFromCatalogEntry(key, p, market, locale, universe) {
 		facts: lang === 'nl' ? [] : (lang === 'fr' ? pros.slice(0, 2) : pros.slice(1, 3)).filter(Boolean),
 		tags: tags.slice(0, 2),
 		price,
-		priceDate: price ? p.prixReleveLe || '' : '',
+		priceDate: priceInfo?.date || '',
 	};
 }
 

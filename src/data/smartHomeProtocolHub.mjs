@@ -6,8 +6,8 @@ import { PRODUCT_GO_BY_MARKET } from './productGoByMarket.mjs';
 export const PROTOCOL_HUB_PATHS = {
 	fr: '/domotique/matrice-protocoles-hubs-domotique/',
 	en: '/en/smart-home/protocols-hubs-matrix-installation-cost/',
-	uk: '/uk/smart-home/protocols-hubs-matrix-installation-cost/',
-	ca: '/ca/smart-home/protocols-hubs-matrix-installation-cost/',
+	uk: '/en/smart-home/protocols-hubs-matrix-installation-cost/',
+	ca: '/en/smart-home/protocols-hubs-matrix-installation-cost/',
 	de: '/de/smart-home/protokolle-hubs-matrix-installationskosten/',
 	it: '/it/domotica/matrice-protocolli-hub-costo-installazione/',
 	es: '/es/domotica/matriz-protocolos-hubs-costo-instalacion/',

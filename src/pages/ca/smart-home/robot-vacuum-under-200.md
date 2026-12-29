@@ -100,7 +100,7 @@ faqSchema:
 
 ## Home Assistant in Canada
 
-If you already run a hub, the Roborock line is the easiest HA path (official integration). Dreame/Xiaomi need more model matching — snapshot the exact **amazon.ca** title before buying. Pairing tips: [robot vacuums in Home Assistant](/en/smart-home/robot-vacuum-home-assistant/) · [LiDAR vs camera navigation](/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/) · [Home Assistant vs Homey](/ca/smart-home/home-assistant-vs-homey-pro/).
+If you already run a hub, the Roborock line is the easiest HA path (official integration). Dreame/Xiaomi need more model matching — snapshot the exact **amazon.ca** title before buying. Pairing tips: [robot vacuums in Home Assistant](/en/smart-home/robot-vacuum-home-assistant/) · [LiDAR vs camera navigation](/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/) · [Home Assistant vs Homey](/en/smart-home/home-assistant-vs-homey-pro/).
 
 <section class="gsc-intent-conclusion">
 <h2>Our conclusion</h2>

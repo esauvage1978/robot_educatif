@@ -10,7 +10,7 @@ const READ_ALSO_IMAGES = {
 	'garage-door': '/images/domotique/esp32-rubrique/vignette-garage-800.webp',
 	'mmwave-presence': '/images/domotique/esp32-rubrique/hero-esp32-devkit-720.webp',
 	'energy-meter': '/images/domotique/esp32-rubrique/vignette-carte-800.webp',
-	'water-leak': '/images/domotique/esp32-rubrique/vignette-idees-800.webp',
+	'water-leak': '/images/domotique/projets-esp32/detecteur-fuite-eau-hero.webp',
 	'weather-station': '/images/domotique/esp32-rubrique/vignette-idees-800.webp',
 	irrigation: '/images/domotique/esp32-rubrique/vignette-kit-800.webp',
 	doorbell: '/images/domotique/esp32-rubrique/hero-esp32-devkit-720.webp',

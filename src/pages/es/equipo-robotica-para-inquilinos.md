@@ -15,7 +15,7 @@ updated: "8 de noviembre de 2026"
 
 *Aviso: los enlaces de Amazon.es de esta página pueden generarnos una comisión, sin coste adicional. Los precios salen del extracto de Amazon.es del 8 de noviembre de 2026, a las 18:27 (París). Cambian.*
 
-Quien vive de alquiler aprende robótica con un robot de batería o cable USB, que cabe en una sola caja y se va el día de la mudanza. Manda el suelo libre, no la ficha más larga. Con menos de un metro libre, el [Codey Rocky](https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21) estaba a 178,99 € el 8 de noviembre de 2026 y se queda en la mesa. Con un metro libre, y pilas aparte, el [mBot](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21) estaba a 89,99 €. Quien quiere ver los cables pasa al [coche ELEGOO 4.0](https://www.amazon.es/dp/B078Y9RYM2?tag=roboteducat07-21), 99,99 €. Resina, láser, un brazo atornillado a la pared y un módulo empotrado se quedan fuera.
+Quien vive de alquiler aprende robótica con un robot de batería o cable USB, que cabe en una sola caja y se va el día de la mudanza. Manda el suelo libre, no la ficha más larga. Con menos de un metro libre, el [Codey Rocky](/go/az-es-2d1866e64e/) estaba a 178,99 € el 8 de noviembre de 2026 y se queda en la mesa. Con un metro libre, y pilas aparte, el [mBot](/go/az-es-03f6bf6325/) estaba a 89,99 €. Quien quiere ver los cables pasa al [coche ELEGOO 4.0](/go/az-es-a9cfd739c1/), 99,99 €. Resina, láser, un brazo atornillado a la pared y un módulo empotrado se quedan fuera.
 
 Los enchufes sin obra son otra pregunta: [domótica en alquiler](/es/domotica/domotica-alquiler-sin-obras/). La edad, sin el contrato, está en [el robot programable](/es/mejor-robot-programable-para-ninos/).
 
@@ -70,42 +70,42 @@ Las cifras son precios de Amazon.es del 8 de noviembre de 2026, a las 18:27. No 
 <th scope="col">Para quién</th>
 </tr></thead><tbody>
 <tr>
-<td data-label="Modelo"><span class="td-val"><a href="https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21">Codey Rocky</a></span></td>
+<td data-label="Modelo"><span class="td-val"><a href="/go/az-es-2d1866e64e/">Codey Rocky</a></span></td>
 <td data-label="Dónde vive"><span class="td-val">Mesa. Unos 10 cm de lado</span></td>
 <td data-label="Energía"><span class="td-val">Batería de 950 mAh incluida</span></td>
 <td data-label="Precio"><span class="td-val">178,99 €</span></td>
 <td data-label="Para quién"><span class="td-val">Niño, poco suelo</span></td>
 </tr>
 <tr>
-<td data-label="Modelo"><span class="td-val"><a href="https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21">mBot</a></span></td>
+<td data-label="Modelo"><span class="td-val"><a href="/go/az-es-03f6bf6325/">mBot</a></span></td>
 <td data-label="Dónde vive"><span class="td-val">Suelo, luego la caja</span></td>
 <td data-label="Energía"><span class="td-val">4 pilas AA no incluidas, o batería opcional</span></td>
 <td data-label="Precio"><span class="td-val">89,99 €</span></td>
 <td data-label="Para quién"><span class="td-val">Niño, un metro libre</span></td>
 </tr>
 <tr>
-<td data-label="Modelo"><span class="td-val"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21">mBot2</a></span></td>
+<td data-label="Modelo"><span class="td-val"><a href="/go/az-es-05d92338de/">mBot2</a></span></td>
 <td data-label="Dónde vive"><span class="td-val">Suelo. 9 × 18 × 13 cm</span></td>
 <td data-label="Energía"><span class="td-val">Batería de 2 500 mAh incluida</span></td>
 <td data-label="Precio"><span class="td-val">205,68 €</span></td>
 <td data-label="Para quién"><span class="td-val">Bloques y luego Python. Wi-Fi opcional</span></td>
 </tr>
 <tr>
-<td data-label="Modelo"><span class="td-val"><a href="https://www.amazon.es/dp/B078Y9RYM2?tag=roboteducat07-21">ELEGOO coche 4.0</a></span></td>
+<td data-label="Modelo"><span class="td-val"><a href="/go/az-es-a9cfd739c1/">ELEGOO coche 4.0</a></span></td>
 <td data-label="Dónde vive"><span class="td-val">Mesa para montar, luego el suelo</span></td>
 <td data-label="Energía"><span class="td-val">Léelo en el manual de la caja que recibas</span></td>
 <td data-label="Precio"><span class="td-val">99,99 €</span></td>
 <td data-label="Para quién"><span class="td-val">Adolescente o adulto, cableado</span></td>
 </tr>
 <tr>
-<td data-label="Modelo"><span class="td-val"><a href="https://www.amazon.es/dp/B07GVD6GQH?tag=roboteducat07-21">Penguin Bot</a></span></td>
+<td data-label="Modelo"><span class="td-val"><a href="/go/az-es-33d331ef62/">Penguin Bot</a></span></td>
 <td data-label="Dónde vive"><span class="td-val">Mesa</span></td>
 <td data-label="Energía"><span class="td-val">USB</span></td>
 <td data-label="Precio"><span class="td-val">69,99 €</span></td>
 <td data-label="Para quién"><span class="td-val">Prueba corta</span></td>
 </tr>
 <tr>
-<td data-label="Modelo"><span class="td-val"><a href="https://www.amazon.es/dp/B0BBZY9L59?tag=roboteducat07-21">CyberPi</a></span></td>
+<td data-label="Modelo"><span class="td-val"><a href="/go/az-es-2bf324ef3f/">CyberPi</a></span></td>
 <td data-label="Dónde vive"><span class="td-val">Bolsillo. Sin chasis</span></td>
 <td data-label="Energía"><span class="td-val">USB</span></td>
 <td data-label="Precio"><span class="td-val">77,28 €</span></td>
@@ -127,11 +127,11 @@ Las cifras son precios de Amazon.es del 8 de noviembre de 2026, a las 18:27. No 
 
 **CyberPi.** 77,28 €. Es una placa con pantalla, no un robot que rueda. Cabe en una bolsa cuando el suelo está lleno.
 
-Otras dos líneas del mismo extracto sirven para electrónica de mesa. El [kit oficial Arduino K000007](https://www.amazon.es/dp/B009UKZV0A?tag=roboteducat07-21) estaba a 81,90 €. El título precisa un manual en inglés. El [Super Starter ELEGOO](https://www.amazon.es/dp/B01JD2Z5XW?tag=roboteducat07-21) estaba a 69,99 €. Son bolsas de piezas pequeñas: una bolsa cerrada desde la primera tarde evita perderlas en la mudanza.
+Otras dos líneas del mismo extracto sirven para electrónica de mesa. El [kit oficial Arduino K000007](/go/az-es-18155e27f9/) estaba a 81,90 €. El título precisa un manual en inglés. El [Super Starter ELEGOO](/go/az-es-295092e2fb/) estaba a 69,99 €. Son bolsas de piezas pequeñas: una bolsa cerrada desde la primera tarde evita perderlas en la mudanza.
 
-El [Freenove 4WD ESP32](https://www.amazon.es/dp/B08X6PTQFM?tag=roboteducat07-21) estaba a 69,95 €. El título dice que la placa ESP32-CAM va en la caja, con seguimiento de línea y evasión. No lo hemos montado. El título está en inglés, y el Wi-Fi de la placa vuelve a la pregunta de la red de la vivienda.
+El [Freenove 4WD ESP32](/go/az-es-96feaabc79/) estaba a 69,95 €. El título dice que la placa ESP32-CAM va en la caja, con seguimiento de línea y evasión. No lo hemos montado. El título está en inglés, y el Wi-Fi de la placa vuelve a la pregunta de la red de la vivienda.
 
-La [Raspberry Pi 5 de 4 GB](https://www.amazon.es/dp/B0CK3L9WD3?tag=roboteducat07-21) estaba a 141,17 €, solo la placa. La fuente oficial y la microSD no están en ese precio. El [chasis Freenove 4WD para Pi](https://www.amazon.es/dp/B07YD2LT9D?tag=roboteducat07-21) estaba a 69,95 €, y el título dice que la Pi no va incluida. 141,17 más 69,95 son 211,12 €, y aún faltan la fuente y la microSD. No es el precio de un robot listo. Memoria: [Pi 5, qué RAM](/es/raspberry-pi-5-que-ram/). Marca: [Raspberry Pi](/es/marca-raspberry-pi/).
+La [Raspberry Pi 5 de 4 GB](/go/az-es-18bd34bb34/) estaba a 141,17 €, solo la placa. La fuente oficial y la microSD no están en ese precio. El [chasis Freenove 4WD para Pi](/go/az-es-33c2a10215/) estaba a 69,95 €, y el título dice que la Pi no va incluida. 141,17 más 69,95 son 211,12 €, y aún faltan la fuente y la microSD. No es el precio de un robot listo. Memoria: [Pi 5, qué RAM](/es/raspberry-pi-5-que-ram/). Marca: [Raspberry Pi](/es/marca-raspberry-pi/).
 
 ### Dos estancias
 

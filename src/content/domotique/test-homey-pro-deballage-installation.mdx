@@ -18,8 +18,6 @@ faqSchema:
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
-import QuickAnswer from '../../components/article/QuickAnswer.astro';
-import TestedProductCard from '../../components/article/TestedProductCard.astro';
 import InTheBox from '../../components/article/InTheBox.astro';
 import BuySeparately from '../../components/article/BuySeparately.astro';
 import ProtocolBadges from '../../components/article/ProtocolBadges.astro';
@@ -27,7 +25,6 @@ import StepCards from '../../components/article/StepCards.astro';
 import TroubleshootBox from '../../components/article/TroubleshootBox.astro';
 import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
 import FaqExpress from '../../components/article/FaqExpress.astro';
-import KeyTakeaways from '../../components/article/KeyTakeaways.astro';
 import NextPartTeaser from '../../components/article/NextPartTeaser.astro';
 import Mascot from '../../components/Mascot.astro';
 
@@ -45,11 +42,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 <div class="re-review-grid">
 
-<TestedProductCard
-  lang="fr"
-  subtitle="Centrale de la maison — comparaison Home Assistant / Jeedom : voir Home Assistant, Jeedom, Homey."
-  transparency="Athom m'a envoyé ce Homey Pro gratuitement pour ce test. Je reste libre dans ce que j'écris ; ce n'est pas une pub."
-/>
+<p class="gt-section-intro">Centrale de la maison — comparaison Home Assistant / Jeedom : voir Home Assistant, Jeedom, Homey. Athom m'a envoyé ce Homey Pro gratuitement pour ce test. Je reste libre dans ce que j'écris ; ce n'est pas une pub.</p>
 
 <InTheBox
   lang="fr"
@@ -251,14 +244,14 @@ L’installation et les flows locaux marchent sans abonnement. L’application e
 **Homey Pro ou Homey Pro mini pour commencer ?**
 Le mini embarque déjà l’Ethernet. Le grand modèle est plus puissant, mais l’adaptateur réseau s’achète à part. Pour un premier test, le mini suffit souvent.
 
-<KeyTakeaways
-  lang="fr"
-  items={[
-    "Le carton contient le hub, la notice et l'alimentation — pas l'adaptateur RJ45 du grand modèle.",
-    'Chez moi, le Wi-Fi Freebox a refusé le bon mot de passe jusqu\'au passage en WPA2/WPA3 et un redémarrage de box.',
-    "La structure pièces / étages dans l'appli sert directement aux scénarios : à remplir sérieusement dès l'installation.",
-  ]}
-/>
+<section class="gt-points" aria-labelledby="gt-takeaways-title">
+<h2 id="gt-takeaways-title" class="gt-h2">À retenir</h2>
+<ul>
+<li>Le carton contient le hub, la notice et l'alimentation — pas l'adaptateur RJ45 du grand modèle.</li>
+<li>Chez moi, le Wi-Fi Freebox a refusé le bon mot de passe jusqu'au passage en WPA2/WPA3 et un redémarrage de box.</li>
+<li>La structure pièces / étages dans l'appli sert directement aux scénarios : à remplir sérieusement dès l'installation.</li>
+</ul>
+</section>
 
 <NextPartTeaser
   lang="fr"

@@ -1,0 +1,235 @@
+{
+  "at": "2026-12-22T19:21:51.227Z",
+  "retried": [
+    {
+      "groupe": "acer-ch",
+      "status": "failed",
+      "reason": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.acer.com/ch-fr/\nCall log:\n  - navigating to \"https://www.acer.com/ch-fr/\", waiting until \"networkidle\"\n",
+      "home": "https://www.acer.com/ch-fr/"
+    },
+    {
+      "groupe": "acer",
+      "status": "failed",
+      "reason": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.acer.com/\nCall log:\n  - navigating to \"https://www.acer.com/\", waiting until \"networkidle\"\n",
+      "home": "https://www.acer.com/"
+    },
+    {
+      "groupe": "acer-ie",
+      "status": "failed",
+      "reason": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.acer.com/ie-en/\nCall log:\n  - navigating to \"https://www.acer.com/ie-en/\", waiting until \"networkidle\"\n",
+      "home": "https://www.acer.com/ie-en/"
+    },
+    {
+      "groupe": "aliexpress",
+      "status": "failed",
+      "reason": "page.goto: Navigation to \"https://fr.aliexpress.com/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://fr.aliexpress.com/\", waiting until \"networkidle\"\n",
+      "home": "https://fr.aliexpress.com/"
+    },
+    {
+      "groupe": "amazon",
+      "status": "ok",
+      "source": "https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/amazon-logo._CB466485104_.png",
+      "mode": "direct"
+    },
+    {
+      "groupe": "aosu-life",
+      "status": "failed",
+      "reason": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.aosu-life.com/\nCall log:\n  - navigating to \"https://www.aosu-life.com/\", waiting until \"networkidle\"\n",
+      "home": "https://www.aosu-life.com/"
+    },
+    {
+      "groupe": "av-access",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.avaccess.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=73121_1797966721_833c5ee46bd322b7aa22109a44b2f138&awc=73121_1797966721_833c5ee46bd322b7aa22109a44b2f138\", waiting until \"networkidle\"\n",
+      "home": "https://www.avaccess.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=73121_1797966721_833c5ee46bd322b7aa22109a44b2f138&awc=73121_1797966721_833c5ee46bd322b7aa22109a44b2f138"
+    },
+    {
+      "groupe": "azurefilm-technologies-am",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://azurefilm.com/?source=aw&aw_affid=3126073&awc=106471_1797966781_070d20923fdd78437474807436a85440\", waiting until \"networkidle\"\n",
+      "home": "https://azurefilm.com/?source=aw&aw_affid=3126073&awc=106471_1797966781_070d20923fdd78437474807436a85440"
+    },
+    {
+      "groupe": "bissell",
+      "status": "failed",
+      "reason": "no candidate",
+      "home": "https://www.bissell.co.uk/?utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=unknown&sv1=affiliate&sv_campaign_id=3126073&awc=110966_1797966842_d4ad3f6a03a7879417a726191e8e0096",
+      "tried": [
+        {
+          "url": "https://www.bissell.co.uk/logo.svg",
+          "score": 20
+        },
+        {
+          "url": "https://www.bissell.co.uk/logo.png",
+          "score": 20
+        },
+        {
+          "url": "https://www.bissell.co.uk/apple-touch-icon.png",
+          "score": 20
+        },
+        {
+          "url": "https://www.bissell.co.uk/favicon.png",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "groupe": "comet",
+      "status": "failed",
+      "reason": "no candidate",
+      "home": "https://www.comet.it/?aw_affid=3126073&awc=23030_1797966846_3561b992e4e52a5497b51847f40eeb8e&utm_source=awin&utm_medium=cpa&utm_campaign=https%3A%2F%2Frobot-educatif.info",
+      "tried": [
+        {
+          "url": "https://www.comet.it/logo.svg",
+          "score": 20
+        },
+        {
+          "url": "https://www.comet.it/logo.png",
+          "score": 20
+        },
+        {
+          "url": "https://www.comet.it/apple-touch-icon.png",
+          "score": 20
+        },
+        {
+          "url": "https://www.comet.it/favicon.png",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "groupe": "cultura",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cultura.com/?source=aw&utm_source=affiliation&utm_medium=Editorial+Content&utm_campaign=https%3A%2F%2Frobot-educatif.info&sv1=affiliate&sv_campaign_id=3126073&awc=113876_1797966849_1cfb1dbc72fe5658259bafb3c9ab39b9\", waiting until \"networkidle\"\n",
+      "home": "https://www.cultura.com/?source=aw&utm_source=affiliation&utm_medium=Editorial+Content&utm_campaign=https%3A%2F%2Frobot-educatif.info&sv1=affiliate&sv_campaign_id=3126073&awc=113876_1797966849_1cfb1dbc72fe5658259bafb3c9ab39b9"
+    },
+    {
+      "groupe": "druckerpatronenexpress",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.druckerpatronenexpress.de/?sv1=affiliate&sv_campaign_id=3126073&atxs=awg&touchpoint=26955_1797966909_dd48cfbbd51dc1020e5fa789de2e8b41&awc=26955_1797966909_dd48cfbbd51dc1020e5fa789de2e8b41\", waiting until \"networkidle\"\n",
+      "home": "https://www.druckerpatronenexpress.de/?sv1=affiliate&sv_campaign_id=3126073&atxs=awg&touchpoint=26955_1797966909_dd48cfbbd51dc1020e5fa789de2e8b41&awc=26955_1797966909_dd48cfbbd51dc1020e5fa789de2e8b41"
+    },
+    {
+      "groupe": "enabot",
+      "status": "ok",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAoCAYAAAAFZi8EAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAR/SURBVHgB7ZrhcRM9EIZfGP5/91UQUUFMBTkqIB3kqABTQY4KgAp8VJCkgjgVJFQgUUFMBXCbk7i9vdWd7AQHz+iZ2XEsrVYrrbSSNQEymUwmk8lkMplMZjte+M8aT8dlK3fYP0UrppWyleNWFq3ctLLEAfCK/U3On+LxOOw3EOetVOiCILnCgVK28kuRe3QD5UIrrmrFCt19r8DC+6H5XeOAoUmXA7IzbRo8/+CvccCBeKmU7ZJWKjzPucD5jgNGC8RGKXOY5yOel01i2T/JK6XsJ3ZjjS5ghSg36M6eAOnQ7kmdpHAb2qBfEFR2yuytI203wo/C628boODDwrfdTPSptS3Rz0sYx2wGaTDOtddIw/gOSeg2E86be2+DH+wrjG861I4Gu/T1t0y/8jpnGJ9jZKdW/P7sRepbZm+KEv3ZI8dg/RhjGAzPLSu+3/sxRqmRHgiaqCPFASvaFpE6cuaMtb2AflkIgTif8K2Cftu79qLZnZoI3pdFv2iMsHWLcRZYCJ0aw/m5YHVRaqQFovR1R6ITi/Fq1drxyVoIG9qkaUHgO6WaqAt2b6HvGsn5hB2imbBhMF5skoL5EqXGfCAK1tkRK18hbSfZGb0L6Kvbol/hYaUGKkwHgjDQg1kynYVSb4SdpaJTROosdEqw+XuJNMi5FRO+VQP0vRJlsSvlleJUyb5rF4amldetvPVCf3/Cdjh0TzAS/qIgd8gdxrdG+Z0IP2RPRLnBcGyBtZeHsaYGIhgkoaAUE45wHHS08tOZ+hvFRoPt0Z493vlPg/Gk/VD0tVtXSK/aIqIdrs3P22BLu75q3PlGAYMuPRhWdqy0i10TtfITTPNUvwm0a6Pxnwuljsa1ErpFRC/YPxN1pE877QO6XUA72XGF1EBIXCvvMcztJqKHxPIC+yEWUMrVWiAchrsi/H0Vsdugm3AzNvUnfVde709Adg0Escbf++XqsH9iP2QpJdZIh+aEsofMGJIKXRokXaedEUViGfE/9BwaMEhH/gr+WxSRvoNIjrA9Dt1lgrLGekLPwKe9xwaCM/uTfcbeY3dXamrT9ILvTqkrsTsN+hvet4jOQzrUAvEfduMm1omCUcpijk614aQuoBLxvtfQ+9XaIKJrlX4dulT0BuMF96CbuiMM5mmUTo4jurLcYTgJT3Vwa3beId43+a8tiBXSfHLo5moZqaedpx7yWiBiq3jOETL4VbGVsipp8I591/KyweMxGI/vq+i7xnhBUbupw7cUdj9M6MqMc6kpnUJ/ApAPVzH4G0qsnezji2LHIu29i1Mn+GyRNib5aCf9qL18Rv8ia3xb/rRhhF2D8bPNQGcJ/blYysrrxnYNQcFoRLsl+lxrRTmHgnQx038FfbXVEf0Fhs/ZYQJi6SNgoC8ILTCGteNtrPehxnh+Ldg8vvCfK2wH5bnLGZ0S3aSFf20haMs73/4LximAylIuC5TK1qLMoAuk8X0aDCfIocvRdKlokH5Lq9CdKyX6NOt8/1N+nDAfeDuSqy19yGQymUwmk8lkMpkRvwH9u/KENBSA0gAAAABJRU5ErkJggg==",
+      "home": "https://www.enabot.com/",
+      "mode": "playwright"
+    },
+    {
+      "groupe": "euronics",
+      "status": "failed",
+      "reason": "no candidate",
+      "home": "https://www.euronics.de/?utm_source=awin&utm_medium=affiliate&utm_campaign=ad-agents&utm_content=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14433_1797966975_6aed016a707841a30797a937043030a1",
+      "tried": [
+        {
+          "url": "https://www.euronics.de/logo.svg",
+          "score": 20
+        },
+        {
+          "url": "https://www.euronics.de/logo.png",
+          "score": 20
+        },
+        {
+          "url": "https://www.euronics.de/apple-touch-icon.png",
+          "score": 20
+        },
+        {
+          "url": "https://www.euronics.de/favicon.png",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "groupe": "mediamarkt-ch",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mediamarkt.ch/de/?utm_source=awin&utm_medium=v2-aff&utm_campaign=at%7Cmm%7Crt%7Cv2-aff%7Cpfm%7Cnsp%7Cawin-nat%7Cna%7Cd2c%7Cna%7Cmbb06944916&utm_content=mbb06944916&utm_term=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14040_1797966978_af5811123d9bf9da1bceda306bf3eb89&gad_source=7&gad_campaignid=16305418453&dclid=CNGG5vjc55gDFbNC9QYdqLcpPw\", waiting until \"networkidle\"\n",
+      "home": "https://www.mediamarkt.ch/de/?utm_source=awin&utm_medium=v2-aff&utm_campaign=at%7Cmm%7Crt%7Cv2-aff%7Cpfm%7Cnsp%7Cawin-nat%7Cna%7Cd2c%7Cna%7Cmbb06944916&utm_content=mbb06944916&utm_term=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14040_1797966978_af5811123d9bf9da1bceda306bf3eb89&gad_source=7&gad_campaignid=16305418453&dclid=CNGG5vjc55gDFbNC9QYdqLcpPw"
+    },
+    {
+      "groupe": "mondo-robotics-beni",
+      "status": "failed",
+      "reason": "no home"
+    },
+    {
+      "groupe": "powerplanet",
+      "status": "ok",
+      "source": "https://www.powerplanetonline.com/cdnassets/m/3gnf2fy4/moviles_icono.svg",
+      "home": "https://www.powerplanetonline.com/es?utm_source=awin&utm_medium=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=77138_1797967039_9b03d125aa95b3322a7c5d0afcb421b0",
+      "mode": "playwright"
+    },
+    {
+      "groupe": "rowenta",
+      "status": "ok",
+      "source": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMTEyIiBmaWxsPSJub25lIiB2aWV3Qm94PSIwIDAgMzgwIDExMiI+PHBhdGggZmlsbD0iIzAwNzNGRiIgZD0iTTI3LjM5OCAyMi43N2MtMTIuMjcgMC0yMi4yMTYgOS45NDctMjIuMjE2IDIyLjIxN2gzNy4yMTRsNy4yMTgtMjIuMjE3em00NS45MzEgMS4wOUM2OS41MzkgMTIuMTkgNTcuMDA0IDUuODA2IDQ1LjMzNCA5LjU5N2wxMS41IDM1LjM5M2gyMy4zNnoiLz48cGF0aCBmaWxsPSIjMDA3M0ZGIiBkPSJNODYuNDg3IDY3Ljg3OWM5LjkyNi03LjIxMyAxMi4xMjctMjEuMTA1IDQuOTE0LTMxLjAzNEw2MS4yOTQgNTguNzIybDcuMjE4IDIyLjIxNkw4Ni40ODQgNjcuODh6Ii8+PHBhdGggZmlsbD0iIzAwNzNGRiIgZD0iTTQ4LjY4OSA5My45OTVjOS45MjUgNy4yMTMgMjMuODIgNS4wMTIgMzEuMDMzLTQuOTE0TDQ5LjYxNSA2Ny4yMDYgMzAuNzE3IDgwLjkzN3oiLz48cGF0aCBmaWxsPSIjMDA3M0ZGIiBkPSJNMTIuMTcyIDY2LjEyYy0zLjc5IDExLjY2OSAyLjU5NCAyNC4yMDMgMTQuMjY0IDI3Ljk5NGwxMS41LTM1LjM5M0wxOS4wMzggNDQuOTl6Ii8+PHBhdGggZmlsbD0iIzAzMDMwQSIgZD0iTTEyNC45OTUgMzUuMzQyaDcuMjk4bDcuNzI0IDE0LjQ4OWg4LjAwMWwtOC41NC0xNS42N3EuMzg2LS4xNTUuNzUyLS4zMzMgMy4xMjUtMS41MTEgNC43MjktNC4yOTkgMS42MDEtMi43ODYgMS42MDEtNi41ODJjMC0yLjUzLS41My00LjcyLTEuNTg5LTYuNjIyLTEuMDYtMS45MDMtMi42MTktMy4zODItNC42NzctNC40NDVxLTMuMDg3LTEuNTkzLTcuNjQyLTEuNTkyaC0xNC44MDhWNDkuODNoNy4xNTRWMzUuMzR6bTYuNTQzLTE5LjA1M3EyLjcwMiAwIDQuMzk5Ljc4MiAxLjY5NS43OCAyLjUxOCAyLjI4My44MjIgMS41LjgyMiAzLjU5Ni0uMDAyIDIuMDk3LS44MDYgMy41NDQtLjgwOCAxLjQ0Ni0yLjUxOCAyLjE4OS0xLjcwOC43NDMtNC4zODUuNzQzaC02LjU3VjE2LjI4OWg2LjU0M3ptMjMuMjEyIDMyLjI1NHEzLjIzMyAxLjg3MiA3LjY4NCAxLjg3MiAzLjQ0NSAwIDYuMTA4LTEuMDQ3dDQuMzcyLTIuOTcycTEuNzA5LTEuOTIzIDIuMzQ0LTQuNDk2bC02LjUxOC0uNzdxLS40NzcgMS4yNzMtMS4zNjQgMi4xMzZhNS42IDUuNiAwIDAgMS0yLjExOSAxLjI4OHEtMS4yMzIuNDI0LTIuNzE2LjQyNC0yLjI3OCAwLTMuOTg4LTEuMDA4LTEuNzA5LTEuMDEtMi42NDktMi45MzJjLS41NjMtMS4xNTQtLjg3NC0yLjUyNC0uOTI5LTQuMTAxaDIwLjZWMzQuNzZxMC0zLjktMS4wODctNi43MjktMS4wODYtMi44MjYtMi45ODEtNC42NThhMTIgMTIgMCAwIDAtNC4zNDQtMi43MDYgMTUuMyAxNS4zIDAgMCAwLTUuMTc5LS44NzdxLTQuMjQgMC03LjM2NSAxLjkzNmMtMi4wODYgMS4yOTEtMy42OTkgMy4wOS00Ljg0NyA1LjQwMXEtMS43MjMgMy40NjItMS43MjMgOC4wNTZjMCAzLjA2My41NzggNS43ODUgMS43MzUgOC4wNjhxMS43MzUgMy40MjQgNC45NjkgNS4yOTV6bTMuNDQzLTIyLjI1M3ExLjU5LTEuMDYxIDMuODQzLTEuMDYzIDIuMjUxIDAgMy43NjMgMS4wNjMgMS41MSAxLjA2NSAyLjI3NyAyLjkzMi41NDggMS4zMzkuNzAzIDMuMDExSDE1NWE5LjIgOS4yIDAgMCAxIC43ODItMy4wOTMgNi43NSA2Ljc1IDAgMCAxIDIuNDExLTIuODUzem0yNS4zNTYgMjIuMTc0cTMuMTggMS45NSA3LjYwMiAxLjk1MSAzLjcwOSAwIDYuNDY0LTEuMzY3IDIuNzU0LTEuMzY1IDQuMzcyLTMuNzgxIDEuNjE1LTIuNDE2IDEuODU0LTUuNTcyaC02LjY3N3EtLjQ1IDIuMzktMi4wNTIgMy43NDItMS42MDQgMS4zNTMtMy45MDYgMS4zNTUtMi4xNzUgMC0zLjc4OC0xLjE4MS0xLjYxOC0xLjE4MS0yLjQ5LTMuMzctLjg3Ni0yLjE5LS44NzQtNS4yMTZjMC0yLjAxOS4zMDEtMy43MTUuOTAxLTUuMTQ5cS45LTIuMTUgMi41MDMtMy4zMDMgMS42MDItMS4xNTQgMy43NDgtMS4xNTQgMS42OTUgMCAyLjkyOS42NjRhNS41IDUuNSAwIDAgMSAyIDEuODA1IDYuOCA2LjggMCAwIDEgMS4wMzIgMi41NzZoNi42NzdxLS4yNC0zLjIxMS0xLjg5NC01LjYxNC0xLjY1NS0yLjQwMi00LjQzOS0zLjczLTIuNzgtMS4zMjgtNi40MTItMS4zMjctNC4zMiAwLTcuNDk5IDEuOTUxLTMuMTggMS45NTItNC45MDEgNS40MDEtMS43MjMgMy40NTEtMS43MjQgNy45OWMwIDMuMDI2LjU2NyA1LjYzNSAxLjY5NiA3LjkzNHExLjY5NiAzLjQ1IDQuODc1IDUuNHptNDYuNTY3LTIuMDcxcTEuNzA4LTEuOTI0IDIuMzQ0LTQuNDk3bC02LjUxOS0uNzdxLS40NzYgMS4yNzUtMS4zNjQgMi4xMzhhNS42IDUuNiAwIDAgMS0yLjExOSAxLjI4N3EtMS4yMzIuNDI0LTIuNzE1LjQyMy0yLjI4LjAwMS0zLjk4OS0xLjAwNy0xLjcwNy0xLjAxLTIuNjQ5LTIuOTMyYy0uNTYzLTEuMTU0LS44NzMtMi41MjQtLjkyOC00LjEwMWgyMC42di0yLjE3N3EwLTMuOS0xLjA4Ny02LjcyOS0xLjA4Ny0yLjgyNi0yLjk4MS00LjY1OGExMiAxMiAwIDAgMC00LjM0NS0yLjcwNiAxNS4zIDE1LjMgMCAwIDAtNS4xNzgtLjg3N3EtNC4yNCAwLTcuMzY1IDEuOTM2Yy0yLjA4NiAxLjI5MS0zLjY5OSAzLjA5LTQuODQ3IDUuNDAxcS0xLjcyMyAzLjQ2Mi0xLjcyNCA4LjA1NmMwIDMuMDYzLjU3OSA1Ljc4NSAxLjczNiA4LjA2OHExLjczNSAzLjQyNCA0Ljk2OSA1LjI5NSAzLjIzMiAxLjg3MiA3LjY4NCAxLjg3MiAzLjQ0NSAwIDYuMTA4LTEuMDQ3dDQuMzcyLTIuOTcyek0yMTUuMzk4IDI2LjI5cTEuNTktMS4wNjEgMy44NDItMS4wNjMgMi4yNTIgMCAzLjc2MyAxLjA2MyAxLjUxMSAxLjA2NSAyLjI3OCAyLjkzMi41NDggMS4zMzkuNzAzIDMuMDExaC0xMy43OGMuMDkyLTEuMTE3LjM1LTIuMTQ2Ljc4My0zLjA5M2E2Ljc1IDYuNzUgMCAwIDEgMi40MTEtMi44NTN6bTI3LjAyNCA2LjE4NHEwLTIuMTc3LjgwNy0zLjY3NS44MDgtMS41IDIuMjI1LTIuMjk2IDEuNDE3LS43OTcgMy4yNDYtLjc5OCAyLjcwMy4wMDEgNC4yMzggMS42ODd0MS41MzcgNC42NTh2MTcuNzhoNi45NjlWMzAuOTY0cTAtMy41NTctMS4yNTctNi4wNjQtMS4yNi0yLjUwOC0zLjUzOC0zLjgxLTIuMjc5LTEuMy01LjM1Mi0xLjMtMy4zMzktLjAwMS01LjQ5OSAxLjQ3NC0yLjE1OCAxLjQ3Mi0zLjE2NiAzLjk2N2gtLjM0NHYtNS4wNjloLTYuODM1djI5LjY3aDYuOTY5em0zOC40NDQgMTEuNjM2cS0xLjUxMiAxLjAyMy00LjAwMSAxLjAyM2MtMS42NTkgMC0yLjg5Mi0uMzQxLTMuOTA2LTEuMDIzcS0xLjUyNi0xLjAyNC0xLjk3My0zLjAxMWwtNi44MDguNjM2cS42NjMgNC4wODggMy45NjEgNi4zODIgMy4yOTggMi4yOTUgOC43MjkgMi4yOTUgMy43MDgtLjAwMSA2LjU1OC0xLjE5MyAyLjg0OS0xLjE5NSA0LjQ2My0zLjM0MyAxLjYxNy0yLjE1IDEuNjE3LTQuOTM2IDAtMy4xNTctMi4wNjctNS4xNDgtMi4wNjUtMS45OTEtNi4yMjYtMi44NjVsLTUuMDYtMS4wNjJxLTIuMjUzLS41MDMtMy4yMTktMS4zNC0uOTY4LS44MzYtLjk2OC0yLjEzNyAwLTEuNDg2IDEuNDcxLTIuNDQyIDEuNDctLjk1NSAzLjY0NC0uOTU2IDIuNDEyIDAgMy43MzYgMS4xMyAxLjMyNSAxLjEyNiAxLjcyMyAyLjU4N2w2LjMzMy0uNjYzcS0uNzE2LTMuNzY4LTMuNjk2LTYuMDF0LTguMTk5LTIuMjQ0cS0zLjU1IDAtNi4yNTQgMS4xMTR0LTQuMjE0IDMuMTMzLTEuNTEgNC43NzdxMCAzLjI0IDIuMDQgNS4zMjIgMi4wNDEgMi4wODMgNi4zMDUgMy4wMWw1LjA2MSAxLjA2M3EzLjk3My45MDUgMy45NzMgMy4zOTggMCAxLjQ4Ni0xLjUxIDIuNTA5em0xOC4yNTUtMjMuOTQ5aC02Ljk2OXYyOS42N2g2Ljk2OXptLTMuNDcxLTQuMTY4cTEuNjQzIDAgMi44MzUtMS4xMTR0MS4xOTMtMi43MDdjMC0xLjA2Mi0uMzk2LTEuOTM2LTEuMTkzLTIuNjc5cS0xLjE5Mi0xLjExNC0yLjgzNS0xLjExNGMtMS4wOTYgMC0yLjA2Ny4zNzEtMi44NjIgMS4xMTRxLTEuMTkyIDEuMTE0LTEuMTkzIDIuNzA3YzAgMS4wNjIuMzk5IDEuOTM2IDEuMTkzIDIuNjc5cTEuMTkyIDEuMTE0IDIuODYyIDEuMTE0bTEyLjkwMyAzMi41MXEzLjE4IDEuOTEgNy41MjMgMS45MTIgNC4zNDMuMDAxIDcuNTIzLTEuOTEyYzIuMTE5LTEuMjc2IDMuNzYzLTMuMDYgNC45MjktNS4zNjFxMS43NS0zLjQ1IDEuNzQ4LTguMDE0YzAtMy4wNDEtLjU4MS01Ljc0NS0xLjc0OC04LjA1NnEtMS43NDgtMy40NjItNC45MjktNS4zNzMtMy4xOC0xLjkxLTcuNTIzLTEuOTEyLTQuMzQzLS4wMDEtNy41MjMgMS45MTJjLTIuMTE5IDEuMjcyLTMuNzU3IDMuMDY2LTQuOTE0IDUuMzczcS0xLjczNSAzLjQ2My0xLjczNSA4LjA1NmMwIDMuMDYzLjU3OCA1LjcxNSAxLjczNSA4LjAxNHExLjczNiAzLjQ0NyA0LjkxNCA1LjM2MW0xLjIwNi0xOC4zMXEuNzgxLTIuMiAyLjM3MS0zLjQ4OXQzLjk0OS0xLjI4OGMxLjU3NCAwIDIuOTMyLjQzIDMuOTczIDEuMjg4cTEuNTYzIDEuMjg4IDIuMzQ1IDMuNDkuNzgxIDIuMjAyLjc4MiA0LjkzNGMwIDEuODIxLS4yNjIgMy40MTYtLjc4MiA0Ljg4NHEtLjc4MiAyLjItMi4zNDUgMy40ODktMS41NjMgMS4yODctMy45NzMgMS4yODhjLTEuNjA0IDAtMi44ODktLjQzLTMuOTQ5LTEuMjg4cS0xLjU5LTEuMjg4LTIuMzcxLTMuNDktLjc4Mi0yLjIwMS0uNzgzLTQuODgzYzAtMS43ODcuMjYyLTMuNDY3Ljc4My00LjkzNW00NC40NzItOS4xMDNxLTIuMjc5LTEuMzAxLTUuMzUzLTEuMy0zLjMzOCAwLTUuNDk4IDEuNDczLTIuMTU5IDEuNDcyLTMuMTY2IDMuOTY3aC0uMzQ0di01LjA2OWgtNi44MzZ2MjkuNjdoNi45NjlWMzIuNDc0cTAtMi4xNzcuODA3LTMuNjc1LjgxLTEuNSAyLjIyNi0yLjI5NiAxLjQxOC0uNzk3IDMuMjQ1LS43OTggMi43MDQuMDAxIDQuMjM4IDEuNjg3IDEuNTM2IDEuNjg2IDEuNTM4IDQuNjU4djE3Ljc4aDYuOTY5VjMwLjk2NHEwLTMuNTU3LTEuMjU3LTYuMDY0LTEuMjYtMi41MDgtMy41MzgtMy44MW0xMi4zNDYtNS4wOTdxMS42NDMgMCAyLjgzNC0xLjExNCAxLjE5My0xLjExNCAxLjE5NC0yLjcwN2MwLTEuMDYyLS4zOTYtMS45MzYtMS4xOTQtMi42NzlxLTEuMTkxLTEuMTE0LTIuODM0LTEuMTE0Yy0xLjA5NiAwLTIuMDY4LjM3MS0yLjg2MiAxLjExNHEtMS4xOTMgMS4xMTQtMS4xOTQgMi43MDdjMCAxLjA2Mi4zOTkgMS45MzYgMS4xOTQgMi42NzlxMS4xOSAxLjExNCAyLjg2MiAxLjExNG0zLjQ3MyA0LjE2OGgtNi45Njl2MjkuNjdoNi45Njl6TTE0NC4wNzMgNTguMjI4IDEzMy44MTggODkuMzNoLS40MjNsLTEwLjI1NC0zMS4xMDNoLTcuODY3bDEzLjkzNSAzOS41NGg4Ljc5NmwxMy45MS0zOS41NHptMjguNjUyIDEzLjA4MmExMiAxMiAwIDAgMC00LjM0NS0yLjcwNyAxNS4zIDE1LjMgMCAwIDAtNS4xNzgtLjg3NnEtNC4yNCAwLTcuMzY1IDEuOTM2LTMuMTI3IDEuOTM3LTQuODQ3IDUuNDAxLTEuNzIyIDMuNDYyLTEuNzIzIDguMDUzYzAgMy4wNi41NzggNS43ODUgMS43MzUgOC4wNjggMS4xNTcgMi4yODQgMi44MTMgNC4wNDYgNC45NjkgNS4yOTVxMy4yMzIgMS44NzIgNy42ODQgMS44NzIgMy40NDUgMCA2LjEwOC0xLjA0NyAyLjY2My0xLjA0OCA0LjM3Mi0yLjk3MiAxLjcwOC0xLjkyMyAyLjM0NC00LjQ5N2wtNi41MTgtLjc3cS0uNDc3IDEuMjc1LTEuMzY0IDIuMTM3YTUuNiA1LjYgMCAwIDEtMi4xMTkgMS4yODhxLTEuMjMzLjQyNC0yLjcxNi40MjQtMi4yNzcgMC0zLjk4OS0xLjAwOC0xLjcwNy0xLjAxLTIuNjQ4LTIuOTMyYy0uNTY0LTEuMTU0LS44NzQtMi41MjQtLjkyOS00LjEwMWgyMC42di0yLjE3N3EwLTMuOS0xLjA4Ny02LjcyOS0xLjA4Ni0yLjgyNi0yLjk4MS00LjY1OHptLTEzLjMxNCAyLjkycTEuNTktMS4wNjIgMy44NDItMS4wNjN0My43NjQgMS4wNjNxMS41MSAxLjA2NSAyLjI3NyAyLjkzMi41NDggMS4zNC43MDMgMy4wMWgtMTMuNzhBOS4yIDkuMiAwIDAgMSAxNTcgNzcuMDhhNi43NSA2Ljc1IDAgMCAxIDIuNDExLTIuODUzem0zNC40NDctNi41M3EtMi41NDQgMC00LjUzMSAxLjM5NC0xLjk4NyAxLjM5Mi0yLjc4MyAzLjk5NGgtLjMxNnYtNC45OWgtNi43NTZ2MjkuNjdoNi45Njl2LTE3LjQxYzAtMS4yNzIuMjg2LTIuMzkuODYyLTMuMzQyYTYuMSA2LjEgMCAwIDEgMi4zNzEtMi4yNTZxMS41MTItLjgyMiAzLjQ0NC0uODIyLjg3NiAwIDEuODI2LjEwNi45NTQuMTA2IDEuNDA0LjI2NXYtNi40MjFhMTUgMTUgMCAwIDAtMS4yMDYtLjEzNCAxNyAxNyAwIDAgMC0xLjI4NC0uMDUyem03LjUyMy0xMS4zODRxLTEuNjcgMC0yLjg2MiAxLjExNHQtMS4xOTQgMi43MDZjMCAxLjA2My4zOTkgMS45MzcgMS4xOTQgMi42OHExLjE5MiAxLjExNCAyLjg2MiAxLjExNGMxLjExNCAwIDIuMDQtLjM3MSAyLjgzNC0xLjExNHExLjE5My0xLjExMyAxLjE5NC0yLjcwN2MwLTEuMDYyLS4zOTYtMS45MzYtMS4xOTQtMi42OHEtMS4xOS0xLjExMy0yLjgzNC0xLjExM20zLjQ3NCAxMS43ODJoLTYuOTd2MjkuNjdoNi45N3ptMTUuMjMyLTExLjcyOHEtMi41NDQuMDAyLTQuNjQ5Ljk4NGE3Ljc0IDcuNzQgMCAwIDAtMy4zNTMgMi45NzFxLTEuMjQ2IDEuOTkxLTEuMjQ1IDQuOTl2Mi43ODZoLTQuMzQ0djUuNDEzaDQuMzQ0djI0LjI1N2g2Ljk0MlY3My41MTRoNi4xNzR2LTUuNDEzaC02LjE3NHYtMi4yODNxMC0xLjc1LjgzNC0yLjcwNy44MzYtLjk1NSAyLjc2OC0uOTU2Ljg0OCAwIDEuNTEuMTQ2LjY2MS4xNDYgMS4wODcuMzA1bDEuNDMxLTUuNDE0cS0uNjY0LS4yMzYtMi4wOC0uNTMtMS40MTgtLjI5Mi0zLjI0NS0uMjkybTkuNzUxLS4wNTRxLTEuNjcgMC0yLjg2MiAxLjExNHQtMS4xOTMgMi43MDZjMCAxLjA2My4zOTkgMS45MzcgMS4xOTMgMi42OHExLjE5MiAxLjExNCAyLjg2MiAxLjExNGMxLjExNSAwIDIuMDQtLjM3MSAyLjgzNS0xLjExNHExLjE5Mi0xLjExMyAxLjE5My0yLjcwN2MwLTEuMDYyLS4zOTUtMS45MzYtMS4xOTMtMi42OHEtMS4xOTItMS4xMTMtMi44MzUtMS4xMTNtMy40NzEgMTEuNzgyaC02Ljk2OXYyOS42N2g2Ljk2OXptMTMuMjYyIDYuNDA5cTEuNjAyLTEuMTU0IDMuNzQ4LTEuMTU0IDEuNjk2IDAgMi45MjkuNjY0YTUuNSA1LjUgMCAwIDEgMiAxLjgwNXEuNzY4IDEuMTQyIDEuMDMzIDIuNTc2aDYuNjc2cS0uMjM5LTMuMjExLTEuODkzLTUuNjE0Yy0xLjEwNi0xLjYwMi0yLjU4Mi0yLjg0NC00LjQzOS0zLjczcS0yLjc4Mi0xLjMyNi02LjQxMi0xLjMyNy00LjMyLS4wMDItNy40OTkgMS45NTEtMy4xOCAxLjk1LTQuOTAyIDUuNDAxLTEuNzIyIDMuNDQ5LTEuNzIzIDcuOTljMCAzLjAyNi41NjYgNS42MzUgMS42OTYgNy45MzNxMS42OTUgMy40NTEgNC44NzQgNS40MDEgMy4xOCAxLjk1MSA3LjYwMiAxLjk1MiAzLjcxLS4wMDEgNi40NjQtMS4zNjcgMi43NTUtMS4zNjUgNC4zNzItMy43ODEgMS42MTctMi40MTUgMS44NTQtNS41NzVoLTYuNjc3cS0uNDUgMi4zODgtMi4wNTIgMy43NDItMS42MDMgMS4zNTMtMy45MDYgMS4zNTUtMi4xNzUgMC0zLjc4Ny0xLjE4MmMtMS4wNzgtLjc4NS0xLjkwOS0xLjkxMi0yLjQ5MS0zLjM3cS0uODc1LTIuMTg3LS44NzQtNS4yMTVjMC0yLjAxOS4zMDItMy43MTUuOTAyLTUuMTQ5cS45LTIuMTUgMi41MDItMy4zMDN6bTM5LjMwMy00LjYzMWExMiAxMiAwIDAgMC0zLjg5NC0xLjY2IDE4LjYgMTguNiAwIDAgMC00LjIzOC0uNDlxLTMuMSAwLTUuNjU3LjkxN3QtNC4zMzMgMi43MzQtMi41NDIgNC41MjRsNi40OTEuOTI5cS41My0xLjUxMyAyLjAyOC0yLjYyNyAxLjQ5Ny0xLjExNSA0LjA2OC0xLjExNSAyLjQzOCAwIDMuNzA4IDEuMTk0IDEuMjczIDEuMTk2IDEuMjcyIDMuMzQzdi4xMzNxMCAxLjAxLS43MjcgMS40ODYtLjczLjQ3OC0yLjM0NS42OTEtMS42MTYuMjE1LTQuMjM4LjUwNmEyNy41IDI3LjUgMCAwIDAtNC4xNTguNzNjLTEuMzQzLjM0NC0yLjU0OS44NDctMy42MTcgMS40OThhNy4xNSA3LjE1IDAgMCAwLTIuNTMgMi42MjhxLS45MjkgMS42NDUtLjkyOSA0LjE0IDAgMi45MiAxLjI5NyA0LjkxMiAxLjI5OCAxLjk5MiAzLjU1IDMuMDEgMi4yNTIgMS4wMjQgNS4wODcgMS4wMjMgMi4zMzEgMCA0LjA0MS0uNjYzIDEuNzA5LS42NjQgMi44NjEtMS43MzkgMS4xNTItMS4wNzQgMS43ODgtMi4yOTVoLjIxM3Y0LjA4Nmg2LjcwNFY3Ny45MnEwLTIuOTQ3LTEuMDYtNC45MTEtMS4wNTktMS45NjQtMi44MzQtMy4xMzN6bS0zLjA0OCAxNy4yNXEwIDEuNjQ1LS44NDkgMy4wNC0uODUgMS4zOTItMi4zODQgMi4yMjgtMS41MzguODM2LTMuNjU3LjgzN2MtMS40MTIgMC0yLjYzOS0uMzI5LTMuNTc3LS45ODNxLTEuNDA1LS45ODQtMS40MDQtMi45MiAwLTEuMzUxLjcxNi0yLjIwNC43MTYtLjg1IDEuOTQ4LTEuMzRjLjgyMi0uMzI5IDEuNzU0LS41NiAyLjc5NS0uNzAzcS42OS0uMDggMS42MjktLjIxM2E0MCA0MCAwIDAgMCAxLjkyMS0uMzIgMTkgMTkgMCAwIDAgMS43NDgtLjQxMXEuNzY3LS4yMjYgMS4xMTQtLjQ5djMuNDhtMjQuMTQxIDUuMDY5cS0uNTU3LjA3OS0xLjAwOC4wOGMtMS4xMTQgMC0xLjkyNC0uMjgxLTIuNDM5LS44MzhxLS43NjctLjgzNS0uNzY3LTIuNTg4VjczLjUxaDUuODU1di01LjQxM2gtNS44NTV2LTcuMDZoLTYuOTY5djcuMDZoLTQuMTU5djUuNDEzaDQuMTU5djE2LjQ4cS0uMDAxIDMuNzk1IDIuMzU5IDUuOTg2IDIuMzU3IDIuMTkgNi40OTIgMi4xOSAxLjEzOCAwIDIuMjc3LS4xNzQgMS4xMzgtLjE3MiAyLjI1My0uNTE4bC0xLjE5NC01LjQ2OHEtLjQ1MS4xMDYtMS4wMDcuMTg2em0yNi4yOTYtMjAuODg2YTEyIDEyIDAgMCAwLTQuMzQ1LTIuNzA3IDE1LjMgMTUuMyAwIDAgMC01LjE3OS0uODc2cS00LjIzOSAwLTcuMzY1IDEuOTM2LTMuMTI2IDEuOTM3LTQuODQ3IDUuNDAxLTEuNzIyIDMuNDYyLTEuNzIzIDguMDUzYzAgMy4wNi41NzkgNS43ODUgMS43MzYgOC4wNjggMS4xNTcgMi4yODQgMi44MTMgNC4wNDYgNC45NjggNS4yOTVxMy4yMzMgMS44NzIgNy42ODUgMS44NzIgMy40NDMgMCA2LjEwNy0xLjA0NyAyLjY2NC0xLjA0OCA0LjM3Mi0yLjk3MiAxLjcwOS0xLjkyMyAyLjM0NS00LjQ5N2wtNi41MTktLjc3cS0uNDc2IDEuMjc1LTEuMzY0IDIuMTM3YTUuNiA1LjYgMCAwIDEtMi4xMTkgMS4yODhxLTEuMjMyLjQyNC0yLjcxNi40MjQtMi4yNzkgMC0zLjk4OC0xLjAwOC0xLjcwOS0xLjAxLTIuNjQ5LTIuOTMyYy0uNTYzLTEuMTU0LS44NzQtMi41MjQtLjkyOC00LjEwMWgyMC41OTl2LTIuMTc3cTAtMy45LTEuMDg3LTYuNzI5LTEuMDg2LTIuODI2LTIuOTgtNC42NTh6bS0xMy4zMTQgMi45MnExLjU5LTEuMDYyIDMuODQyLTEuMDYzdDMuNzYzIDEuMDYzIDIuMjc3IDIuOTMycS41NDggMS4zNC43MDQgMy4wMWgtMTMuNzhhOS4yIDkuMiAwIDAgMSAuNzgyLTMuMDkyIDYuNzQgNi43NCAwIDAgMSAyLjQxMi0yLjg1M3oiLz48L3N2Zz4=",
+      "home": "https://www.rowenta.it/?utm_source=Awin&utm_medium=affiliate_marketing&utm_content=other&utm_campaign=1VVzXe_IT_ROW_NSP_.NSF_.NSSFP_PU_AFFMK_OTHER&sv1=affiliate&sv_campaign_id=3126073&awc=23309_1797967044_f4ed86b73782aab532ac22d4024e98a3",
+      "mode": "playwright"
+    },
+    {
+      "groupe": "sharkninja",
+      "status": "ok",
+      "source": "data:image/png;base64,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",
+      "home": "https://www.sharkninja.it/?source=aw&utm_source=awin&utm_medium=Robot+%C3%89ducatif&utm_campaign=Robot+%C3%89ducatif&utm_term=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=32299_1797967052_145af0f572d7fb8b9b715ed3ca6079f8",
+      "mode": "playwright"
+    },
+    {
+      "groupe": "stecker-express",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://stex24.com/de/?em_src=affiliate&em_cmp=3126073&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&aw_affid=3126073&awc=27417_1797967060_0088d1acbdf3116c20c4a11f1abb6c18\", waiting until \"networkidle\"\n",
+      "home": "https://stex24.com/de/?em_src=affiliate&em_cmp=3126073&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&aw_affid=3126073&awc=27417_1797967060_0088d1acbdf3116c20c4a11f1abb6c18"
+    },
+    {
+      "groupe": "stormforce-gaming",
+      "status": "failed",
+      "reason": "no candidate",
+      "home": "http://www.stormforcegaming.co.uk/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=24882_1797967120_f5a77fa4f1bcda868eb64cc6ff6576db",
+      "tried": [
+        {
+          "url": "http://www.stormforcegaming.co.uk/logo.svg",
+          "score": 20
+        },
+        {
+          "url": "http://www.stormforcegaming.co.uk/logo.png",
+          "score": 20
+        },
+        {
+          "url": "http://www.stormforcegaming.co.uk/apple-touch-icon.png",
+          "score": 20
+        },
+        {
+          "url": "http://www.stormforcegaming.co.uk/favicon.png",
+          "score": 20
+        },
+        {
+          "url": "data:;",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "groupe": "thephonelab",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://thephonelab.nl/?source=aw&sv1=affiliate&sv_campaign_id=3126073&utm_source=awin&awc=125678_1797967124_82a0c91804e33d08b92d0221d42dffc6\", waiting until \"networkidle\"\n",
+      "home": "https://thephonelab.nl/?source=aw&sv1=affiliate&sv_campaign_id=3126073&utm_source=awin&awc=125678_1797967124_82a0c91804e33d08b92d0221d42dffc6"
+    },
+    {
+      "groupe": "ubuy-be",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.ubuy.com/en/\", waiting until \"networkidle\"\n",
+      "home": "https://www.ubuy.com/en/"
+    },
+    {
+      "groupe": "ubuy",
+      "status": "failed",
+      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.ubuy.com/\", waiting until \"networkidle\"\n",
+      "home": "https://www.ubuy.com/"
+    },
+    {
+      "groupe": "ugovapor",
+      "status": "ok",
+      "source": "https://img-va.myshopline.com/image/store/1751440631570/0276ca7d56b5439e8114b8f76bd8bd80.webp?w=550&h=203",
+      "home": "https://ugovapor.com/?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129597_1797967304_832752ae6a00f63a0af578683ef4133a",
+      "mode": "playwright"
+    }
+  ]
+}

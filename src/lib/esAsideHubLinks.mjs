@@ -47,7 +47,7 @@ export const ES_ASIDE_HUB_LINKS = [
   { href: '/es/robot-programable-8-anos/', title: 'robot-programable-8-anos' },
   { href: '/es/scratch-escuela-casa-empezar/', title: 'scratch-escuela-casa-empezar' },
   { href: '/es/software-mblock-cual-elegir/', title: 'software-mblock-cual-elegir' },
-  { href: '/es/domotica/empezar-domotica-guia-completa/', title: 'Empezar domótica: guía completa' },
+  { href: '/es/domotica/como-empezar/', title: 'Empezar domótica: guía completa' },
   { href: '/es/domotica/enchufes-inteligentes/', title: 'Enchufes inteligentes' },
   { href: '/es/domotica/errores-principiante-domotica-faq/', title: 'Errores principiante FAQ' },
   { href: '/es/domotica/glosario-domotica/', title: 'Glosario domótica' },

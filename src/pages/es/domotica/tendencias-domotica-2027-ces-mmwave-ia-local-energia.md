@@ -37,7 +37,7 @@ faqSchema:
 <div class="cmp-foot"><span class="price"><b>~20–45 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
 </article></div></div>
 
-Tras el **CES 2027** (Las Vegas, enero 2027), siete tendencias marcan la domótica **sin suscripción obligatoria**: enlazamos con la [guía para empezar](/es/domotica/empezar-domotica-guia-completa/) y la [comparativa de hubs 2027](/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/).
+Tras el **CES 2027** (Las Vegas, enero 2027), siete tendencias marcan la domótica **sin suscripción obligatoria**: enlazamos con la [guía para empezar](/es/domotica/como-empezar/) y la [comparativa de hubs 2027](/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/).
 
 ### 1) mmWave a pilas — Aqara FP300
 

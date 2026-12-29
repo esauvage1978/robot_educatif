@@ -50,7 +50,7 @@ faqSchema:
 
 ## Prix du 10 novembre 2026 (Amazon.fr)
 
-Relevé du 10 novembre 2026, 06:14. Le [mBot2](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21) est à **127,48 €** (ASIN B0919F9CKS, fiche « 10 ans et plus »). Le [kit CyberPi](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21) de ce même relevé est à **45,58 €** (ASIN B0BBZY9L59) : le titre de la fiche est un kit d'apprentissage, pas une carte nue isolée. Un autre pack peut afficher un autre montant.
+Relevé du 10 novembre 2026, 06:14. Le [mBot2](/go/az-be-07d440958e/) est à **127,48 €** (ASIN B0919F9CKS, fiche « 10 ans et plus »). Le [kit CyberPi](/go/az-fr-051fc1178c/) de ce même relevé est à **45,58 €** (ASIN B0BBZY9L59) : le titre de la fiche est un kit d'apprentissage, pas une carte nue isolée. Un autre pack peut afficher un autre montant.
 
 ## Tableau comparatif mBot2 vs CyberPi
 
@@ -119,8 +119,8 @@ Si l’ado veut surtout **Linux**, **serveur**, **Python hors robot**, lisez [Ra
 
 ## Liens Amazon (affiliation)
 
-- [mBot2 Makeblock — 127,48 € le 10 novembre 2026](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21)
-- [Kit CyberPi — 45,58 € le 10 novembre 2026](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21)
+- [mBot2 Makeblock — 127,48 € le 10 novembre 2026](/go/az-be-07d440958e/)
+- [Kit CyberPi — 45,58 € le 10 novembre 2026](/go/az-fr-051fc1178c/)
 
 *Partenaire Amazon — commission possible sur achats éligibles.*
 

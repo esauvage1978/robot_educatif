@@ -28,10 +28,10 @@ export const PROJECT_HERO = {
 		height: 450,
 	},
 	'water-leak': {
-		src: '/images/domotique/esp32-rubrique/vignette-idees-800.webp',
-		srcSmall: '/images/domotique/esp32-rubrique/vignette-idees-400.webp',
-		width: 800,
-		height: 450,
+		src: '/images/domotique/projets-esp32/detecteur-fuite-eau-hero.webp',
+		srcSmall: '/images/domotique/projets-esp32/detecteur-fuite-eau-hero.webp',
+		width: 1600,
+		height: 900,
 	},
 	'weather-station': {
 		src: '/images/domotique/esp32-rubrique/vignette-idees-800.webp',

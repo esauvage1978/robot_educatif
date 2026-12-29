@@ -24,14 +24,14 @@ Some links on this page are affiliate links. If you buy through them, we may ear
   <li><strong>Official web editor:</strong> <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="font-weight:700;color:#1d4ed8;">ide.mblock.cc</a> in <strong>Google Chrome</strong> or <strong>Microsoft Edge</strong>.</li>
   <li><strong>Scratch blocks + Python</strong> on supported devices, in the browser.</li>
   <li><strong>Save without an account:</strong> <strong>File → Save to your computer</strong> (<code>.mblock</code>).</li>
-  <li><strong>Prefer the desktop app?</strong> <a href="/ca/download-mblock-5-free/">Download mBlock 5 free</a> · <a href="/en/install-mblock-5-windows/">Windows install guide (EN)</a>.</li>
+  <li><strong>Prefer the desktop app?</strong> <a href="/en/download-mblock-5-free/">Download mBlock 5 free</a> · <a href="/en/install-mblock-5-windows/">Windows install guide (EN)</a>.</li>
 </ul>
 </div>
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Open <strong>ide.mblock.cc</strong> in Chrome or Edge, choose your Makeblock device, plug <strong>USB</strong> to upload to an mBot when IT blocks installs. Save projects as <strong>.mblock</strong> on disk. For firmware or reliable Python labs, install the <a href="/ca/download-mblock-5-free/">desktop mBlock 5</a> instead.</p>
+<p>Open <strong>ide.mblock.cc</strong> in Chrome or Edge, choose your Makeblock device, plug <strong>USB</strong> to upload to an mBot when IT blocks installs. Save projects as <strong>.mblock</strong> on disk. For firmware or reliable Python labs, install the <a href="/en/download-mblock-5-free/">desktop mBlock 5</a> instead.</p>
 </div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="mBlock online in a browser" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
@@ -84,7 +84,7 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 
 **Use ide.mblock.cc** when IT blocks `.exe` installs, on a **Chromebook**, or when a workshop must start in under a minute. The web editor connects to an mBot over **USB** on Windows (Chrome/Edge) or uses the matching wireless kit if your listing includes a dongle — confirm **Bluetooth vs 2.4 GHz** on **amazon.ca** before class day.
 
-**Install mBlock 5** when you need reliable firmware flashing, offline labs, or Python that survives sleep mode: [Download mBlock 5 free (Canada)](/ca/download-mblock-5-free/). Windows steps: [Install mBlock on Windows](/en/install-mblock-5-windows/) (EN).
+**Install mBlock 5** when you need reliable firmware flashing, offline labs, or Python that survives sleep mode: [Download mBlock 5 free (Canada)](/en/download-mblock-5-free/). Windows steps: [Install mBlock on Windows](/en/install-mblock-5-windows/) (EN).
 
 ## Save projects without an account
 

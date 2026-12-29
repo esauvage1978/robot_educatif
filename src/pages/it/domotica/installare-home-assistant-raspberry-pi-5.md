@@ -40,7 +40,7 @@ faqSchema:
 - **Case con ventola** (ufficiale o Argon NEO 5 per silenzio)  
 - **SONOFF ZBDongle-E** per Zigbee — [confronto chiavette](/it/domotica/miglior-chiavetta-zigbee-home-assistant/)
 
-Link ricerca Amazon.it (prezzi variabili): [Pi 5 4 GB](https://www.amazon.it/dp/B0CK3L9WD3?tag=roboteducat0f-21), [alimentatore 27W](https://www.amazon.it/dp/B0CM46P7MC?tag=roboteducat0f-21), [ZBDongle-E](https://www.amazon.it/dp/B0B6P22YJC?tag=roboteducat0f-21).
+Link ricerca Amazon.it (prezzi variabili): [Pi 5 4 GB](/go/az-it-36560c425d/), [alimentatore 27W](/go/az-it-a829ac3791/), [ZBDongle-E](/go/az-it-2207682efa/).
 
 **NVMe vs SD**: ~5× velocità, meno corruzione; 256 GB Crucial P3 basta per HA + storico.
 

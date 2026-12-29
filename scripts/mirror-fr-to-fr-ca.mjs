@@ -24,6 +24,7 @@ const SKIP_TOP = new Set([
 	'ca',
 	'us',
 	'fr-ca',
+	'partenaires',
 	'go',
 	'pagefind',
 	'downloads',
@@ -31,6 +32,8 @@ const SKIP_TOP = new Set([
 	'fonts',
 	'cron',
 	'apercu',
+	// Fiches : canonique /partenaires/ (301 .htaccess), pas de doublon fr-ca
+	'partenaires',
 ]);
 
 const MARKET = {
@@ -131,6 +134,7 @@ const SKIP_HREF_TOP = new Set([
 	'es',
 	'nl',
 	'us',
+	'partenaires',
 	'go',
 	'pagefind',
 	'fr-ca',
@@ -171,6 +175,8 @@ function patchHtml(html, publicFrPath) {
 			.replaceAll(`href='${publicFrPath}`, `href='${frCaPath}`);
 	}
 	out = out.replaceAll(`content="${publicFrPath}`, `content="${frCaPath}`);
+	// Fichiers .mblock : canonique à la racine /programmes/, pas sous /fr-ca/programmes/
+	out = out.replace(/href=(["'])\/fr-ca\/programmes\//g, 'href=$1/programmes/');
 
 	out = out.replace(/<html\b([^>]*)\blang="fr"/i, `<html$1lang="${MARKET.lang}"`);
 	out = out.replace(/("inLanguage"\s*:\s*")fr"/g, `$1${MARKET.lang}"`);

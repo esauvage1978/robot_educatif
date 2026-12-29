@@ -7,6 +7,7 @@ import {
 	sectionCopy,
 } from '../../../../data/domotiqueSectionIndexes.mjs';
 import { withBase } from '../../../../lib/siteUrl';
+import GtReadAlsoRxm from '../../../../components/guide-rxm/GtReadAlsoRxm.astro';
 
 const lang = 'de';
 const section = 'esp32-projects';
@@ -107,17 +108,14 @@ const faqSchema = [
 			</article>
 		</div>
 	</section>
-	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-		<h2 id="gt-readalso-title" class="gt-h2">Weiterlesen</h2>
-		{items.slice(0, 3).map((item) => (
-			<div class="gt-readalso__card">
-				<a href={withBase(item.href)}>
-					<img src={withBase('/images/domotique/esp32/esp32-c6-devkitc.webp')} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-					<h3 class="gt-readalso__title">{item.title}</h3>
-				</a>
-			</div>
-		))}
-	</section>
+	<GtReadAlsoRxm
+		title="Weiterlesen"
+		cards={items.slice(0, 3).map((item) => ({
+			href: item.href,
+			title: item.title,
+			image: '/images/domotique/esp32/esp32-c6-devkitc.webp',
+		}))}
+	/>
 	<section class="gt-faq" aria-labelledby="gt-faq-title">
 		<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 		<div class="gt-faq__list">

@@ -111,11 +111,70 @@ if ($link !== null && (string)($link['merchant'] ?? '') === 'amazon') {
     if ($go_cc !== '') $link['url'] = go_geo_amazon_url((string)$link['url'], $go_cc);
 }
 
+$ip = (string)($_SERVER['HTTP_CF_CONNECTING_IP'] ?? $_SERVER['REMOTE_ADDR'] ?? '');
+$ua = (string)($_SERVER['HTTP_USER_AGENT'] ?? '');
+$is_bot = go_is_bot_ua($ua) ? 1 : 0;
+
+function go_record_click($ref_path, $id, $link, $ip, $ua, $is_bot) {
+    $internal = go_is_internal_ip($ip) ? 1 : 0;
+    $now = time();
+    $rec = [
+        'ts'       => $now,
+        'date'     => date('Y-m-d H:i:s', $now),
+        'site'     => GO_SITE,
+        'page'     => substr($ref_path, 0, 240),
+        'go_id'    => $id,
+        'merchant' => (string)($link['merchant'] ?? ''),
+        'country'  => (string)($link['country'] ?? ''),
+        'mid'      => (string)($link['mid'] ?? ''),
+        'url'      => substr((string)($link['url'] ?? ''), 0, 500),
+        'ua'       => substr($ua, 0, 300),
+        'ip_h'     => substr(hash('sha256', GO_SECRET . '|' . $ip), 0, 16),
+        'vid'      => sha1($ip . '|' . $ua),
+        'bot'      => $is_bot,
+        'internal' => $internal,
+        'test'     => (stripos($ref_path, '/test-') !== false) ? 1 : 0,
+        'via'      => 'srv',
+    ];
+    $json = json_encode($rec, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+    $dirs = [dirname(__DIR__) . '/logs', __DIR__ . '/go-data'];
+    foreach ($dirs as $d) {
+        if (!is_dir($d)) @mkdir($d, 0750, true);
+        if (is_dir($d) && is_writable($d)) {
+            if (substr($d, -8) === '/go-data' && !file_exists($d . '/.htaccess')) @file_put_contents($d . '/.htaccess', "Require all denied\n");
+            if (@file_put_contents($d . '/go_clicks_' . GO_SITE . '.jsonl', $json . "\n", FILE_APPEND | LOCK_EX) !== false) break;
+        }
+    }
+    if (function_exists('curl_init')) {
+        $sig = hash_hmac('sha256', $json, GO_SECRET);
+        $ch = curl_init(GO_ENDPOINT . '?track_go=1');
+        curl_setopt_array($ch, [
+            CURLOPT_POST => true,
+            CURLOPT_POSTFIELDS => http_build_query(['track_go' => 1, 'rec' => $json, 'sig' => $sig]),
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_CONNECTTIMEOUT_MS => 700,
+            CURLOPT_TIMEOUT_MS => 1000,
+            CURLOPT_NOSIGNAL => 1,
+            CURLOPT_USERAGENT => 'go-links/1 (' . GO_SITE . ')',
+        ]);
+        @curl_exec($ch);
+        @curl_close($ch);
+    }
+}
+
 header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
 header('X-Robots-Tag: noindex, nofollow');
 header('Referrer-Policy: no-referrer-when-downgrade');
-if ($link === null || !preg_match('#^https://#i', (string)$link['url'])) {
-    // id inconnu : pas de redirection ouverte, retour à la page d'origine (même site) ou à l'accueil
+
+$affiliate_dest = ($link !== null && preg_match('#^https://#i', (string)$link['url']));
+
+if ($affiliate_dest && $is_bot) {
+    http_response_code(403);
+    go_record_click($ref_path, $id, $link, $ip, $ua, $is_bot);
+    exit;
+}
+
+if (!$affiliate_dest) {
     header('Location: ' . $ref_path, true, 302);
     exit;
 }
@@ -123,61 +182,10 @@ header('Location: ' . $link['url'], true, 302);
 header('Content-Length: 0');
 header('Connection: close');
 
-// --- La redirection est envoyée ; enregistrement après coup ---
 if (function_exists('fastcgi_finish_request')) { @fastcgi_finish_request(); }
 elseif (function_exists('litespeed_finish_request')) { @litespeed_finish_request(); }
 else { while (ob_get_level() > 0) @ob_end_flush(); @flush(); }
 ignore_user_abort(true);
 
-$ip = (string)($_SERVER['HTTP_CF_CONNECTING_IP'] ?? $_SERVER['REMOTE_ADDR'] ?? '');
-$ua = (string)($_SERVER['HTTP_USER_AGENT'] ?? '');
-$is_bot = go_is_bot_ua($ua) ? 1 : 0;
-$internal = go_is_internal_ip($ip) ? 1 : 0;
-$now = time();
-$rec = [
-    'ts'       => $now,
-    'date'     => date('Y-m-d H:i:s', $now),
-    'site'     => GO_SITE,
-    'page'     => substr($ref_path, 0, 240),
-    'go_id'    => $id,
-    'merchant' => (string)($link['merchant'] ?? ''),
-    'country'  => (string)($link['country'] ?? ''),
-    'mid'      => (string)($link['mid'] ?? ''),
-    'url'      => substr((string)$link['url'], 0, 500),
-    'ua'       => substr($ua, 0, 300),
-    'ip_h'     => substr(hash('sha256', GO_SECRET . '|' . $ip), 0, 16),
-    'vid'      => sha1($ip . '|' . $ua), // même empreinte que le tracker JS (dédoublonnage)
-    'bot'      => $is_bot,
-    'internal' => $internal,
-    'test'     => (stripos($ref_path, '/test-') !== false) ? 1 : 0,
-    'via'      => 'srv',
-];
-$json = json_encode($rec, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-
-// 1) Journal local (toujours) : ~/logs/ hors webroot si possible, sinon go-data/ protégé
-$dirs = [dirname(__DIR__) . '/logs', __DIR__ . '/go-data'];
-foreach ($dirs as $d) {
-    if (!is_dir($d)) @mkdir($d, 0750, true);
-    if (is_dir($d) && is_writable($d)) {
-        if (substr($d, -8) === '/go-data' && !file_exists($d . '/.htaccess')) @file_put_contents($d . '/.htaccess', "Require all denied\n");
-        if (@file_put_contents($d . '/go_clicks_' . GO_SITE . '.jsonl', $json . "\n", FILE_APPEND | LOCK_EX) !== false) break;
-    }
-}
-
-// 2) Envoi à manuso.fr (signé HMAC, timeout 1 s, n'affecte pas la redirection déjà partie)
-if (function_exists('curl_init')) {
-    $sig = hash_hmac('sha256', $json, GO_SECRET);
-    $ch = curl_init(GO_ENDPOINT . '?track_go=1');
-    curl_setopt_array($ch, [
-        CURLOPT_POST => true,
-        CURLOPT_POSTFIELDS => http_build_query(['track_go' => 1, 'rec' => $json, 'sig' => $sig]),
-        CURLOPT_RETURNTRANSFER => true,
-        CURLOPT_CONNECTTIMEOUT_MS => 700,
-        CURLOPT_TIMEOUT_MS => 1000,
-        CURLOPT_NOSIGNAL => 1,
-        CURLOPT_USERAGENT => 'go-links/1 (' . GO_SITE . ')',
-    ]);
-    @curl_exec($ch);
-    @curl_close($ch);
-}
+go_record_click($ref_path, $id, $link, $ip, $ua, $is_bot);
 exit;

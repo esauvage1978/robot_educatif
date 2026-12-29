@@ -15,7 +15,12 @@ const NODE_SCRIPT_RE = /\bnode\s+scripts\/([^\s&]+\.mjs)/g;
 
 function buildScriptPaths() {
 	const out = new Set();
-	for (const cmd of [pkg.scripts?.prebuild, pkg.scripts?.build].filter(Boolean)) {
+	const pipelinePath = path.join(ROOT, 'scripts', 'build-pipeline.mjs');
+	const sources = [pkg.scripts?.prebuild, pkg.scripts?.build].filter(Boolean);
+	if (fs.existsSync(pipelinePath)) {
+		sources.push(fs.readFileSync(pipelinePath, 'utf8'));
+	}
+	for (const cmd of sources) {
 		for (const m of cmd.matchAll(NODE_SCRIPT_RE)) out.add(m[1]);
 	}
 	return [...out].sort();

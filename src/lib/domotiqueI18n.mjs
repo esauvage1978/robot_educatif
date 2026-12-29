@@ -7,10 +7,10 @@ export const DOMOTIQUE_SLUGS = {
 		es: 'como-empezar',
 	},
 	'debuter-en-domotique-guide-complet': {
-		en: 'begin-smart-home-complete-guide',
-		de: 'smart-home-einstieg-kompletter-leitfaden',
-		it: 'iniziare-domotica-guida-completa',
-		es: 'empezar-domotica-guia-completa',
+		en: 'getting-started',
+		de: 'einstieg',
+		it: 'come-iniziare',
+		es: 'como-empezar',
 	},
 	'home-assistant-green-vs-raspberry-pi-5': {
 		en: 'home-assistant-green-vs-raspberry-pi-5',
@@ -234,6 +234,13 @@ export const DOMOTIQUE_SLUGS = {
 		it: 'homey-pro-vs-homey-pro-mini',
 		es: 'homey-pro-vs-homey-pro-mini',
 	},
+	'testeur-portee-zigbee-homey-pro-esp32-c6': {
+		en: 'zigbee-range-tester-homey-pro-esp32-c6',
+		de: 'zigbee-reichweiten-tester-homey-pro-esp32-c6',
+		it: 'tester-portata-zigbee-homey-pro-esp32-c6',
+		es: 'probador-cobertura-zigbee-homey-pro-esp32-c6',
+		nl: 'zigbee-bereik-tester-homey-pro-esp32-c6',
+	},
 };
 
 export const DOMOTIQUE_BASE = {
@@ -241,6 +248,7 @@ export const DOMOTIQUE_BASE = {
 	de: '/de/smart-home/',
 	it: '/it/domotica/',
 	es: '/es/domotica/',
+	nl: '/nl/smart-home/',
 };
 
 export function domotiquePath(lang, frSlug) {

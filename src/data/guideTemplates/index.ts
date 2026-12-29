@@ -11,6 +11,8 @@ import { guideKitRobotiqueAdulte } from './kit-robotique-adulte-debutant';
 import { logicielMblockGuides } from './logiciel-mblock/index';
 import { mbot2VsSpheroBoltPlusGuides } from './duels/mbot2-vs-sphero-bolt-plus-comparatif/index';
 import { thymioVsMbotGuides } from './duels/thymio-vs-mbot-comparatif/index';
+import { guideMeilleurRobotProgrammableEnfant2026 } from './meilleur-robot-programmable-enfant-2026';
+import { mbotClassroomGuide } from './mbot-classroom-projects';
 
 /**
  * Articles branchés sur le gabarit « guide d'achat » (GuideArticleLayout).
@@ -29,6 +31,27 @@ export const GUIDE_TEMPLATES: Record<string, GuideTemplate> = {
 	'logiciel-mblock-makeblock-mbot-quel-choisir': logicielMblockGuides.fr,
 	'mbot2-vs-sphero-bolt-plus-comparatif': mbot2VsSpheroBoltPlusGuides.fr,
 	'thymio-vs-mbot-comparatif': thymioVsMbotGuides.fr,
+	'meilleur-robot-programmable-enfant-2026': guideMeilleurRobotProgrammableEnfant2026,
+	'10-projets-mbot-gratuits-classe-faciles': mbotClassroomGuide('fr', {
+		title: '10 projets mBot gratuits pour la classe (fiches PDF + corrigés)',
+		description:
+			'10 activités mBot progressives pour le cycle 3 et le collège : durée, compétences et défi pour chaque séance, fiches élèves et corrigés mBlock en PDF à télécharger gratuitement.',
+		faqSchema: [
+			{
+				question: 'Combien de temps pour les 10 projets mBot en classe ?',
+				answer:
+					'Comptez 4 à 6 séances de 45 minutes selon le niveau ; au moins deux séances pour les trois premiers projets (installation et premiers blocs).',
+			},
+			{
+				question: 'Faut-il un mBot par élève ?',
+				answer: 'Non : 1 robot pour 2 à 3 élèves favorise la collaboration ; environ 8 mBots pour une classe de 24.',
+			},
+			{
+				question: 'Les PDF sont-ils gratuits ?',
+				answer: 'Oui, téléchargement et impression libres en cadre pédagogique, sans inscription.',
+			},
+		],
+	}),
 };
 
 export function guideTemplateFor(slug: string | undefined): GuideTemplate | null {

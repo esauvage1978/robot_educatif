@@ -127,7 +127,7 @@ Check spam and open the link from Makeblock.
 <ul>
 <li><a href="/en/makeblock-brand/">Makeblock brand</a></li>
 <li><a href="/en/mblock-online-no-install/">mBlock online</a></li>
-<li><a hreflang="fr" href="/sinscrire-compte-mblock/">French walkthrough</a></li>
+<li><a hreflang="fr" href="/sinscrire-sur-mblock/">French walkthrough</a></li>
 </ul>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>

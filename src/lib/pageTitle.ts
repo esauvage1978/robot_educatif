@@ -2,6 +2,19 @@
 
 export const PAGE_TITLE_TARGET = 60;
 export const PAGE_TITLE_MAX = 65;
+export const PAGE_TITLE_MIN_BING = 35;
+
+const MARKET_TITLE_SUFFIX: Record<'uk' | 'ca' | 'fr-ca', string> = {
+	uk: ' — UK',
+	ca: ' — Canada',
+	'fr-ca': ' — Québec',
+};
+
+const MARKET_ALREADY_MARKED =
+	/\((?:UK|Canada|Québec|Quebec|FR)\)|(?:—|–|-)\s*(?:UK|Canada|Royaume-Uni|Québec|Quebec)\b/i;
+
+const TRAILING_MARKET_SUFFIX =
+	/\s+(?:—|–|-)\s*(?:UK|Canada|Royaume-Uni|Québec|Quebec)(?:\s*\(FR\))?\s*$/i;
 
 const BRAND_SUFFIXES = [
 	/\s*[|–—-]\s*ROBOT\s+éducatif\s*$/i,
@@ -38,6 +51,46 @@ function cleanTail(text: string): string {
 		if (words.length > 2 && (DANGLING.has(last) || /^(l|d|qu)[’']?$/.test(last))) { words.pop(); t = words.join(' '); }
 		t = t.replace(/[\s,.;:!—–\-|/(«“"']+$/u, '').trim();
 	}
+	return t;
+}
+
+/** Différencie en/uk/ca et fr/fr-ca sans répéter le marqueur. */
+export function disambiguateMarketTitle(
+	raw: string,
+	market: 'uk' | 'ca' | 'fr-ca' | null | undefined,
+): string {
+	if (!market) return normalize(raw);
+	const title = normalize(raw).replace(TRAILING_MARKET_SUFFIX, '').trim();
+	if (!title) return normalize(raw);
+	const suffix = MARKET_TITLE_SUFFIX[market];
+	const room = PAGE_TITLE_MAX - suffix.length;
+	const base = title.length > room ? truncateAtWord(title, room) : title;
+	return `${base}${suffix}`;
+}
+
+/** Titres < 35 car. : complète avec H1 ou meta description (Bing). */
+export function enrichShortPageTitle(
+	title: string,
+	ctx: { description?: string; h1?: string; minLen?: number } = {},
+): string {
+	const minLen = ctx.minLen ?? PAGE_TITLE_MIN_BING;
+	let t = normalize(title);
+	if (t.length >= minLen) return t;
+
+	const h1 = normalize(ctx.h1 || '');
+	if (h1 && h1.length > t.length + 8 && !/^accueil$/i.test(h1)) {
+		const candidate =
+			t.length < 12 ? truncateAtWord(h1, PAGE_TITLE_MAX) : truncateAtWord(`${t} — ${h1}`, PAGE_TITLE_MAX);
+		if (candidate.length >= minLen) return candidate;
+	}
+
+	const desc = normalize(ctx.description || '');
+	if (desc.length > 20) {
+		const snippet = truncateAtWord(desc.replace(/\s*\.\s*$/, ''), 48);
+		const candidate = truncateAtWord(t.length < 10 ? snippet : `${t} — ${snippet}`, PAGE_TITLE_MAX);
+		if (candidate.length >= minLen) return candidate;
+	}
+
 	return t;
 }
 

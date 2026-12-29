@@ -165,27 +165,27 @@ Tous les robots de la gamme éducative Makeblock se programment directement depu
 
 <div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (8–12 ans)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (8–12 ans)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Le classique des écoles et collèges · Blocs Scratch &amp; Arduino</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">89,99 € sur Amazon.fr le 9 novembre 2026</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">89,99 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
+      <a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
     </div>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 CyberPi (10–14 ans)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-be-07d440958e/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 CyberPi (10–14 ans)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Écran couleur, Wi-Fi, batterie rechargeable 5 h · Blocs &amp; Python</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">167,95 € sur Amazon.fr le 9 novembre 2026</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="/go/az-be-07d440958e/" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">167,95 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
+      <a href="/go/az-be-07d440958e/" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
     </div>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Makeblock Codey Rocky (6–12 ans)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-fr-08d5adb19d/" rel="sponsored nofollow noopener" target="_blank">Makeblock Codey Rocky (6–12 ans)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Prêt à jouer sans montage, matrice LED expressive · Scratch &amp; Python</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">149,99 € sur Amazon.fr le 9 novembre 2026</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="/go/az-fr-08d5adb19d/" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">149,99 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir sur Amazon</a>
+      <a href="/go/az-fr-08d5adb19d/" rel="sponsored nofollow noopener" target="_blank" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir sur Amazon</a>
     </div>
   </div>
 </div>

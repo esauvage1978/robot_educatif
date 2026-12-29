@@ -1,8 +1,9 @@
 ---
-layout: ../../layouts/EsPost.astro
+layout: ../../layouts/UtilityPageLayout.astro
 title: "Aviso legal"
 description: "Aviso legal de Robot Éducatif: editor Sauvtek SARL, alojamiento, afiliación, artículos patrocinados y responsabilidad."
-updated: "4 de diciembre de 2026"
+lang: es
+updated: "Última actualización: 4 de diciembre de 2026"
 ---
 
 Versión en español del [aviso legal del sitio](/mentions-legales/) (actualizado el 4 de diciembre de 2026). Ante cualquier discrepancia entre traducciones, prevalece el texto publicado por el editor en la versión de referencia enlazada.

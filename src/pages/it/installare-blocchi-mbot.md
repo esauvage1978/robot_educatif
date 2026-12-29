@@ -30,7 +30,7 @@ faqSchema:
 </ul>
 </section>
 
-Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, possiamo ricevere una commissione senza costi aggiuntivi per te. Verifica il prezzo su [Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) — non inventiamo prezzi del giorno.
+Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, possiamo ricevere una commissione senza costi aggiuntivi per te. Verifica il prezzo su [Amazon.it](/go/az-it-0ad7cc089e/) — non inventiamo prezzi del giorno.
 
 > <strong>Risposta diretta (ottobre 2026)</strong> — In <strong>mBlock 5</strong> (editor a blocchi Makeblock simile a <strong>Scratch</strong> del MIT): <strong>Dispositivi</strong> → <strong>Aggiungi (+)</strong> → <strong>mBot</strong> (kit classico <strong>mCore</strong>) o <strong>mBot2</strong> (<strong>CyberPi</strong>) → <strong>OK</strong>. Compare la palette <strong>arancione</strong> (motori, sensori, LED, buzzer). Senza questo passo restano solo i blocchi Scratch standard. Prima: [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/) o [Scaricare mBlock 5 gratis](/it/scaricare-mblock-5-gratis/). Poi: [Primi passi mBlock 5](/it/primi-passi-mblock-5/) e [Primo programma mBot](/it/primo-programma-mbot/).
 
@@ -125,7 +125,7 @@ Seleziona <strong>mBot</strong> (o <strong>mBot2</strong>) → <strong>OK</stron
 
 ## Prezzi indicativi (ottobre 2026)
 
-[Makeblock mBot su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) — verifica mBot vs mBot2 sulla scheda prodotto.
+[Makeblock mBot su Amazon.it](/go/az-it-0ad7cc089e/) — verifica mBot vs mBot2 sulla scheda prodotto.
 
 ---
 

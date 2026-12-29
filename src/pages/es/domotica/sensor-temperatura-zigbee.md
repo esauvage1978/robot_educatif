@@ -63,7 +63,7 @@ Un **sensor de temperatura Zigbee** (red mesh 2,4 GHz de bajo consumo) vigila ca
 - Historial min/max 24 h en pantalla  
 - Compatible **ZHA** (integración nativa) y **Zigbee2MQTT**
 
-**Verificar precio:** [SONOFF SNZB-02D en Amazon.es](https://www.amazon.es/dp/B0BYZP8NK2?tag=roboteducat07-21) · [Pack de 2](https://www.amazon.es/dp/B0BZCV658S?tag=roboteducat07-21)
+**Verificar precio:** [SONOFF SNZB-02D en Amazon.es](/go/az-es-41a9d730f0/) · [Pack de 2](/go/az-es-3610bc19c4/)
 
 ## Tabla comparativa
 

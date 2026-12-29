@@ -211,7 +211,8 @@ const EN_BASE = {
 	author: {
 		title: 'Who writes these guides?',
 		text: 'Robot Éducatif is written by Emmanuel Sauvage. Articles say clearly whether they are a hands-on test with the hardware (assembly, first programs, photos) or a documentary analysis based on manufacturer specifications.',
-		cta: null,
+		cta: 'About the editor',
+		href: '/en/about/',
 	},
 	partners: null,
 };

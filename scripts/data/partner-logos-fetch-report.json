@@ -1,0 +1,2231 @@
+{
+  "at": "2026-12-22T19:09:18.132Z",
+  "dryRun": false,
+  "ok": [
+    {
+      "groupe": "1fodiscount",
+      "status": "ok",
+      "home": "https://www.1fodiscount.com/?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=126615_1797966207_ca778c0866cf700e10a4fb9364202ba7",
+      "source": "https://www.1fodiscount.com/favicon.ico",
+      "bytes": 1830
+    },
+    {
+      "groupe": "3dmakerpro",
+      "status": "ok",
+      "home": "https://eu.store.3dmakerpro.com/?source=aw&utm_source=Deal&utm_medium=Awin&utm_campaign=affiliate_promotion&aw_affid=3126073&awc=70050_1797966207_1d20c8d606a456867ae064bb8cad4157",
+      "source": "https://eu.store.3dmakerpro.com/cdn/shop/files/3dmakerpro_logo_s_ee76331d-a34d-438e-bf56-4779ce663054.png?v=1720682608&width=560",
+      "bytes": 4526
+    },
+    {
+      "groupe": "abacus",
+      "status": "ok",
+      "home": "https://www.abacus.coop/es/home?sv1=affiliate&sv_campaign_id=3126073&awc=34819_1797966207_44d730b24fe5725f8fe482b63520b78a",
+      "source": "https://www.abacus.coop/on/demandware.static/Sites-abacus_es-Site/-/default/dwb572ad73/images/favicon.ico",
+      "bytes": 1938
+    },
+    {
+      "groupe": "acer-gadget-partner-newease",
+      "status": "ok",
+      "home": "https://acergadget-store-global.com/?source=aw&awc=128141_1797966207_852bf7e32859d6186ede1142d4620214",
+      "source": "https://acergadget-store-global.com/cdn/shop/files/ACER_AGT_LOGO-1_ca515890-d87d-4bb3-bb59-6ed0f8a768fe.png?v=1788937661&width=663",
+      "bytes": 3200
+    },
+    {
+      "groupe": "agm-mobile-limited",
+      "status": "ok",
+      "home": "https://www.agmmobile.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=94395_1797966213_9ac270f93791ad20a557e0aa0c658f7f&awc=94395_1797966213_9ac270f93791ad20a557e0aa0c658f7f",
+      "source": "https://www.agmmobile.com/cdn/shop/files/logo_2022_160x.png?v=1651747580",
+      "bytes": 2086
+    },
+    {
+      "groupe": "air-q",
+      "status": "ok",
+      "home": "https://shop.air-q.com/air-Q-kaufen?pk_campaign=AWIN&pk_source=AWIN&sv1=affiliate&sv_campaign_id=3126073&awc=65454_1797966215_f85046fba7a06129dac119828b89267d",
+      "source": "https://shop.air-q.com/bilder/intern/shoplogo/air-Q%20logo%20wei%C3%9F.svg",
+      "bytes": 5252
+    },
+    {
+      "groupe": "airdroid",
+      "status": "ok",
+      "home": "https://www.airdroid.com/cast/?sv1=affiliate&sv_campaign_id=3126073&utm_source=ShareASale&utm_medium=Affiliate&utm_campaign=3126073&sscid=97777_1797966217_6636cec34876875e85170a0a4ca9abc3&awc=97777_1797966217_6636cec34876875e85170a0a4ca9abc3",
+      "source": "https://cdn1.airdroid.com/assets/img/logo/logo_bz-white@2x-7be3df0327.png",
+      "bytes": 4480
+    },
+    {
+      "groupe": "akko",
+      "status": "ok",
+      "home": "https://akkogear.de/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=60241_1797966221_93f94ac76566815bbcfa04d850dfda1a",
+      "source": "https://akkogear.de/cdn/shop/files/Akko-logo-purple-280x80.png?v=1754471818&width=500",
+      "bytes": 2924
+    },
+    {
+      "groupe": "allpowers",
+      "status": "ok",
+      "home": "https://iallpowers.fr/?utm_source=aw&aw_affid=3126073&awc=98667_1797966227_c25d81e100e0d1ba5c4aec1c951c58ae",
+      "source": "https://iallpowers.fr/cdn/shop/files/allpowers_logo_500x70_635779ae-89bb-4024-9855-227984ecdd58.png?v=1716952791&width=500",
+      "bytes": 5544
+    },
+    {
+      "groupe": "anker-solix",
+      "status": "ok",
+      "home": "https://www.ankersolix.com/de?source=aw&utm_source=awin&utm_campaign=3126073&utm_content=&utm_medium=affiliate&sv1=affiliate&sv_campaign_id=3126073&awc=32623_1797966229_0369938f08f2acdae31a8896f9522014",
+      "source": "https://www.ankersolix.com/favicon.png",
+      "bytes": 932
+    },
+    {
+      "groupe": "anthbot",
+      "status": "ok",
+      "home": "https://de.anthbot.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=125144_1797966230_2c94484a808bdb3932224a2309a6345a",
+      "source": "https://de.anthbot.com/cdn/shop/files/ANTHBOT_Header_LOGO_white.svg?v=1796805205&width=162",
+      "bytes": 828
+    },
+    {
+      "groupe": "anycubic",
+      "status": "ok",
+      "home": "https://www.anycubic.com/",
+      "source": "https://www.anycubic.com/_nuxt/img/logo.f31bce9.png",
+      "bytes": 1472
+    },
+    {
+      "groupe": "aosu",
+      "status": "ok",
+      "home": "https://awin1.com/closedMerchant.html?mid=84037&aid=3126073",
+      "source": "https://website-assets.awin.com/awin/image/upload/c_limit,w_1200/f_auto/q_auto/v1770217604/awin-new/GtM_SocialShare_General?_a=BBGAGRcN0",
+      "bytes": 2814
+    },
+    {
+      "groupe": "apolosign",
+      "status": "ok",
+      "home": "https://www.apolosign.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=118701_1797966235_58b4f2316e1e516ee0fe3f422c1fd1f8",
+      "source": "https://www.apolosign.com/cdn/shop/files/Logo_BestFor_Android_v2.png?v=1791539003&width=214",
+      "bytes": 3414
+    },
+    {
+      "groupe": "applian-llc",
+      "status": "ok",
+      "home": "https://applian.com/?utm_source=Shareasale&utm_medium=affiliate&sv1=affiliate&sv_campaign_id=3126073&sscid=87809_1797966235_732fbffd7a0c04a3a9aa2b39d51bc35c&awc=87809_1797966235_732fbffd7a0c04a3a9aa2b39d51bc35c",
+      "source": "https://applian.com/img/logo.svg",
+      "bytes": 1504
+    },
+    {
+      "groupe": "arzopa",
+      "status": "ok",
+      "home": "https://www.arzopa.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&sscid=72861_1797966235_33122d8f597ac498466bb400c37ef8dd&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&awc=72861_1797966235_33122d8f597ac498466bb400c37ef8dd",
+      "source": "https://www.arzopa.com/cdn/shop/files/logo_M.svg?v=1781164456&width=100",
+      "bytes": 2156
+    },
+    {
+      "groupe": "atomstack",
+      "status": "ok",
+      "home": "https://www.atomstack.com/",
+      "source": "https://atomstack.com/cdn/shop/files/logo__1_8.png?height=24&v=1718626559",
+      "bytes": 1330
+    },
+    {
+      "groupe": "autelpilot",
+      "status": "ok",
+      "home": "https://www.autelpilot.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=37618_1797966237_bc12fbbb1ddfc3b848814d1f5cb31d7e&awc=37618_1797966237_bc12fbbb1ddfc3b848814d1f5cb31d7e",
+      "source": "https://www.autelpilot.com/cdn/shop/files/promotion.svg?v=1781682645&width=36",
+      "bytes": 8638
+    },
+    {
+      "groupe": "back-to-the-office-ie",
+      "status": "ok",
+      "home": "https://backtotheoffice.ie/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129295_1797966242_15ab5f653a0428841973cd73a2038fd2",
+      "source": "https://backtotheoffice.ie/cdn/shop/files/btto-brand-moccamaster-trim.png?v=1791872389&width=400",
+      "bytes": 3854
+    },
+    {
+      "groupe": "baseus-technology-us-inc",
+      "status": "ok",
+      "home": "https://www.baseus.com/?sv1=affiliate&sv_campaign_id=3126073&utm_source=ShareASale&utm_medium=Affiliate&utm_campaign=3126073_0&sscid=38962_1797966242_871d9ef6489078a2fec068a25b2884c6&awc=38962_1797966242_871d9ef6489078a2fec068a25b2884c6",
+      "source": "https://www.baseus.com/cdn/shop/files/Baseus_Logo_2026_96-96_96x96.png?v=1774507965",
+      "bytes": 2248
+    },
+    {
+      "groupe": "batterie-boutique",
+      "status": "ok",
+      "home": "https://batterie-boutique.fr/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=127825_1797966243_e3c401d4196910b2e37dccb78f3f46bf",
+      "source": "https://batterie-boutique.fr/media/82/26/86/1674122157/batterie-boutique_logo.png?ts=1742981604",
+      "bytes": 20750
+    },
+    {
+      "groupe": "beatbot",
+      "status": "ok",
+      "home": "https://fr.beatbot.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=123172_1797966244_a4dbd47d50c401699b2878f5f1192a14",
+      "source": "https://cdn.shopify.com/s/files/1/0812/9049/4250/files/logo_b70761e6-368d-45f4-914e-136ea75194aa.svg?v=1767610792",
+      "bytes": 936
+    },
+    {
+      "groupe": "blazevideo",
+      "status": "ok",
+      "home": "https://www.blazevideos.de/?source=aw&aw_affid=3126073&awc=25962_1797966246_1e0a096fa29eb1f8c4ab14797e95da85",
+      "source": "https://www.blazevideos.de/cdn/shop/files/ae832b5febabbba9378724d3c305061b.png?v=1789435338&width=600",
+      "bytes": 3786
+    },
+    {
+      "groupe": "bluetti",
+      "status": "ok",
+      "home": "https://www.bluettipower.ca/?source=aw&utm_source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=32269_1797966246_8094b121d9c9b371c37a8fc317ceda2e",
+      "source": "https://cdn.shopify.com/s/files/1/0536/3390/8911/files/logo-icon.svg?v=1763970499",
+      "bytes": 1364
+    },
+    {
+      "groupe": "botslab",
+      "status": "ok",
+      "home": "https://www.botslab.com/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=127059_1797966248_86a12335ac44ebea5e3b12ea29dac5d0",
+      "source": "https://www.botslab.com/cdn/shop/files/Botslab_Logo_9to5Toys_PC.png?v=16335700860353073831&width=700",
+      "bytes": 3840
+    },
+    {
+      "groupe": "cambuy",
+      "status": "ok",
+      "home": "https://cambuy.de/?sPartner=awin&sv1=affiliate&sv_campaign_id=3126073&awc=13433_1797966250_4d639d54349a95a85a0d748b25365d6f",
+      "source": "https://cambuy.de/media/1c/12/04/1787226036/cambuy-logo-live.svg?ts=1787226036",
+      "bytes": 4046
+    },
+    {
+      "groupe": "carverall-laser-engraving",
+      "status": "ok",
+      "home": "https://carverall.com/",
+      "source": "https://www.carverall.com/cdn/shop/files/CarverAll_logo_white.png?v=1773217608&width=500",
+      "bytes": 10344
+    },
+    {
+      "groupe": "cheapfixit",
+      "status": "ok",
+      "home": "https://www.cheapfixit.nl/?source=aw&awc=130101_1797966252_d0d68966dbc8b7b219a360b1359db0ae",
+      "source": "https://www.cheapfixit.nl/cdn/shop/t/2/assets/favicon-48.png?v=14845649286454991001787005471",
+      "bytes": 514
+    },
+    {
+      "groupe": "circuitmess",
+      "status": "ok",
+      "home": "https://circuitmess.com/",
+      "source": "https://cdn.shopify.com/oxygen-v2/26721/11674/23840/1497233/build/_assets/logo-SBXMREDX.svg",
+      "bytes": 1366
+    },
+    {
+      "groupe": "comspot",
+      "status": "ok",
+      "home": "https://comspot.de/?sv1=affiliate&sv_campaign_id=3126073&awc=16001_1797966256_38afc2bbcfec9fc4a18b77ce66c881cb&sPartner=awin&utm_source=awin&utm_medium=affiliate&utm_content=robot-educatif.info",
+      "source": "https://prod.comspot.de/public/media/63/8a/7a/1755078794/comspot-logo.png?ts=1755078794",
+      "bytes": 1404
+    },
+    {
+      "groupe": "creality",
+      "status": "ok",
+      "home": "https://store.creality.com/de?utm_source=awin&utm_medium=cpa&utm_campaign=de&aw_affid=3126073&awc=32419_1797966257_829e8bffe79c4b6e9a5201113d5415b5",
+      "source": "https://www.creality.com/images/header/creality-logo-black.svg",
+      "bytes": 3624
+    },
+    {
+      "groupe": "creality-3d-technology-llc",
+      "status": "ok",
+      "home": "https://www.crealityfalcon.com/?source=aw&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=Editorial+Content&sscid=69964_1797966257_004e60ddc2571186c82c8b4be31e44e7&awc=69964_1797966257_004e60ddc2571186c82c8b4be31e44e7",
+      "source": "https://www.crealityfalcon.com/cdn/shop/files/crealityfalcon-logo-png_bf4d7a0b-e65e-4317-979a-8b68524e3052.png?v=1711679463",
+      "bytes": 3706
+    },
+    {
+      "groupe": "creality-falcon",
+      "status": "ok",
+      "home": "https://www.crealityfalcon.com/",
+      "source": "https://www.crealityfalcon.com/cdn/shop/files/crealityfalcon-logo-png_bf4d7a0b-e65e-4317-979a-8b68524e3052.png?v=1711679463",
+      "bytes": 3706
+    },
+    {
+      "groupe": "crealityofficialstore",
+      "status": "ok",
+      "home": "https://store.creality.com/?source=aw&aw_affid=3126073&utm_source=awin&utm_medium=cpa&utm_campaign=official&sscid=97013_1797966261_f02a0808959d1aef5ea1154bb4ad5b35&awc=97013_1797966261_f02a0808959d1aef5ea1154bb4ad5b35",
+      "source": "https://www.creality.com/images/header/creality-logo-black.svg",
+      "bytes": 3624
+    },
+    {
+      "groupe": "cyber-suite-saas",
+      "status": "ok",
+      "home": "https://cybersuite.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=67878_1797966264_c09c90db5118e4fb8c6a5c8b7d07dbc4&awc=67878_1797966264_c09c90db5118e4fb8c6a5c8b7d07dbc4",
+      "source": "https://cybersuite.com/wp-content/uploads/logoNew.png",
+      "bytes": 4500
+    },
+    {
+      "groupe": "datouboss",
+      "status": "ok",
+      "home": "https://us.datouboss.com/?source=aw&awc=127057_1797966264_e860f6ccf0df63203aef04b46a72b148&shpxid=3a6a0996-013a-4682-a5ee-0afcf5b9d900",
+      "source": "https://us.datouboss.com/cdn/shop/files/DATOUBOSS_LOGO.png?v=1766382660&width=360",
+      "bytes": 3918
+    },
+    {
+      "groupe": "digitnow",
+      "status": "ok",
+      "home": "https://digitnowcoupon.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=49901_1797966265_bdb46ad0b024c5f8e93b5b53d6f9711d&awc=49901_1797966265_bdb46ad0b024c5f8e93b5b53d6f9711d",
+      "source": "https://digitnowcoupon.com/cdn/shop/files/120x90.png?v=1689264626&width=600",
+      "bytes": 1354
+    },
+    {
+      "groupe": "ecoflow",
+      "status": "ok",
+      "home": "https://fr.ecoflow.com/?utm_source=awin&utm_id=3126073_&utm_medium=affiliate&utm_content=ecoflow&sv1=affiliate&sv_campaign_id=3126073&awc=51799_1797966267_e1f3642e4524243ef5dded216e051e69",
+      "source": "https://fr.ecoflow.com/cdn/shop/files/Group_3167_1_5573114b-2d11-4fa1-9045-ce83aa93e5af_300x300.svg?v=1743069863",
+      "bytes": 960
+    },
+    {
+      "groupe": "ecovacs",
+      "status": "ok",
+      "home": "https://www.ecovacs.com/fr/shop?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=131716_1797966269_f5304e024908286c8e41a8195ffecaac",
+      "source": "https://site-static.ecovacs.com/v4/site/logo-light.png",
+      "bytes": 1004
+    },
+    {
+      "groupe": "einstar",
+      "status": "ok",
+      "home": "https://www.einstar.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&sscid=105805_1797966269_9f08e76ab5dd5d0b7ff850d133836f42&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=Editorial+Content&utm_term=&awc=105805_1797966269_9f08e76ab5dd5d0b7ff850d133836f42",
+      "source": "https://www.einstar.com/cdn/shop/files/EINSTAR_Website_logo_280X80_f7725bba-a82d-4ba6-9d94-e41d4893d72b.png?v=1797254117&width=336",
+      "bytes": 4186
+    },
+    {
+      "groupe": "eksa-inc",
+      "status": "ok",
+      "home": "https://www.eksa.net/?sv1=affiliate&sv_campaign_id=3126073&sscid=92427_1797966269_c864e5b7ce0d8899a38dbd21c0187185&awc=92427_1797966269_c864e5b7ce0d8899a38dbd21c0187185",
+      "source": "https://www.eksa.net/cdn/shop/files/logo3.png?v=1691546238&width=32",
+      "bytes": 632
+    },
+    {
+      "groupe": "elegoo",
+      "status": "ok",
+      "home": "https://www.elegoo.com/",
+      "source": "https://www.elegoo.com/cdn/shop/files/Logo_e6b0d316-e2b8-4362-9112-a9b185ebbf9b.png?v=1691652260",
+      "bytes": 6786
+    },
+    {
+      "groupe": "elv-at",
+      "status": "ok",
+      "home": "https://de.elv.com/?sv1=affiliate&sv_campaign_id=3126073&awc=11650_1797966273_8577553bcf2df90a13febc6cf7d56cd3&utm_source=affiliate&utm_medium=banner",
+      "source": "https://de.elv.com/_nuxt/elv-logo-shop.FpyutxrB.svg",
+      "bytes": 5586
+    },
+    {
+      "groupe": "elv-ch",
+      "status": "ok",
+      "home": "https://ch.elv.com/?sv1=affiliate&sv_campaign_id=3126073&awc=12513_1797966275_0f620f7c5ae701ef6d1ad1fda6eb8b7f&utm_source=affiliate&utm_medium=banner",
+      "source": "https://ch.elv.com/_nuxt/elv-logo-shop.FpyutxrB.svg",
+      "bytes": 5586
+    },
+    {
+      "groupe": "elv",
+      "status": "ok",
+      "home": "https://de.elv.com/?sv1=affiliate&sv_campaign_id=3126073&awc=11447_1797966275_b5090cfff74b79e053dce1ffa81b6e40&utm_source=affiliate&utm_medium=banner",
+      "source": "https://de.elv.com/_nuxt/elv-logo-shop.FpyutxrB.svg",
+      "bytes": 5586
+    },
+    {
+      "groupe": "eompos-com",
+      "status": "ok",
+      "home": "https://www.eompos.com/",
+      "source": "https://eompos.com/cdn/shop/files/square_logo_6e9791d1-0bbd-4e49-bdee-a2146bb357d5.svg?v=1787437690&width=500",
+      "bytes": 1868
+    },
+    {
+      "groupe": "esseeffe",
+      "status": "ok",
+      "home": "https://www.esseeffe.com/",
+      "source": "https://www.esseeffe.com/templates/img/logo.png",
+      "bytes": 326
+    },
+    {
+      "groupe": "eurekakids",
+      "status": "ok",
+      "home": "https://www.eurekakids.es/?source=aw&awc=131482_1797966282_758921fa48b37be50e8f760717276a6d",
+      "source": "https://www.eurekakids.es/cdnassets/logo_marcas_ekk.svg",
+      "bytes": 2424
+    },
+    {
+      "groupe": "fast-technology-limited",
+      "status": "ok",
+      "home": "https://fastestvpn.com/pro-lifetime-deal?sv1=affiliate&sv_campaign_id=3126073&sscid=90211_1797966286_8a3b29408dd99d6000b687cc0f09773a&awc=90211_1797966286_8a3b29408dd99d6000b687cc0f09773a&a=1&a_aid=5c5c2a7dc0813",
+      "source": "https://fastestvpn.com/themes/v2/images/logoLatest.png",
+      "bytes": 2746
+    },
+    {
+      "groupe": "fitbag",
+      "status": "ok",
+      "home": "https://www.fitbag.com/?utm_source=awin&awc=123940_1797966286_0eb9556dec39d8c4f12b17feca82ad76",
+      "source": "https://www.fitbag.com/bilder/intern/shoplogo/fitbag-logo.jpg",
+      "bytes": 3668
+    },
+    {
+      "groupe": "gardepro",
+      "status": "ok",
+      "home": "https://gardepro.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=49085_1797966286_e9d708159625e051c1a6bdc8ab6db78f&awc=49085_1797966286_e9d708159625e051c1a6bdc8ab6db78f",
+      "source": "https://gardepro.com/cdn/shop/files/GardePro_Shopify_Logo.webp?v=1788165619&width=600",
+      "bytes": 9444
+    },
+    {
+      "groupe": "gearvita",
+      "status": "ok",
+      "home": "https://gearvita.com/?source=aw&awc=126875_1797966290_508f03be6b9352e60957c3daa0c76e7a",
+      "source": "https://gearvita.com/cdn/shop/files/gearvita-logo-trans.png?crop=center&height=32&v=1776130426&width=32",
+      "bytes": 798
+    },
+    {
+      "groupe": "geekbuying",
+      "status": "ok",
+      "home": "https://www.geekbuying.com/?sv1=affiliate&sv_campaign_id=3126073&source=ShareASale&utm_source=ShareASale&utm_content=3126073&clickid=88345_1797966291_bfa1e8578913d67481d5362d548d63b2&sscid=88345_1797966291_bfa1e8578913d67481d5362d548d63b2&awc=88345_1797966291_bfa1e8578913d67481d5362d548d63b2",
+      "source": "https://www.geekbuying.com/apple-touch-icon.png",
+      "bytes": 2368
+    },
+    {
+      "groupe": "geekom",
+      "status": "ok",
+      "home": "https://www.geekom.fr/?sv1=affiliate&sv_campaign_id=3126073&source=aw&sscid=97677_1797966292_cb9ad8f74da381102b98e05df0321624&awc=97677_1797966292_cb9ad8f74da381102b98e05df0321624",
+      "source": "https://www.geekom.fr/wp-content/uploads/2024/05/logo.svg",
+      "bytes": 870
+    },
+    {
+      "groupe": "geekvape",
+      "status": "ok",
+      "home": "https://store.geekvape.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=55941_1797966293_6b0b8b97efbf3902f6895f1c654c77a8&awc=55941_1797966293_6b0b8b97efbf3902f6895f1c654c77a8",
+      "source": "https://www.geekvape.com/wp-content/uploads/2025/10/logo-10th.png",
+      "bytes": 2450
+    },
+    {
+      "groupe": "getdigital",
+      "status": "ok",
+      "home": "https://www.getdigital.de/?source=aw&publisherid=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14854_1797966296_d7ee5370b2ca60588a41b43bcc475cdd&her=affilinet",
+      "source": "https://www.getdigital.de/cdn/shop/files/getdigital-logo-main-v1_330x130.png?v=1714217229",
+      "bytes": 13486
+    },
+    {
+      "groupe": "getgoods",
+      "status": "ok",
+      "home": "https://www.getgoods.com/?ref=39&PublisherID=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=17430_1797966296_22a0f7620b1e1393e4b29416cef9e8d6",
+      "source": "https://www.getgoods.com/favicon.ico",
+      "bytes": 422
+    },
+    {
+      "groupe": "gl-technologies-hong-kong-limited",
+      "status": "ok",
+      "home": "https://www.gl-inet.com/en-us?source=aw&sv1=affiliate&sv_campaign_id=3126073&sscid=80509_1797966300_c6947c7afb9bebf436db5ba8143a5ade&awc=80509_1797966300_c6947c7afb9bebf436db5ba8143a5ade",
+      "source": "https://www.gl-inet.com/cdn/shop/files/GL-iNet_logo_1_db079dc3-0b1a-40bf-9328-9813e4d51736.png?v=1765267991&width=400",
+      "bytes": 6946
+    },
+    {
+      "groupe": "gl-inet",
+      "status": "ok",
+      "home": "https://www.gl-inet.com/en-us?source=aw&sv1=affiliate&sv_campaign_id=3126073&sscid=80509_1797966303_de3bcd7721e2cbf2efa2e3ead3c47d74&awc=80509_1797966303_de3bcd7721e2cbf2efa2e3ead3c47d74",
+      "source": "https://www.gl-inet.com/cdn/shop/files/GL-iNet_logo_1_db079dc3-0b1a-40bf-9328-9813e4d51736.png?v=1765267991&width=400",
+      "bytes": 6946
+    },
+    {
+      "groupe": "gmk-tec-mini-pc",
+      "status": "ok",
+      "home": "https://www.gmktec.com/?sv1=affiliate&sv_campaign_id=3126073&source=aw&sscid=45751_1797966303_e28773e2ccb4c33250c3b49b987dbbaf&awc=45751_1797966303_e28773e2ccb4c33250c3b49b987dbbaf",
+      "source": "https://www.gmktec.com/cdn/shop/files/20241126175344.png?crop=center&height=32&v=1764076753&width=32",
+      "bytes": 490
+    },
+    {
+      "groupe": "goldenegg-usa",
+      "status": "ok",
+      "home": "https://goldeneggusa.com/?source=aw&awc=132029_1797966305_db53cebd5a9f350eb53afe23d606e726",
+      "source": "https://goldeneggusa.com/cdn/shop/t/129/assets/v2-logo.png?v=157101889508949271561794868906",
+      "bytes": 15026
+    },
+    {
+      "groupe": "growatt",
+      "status": "ok",
+      "home": "https://www.growatt.com/",
+      "source": "https://www.growatt.com/upload/image/20221209/2de92e8b46b7c43f44563116eeefa047.png?raw=%E9%80%86%E5%8F%98%E5%99%A8.png",
+      "bytes": 1332
+    },
+    {
+      "groupe": "gsmnet",
+      "status": "ok",
+      "home": "https://gsmnet.de/?sv1=affiliate&sv_campaign_id=3126073&source=aw&awc=127701_1797966308_9db3da613bb05d17ad3174be1399f5ee",
+      "source": "https://gsmnet.de/cdn/shop/files/gsmnet_logo_19years_animation.gif?v=1783433420&width=600",
+      "bytes": 2656
+    },
+    {
+      "groupe": "handy24zubehor",
+      "status": "ok",
+      "home": "https://h24z.de/?source=aw&utm_source=awin&awc=131018_1797966309_04262d9ee73c7f9930203e0a430a1dac",
+      "source": "https://cdn.shopify.com/s/files/1/0615/1494/0607/files/h24zlogo.png?v=1676753956",
+      "bytes": 1754
+    },
+    {
+      "groupe": "hannto-technology-co-ltd",
+      "status": "ok",
+      "home": "https://www.liene-life.com/?sv1=affiliate&sv_campaign_id=3126073&source=aw&sscid=109898_1797966309_1477cc1e9bf118823bddfa79e61004b1&awc=109898_1797966309_1477cc1e9bf118823bddfa79e61004b1",
+      "source": "https://www.liene-life.com/cdn/shop/files/liene_logo-20260225.png?v=1790666206&width=420",
+      "bytes": 4950
+    },
+    {
+      "groupe": "hero-wars-france",
+      "status": "ok",
+      "home": "https://www.hero-wars.com/landings/loot13a/?nx_source=adx_affise.Awin.Hero+Wars+Web+AWIN.+Loot.pt-3126073.cid-Hero+Wars+Web+AWIN.+Loot&aff_click=6b2ac9e90f457a0001fb1413&pid=1761&custom2=Awin&custom3=Hero+Wars+Web+AWIN.+Loot&custom4=3126073&offer_id=276",
+      "source": "https://static.hero-wars.com/i/hw-web/v2/2277462/images/promo/titans_green/login_titans_logo_youtube.png",
+      "bytes": 2378
+    },
+    {
+      "groupe": "hero-wars-germany",
+      "status": "ok",
+      "home": "https://www.hero-wars.com/landings/loot13a/?nx_source=adx_affise.Awin.Hero+Wars+Web+AWIN.+Loot.pt-3126073.cid-Hero+Wars+Web+AWIN.+Loot&aff_click=6b2ac9e9a2fe820001829e3b&pid=1761&custom2=Awin&custom3=Hero+Wars+Web+AWIN.+Loot&custom4=3126073&offer_id=276",
+      "source": "https://static.hero-wars.com/i/hw-web/v2/2277462/images/promo/titans_green/login_titans_logo_youtube.png",
+      "bytes": 2378
+    },
+    {
+      "groupe": "hifi-regler",
+      "status": "ok",
+      "home": "https://www.hifi-regler.de/",
+      "source": "https://www.hifi-regler.de/images_c/fm/manufacturer/advance_paris/logos/advance-paris.a100x45.png",
+      "bytes": 976
+    },
+    {
+      "groupe": "hm-sat-de-heimkino-und-satelliten-technik",
+      "status": "ok",
+      "home": "https://www.hm-sat-shop.de/?sv1=affiliate&sv_campaign_id=3126073&awc=14698_1797966315_87eb9f8a17d056c5851fcf578793ce6e",
+      "source": "https://www.hm-sat-shop.de/media/8f/ee/cc/1697123328/hm-sat-Logo_blau.svg?ts=1697123328",
+      "bytes": 4858
+    },
+    {
+      "groupe": "hong-kong-growatt-new-energy-co-ltd",
+      "status": "ok",
+      "home": "https://us.growattstore.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=98001_1797966318_d46daa042267428b85f1fb5fd6c89a1a&awc=98001_1797966318_d46daa042267428b85f1fb5fd6c89a1a",
+      "source": "https://us.growattstore.com/cdn/shop/files/favicon_32x32.png?v=1632895999",
+      "bytes": 714
+    },
+    {
+      "groupe": "hongkong-elegoo-technology-limited",
+      "status": "ok",
+      "home": "https://www.elegoo.com/?source=aw&utm_source=awin&utm_campaign=3126073&utm_medium=referral&sscid=61127_1797966319_f79283a8a8b4116c80a8268d5e0cd8f7&sv1=affiliate&sv_campaign_id=3126073&awc=61127_1797966319_f79283a8a8b4116c80a8268d5e0cd8f7",
+      "source": "https://www.elegoo.com/cdn/shop/files/Logo_e6b0d316-e2b8-4362-9112-a9b185ebbf9b.png?v=1691652260",
+      "bytes": 6786
+    },
+    {
+      "groupe": "honiture",
+      "status": "ok",
+      "home": "https://honiture.com/?source=aw&utmid=3126073&utm_campaign=affiliate&aw_affid=3126073&awc=116377_1797966320_e87617b10969544b5465be574aa53350",
+      "source": "http://honiture.com/cdn/shop/files/honiture-logo.jpg?v=1764915451",
+      "bytes": 2540
+    },
+    {
+      "groupe": "iegeek",
+      "status": "ok",
+      "home": "https://es.iegeek.com/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129593_1797966324_9821720696254fed37be0b3f067a4803",
+      "source": "https://es.iegeek.com/cdn/shop/t/26/assets/iegeek-logo.png?v=108748015180287738931797240544",
+      "bytes": 2414
+    },
+    {
+      "groupe": "ikier",
+      "status": "ok",
+      "home": "https://www.ikier.com/",
+      "source": "https://www.ikier.com/cdn/shop/files/IKIER_LOGO.png?v=1754468159&width=90",
+      "bytes": 1404
+    },
+    {
+      "groupe": "imou",
+      "status": "ok",
+      "home": "https://store.imou.com/de-de/?sv1=affiliate&sv_campaign_id=3126073&utm_source=awin&source=aw&awc=125816_1797966326_a74f1f1f9278ad7b97c5020d2177eb66",
+      "source": "https://store.imou.com/cdn/shop/files/Logo-1_5118633b-d67d-40bc-b92b-a019760f4d75.png?v=1680084312&width=96",
+      "bytes": 1368
+    },
+    {
+      "groupe": "inffni",
+      "status": "ok",
+      "home": "https://www.inffnitech.com/?source=aw&awc=126973_1797966326_f312f12516f12c35466ac57b6fa02fe1",
+      "source": "https://www.inffnitech.com/cdn/shop/files/LOGO_a7d87786-28e1-4e27-bb80-d709cb6e2172.png?height=20&v=1779241681",
+      "bytes": 966
+    },
+    {
+      "groupe": "ingnok",
+      "status": "ok",
+      "home": "https://www.ingnok.com/?source=aw&utm_source=awin&awc=123234_1797966327_d755144c562022b85202d26cc314fd4a",
+      "source": "https://www.ingnok.com/cdn/shop/files/logo1_1_2.png?v=1760685780&width=500",
+      "bytes": 10068
+    },
+    {
+      "groupe": "irobot",
+      "status": "ok",
+      "home": "https://www.irobot.it/?sv1=affiliate&sv_campaign_id=3126073&utm_source=awin&awc=21287_1797966328_211ced5cde14ccacfa94be25be13a94d",
+      "source": "https://images.nital.it/irobot/site/logo.svg",
+      "bytes": 1702
+    },
+    {
+      "groupe": "it-versand-com-de-at",
+      "status": "ok",
+      "home": "https://it-versand.com/?utm_campaign=828a8f&utm_source=shareable_link&sv1=affiliate&sv_campaign_id=3126073&source=aw&utm_source=awin&awc=121708_1797966328_e3f4301073c490a6b75b520324a1f795",
+      "source": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/logo-it-versand-com-rechteck-frei.jpg?v=1754042738",
+      "bytes": 7284
+    },
+    {
+      "groupe": "jubee",
+      "status": "ok",
+      "home": "https://jubee.de/?source=aw&utm_source=awin&awc=128871_1797966332_63160b19cf4b1621ff3a0acc45ead738",
+      "source": "https://jubee.de/media/fb/50/cb/1616075034/jubeeFinal.png?ts=1665146094",
+      "bytes": 9240
+    },
+    {
+      "groupe": "juguetesonline",
+      "status": "ok",
+      "home": "https://www.juguetesonline.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=112796_1797966333_cb2748c71fcbd6bd2f5f49b2c2236c6e",
+      "source": "https://www.juguetesonline.com/cdn/shop/files/LOGO_JON_ES.png?v=1769010721&width=200",
+      "bytes": 3148
+    },
+    {
+      "groupe": "kaspersky",
+      "status": "ok",
+      "home": "https://www.kaspersky.fr/?reseller=fr__acq_ona_afm__all_b2c_awin_affiliatelink_______&utm_source=awin&utm_medium=banner&utm_campaign=bau&sv1=affiliate&sv_campaign_id=3126073&awc=19485_1797966333_9298e4598eff4ba2975453ebf7dcde7b",
+      "source": "https://content.kaspersky-labs.com/fm/site-editor/94/94f88a4f0bf967cb09b68668fb2b4c7f/processed/uk-q93.png",
+      "bytes": 3378
+    },
+    {
+      "groupe": "kawa-electronics",
+      "status": "ok",
+      "home": "https://www.kawa-in.com/products/kawa-t6-pro?sv1=affiliate&sv_campaign_id=3126073&sscid=70837_1797966337_11afb96a3609d1045fe41727a6f12330&awc=70837_1797966337_11afb96a3609d1045fe41727a6f12330",
+      "source": "https://www.kawa-in.com/cdn/shop/files/logo_2150b735-98c0-4cea-9c3f-00a808884338.png?v=1659002283&width=600",
+      "bytes": 10246
+    },
+    {
+      "groupe": "keysfan",
+      "status": "ok",
+      "home": "https://www.keysfan.com/software.html?ksf=sasksf&sv1=affiliate&sv_campaign_id=3126073&source=aw&sscid=96189_1797966339_d6b63c97e434984b15b07086bd9bd053&awc=96189_1797966339_d6b63c97e434984b15b07086bd9bd053",
+      "source": "https://www.keysfan.com/media/rokanthemes/stickylogo/websites/1/210916-keysfan-logo_2.png",
+      "bytes": 2656
+    },
+    {
+      "groupe": "keysoff",
+      "status": "ok",
+      "home": "https://www.keysoff.com/software.html?kso=saskso&sv1=affiliate&sv_campaign_id=3126073&sscid=92657_1797966343_b9f79d10bab7b55ce696c6894aa3050e&awc=92657_1797966343_b9f79d10bab7b55ce696c6894aa3050e",
+      "source": "https://www.keysoff.com/media/logo/websites/1/2505082-KeysOff-logo.png",
+      "bytes": 6866
+    },
+    {
+      "groupe": "lagenio",
+      "status": "ok",
+      "home": "https://lagenio.com/?source=aw&awc=118735_1797966345_21b87baa8d686b9710a65160a5277a8e",
+      "source": "https://lagenio.com/cdn/shop/files/LOGO2.png?v=1735894383&width=1267",
+      "bytes": 7712
+    },
+    {
+      "groupe": "layerline",
+      "status": "ok",
+      "home": "https://layerline.io/?utm_source=awin&utm_id=3126073_&utm_campaign=affiliate&awc=127141_1797966346_feeec9622582524a86a9e5f8cf2d8900",
+      "source": "https://layerline.io/favicon.png",
+      "bytes": 3944
+    },
+    {
+      "groupe": "lockin",
+      "status": "ok",
+      "home": "https://awin1.com/closedMerchant.html?mid=115963&aid=3126073",
+      "source": "https://website-assets.awin.com/awin/image/upload/c_limit,w_1200/f_auto/q_auto/v1770217604/awin-new/GtM_SocialShare_General?_a=BBGAGRcN0",
+      "bytes": 2814
+    },
+    {
+      "groupe": "mactrade-apple-store",
+      "status": "ok",
+      "home": "https://www.mactrade.de/?sv1=affiliate&sv_campaign_id=3126073&awc=13737_1797966350_c8eb31e98c2ebee83c99d62f6b4fc135&utm_source=Awin&utm_medium=3126073&utm_content=robot-educatif.info&utm_campaign=",
+      "source": "https://www.mactrade.de/bundles/ammactrade/storefront/assets/images/logo_apple-autorisierter-haendler.svg?1791344186",
+      "bytes": 3220
+    },
+    {
+      "groupe": "makerfire",
+      "status": "ok",
+      "home": "https://shop.makerfire.com/?source=aw&awc=127267_1797966351_2ea69f194bf9e760e942cf8285be6125",
+      "source": "https://shop.makerfire.com/cdn/shop/files/MAKERFIRE_LOGO_ff6e4146-bc5a-4c3c-9bed-304fba221eed.avif?crop=center&height=32&v=1781269446&width=32",
+      "bytes": 846
+    },
+    {
+      "groupe": "meross-smarthome",
+      "status": "ok",
+      "home": "https://shop.meross.com/?source=aw&aw_affid=3126073&awc=107077_1797966356_49beaa63bd182cf8ce3b83f6bb1d4ba7",
+      "source": "https://shop.meross.com/cdn/shop/files/HomeKit_Meross_Logo_2d3f545a-a895-45a2-a7a2-0baf2e6ee8fe.jpg?v=1644477440&width=1200",
+      "bytes": 3404
+    },
+    {
+      "groupe": "mibro",
+      "status": "ok",
+      "home": "https://us.mibrofit.com/?source=aw&awc=131533_1797966356_a47cffd7a1239596ef838f6953660a72&shpxid=abc132d1-37db-4727-9891-060e06404fb2",
+      "source": "https://us.mibrofit.com/cdn/shop/files/LOGO_1_96x96.png?v=1726111063",
+      "bytes": 1554
+    },
+    {
+      "groupe": "minddo-ai",
+      "status": "ok",
+      "home": "https://minddo.ai/?utm_source=awin&utm_id=3126073_&utm_campaign=affiliate&awc=131611_1797966359_776c23f304d014fabe9ed86fa8f674cd",
+      "source": "https://minddo.ai/assets/logo-en.png",
+      "bytes": 7070
+    },
+    {
+      "groupe": "minoston",
+      "status": "ok",
+      "home": "https://minoston.com/?source=aw&utm_source=awin&affiliate=3126073&awc=117721_1797966361_160b7bd03a41c936a31a948fd3da35c0",
+      "source": "https://minoston.com/cdn/shop/files/Favicon.png?crop=center&height=96&v=1793602885&width=96",
+      "bytes": 786
+    },
+    {
+      "groupe": "mint-outdoor",
+      "status": "ok",
+      "home": "https://mint-outdoor.com/?source=aw&aw_affid=3126073&awc=114094_1797966362_2cdecc4fa8b3e6d363e17fdd84f0a220",
+      "source": "https://mint-outdoor.com/cdn/shop/files/Mint-outdoor-logo.png?v=1728485020&width=600",
+      "bytes": 9146
+    },
+    {
+      "groupe": "moulinex",
+      "status": "ok",
+      "home": "https://www.moulinex.it/?utm_source=Awin&utm_medium=affiliate_marketing&utm_content=other&utm_campaign=1VVzPP_IT_MLX_NSP_.NSF_.NSSFP_PU_AFFMK_OTHER&sv1=affiliate&sv_campaign_id=3126073&awc=9450_1797966363_f8fec7a87282f8f5ddf357ca951726ae",
+      "source": "https://twicpics.moulinex.it/medias/MultifunctionFoodProcessorCategoryHeaderMenuPictoMoulinexV2?context=bWFzdGVyfHJvb3R8ODcyfGltYWdlL3BuZ3xhRGs0TDJnNU9DOHhOVFkwTlRnek5URTJOVGN5Tmk1d2JtY3wyMDFhYjNjOGUwZDQxNjA5NzI4NDE0MGE2OTY2MGRjNGRlNmQzMjhmMjI3ZWYzOWYyZmZhZDY1N2YyYThjNzky",
+      "bytes": 764
+    },
+    {
+      "groupe": "mvolo",
+      "status": "ok",
+      "home": "https://mvolo.nl/?source=aw&utm_source=awin&aw_affid=3126073&awc=77658_1797966364_0269327593589316c5e354bf7f57b6eb",
+      "source": "https://mvolo.nl/cdn/shop/files/led-gezichtsmasker-met-nek-voor-huid-en-decollete-2623582.png?v=1780175711&width=100",
+      "bytes": 1386
+    },
+    {
+      "groupe": "my-mini-maker",
+      "status": "ok",
+      "home": "https://myminimaker.com/?source=aw&aw_affid=3126073&awc=68962_1797966365_87844efb032fa2f15f79dead09a5af06",
+      "source": "https://myminimaker.com/cdn/shop/files/logo_9ddf130a-fd53-46bb-a5ff-15a669e11a62.png?v=1744299263&width=400",
+      "bytes": 1776
+    },
+    {
+      "groupe": "narwal",
+      "status": "ok",
+      "home": "https://fr.narwal.com/?source=aw&utm_source=awin&utm_medium=affiliate&utm_content=3126073&sv1=affiliate&sv_campaign_id=3126073&aw_affid=3126073&awc=114674_1797966367_a0c003bbc7802fa1c1df6253421c60f0",
+      "source": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/Narwal_logo_9e3ef988-1ff8-46a9-8678-15ccf61a52e7.webp?v=1785738477",
+      "bytes": 6676
+    },
+    {
+      "groupe": "netzwerkartikel",
+      "status": "ok",
+      "home": "https://www.netzwerkartikel.de/cgi-bin/shop/netzwerkartikel.pl?t=index&G_AWIN=1?&utm_source=aw&aw_affid=3126073&awc=102989_1797966368_55d6105047a105fba1d1397f78e3cfde",
+      "source": "https://www.netzwerkartikel.de/OBEN/apple-touch-icon.png",
+      "bytes": 2094
+    },
+    {
+      "groupe": "nexters",
+      "status": "ok",
+      "home": "https://nexters.com/",
+      "source": "https://nexters.com/images/gdev-logo.svg",
+      "bytes": 350
+    },
+    {
+      "groupe": "outin-germany",
+      "status": "ok",
+      "home": "https://de.outin.com/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=127821_1797966370_91ce0574d152f37533591019f66c14f1",
+      "source": "https://de.outin.com/cdn/shop/files/20250804-164730.png?v=1754297710&width=96",
+      "bytes": 2118
+    },
+    {
+      "groupe": "paj-gps-es-pt",
+      "status": "ok",
+      "home": "https://www.paj-gps.com/",
+      "source": "https://www.paj-gps.com/wp-content/uploads/2025/12/Main-PAJ-GPS-Logo.svg",
+      "bytes": 1606
+    },
+    {
+      "groupe": "paj-gps-france",
+      "status": "ok",
+      "home": "https://www.paj-gps.com/",
+      "source": "https://www.paj-gps.com/wp-content/uploads/2025/12/Main-PAJ-GPS-Logo.svg",
+      "bytes": 1606
+    },
+    {
+      "groupe": "paj-gps-italy",
+      "status": "ok",
+      "home": "https://www.paj-gps.com/",
+      "source": "https://www.paj-gps.com/wp-content/uploads/2025/12/Main-PAJ-GPS-Logo.svg",
+      "bytes": 1606
+    },
+    {
+      "groupe": "phrozen",
+      "status": "ok",
+      "home": "https://phrozen3d.com/",
+      "source": "https://phrozen3d.com/images/logo.svg",
+      "bytes": 1542
+    },
+    {
+      "groupe": "porton-private-cloud-storage",
+      "status": "ok",
+      "home": "https://www.porton.nl/?ai=3739&source=aw&utm_source=awin&aw_affid=3126073&awc=74942_1797966380_0bae588025f000f57435e3062b478e52",
+      "source": "https://www.porton.nl/images/bookmark_icon_57x57.png",
+      "bytes": 638
+    },
+    {
+      "groupe": "powerup-toys",
+      "status": "ok",
+      "home": "https://www.poweruptoys.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=94797_1797966387_b6fa87e7185c20458345f7aecba063e7&awc=94797_1797966387_b6fa87e7185c20458345f7aecba063e7",
+      "source": "https://www.poweruptoys.com/cdn/shop/files/logo.svg?v=1795417716&width=52",
+      "bytes": 1484
+    },
+    {
+      "groupe": "refoss",
+      "status": "ok",
+      "home": "https://refoss.net/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=123182_1797966388_254938e23d0144c66fd7d2e8aec8da58",
+      "source": "http://refoss.net/cdn/shop/files/refoss-logo-amazon.jpg?crop=center&height=1200&v=1683611344&width=1200",
+      "bytes": 2428
+    },
+    {
+      "groupe": "refurbished",
+      "status": "ok",
+      "home": "https://www.refurbished.nl/?utm_source=awin&source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=112024_1797966388_d57329fab969dc8ff75a68a6dd564271",
+      "source": "https://www.refurbished.nl/themes/refurbished/images/refur.svg",
+      "bytes": 2588
+    },
+    {
+      "groupe": "revolution-soft",
+      "status": "ok",
+      "home": "https://awin1.com/closedMerchant.html?mid=51891&aid=3126073",
+      "source": "https://website-assets.awin.com/awin/image/upload/c_limit,w_1200/f_auto/q_auto/v1770217604/awin-new/GtM_SocialShare_General?_a=BBGAGRcN0",
+      "bytes": 2814
+    },
+    {
+      "groupe": "revopoint-3d-technologies-inc",
+      "status": "ok",
+      "home": "https://www.revopoint3d.com/?sv1=affiliate&sv_campaign_id=3126073&utm_source=shareasale&sscid=73435_1797966390_557412da5885d353d591c337b0ba6db9&awc=73435_1797966390_557412da5885d353d591c337b0ba6db9",
+      "source": "https://www.revopoint3d.com/cdn/shop/files/revo_logo_light.svg?v=1738996874&width=144",
+      "bytes": 2260
+    },
+    {
+      "groupe": "robotime",
+      "status": "ok",
+      "home": "https://www.robotimeonline.com/?sv1=affiliate&sv_campaign_id=3126073&utm_source=Affiliate&utm_medium=Marketing&utm_campaign=ShareASale&sscid=93543_1797966391_1aab2f34ccabf7fc884658e038c49500&awc=93543_1797966391_1aab2f34ccabf7fc884658e038c49500",
+      "source": "https://www.robotimeonline.com/cdn/shop/files/robotime-logo_3da567ec-f3b9-4ed6-9822-47c2cda29cdf.png?v=1732597440&width=467",
+      "bytes": 7574
+    },
+    {
+      "groupe": "sainsmart",
+      "status": "ok",
+      "home": "https://www.sainsmart.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=59085_1797966396_03ed44f47ff406126b320052065cbeb9&awc=59085_1797966396_03ed44f47ff406126b320052065cbeb9",
+      "source": "https://www.sainsmart.com/cdn/shop/files/christmas-2026-home-logo.webp?v=1795422542&width=600",
+      "bytes": 5928
+    },
+    {
+      "groupe": "shelly",
+      "status": "ok",
+      "home": "https://www.shelly.com/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=128973_1797966400_18cd57f45ad3bd6f66dde4c136db1686",
+      "source": "https://www.shelly.com/cdn/shop/files/shelly_logo_sq.png?crop=center&height=48&v=1724856658&width=48",
+      "bytes": 1202
+    },
+    {
+      "groupe": "shifter",
+      "status": "ok",
+      "home": "https://www.shifter.shop/?utm_source=awin&utm_medium=affiliate&utm_content=robot-educatif.info&sv1=affiliate&sv_campaign_id=3126073&awc=16937_1797966401_9d6f6d48cadcee75cbe1161fa6a3df08&sPartner=awin&utm_source=awin&utm_medium=affiliate&utm_content=robot-educatif.info",
+      "source": "https://www.shifter.shop/themes/Frontend/ShifterRelaunch/frontend/_public/src/img/logos/shifter-logo-neu.png",
+      "bytes": 2026
+    },
+    {
+      "groupe": "shining-3d",
+      "status": "ok",
+      "home": "https://www.shining3d.com/",
+      "source": "https://www.shining3d.com/hs-fs/hubfs/shining%203d%20homepage%20logo.png?width=213&name=shining%203d%20homepage%20logo.png",
+      "bytes": 2238
+    },
+    {
+      "groupe": "sk-led",
+      "status": "ok",
+      "home": "https://sk-led.com/?source=aw&awc=120289_1797966404_6061fa7e013cf2ae0e42e0365ba93879",
+      "source": "https://sk-led.com/media/c7/c1/e6/1753966044/SK-LEDLogomain.png?ts=1754581965",
+      "bytes": 3640
+    },
+    {
+      "groupe": "sparkblocks",
+      "status": "ok",
+      "home": "https://sparkblocks.ca/?source=aw&awc=130419_1797966408_cc9ccf5ca09de27408a2860a8a5cd4dc",
+      "source": "https://sparkblocks.ca/cdn/shop/files/Spark-blocks-logo-gen.png?v=1768073407&width=600",
+      "bytes": 4174
+    },
+    {
+      "groupe": "stepmotech",
+      "status": "ok",
+      "home": "https://awin1.com/closedMerchant.html?mid=116843&aid=3126073",
+      "source": "https://website-assets.awin.com/awin/image/upload/c_limit,w_1200/f_auto/q_auto/v1770217604/awin-new/GtM_SocialShare_General?_a=BBGAGRcN0",
+      "bytes": 2814
+    },
+    {
+      "groupe": "technaxx",
+      "status": "ok",
+      "home": "https://shop-technaxx.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=131150_1797966411_70f53fcc69e0cee3b62316b801af485d&shpxid=003f74e4-e979-4324-b1bc-a7c1a506df75",
+      "source": "https://shop-technaxx.com/cdn/shop/files/logo_2_32x32.png?v=1694706659",
+      "bytes": 192
+    },
+    {
+      "groupe": "tesmart",
+      "status": "ok",
+      "home": "https://tesmart.de/?awin=source&sv1=affiliate&sv_campaign_id=3126073&awc=100407_1797966412_e62e6fd75b8cc9a4152592c2d848c550",
+      "source": "https://cdn.shopify.com/extensions/01a29db8-577e-7d47-a342-00b7b42b0dde/eu-widerruf-button-123-59d1c0f0a4e56bb3e41c79e02f049f46d11be60037d2bcc40c264c257b9b26b9/assets/withdrawal_logo_128px.png",
+      "bytes": 4182
+    },
+    {
+      "groupe": "tessan",
+      "status": "ok",
+      "home": "https://tessan.com/?source=aw&utm_source=awin&awc=122030_1797966414_cdaf74ae8c7a3b3d49effb578482afe3",
+      "source": "https://tessan.com/cdn/shop/files/logo180x45_280x.png?v=1701763159",
+      "bytes": 1438
+    },
+    {
+      "groupe": "toolmacher",
+      "status": "ok",
+      "home": "https://toolmacher.com/?source=aw&awc=120988_1797966417_77f09af3b3a22ca6b8e3b1328cd59ecd",
+      "source": "https://toolmacher.com/cdn/shop/files/BF_Media_Brands_FOL_Logo.png?v=1757713582&width=400",
+      "bytes": 4844
+    },
+    {
+      "groupe": "torro",
+      "status": "ok",
+      "home": "https://torro-de.com/?sv1=affiliate&sv_campaign_id=3126073&source=aw&utm_source=awin&aw_affid=3126073&awc=117937_1797966418_72fe5c05cb7412ca4b8f579fd0379ad1",
+      "source": "https://torro-de.com/cdn/shop/t/24/assets/torro-favicon_32x32.png?v=73223052638735919011793961680",
+      "bytes": 518
+    },
+    {
+      "groupe": "ugovaper",
+      "status": "ok",
+      "home": "https://www.ugovaper.com/?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129591_1797966421_76e64b3e7cc577134551e3cdae66895e",
+      "source": "https://www.ugovaper.com/designs/default/empty_loading.png?v=51ba92483a4282450a82bd1e58a7b541122312",
+      "bytes": 246
+    },
+    {
+      "groupe": "wirkaufens",
+      "status": "ok",
+      "home": "https://wirkaufens.de/?dyntr=WK-DE-Affilinet&utm_source=affilinet&utm_medium=pps&utm_content=0&utm_campaign=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14133_1797966421_302aac6062cc6aac63b7f64fe86c9060",
+      "source": "https://wirkaufens.de/images/logos/logo-wkfs-by-agan-de.svg?1797959911921",
+      "bytes": 5406
+    },
+    {
+      "groupe": "xppen",
+      "status": "ok",
+      "home": "https://www.storexppen.de/?utm_medium=affiliate&channel=awin&utm_source=awin&utm_content=3126073&clickid=44051_1797966425_91c82c01e7fdec906a73d3d4e8d044cd&sv1=affiliate&sv_campaign_id=3126073&awc=44051_1797966425_91c82c01e7fdec906a73d3d4e8d044cd",
+      "source": "https://resource.xp-pen.com/img/xppen/logomoblie.svg",
+      "bytes": 398
+    },
+    {
+      "groupe": "xrshop-tienda-de-vr-ar-mr-y-ai-glasses",
+      "status": "ok",
+      "home": "https://xrshop.store/?utm_source=awin&aw_affid=3126073&awc=31806_1797966426_398f32b614b970e8668414ef68a58869",
+      "source": "https://xrshop.store/cdn/shop/files/Logo-XRshop_a9bdf643-b213-499c-95b0-6edad8528cd9.png?v=1675854134&width=600",
+      "bytes": 4618
+    },
+    {
+      "groupe": "yose-power",
+      "status": "ok",
+      "home": "https://yosepower.com/?source=aw&aw_affid=3126073&awc=113160_1797966429_fbb75f803d571b21894fed447d29d7ce",
+      "source": "https://yosepower.com/cdn/shop/files/4faebb5763e91856b5008c8aa10a7e28_5a51c74a-2b4d-42dc-b623-b2c9cbcf6ee8.png?v=1755483844&width=2363",
+      "bytes": 7866
+    },
+    {
+      "groupe": "zosi",
+      "status": "ok",
+      "home": "https://zosisecurity.com/?source=aw&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=Editorial+Content&sv1=affiliate&sv_campaign_id=3126073&awc=54951_1797966430_479e1b7dbba74dc0529f7f32644141cb",
+      "source": "https://zosisecurity.com/cdn/shop/files/ZOSI_LOGO_5b8b7f48-3880-4706-854b-93e17acd1516.png?v=1659408720&width=95",
+      "bytes": 754
+    }
+  ],
+  "skipped": [],
+  "failed": [
+    {
+      "groupe": "acer-ch",
+      "status": "failed",
+      "reason": "no homepage"
+    },
+    {
+      "groupe": "acer",
+      "status": "failed",
+      "reason": "no homepage"
+    },
+    {
+      "groupe": "acer-ie",
+      "status": "failed",
+      "reason": "no homepage"
+    },
+    {
+      "groupe": "aliexpress",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://s.click.aliexpress.com/e/_c3s8Fdah?af=3126073&dp=26009_1797966225_2f9ff1fd47398c101e65ad1634f19fc6&cn=&Afref=https%3A%2F%2Frobot-educatif.info&awc=26009_1797966225_2f9ff1fd47398c101e65ad1634f19fc6",
+      "tried": [
+        "https://s.click.aliexpress.com/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "amazon",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.amazon.fr/",
+      "tried": [
+        "https://www.amazon.fr/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "aosu-life",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.aosu.com/",
+      "tried": []
+    },
+    {
+      "groupe": "av-access",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.avaccess.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=73121_1797966239_1d63187125aadbc5f3d041a01b4ba721&awc=73121_1797966239_1d63187125aadbc5f3d041a01b4ba721",
+      "tried": []
+    },
+    {
+      "groupe": "azurefilm-technologies-am",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://azurefilm.com/?source=aw&aw_affid=3126073&awc=106471_1797966240_4d81e71c71798d24027ac7657721048c",
+      "tried": []
+    },
+    {
+      "groupe": "bissell",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.bissell.co.uk/?utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=unknown&sv1=affiliate&sv_campaign_id=3126073&awc=110966_1797966245_5b71e3c253c16118d1b03f11b55b9adb",
+      "tried": []
+    },
+    {
+      "groupe": "comet",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.comet.it/?aw_affid=3126073&awc=23030_1797966255_06563d356a6f87c0f3f00cabf11f3fde&utm_source=awin&utm_medium=cpa&utm_campaign=https%3A%2F%2Frobot-educatif.info",
+      "tried": []
+    },
+    {
+      "groupe": "cultura",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.cultura.com/?source=aw&utm_source=affiliation&utm_medium=Editorial+Content&utm_campaign=https%3A%2F%2Frobot-educatif.info&sv1=affiliate&sv_campaign_id=3126073&awc=113876_1797966263_b369245f68530a63b7455f6cf287f7bd",
+      "tried": []
+    },
+    {
+      "groupe": "druckerpatronenexpress",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.druckerpatronenexpress.de/?sv1=affiliate&sv_campaign_id=3126073&atxs=awg&touchpoint=26955_1797966266_79689ba52f7beaedc49bfd63a3748081&awc=26955_1797966266_79689ba52f7beaedc49bfd63a3748081",
+      "tried": []
+    },
+    {
+      "groupe": "enabot",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.enabot.com/",
+      "tried": [
+        "https://www.enabot.com/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "euronics",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.euronics.de/?utm_source=awin&utm_medium=affiliate&utm_campaign=ad-agents&utm_content=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14433_1797966285_a2dba93cb6b2aa6bf82a2e261e65ea57",
+      "tried": []
+    },
+    {
+      "groupe": "mediamarkt-ch",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.mediamarkt.ch/de/?utm_source=awin&utm_medium=v2-aff&utm_campaign=at%7Cmm%7Crt%7Cv2-aff%7Cpfm%7Cnsp%7Cawin-nat%7Cna%7Cd2c%7Cna%7Cmbb06944916&utm_content=mbb06944916&utm_term=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14040_1797966352_996546fa3e21e1d8c12cda7b8ceee5da&gad_source=7&gad_campaignid=16305418453&dclid=COeak87a55gDFe4GaAgdoC0ENg",
+      "tried": []
+    },
+    {
+      "groupe": "mondo-robotics-beni",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.officinafutura.org/",
+      "tried": []
+    },
+    {
+      "groupe": "powerplanet",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.powerplanetonline.com/es?utm_source=awin&utm_medium=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=77138_1797966385_362e6766a9a49d3fa3834534a97da8cf",
+      "tried": [
+        "https://www.powerplanetonline.com/logo.svg",
+        "https://www.powerplanetonline.com/assets/logo.svg",
+        "https://www.powerplanetonline.com/images/logo.svg",
+        "https://www.powerplanetonline.com/logo.png",
+        "https://www.powerplanetonline.com/assets/logo.png"
+      ]
+    },
+    {
+      "groupe": "rowenta",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.rowenta.it/?utm_source=Awin&utm_medium=affiliate_marketing&utm_content=other&utm_campaign=1VVzXe_IT_ROW_NSP_.NSF_.NSSFP_PU_AFFMK_OTHER&sv1=affiliate&sv_campaign_id=3126073&awc=23309_1797966395_a336c843bd19ee13612b968d8657a924",
+      "tried": [
+        "https://www.rowenta.it/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "sharkninja",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.sharkninja.it/?source=aw&utm_source=awin&utm_medium=Robot+%C3%89ducatif&utm_campaign=Robot+%C3%89ducatif&utm_term=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=32299_1797966400_086ee53507996c07bcc43d6d5f79132d",
+      "tried": [
+        "https://www.sharkninja.it/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "stecker-express",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://stex24.com/de/?em_src=affiliate&em_cmp=3126073&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&aw_affid=3126073&awc=27417_1797966408_681e4195cc03551b89b10727d38da639",
+      "tried": []
+    },
+    {
+      "groupe": "stormforce-gaming",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "http://www.stormforcegaming.co.uk/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=24882_1797966410_29dc955cdf1a7cd12da5f62bcc727719",
+      "tried": [
+        "http://www.stormforcegaming.co.uk/logo.svg",
+        "http://www.stormforcegaming.co.uk/assets/logo.svg",
+        "http://www.stormforcegaming.co.uk/images/logo.svg",
+        "http://www.stormforcegaming.co.uk/logo.png",
+        "http://www.stormforcegaming.co.uk/assets/logo.png"
+      ]
+    },
+    {
+      "groupe": "thephonelab",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://thephonelab.nl/?source=aw&sv1=affiliate&sv_campaign_id=3126073&utm_source=awin&awc=125678_1797966415_63b893047a5fd51cfa190737e4418495",
+      "tried": [
+        "https://thephonelab.nl/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "ubuy-be",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.ubuy.com/en/",
+      "tried": []
+    },
+    {
+      "groupe": "ubuy",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.ubuy.com/",
+      "tried": []
+    },
+    {
+      "groupe": "ugovapor",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://ugovapor.com/?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129597_1797966421_c2c6960c7c5be992ef79b5304898715e",
+      "tried": []
+    }
+  ],
+  "all": [
+    {
+      "groupe": "1fodiscount",
+      "status": "ok",
+      "home": "https://www.1fodiscount.com/?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=126615_1797966207_ca778c0866cf700e10a4fb9364202ba7",
+      "source": "https://www.1fodiscount.com/favicon.ico",
+      "bytes": 1830
+    },
+    {
+      "groupe": "3dmakerpro",
+      "status": "ok",
+      "home": "https://eu.store.3dmakerpro.com/?source=aw&utm_source=Deal&utm_medium=Awin&utm_campaign=affiliate_promotion&aw_affid=3126073&awc=70050_1797966207_1d20c8d606a456867ae064bb8cad4157",
+      "source": "https://eu.store.3dmakerpro.com/cdn/shop/files/3dmakerpro_logo_s_ee76331d-a34d-438e-bf56-4779ce663054.png?v=1720682608&width=560",
+      "bytes": 4526
+    },
+    {
+      "groupe": "abacus",
+      "status": "ok",
+      "home": "https://www.abacus.coop/es/home?sv1=affiliate&sv_campaign_id=3126073&awc=34819_1797966207_44d730b24fe5725f8fe482b63520b78a",
+      "source": "https://www.abacus.coop/on/demandware.static/Sites-abacus_es-Site/-/default/dwb572ad73/images/favicon.ico",
+      "bytes": 1938
+    },
+    {
+      "groupe": "acer-ch",
+      "status": "failed",
+      "reason": "no homepage"
+    },
+    {
+      "groupe": "acer",
+      "status": "failed",
+      "reason": "no homepage"
+    },
+    {
+      "groupe": "acer-gadget-partner-newease",
+      "status": "ok",
+      "home": "https://acergadget-store-global.com/?source=aw&awc=128141_1797966207_852bf7e32859d6186ede1142d4620214",
+      "source": "https://acergadget-store-global.com/cdn/shop/files/ACER_AGT_LOGO-1_ca515890-d87d-4bb3-bb59-6ed0f8a768fe.png?v=1788937661&width=663",
+      "bytes": 3200
+    },
+    {
+      "groupe": "acer-ie",
+      "status": "failed",
+      "reason": "no homepage"
+    },
+    {
+      "groupe": "agm-mobile-limited",
+      "status": "ok",
+      "home": "https://www.agmmobile.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=94395_1797966213_9ac270f93791ad20a557e0aa0c658f7f&awc=94395_1797966213_9ac270f93791ad20a557e0aa0c658f7f",
+      "source": "https://www.agmmobile.com/cdn/shop/files/logo_2022_160x.png?v=1651747580",
+      "bytes": 2086
+    },
+    {
+      "groupe": "air-q",
+      "status": "ok",
+      "home": "https://shop.air-q.com/air-Q-kaufen?pk_campaign=AWIN&pk_source=AWIN&sv1=affiliate&sv_campaign_id=3126073&awc=65454_1797966215_f85046fba7a06129dac119828b89267d",
+      "source": "https://shop.air-q.com/bilder/intern/shoplogo/air-Q%20logo%20wei%C3%9F.svg",
+      "bytes": 5252
+    },
+    {
+      "groupe": "airdroid",
+      "status": "ok",
+      "home": "https://www.airdroid.com/cast/?sv1=affiliate&sv_campaign_id=3126073&utm_source=ShareASale&utm_medium=Affiliate&utm_campaign=3126073&sscid=97777_1797966217_6636cec34876875e85170a0a4ca9abc3&awc=97777_1797966217_6636cec34876875e85170a0a4ca9abc3",
+      "source": "https://cdn1.airdroid.com/assets/img/logo/logo_bz-white@2x-7be3df0327.png",
+      "bytes": 4480
+    },
+    {
+      "groupe": "akko",
+      "status": "ok",
+      "home": "https://akkogear.de/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=60241_1797966221_93f94ac76566815bbcfa04d850dfda1a",
+      "source": "https://akkogear.de/cdn/shop/files/Akko-logo-purple-280x80.png?v=1754471818&width=500",
+      "bytes": 2924
+    },
+    {
+      "groupe": "aliexpress",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://s.click.aliexpress.com/e/_c3s8Fdah?af=3126073&dp=26009_1797966225_2f9ff1fd47398c101e65ad1634f19fc6&cn=&Afref=https%3A%2F%2Frobot-educatif.info&awc=26009_1797966225_2f9ff1fd47398c101e65ad1634f19fc6",
+      "tried": [
+        "https://s.click.aliexpress.com/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "allpowers",
+      "status": "ok",
+      "home": "https://iallpowers.fr/?utm_source=aw&aw_affid=3126073&awc=98667_1797966227_c25d81e100e0d1ba5c4aec1c951c58ae",
+      "source": "https://iallpowers.fr/cdn/shop/files/allpowers_logo_500x70_635779ae-89bb-4024-9855-227984ecdd58.png?v=1716952791&width=500",
+      "bytes": 5544
+    },
+    {
+      "groupe": "amazon",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.amazon.fr/",
+      "tried": [
+        "https://www.amazon.fr/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "anker-solix",
+      "status": "ok",
+      "home": "https://www.ankersolix.com/de?source=aw&utm_source=awin&utm_campaign=3126073&utm_content=&utm_medium=affiliate&sv1=affiliate&sv_campaign_id=3126073&awc=32623_1797966229_0369938f08f2acdae31a8896f9522014",
+      "source": "https://www.ankersolix.com/favicon.png",
+      "bytes": 932
+    },
+    {
+      "groupe": "anthbot",
+      "status": "ok",
+      "home": "https://de.anthbot.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=125144_1797966230_2c94484a808bdb3932224a2309a6345a",
+      "source": "https://de.anthbot.com/cdn/shop/files/ANTHBOT_Header_LOGO_white.svg?v=1796805205&width=162",
+      "bytes": 828
+    },
+    {
+      "groupe": "anycubic",
+      "status": "ok",
+      "home": "https://www.anycubic.com/",
+      "source": "https://www.anycubic.com/_nuxt/img/logo.f31bce9.png",
+      "bytes": 1472
+    },
+    {
+      "groupe": "aosu",
+      "status": "ok",
+      "home": "https://awin1.com/closedMerchant.html?mid=84037&aid=3126073",
+      "source": "https://website-assets.awin.com/awin/image/upload/c_limit,w_1200/f_auto/q_auto/v1770217604/awin-new/GtM_SocialShare_General?_a=BBGAGRcN0",
+      "bytes": 2814
+    },
+    {
+      "groupe": "aosu-life",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.aosu.com/",
+      "tried": []
+    },
+    {
+      "groupe": "apolosign",
+      "status": "ok",
+      "home": "https://www.apolosign.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=118701_1797966235_58b4f2316e1e516ee0fe3f422c1fd1f8",
+      "source": "https://www.apolosign.com/cdn/shop/files/Logo_BestFor_Android_v2.png?v=1791539003&width=214",
+      "bytes": 3414
+    },
+    {
+      "groupe": "applian-llc",
+      "status": "ok",
+      "home": "https://applian.com/?utm_source=Shareasale&utm_medium=affiliate&sv1=affiliate&sv_campaign_id=3126073&sscid=87809_1797966235_732fbffd7a0c04a3a9aa2b39d51bc35c&awc=87809_1797966235_732fbffd7a0c04a3a9aa2b39d51bc35c",
+      "source": "https://applian.com/img/logo.svg",
+      "bytes": 1504
+    },
+    {
+      "groupe": "arzopa",
+      "status": "ok",
+      "home": "https://www.arzopa.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&sscid=72861_1797966235_33122d8f597ac498466bb400c37ef8dd&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&awc=72861_1797966235_33122d8f597ac498466bb400c37ef8dd",
+      "source": "https://www.arzopa.com/cdn/shop/files/logo_M.svg?v=1781164456&width=100",
+      "bytes": 2156
+    },
+    {
+      "groupe": "atomstack",
+      "status": "ok",
+      "home": "https://www.atomstack.com/",
+      "source": "https://atomstack.com/cdn/shop/files/logo__1_8.png?height=24&v=1718626559",
+      "bytes": 1330
+    },
+    {
+      "groupe": "autelpilot",
+      "status": "ok",
+      "home": "https://www.autelpilot.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=37618_1797966237_bc12fbbb1ddfc3b848814d1f5cb31d7e&awc=37618_1797966237_bc12fbbb1ddfc3b848814d1f5cb31d7e",
+      "source": "https://www.autelpilot.com/cdn/shop/files/promotion.svg?v=1781682645&width=36",
+      "bytes": 8638
+    },
+    {
+      "groupe": "av-access",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.avaccess.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=73121_1797966239_1d63187125aadbc5f3d041a01b4ba721&awc=73121_1797966239_1d63187125aadbc5f3d041a01b4ba721",
+      "tried": []
+    },
+    {
+      "groupe": "azurefilm-technologies-am",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://azurefilm.com/?source=aw&aw_affid=3126073&awc=106471_1797966240_4d81e71c71798d24027ac7657721048c",
+      "tried": []
+    },
+    {
+      "groupe": "back-to-the-office-ie",
+      "status": "ok",
+      "home": "https://backtotheoffice.ie/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129295_1797966242_15ab5f653a0428841973cd73a2038fd2",
+      "source": "https://backtotheoffice.ie/cdn/shop/files/btto-brand-moccamaster-trim.png?v=1791872389&width=400",
+      "bytes": 3854
+    },
+    {
+      "groupe": "baseus-technology-us-inc",
+      "status": "ok",
+      "home": "https://www.baseus.com/?sv1=affiliate&sv_campaign_id=3126073&utm_source=ShareASale&utm_medium=Affiliate&utm_campaign=3126073_0&sscid=38962_1797966242_871d9ef6489078a2fec068a25b2884c6&awc=38962_1797966242_871d9ef6489078a2fec068a25b2884c6",
+      "source": "https://www.baseus.com/cdn/shop/files/Baseus_Logo_2026_96-96_96x96.png?v=1774507965",
+      "bytes": 2248
+    },
+    {
+      "groupe": "batterie-boutique",
+      "status": "ok",
+      "home": "https://batterie-boutique.fr/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=127825_1797966243_e3c401d4196910b2e37dccb78f3f46bf",
+      "source": "https://batterie-boutique.fr/media/82/26/86/1674122157/batterie-boutique_logo.png?ts=1742981604",
+      "bytes": 20750
+    },
+    {
+      "groupe": "beatbot",
+      "status": "ok",
+      "home": "https://fr.beatbot.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=123172_1797966244_a4dbd47d50c401699b2878f5f1192a14",
+      "source": "https://cdn.shopify.com/s/files/1/0812/9049/4250/files/logo_b70761e6-368d-45f4-914e-136ea75194aa.svg?v=1767610792",
+      "bytes": 936
+    },
+    {
+      "groupe": "bissell",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.bissell.co.uk/?utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=unknown&sv1=affiliate&sv_campaign_id=3126073&awc=110966_1797966245_5b71e3c253c16118d1b03f11b55b9adb",
+      "tried": []
+    },
+    {
+      "groupe": "blazevideo",
+      "status": "ok",
+      "home": "https://www.blazevideos.de/?source=aw&aw_affid=3126073&awc=25962_1797966246_1e0a096fa29eb1f8c4ab14797e95da85",
+      "source": "https://www.blazevideos.de/cdn/shop/files/ae832b5febabbba9378724d3c305061b.png?v=1789435338&width=600",
+      "bytes": 3786
+    },
+    {
+      "groupe": "bluetti",
+      "status": "ok",
+      "home": "https://www.bluettipower.ca/?source=aw&utm_source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=32269_1797966246_8094b121d9c9b371c37a8fc317ceda2e",
+      "source": "https://cdn.shopify.com/s/files/1/0536/3390/8911/files/logo-icon.svg?v=1763970499",
+      "bytes": 1364
+    },
+    {
+      "groupe": "botslab",
+      "status": "ok",
+      "home": "https://www.botslab.com/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=127059_1797966248_86a12335ac44ebea5e3b12ea29dac5d0",
+      "source": "https://www.botslab.com/cdn/shop/files/Botslab_Logo_9to5Toys_PC.png?v=16335700860353073831&width=700",
+      "bytes": 3840
+    },
+    {
+      "groupe": "cambuy",
+      "status": "ok",
+      "home": "https://cambuy.de/?sPartner=awin&sv1=affiliate&sv_campaign_id=3126073&awc=13433_1797966250_4d639d54349a95a85a0d748b25365d6f",
+      "source": "https://cambuy.de/media/1c/12/04/1787226036/cambuy-logo-live.svg?ts=1787226036",
+      "bytes": 4046
+    },
+    {
+      "groupe": "carverall-laser-engraving",
+      "status": "ok",
+      "home": "https://carverall.com/",
+      "source": "https://www.carverall.com/cdn/shop/files/CarverAll_logo_white.png?v=1773217608&width=500",
+      "bytes": 10344
+    },
+    {
+      "groupe": "cheapfixit",
+      "status": "ok",
+      "home": "https://www.cheapfixit.nl/?source=aw&awc=130101_1797966252_d0d68966dbc8b7b219a360b1359db0ae",
+      "source": "https://www.cheapfixit.nl/cdn/shop/t/2/assets/favicon-48.png?v=14845649286454991001787005471",
+      "bytes": 514
+    },
+    {
+      "groupe": "circuitmess",
+      "status": "ok",
+      "home": "https://circuitmess.com/",
+      "source": "https://cdn.shopify.com/oxygen-v2/26721/11674/23840/1497233/build/_assets/logo-SBXMREDX.svg",
+      "bytes": 1366
+    },
+    {
+      "groupe": "comet",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.comet.it/?aw_affid=3126073&awc=23030_1797966255_06563d356a6f87c0f3f00cabf11f3fde&utm_source=awin&utm_medium=cpa&utm_campaign=https%3A%2F%2Frobot-educatif.info",
+      "tried": []
+    },
+    {
+      "groupe": "comspot",
+      "status": "ok",
+      "home": "https://comspot.de/?sv1=affiliate&sv_campaign_id=3126073&awc=16001_1797966256_38afc2bbcfec9fc4a18b77ce66c881cb&sPartner=awin&utm_source=awin&utm_medium=affiliate&utm_content=robot-educatif.info",
+      "source": "https://prod.comspot.de/public/media/63/8a/7a/1755078794/comspot-logo.png?ts=1755078794",
+      "bytes": 1404
+    },
+    {
+      "groupe": "creality",
+      "status": "ok",
+      "home": "https://store.creality.com/de?utm_source=awin&utm_medium=cpa&utm_campaign=de&aw_affid=3126073&awc=32419_1797966257_829e8bffe79c4b6e9a5201113d5415b5",
+      "source": "https://www.creality.com/images/header/creality-logo-black.svg",
+      "bytes": 3624
+    },
+    {
+      "groupe": "creality-3d-technology-llc",
+      "status": "ok",
+      "home": "https://www.crealityfalcon.com/?source=aw&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=Editorial+Content&sscid=69964_1797966257_004e60ddc2571186c82c8b4be31e44e7&awc=69964_1797966257_004e60ddc2571186c82c8b4be31e44e7",
+      "source": "https://www.crealityfalcon.com/cdn/shop/files/crealityfalcon-logo-png_bf4d7a0b-e65e-4317-979a-8b68524e3052.png?v=1711679463",
+      "bytes": 3706
+    },
+    {
+      "groupe": "creality-falcon",
+      "status": "ok",
+      "home": "https://www.crealityfalcon.com/",
+      "source": "https://www.crealityfalcon.com/cdn/shop/files/crealityfalcon-logo-png_bf4d7a0b-e65e-4317-979a-8b68524e3052.png?v=1711679463",
+      "bytes": 3706
+    },
+    {
+      "groupe": "crealityofficialstore",
+      "status": "ok",
+      "home": "https://store.creality.com/?source=aw&aw_affid=3126073&utm_source=awin&utm_medium=cpa&utm_campaign=official&sscid=97013_1797966261_f02a0808959d1aef5ea1154bb4ad5b35&awc=97013_1797966261_f02a0808959d1aef5ea1154bb4ad5b35",
+      "source": "https://www.creality.com/images/header/creality-logo-black.svg",
+      "bytes": 3624
+    },
+    {
+      "groupe": "cultura",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.cultura.com/?source=aw&utm_source=affiliation&utm_medium=Editorial+Content&utm_campaign=https%3A%2F%2Frobot-educatif.info&sv1=affiliate&sv_campaign_id=3126073&awc=113876_1797966263_b369245f68530a63b7455f6cf287f7bd",
+      "tried": []
+    },
+    {
+      "groupe": "cyber-suite-saas",
+      "status": "ok",
+      "home": "https://cybersuite.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=67878_1797966264_c09c90db5118e4fb8c6a5c8b7d07dbc4&awc=67878_1797966264_c09c90db5118e4fb8c6a5c8b7d07dbc4",
+      "source": "https://cybersuite.com/wp-content/uploads/logoNew.png",
+      "bytes": 4500
+    },
+    {
+      "groupe": "datouboss",
+      "status": "ok",
+      "home": "https://us.datouboss.com/?source=aw&awc=127057_1797966264_e860f6ccf0df63203aef04b46a72b148&shpxid=3a6a0996-013a-4682-a5ee-0afcf5b9d900",
+      "source": "https://us.datouboss.com/cdn/shop/files/DATOUBOSS_LOGO.png?v=1766382660&width=360",
+      "bytes": 3918
+    },
+    {
+      "groupe": "digitnow",
+      "status": "ok",
+      "home": "https://digitnowcoupon.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=49901_1797966265_bdb46ad0b024c5f8e93b5b53d6f9711d&awc=49901_1797966265_bdb46ad0b024c5f8e93b5b53d6f9711d",
+      "source": "https://digitnowcoupon.com/cdn/shop/files/120x90.png?v=1689264626&width=600",
+      "bytes": 1354
+    },
+    {
+      "groupe": "druckerpatronenexpress",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.druckerpatronenexpress.de/?sv1=affiliate&sv_campaign_id=3126073&atxs=awg&touchpoint=26955_1797966266_79689ba52f7beaedc49bfd63a3748081&awc=26955_1797966266_79689ba52f7beaedc49bfd63a3748081",
+      "tried": []
+    },
+    {
+      "groupe": "ecoflow",
+      "status": "ok",
+      "home": "https://fr.ecoflow.com/?utm_source=awin&utm_id=3126073_&utm_medium=affiliate&utm_content=ecoflow&sv1=affiliate&sv_campaign_id=3126073&awc=51799_1797966267_e1f3642e4524243ef5dded216e051e69",
+      "source": "https://fr.ecoflow.com/cdn/shop/files/Group_3167_1_5573114b-2d11-4fa1-9045-ce83aa93e5af_300x300.svg?v=1743069863",
+      "bytes": 960
+    },
+    {
+      "groupe": "ecovacs",
+      "status": "ok",
+      "home": "https://www.ecovacs.com/fr/shop?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=131716_1797966269_f5304e024908286c8e41a8195ffecaac",
+      "source": "https://site-static.ecovacs.com/v4/site/logo-light.png",
+      "bytes": 1004
+    },
+    {
+      "groupe": "einstar",
+      "status": "ok",
+      "home": "https://www.einstar.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&sscid=105805_1797966269_9f08e76ab5dd5d0b7ff850d133836f42&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=Editorial+Content&utm_term=&awc=105805_1797966269_9f08e76ab5dd5d0b7ff850d133836f42",
+      "source": "https://www.einstar.com/cdn/shop/files/EINSTAR_Website_logo_280X80_f7725bba-a82d-4ba6-9d94-e41d4893d72b.png?v=1797254117&width=336",
+      "bytes": 4186
+    },
+    {
+      "groupe": "eksa-inc",
+      "status": "ok",
+      "home": "https://www.eksa.net/?sv1=affiliate&sv_campaign_id=3126073&sscid=92427_1797966269_c864e5b7ce0d8899a38dbd21c0187185&awc=92427_1797966269_c864e5b7ce0d8899a38dbd21c0187185",
+      "source": "https://www.eksa.net/cdn/shop/files/logo3.png?v=1691546238&width=32",
+      "bytes": 632
+    },
+    {
+      "groupe": "elegoo",
+      "status": "ok",
+      "home": "https://www.elegoo.com/",
+      "source": "https://www.elegoo.com/cdn/shop/files/Logo_e6b0d316-e2b8-4362-9112-a9b185ebbf9b.png?v=1691652260",
+      "bytes": 6786
+    },
+    {
+      "groupe": "elv-at",
+      "status": "ok",
+      "home": "https://de.elv.com/?sv1=affiliate&sv_campaign_id=3126073&awc=11650_1797966273_8577553bcf2df90a13febc6cf7d56cd3&utm_source=affiliate&utm_medium=banner",
+      "source": "https://de.elv.com/_nuxt/elv-logo-shop.FpyutxrB.svg",
+      "bytes": 5586
+    },
+    {
+      "groupe": "elv-ch",
+      "status": "ok",
+      "home": "https://ch.elv.com/?sv1=affiliate&sv_campaign_id=3126073&awc=12513_1797966275_0f620f7c5ae701ef6d1ad1fda6eb8b7f&utm_source=affiliate&utm_medium=banner",
+      "source": "https://ch.elv.com/_nuxt/elv-logo-shop.FpyutxrB.svg",
+      "bytes": 5586
+    },
+    {
+      "groupe": "elv",
+      "status": "ok",
+      "home": "https://de.elv.com/?sv1=affiliate&sv_campaign_id=3126073&awc=11447_1797966275_b5090cfff74b79e053dce1ffa81b6e40&utm_source=affiliate&utm_medium=banner",
+      "source": "https://de.elv.com/_nuxt/elv-logo-shop.FpyutxrB.svg",
+      "bytes": 5586
+    },
+    {
+      "groupe": "enabot",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.enabot.com/",
+      "tried": [
+        "https://www.enabot.com/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "eompos-com",
+      "status": "ok",
+      "home": "https://www.eompos.com/",
+      "source": "https://eompos.com/cdn/shop/files/square_logo_6e9791d1-0bbd-4e49-bdee-a2146bb357d5.svg?v=1787437690&width=500",
+      "bytes": 1868
+    },
+    {
+      "groupe": "esseeffe",
+      "status": "ok",
+      "home": "https://www.esseeffe.com/",
+      "source": "https://www.esseeffe.com/templates/img/logo.png",
+      "bytes": 326
+    },
+    {
+      "groupe": "eurekakids",
+      "status": "ok",
+      "home": "https://www.eurekakids.es/?source=aw&awc=131482_1797966282_758921fa48b37be50e8f760717276a6d",
+      "source": "https://www.eurekakids.es/cdnassets/logo_marcas_ekk.svg",
+      "bytes": 2424
+    },
+    {
+      "groupe": "euronics",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.euronics.de/?utm_source=awin&utm_medium=affiliate&utm_campaign=ad-agents&utm_content=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14433_1797966285_a2dba93cb6b2aa6bf82a2e261e65ea57",
+      "tried": []
+    },
+    {
+      "groupe": "fast-technology-limited",
+      "status": "ok",
+      "home": "https://fastestvpn.com/pro-lifetime-deal?sv1=affiliate&sv_campaign_id=3126073&sscid=90211_1797966286_8a3b29408dd99d6000b687cc0f09773a&awc=90211_1797966286_8a3b29408dd99d6000b687cc0f09773a&a=1&a_aid=5c5c2a7dc0813",
+      "source": "https://fastestvpn.com/themes/v2/images/logoLatest.png",
+      "bytes": 2746
+    },
+    {
+      "groupe": "fitbag",
+      "status": "ok",
+      "home": "https://www.fitbag.com/?utm_source=awin&awc=123940_1797966286_0eb9556dec39d8c4f12b17feca82ad76",
+      "source": "https://www.fitbag.com/bilder/intern/shoplogo/fitbag-logo.jpg",
+      "bytes": 3668
+    },
+    {
+      "groupe": "gardepro",
+      "status": "ok",
+      "home": "https://gardepro.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=49085_1797966286_e9d708159625e051c1a6bdc8ab6db78f&awc=49085_1797966286_e9d708159625e051c1a6bdc8ab6db78f",
+      "source": "https://gardepro.com/cdn/shop/files/GardePro_Shopify_Logo.webp?v=1788165619&width=600",
+      "bytes": 9444
+    },
+    {
+      "groupe": "gearvita",
+      "status": "ok",
+      "home": "https://gearvita.com/?source=aw&awc=126875_1797966290_508f03be6b9352e60957c3daa0c76e7a",
+      "source": "https://gearvita.com/cdn/shop/files/gearvita-logo-trans.png?crop=center&height=32&v=1776130426&width=32",
+      "bytes": 798
+    },
+    {
+      "groupe": "geekbuying",
+      "status": "ok",
+      "home": "https://www.geekbuying.com/?sv1=affiliate&sv_campaign_id=3126073&source=ShareASale&utm_source=ShareASale&utm_content=3126073&clickid=88345_1797966291_bfa1e8578913d67481d5362d548d63b2&sscid=88345_1797966291_bfa1e8578913d67481d5362d548d63b2&awc=88345_1797966291_bfa1e8578913d67481d5362d548d63b2",
+      "source": "https://www.geekbuying.com/apple-touch-icon.png",
+      "bytes": 2368
+    },
+    {
+      "groupe": "geekom",
+      "status": "ok",
+      "home": "https://www.geekom.fr/?sv1=affiliate&sv_campaign_id=3126073&source=aw&sscid=97677_1797966292_cb9ad8f74da381102b98e05df0321624&awc=97677_1797966292_cb9ad8f74da381102b98e05df0321624",
+      "source": "https://www.geekom.fr/wp-content/uploads/2024/05/logo.svg",
+      "bytes": 870
+    },
+    {
+      "groupe": "geekvape",
+      "status": "ok",
+      "home": "https://store.geekvape.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=55941_1797966293_6b0b8b97efbf3902f6895f1c654c77a8&awc=55941_1797966293_6b0b8b97efbf3902f6895f1c654c77a8",
+      "source": "https://www.geekvape.com/wp-content/uploads/2025/10/logo-10th.png",
+      "bytes": 2450
+    },
+    {
+      "groupe": "getdigital",
+      "status": "ok",
+      "home": "https://www.getdigital.de/?source=aw&publisherid=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14854_1797966296_d7ee5370b2ca60588a41b43bcc475cdd&her=affilinet",
+      "source": "https://www.getdigital.de/cdn/shop/files/getdigital-logo-main-v1_330x130.png?v=1714217229",
+      "bytes": 13486
+    },
+    {
+      "groupe": "getgoods",
+      "status": "ok",
+      "home": "https://www.getgoods.com/?ref=39&PublisherID=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=17430_1797966296_22a0f7620b1e1393e4b29416cef9e8d6",
+      "source": "https://www.getgoods.com/favicon.ico",
+      "bytes": 422
+    },
+    {
+      "groupe": "gl-technologies-hong-kong-limited",
+      "status": "ok",
+      "home": "https://www.gl-inet.com/en-us?source=aw&sv1=affiliate&sv_campaign_id=3126073&sscid=80509_1797966300_c6947c7afb9bebf436db5ba8143a5ade&awc=80509_1797966300_c6947c7afb9bebf436db5ba8143a5ade",
+      "source": "https://www.gl-inet.com/cdn/shop/files/GL-iNet_logo_1_db079dc3-0b1a-40bf-9328-9813e4d51736.png?v=1765267991&width=400",
+      "bytes": 6946
+    },
+    {
+      "groupe": "gl-inet",
+      "status": "ok",
+      "home": "https://www.gl-inet.com/en-us?source=aw&sv1=affiliate&sv_campaign_id=3126073&sscid=80509_1797966303_de3bcd7721e2cbf2efa2e3ead3c47d74&awc=80509_1797966303_de3bcd7721e2cbf2efa2e3ead3c47d74",
+      "source": "https://www.gl-inet.com/cdn/shop/files/GL-iNet_logo_1_db079dc3-0b1a-40bf-9328-9813e4d51736.png?v=1765267991&width=400",
+      "bytes": 6946
+    },
+    {
+      "groupe": "gmk-tec-mini-pc",
+      "status": "ok",
+      "home": "https://www.gmktec.com/?sv1=affiliate&sv_campaign_id=3126073&source=aw&sscid=45751_1797966303_e28773e2ccb4c33250c3b49b987dbbaf&awc=45751_1797966303_e28773e2ccb4c33250c3b49b987dbbaf",
+      "source": "https://www.gmktec.com/cdn/shop/files/20241126175344.png?crop=center&height=32&v=1764076753&width=32",
+      "bytes": 490
+    },
+    {
+      "groupe": "goldenegg-usa",
+      "status": "ok",
+      "home": "https://goldeneggusa.com/?source=aw&awc=132029_1797966305_db53cebd5a9f350eb53afe23d606e726",
+      "source": "https://goldeneggusa.com/cdn/shop/t/129/assets/v2-logo.png?v=157101889508949271561794868906",
+      "bytes": 15026
+    },
+    {
+      "groupe": "growatt",
+      "status": "ok",
+      "home": "https://www.growatt.com/",
+      "source": "https://www.growatt.com/upload/image/20221209/2de92e8b46b7c43f44563116eeefa047.png?raw=%E9%80%86%E5%8F%98%E5%99%A8.png",
+      "bytes": 1332
+    },
+    {
+      "groupe": "gsmnet",
+      "status": "ok",
+      "home": "https://gsmnet.de/?sv1=affiliate&sv_campaign_id=3126073&source=aw&awc=127701_1797966308_9db3da613bb05d17ad3174be1399f5ee",
+      "source": "https://gsmnet.de/cdn/shop/files/gsmnet_logo_19years_animation.gif?v=1783433420&width=600",
+      "bytes": 2656
+    },
+    {
+      "groupe": "handy24zubehor",
+      "status": "ok",
+      "home": "https://h24z.de/?source=aw&utm_source=awin&awc=131018_1797966309_04262d9ee73c7f9930203e0a430a1dac",
+      "source": "https://cdn.shopify.com/s/files/1/0615/1494/0607/files/h24zlogo.png?v=1676753956",
+      "bytes": 1754
+    },
+    {
+      "groupe": "hannto-technology-co-ltd",
+      "status": "ok",
+      "home": "https://www.liene-life.com/?sv1=affiliate&sv_campaign_id=3126073&source=aw&sscid=109898_1797966309_1477cc1e9bf118823bddfa79e61004b1&awc=109898_1797966309_1477cc1e9bf118823bddfa79e61004b1",
+      "source": "https://www.liene-life.com/cdn/shop/files/liene_logo-20260225.png?v=1790666206&width=420",
+      "bytes": 4950
+    },
+    {
+      "groupe": "hero-wars-france",
+      "status": "ok",
+      "home": "https://www.hero-wars.com/landings/loot13a/?nx_source=adx_affise.Awin.Hero+Wars+Web+AWIN.+Loot.pt-3126073.cid-Hero+Wars+Web+AWIN.+Loot&aff_click=6b2ac9e90f457a0001fb1413&pid=1761&custom2=Awin&custom3=Hero+Wars+Web+AWIN.+Loot&custom4=3126073&offer_id=276",
+      "source": "https://static.hero-wars.com/i/hw-web/v2/2277462/images/promo/titans_green/login_titans_logo_youtube.png",
+      "bytes": 2378
+    },
+    {
+      "groupe": "hero-wars-germany",
+      "status": "ok",
+      "home": "https://www.hero-wars.com/landings/loot13a/?nx_source=adx_affise.Awin.Hero+Wars+Web+AWIN.+Loot.pt-3126073.cid-Hero+Wars+Web+AWIN.+Loot&aff_click=6b2ac9e9a2fe820001829e3b&pid=1761&custom2=Awin&custom3=Hero+Wars+Web+AWIN.+Loot&custom4=3126073&offer_id=276",
+      "source": "https://static.hero-wars.com/i/hw-web/v2/2277462/images/promo/titans_green/login_titans_logo_youtube.png",
+      "bytes": 2378
+    },
+    {
+      "groupe": "hifi-regler",
+      "status": "ok",
+      "home": "https://www.hifi-regler.de/",
+      "source": "https://www.hifi-regler.de/images_c/fm/manufacturer/advance_paris/logos/advance-paris.a100x45.png",
+      "bytes": 976
+    },
+    {
+      "groupe": "hm-sat-de-heimkino-und-satelliten-technik",
+      "status": "ok",
+      "home": "https://www.hm-sat-shop.de/?sv1=affiliate&sv_campaign_id=3126073&awc=14698_1797966315_87eb9f8a17d056c5851fcf578793ce6e",
+      "source": "https://www.hm-sat-shop.de/media/8f/ee/cc/1697123328/hm-sat-Logo_blau.svg?ts=1697123328",
+      "bytes": 4858
+    },
+    {
+      "groupe": "hong-kong-growatt-new-energy-co-ltd",
+      "status": "ok",
+      "home": "https://us.growattstore.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=98001_1797966318_d46daa042267428b85f1fb5fd6c89a1a&awc=98001_1797966318_d46daa042267428b85f1fb5fd6c89a1a",
+      "source": "https://us.growattstore.com/cdn/shop/files/favicon_32x32.png?v=1632895999",
+      "bytes": 714
+    },
+    {
+      "groupe": "hongkong-elegoo-technology-limited",
+      "status": "ok",
+      "home": "https://www.elegoo.com/?source=aw&utm_source=awin&utm_campaign=3126073&utm_medium=referral&sscid=61127_1797966319_f79283a8a8b4116c80a8268d5e0cd8f7&sv1=affiliate&sv_campaign_id=3126073&awc=61127_1797966319_f79283a8a8b4116c80a8268d5e0cd8f7",
+      "source": "https://www.elegoo.com/cdn/shop/files/Logo_e6b0d316-e2b8-4362-9112-a9b185ebbf9b.png?v=1691652260",
+      "bytes": 6786
+    },
+    {
+      "groupe": "honiture",
+      "status": "ok",
+      "home": "https://honiture.com/?source=aw&utmid=3126073&utm_campaign=affiliate&aw_affid=3126073&awc=116377_1797966320_e87617b10969544b5465be574aa53350",
+      "source": "http://honiture.com/cdn/shop/files/honiture-logo.jpg?v=1764915451",
+      "bytes": 2540
+    },
+    {
+      "groupe": "iegeek",
+      "status": "ok",
+      "home": "https://es.iegeek.com/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129593_1797966324_9821720696254fed37be0b3f067a4803",
+      "source": "https://es.iegeek.com/cdn/shop/t/26/assets/iegeek-logo.png?v=108748015180287738931797240544",
+      "bytes": 2414
+    },
+    {
+      "groupe": "ikier",
+      "status": "ok",
+      "home": "https://www.ikier.com/",
+      "source": "https://www.ikier.com/cdn/shop/files/IKIER_LOGO.png?v=1754468159&width=90",
+      "bytes": 1404
+    },
+    {
+      "groupe": "imou",
+      "status": "ok",
+      "home": "https://store.imou.com/de-de/?sv1=affiliate&sv_campaign_id=3126073&utm_source=awin&source=aw&awc=125816_1797966326_a74f1f1f9278ad7b97c5020d2177eb66",
+      "source": "https://store.imou.com/cdn/shop/files/Logo-1_5118633b-d67d-40bc-b92b-a019760f4d75.png?v=1680084312&width=96",
+      "bytes": 1368
+    },
+    {
+      "groupe": "inffni",
+      "status": "ok",
+      "home": "https://www.inffnitech.com/?source=aw&awc=126973_1797966326_f312f12516f12c35466ac57b6fa02fe1",
+      "source": "https://www.inffnitech.com/cdn/shop/files/LOGO_a7d87786-28e1-4e27-bb80-d709cb6e2172.png?height=20&v=1779241681",
+      "bytes": 966
+    },
+    {
+      "groupe": "ingnok",
+      "status": "ok",
+      "home": "https://www.ingnok.com/?source=aw&utm_source=awin&awc=123234_1797966327_d755144c562022b85202d26cc314fd4a",
+      "source": "https://www.ingnok.com/cdn/shop/files/logo1_1_2.png?v=1760685780&width=500",
+      "bytes": 10068
+    },
+    {
+      "groupe": "irobot",
+      "status": "ok",
+      "home": "https://www.irobot.it/?sv1=affiliate&sv_campaign_id=3126073&utm_source=awin&awc=21287_1797966328_211ced5cde14ccacfa94be25be13a94d",
+      "source": "https://images.nital.it/irobot/site/logo.svg",
+      "bytes": 1702
+    },
+    {
+      "groupe": "it-versand-com-de-at",
+      "status": "ok",
+      "home": "https://it-versand.com/?utm_campaign=828a8f&utm_source=shareable_link&sv1=affiliate&sv_campaign_id=3126073&source=aw&utm_source=awin&awc=121708_1797966328_e3f4301073c490a6b75b520324a1f795",
+      "source": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/logo-it-versand-com-rechteck-frei.jpg?v=1754042738",
+      "bytes": 7284
+    },
+    {
+      "groupe": "jubee",
+      "status": "ok",
+      "home": "https://jubee.de/?source=aw&utm_source=awin&awc=128871_1797966332_63160b19cf4b1621ff3a0acc45ead738",
+      "source": "https://jubee.de/media/fb/50/cb/1616075034/jubeeFinal.png?ts=1665146094",
+      "bytes": 9240
+    },
+    {
+      "groupe": "juguetesonline",
+      "status": "ok",
+      "home": "https://www.juguetesonline.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=112796_1797966333_cb2748c71fcbd6bd2f5f49b2c2236c6e",
+      "source": "https://www.juguetesonline.com/cdn/shop/files/LOGO_JON_ES.png?v=1769010721&width=200",
+      "bytes": 3148
+    },
+    {
+      "groupe": "kaspersky",
+      "status": "ok",
+      "home": "https://www.kaspersky.fr/?reseller=fr__acq_ona_afm__all_b2c_awin_affiliatelink_______&utm_source=awin&utm_medium=banner&utm_campaign=bau&sv1=affiliate&sv_campaign_id=3126073&awc=19485_1797966333_9298e4598eff4ba2975453ebf7dcde7b",
+      "source": "https://content.kaspersky-labs.com/fm/site-editor/94/94f88a4f0bf967cb09b68668fb2b4c7f/processed/uk-q93.png",
+      "bytes": 3378
+    },
+    {
+      "groupe": "kawa-electronics",
+      "status": "ok",
+      "home": "https://www.kawa-in.com/products/kawa-t6-pro?sv1=affiliate&sv_campaign_id=3126073&sscid=70837_1797966337_11afb96a3609d1045fe41727a6f12330&awc=70837_1797966337_11afb96a3609d1045fe41727a6f12330",
+      "source": "https://www.kawa-in.com/cdn/shop/files/logo_2150b735-98c0-4cea-9c3f-00a808884338.png?v=1659002283&width=600",
+      "bytes": 10246
+    },
+    {
+      "groupe": "keysfan",
+      "status": "ok",
+      "home": "https://www.keysfan.com/software.html?ksf=sasksf&sv1=affiliate&sv_campaign_id=3126073&source=aw&sscid=96189_1797966339_d6b63c97e434984b15b07086bd9bd053&awc=96189_1797966339_d6b63c97e434984b15b07086bd9bd053",
+      "source": "https://www.keysfan.com/media/rokanthemes/stickylogo/websites/1/210916-keysfan-logo_2.png",
+      "bytes": 2656
+    },
+    {
+      "groupe": "keysoff",
+      "status": "ok",
+      "home": "https://www.keysoff.com/software.html?kso=saskso&sv1=affiliate&sv_campaign_id=3126073&sscid=92657_1797966343_b9f79d10bab7b55ce696c6894aa3050e&awc=92657_1797966343_b9f79d10bab7b55ce696c6894aa3050e",
+      "source": "https://www.keysoff.com/media/logo/websites/1/2505082-KeysOff-logo.png",
+      "bytes": 6866
+    },
+    {
+      "groupe": "lagenio",
+      "status": "ok",
+      "home": "https://lagenio.com/?source=aw&awc=118735_1797966345_21b87baa8d686b9710a65160a5277a8e",
+      "source": "https://lagenio.com/cdn/shop/files/LOGO2.png?v=1735894383&width=1267",
+      "bytes": 7712
+    },
+    {
+      "groupe": "layerline",
+      "status": "ok",
+      "home": "https://layerline.io/?utm_source=awin&utm_id=3126073_&utm_campaign=affiliate&awc=127141_1797966346_feeec9622582524a86a9e5f8cf2d8900",
+      "source": "https://layerline.io/favicon.png",
+      "bytes": 3944
+    },
+    {
+      "groupe": "lockin",
+      "status": "ok",
+      "home": "https://awin1.com/closedMerchant.html?mid=115963&aid=3126073",
+      "source": "https://website-assets.awin.com/awin/image/upload/c_limit,w_1200/f_auto/q_auto/v1770217604/awin-new/GtM_SocialShare_General?_a=BBGAGRcN0",
+      "bytes": 2814
+    },
+    {
+      "groupe": "mactrade-apple-store",
+      "status": "ok",
+      "home": "https://www.mactrade.de/?sv1=affiliate&sv_campaign_id=3126073&awc=13737_1797966350_c8eb31e98c2ebee83c99d62f6b4fc135&utm_source=Awin&utm_medium=3126073&utm_content=robot-educatif.info&utm_campaign=",
+      "source": "https://www.mactrade.de/bundles/ammactrade/storefront/assets/images/logo_apple-autorisierter-haendler.svg?1791344186",
+      "bytes": 3220
+    },
+    {
+      "groupe": "makerfire",
+      "status": "ok",
+      "home": "https://shop.makerfire.com/?source=aw&awc=127267_1797966351_2ea69f194bf9e760e942cf8285be6125",
+      "source": "https://shop.makerfire.com/cdn/shop/files/MAKERFIRE_LOGO_ff6e4146-bc5a-4c3c-9bed-304fba221eed.avif?crop=center&height=32&v=1781269446&width=32",
+      "bytes": 846
+    },
+    {
+      "groupe": "mediamarkt-ch",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.mediamarkt.ch/de/?utm_source=awin&utm_medium=v2-aff&utm_campaign=at%7Cmm%7Crt%7Cv2-aff%7Cpfm%7Cnsp%7Cawin-nat%7Cna%7Cd2c%7Cna%7Cmbb06944916&utm_content=mbb06944916&utm_term=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14040_1797966352_996546fa3e21e1d8c12cda7b8ceee5da&gad_source=7&gad_campaignid=16305418453&dclid=COeak87a55gDFe4GaAgdoC0ENg",
+      "tried": []
+    },
+    {
+      "groupe": "meross-smarthome",
+      "status": "ok",
+      "home": "https://shop.meross.com/?source=aw&aw_affid=3126073&awc=107077_1797966356_49beaa63bd182cf8ce3b83f6bb1d4ba7",
+      "source": "https://shop.meross.com/cdn/shop/files/HomeKit_Meross_Logo_2d3f545a-a895-45a2-a7a2-0baf2e6ee8fe.jpg?v=1644477440&width=1200",
+      "bytes": 3404
+    },
+    {
+      "groupe": "mibro",
+      "status": "ok",
+      "home": "https://us.mibrofit.com/?source=aw&awc=131533_1797966356_a47cffd7a1239596ef838f6953660a72&shpxid=abc132d1-37db-4727-9891-060e06404fb2",
+      "source": "https://us.mibrofit.com/cdn/shop/files/LOGO_1_96x96.png?v=1726111063",
+      "bytes": 1554
+    },
+    {
+      "groupe": "minddo-ai",
+      "status": "ok",
+      "home": "https://minddo.ai/?utm_source=awin&utm_id=3126073_&utm_campaign=affiliate&awc=131611_1797966359_776c23f304d014fabe9ed86fa8f674cd",
+      "source": "https://minddo.ai/assets/logo-en.png",
+      "bytes": 7070
+    },
+    {
+      "groupe": "minoston",
+      "status": "ok",
+      "home": "https://minoston.com/?source=aw&utm_source=awin&affiliate=3126073&awc=117721_1797966361_160b7bd03a41c936a31a948fd3da35c0",
+      "source": "https://minoston.com/cdn/shop/files/Favicon.png?crop=center&height=96&v=1793602885&width=96",
+      "bytes": 786
+    },
+    {
+      "groupe": "mint-outdoor",
+      "status": "ok",
+      "home": "https://mint-outdoor.com/?source=aw&aw_affid=3126073&awc=114094_1797966362_2cdecc4fa8b3e6d363e17fdd84f0a220",
+      "source": "https://mint-outdoor.com/cdn/shop/files/Mint-outdoor-logo.png?v=1728485020&width=600",
+      "bytes": 9146
+    },
+    {
+      "groupe": "mondo-robotics-beni",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.officinafutura.org/",
+      "tried": []
+    },
+    {
+      "groupe": "moulinex",
+      "status": "ok",
+      "home": "https://www.moulinex.it/?utm_source=Awin&utm_medium=affiliate_marketing&utm_content=other&utm_campaign=1VVzPP_IT_MLX_NSP_.NSF_.NSSFP_PU_AFFMK_OTHER&sv1=affiliate&sv_campaign_id=3126073&awc=9450_1797966363_f8fec7a87282f8f5ddf357ca951726ae",
+      "source": "https://twicpics.moulinex.it/medias/MultifunctionFoodProcessorCategoryHeaderMenuPictoMoulinexV2?context=bWFzdGVyfHJvb3R8ODcyfGltYWdlL3BuZ3xhRGs0TDJnNU9DOHhOVFkwTlRnek5URTJOVGN5Tmk1d2JtY3wyMDFhYjNjOGUwZDQxNjA5NzI4NDE0MGE2OTY2MGRjNGRlNmQzMjhmMjI3ZWYzOWYyZmZhZDY1N2YyYThjNzky",
+      "bytes": 764
+    },
+    {
+      "groupe": "mvolo",
+      "status": "ok",
+      "home": "https://mvolo.nl/?source=aw&utm_source=awin&aw_affid=3126073&awc=77658_1797966364_0269327593589316c5e354bf7f57b6eb",
+      "source": "https://mvolo.nl/cdn/shop/files/led-gezichtsmasker-met-nek-voor-huid-en-decollete-2623582.png?v=1780175711&width=100",
+      "bytes": 1386
+    },
+    {
+      "groupe": "my-mini-maker",
+      "status": "ok",
+      "home": "https://myminimaker.com/?source=aw&aw_affid=3126073&awc=68962_1797966365_87844efb032fa2f15f79dead09a5af06",
+      "source": "https://myminimaker.com/cdn/shop/files/logo_9ddf130a-fd53-46bb-a5ff-15a669e11a62.png?v=1744299263&width=400",
+      "bytes": 1776
+    },
+    {
+      "groupe": "narwal",
+      "status": "ok",
+      "home": "https://fr.narwal.com/?source=aw&utm_source=awin&utm_medium=affiliate&utm_content=3126073&sv1=affiliate&sv_campaign_id=3126073&aw_affid=3126073&awc=114674_1797966367_a0c003bbc7802fa1c1df6253421c60f0",
+      "source": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/Narwal_logo_9e3ef988-1ff8-46a9-8678-15ccf61a52e7.webp?v=1785738477",
+      "bytes": 6676
+    },
+    {
+      "groupe": "netzwerkartikel",
+      "status": "ok",
+      "home": "https://www.netzwerkartikel.de/cgi-bin/shop/netzwerkartikel.pl?t=index&G_AWIN=1?&utm_source=aw&aw_affid=3126073&awc=102989_1797966368_55d6105047a105fba1d1397f78e3cfde",
+      "source": "https://www.netzwerkartikel.de/OBEN/apple-touch-icon.png",
+      "bytes": 2094
+    },
+    {
+      "groupe": "nexters",
+      "status": "ok",
+      "home": "https://nexters.com/",
+      "source": "https://nexters.com/images/gdev-logo.svg",
+      "bytes": 350
+    },
+    {
+      "groupe": "outin-germany",
+      "status": "ok",
+      "home": "https://de.outin.com/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=127821_1797966370_91ce0574d152f37533591019f66c14f1",
+      "source": "https://de.outin.com/cdn/shop/files/20250804-164730.png?v=1754297710&width=96",
+      "bytes": 2118
+    },
+    {
+      "groupe": "paj-gps-es-pt",
+      "status": "ok",
+      "home": "https://www.paj-gps.com/",
+      "source": "https://www.paj-gps.com/wp-content/uploads/2025/12/Main-PAJ-GPS-Logo.svg",
+      "bytes": 1606
+    },
+    {
+      "groupe": "paj-gps-france",
+      "status": "ok",
+      "home": "https://www.paj-gps.com/",
+      "source": "https://www.paj-gps.com/wp-content/uploads/2025/12/Main-PAJ-GPS-Logo.svg",
+      "bytes": 1606
+    },
+    {
+      "groupe": "paj-gps-italy",
+      "status": "ok",
+      "home": "https://www.paj-gps.com/",
+      "source": "https://www.paj-gps.com/wp-content/uploads/2025/12/Main-PAJ-GPS-Logo.svg",
+      "bytes": 1606
+    },
+    {
+      "groupe": "phrozen",
+      "status": "ok",
+      "home": "https://phrozen3d.com/",
+      "source": "https://phrozen3d.com/images/logo.svg",
+      "bytes": 1542
+    },
+    {
+      "groupe": "porton-private-cloud-storage",
+      "status": "ok",
+      "home": "https://www.porton.nl/?ai=3739&source=aw&utm_source=awin&aw_affid=3126073&awc=74942_1797966380_0bae588025f000f57435e3062b478e52",
+      "source": "https://www.porton.nl/images/bookmark_icon_57x57.png",
+      "bytes": 638
+    },
+    {
+      "groupe": "powerplanet",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.powerplanetonline.com/es?utm_source=awin&utm_medium=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=77138_1797966385_362e6766a9a49d3fa3834534a97da8cf",
+      "tried": [
+        "https://www.powerplanetonline.com/logo.svg",
+        "https://www.powerplanetonline.com/assets/logo.svg",
+        "https://www.powerplanetonline.com/images/logo.svg",
+        "https://www.powerplanetonline.com/logo.png",
+        "https://www.powerplanetonline.com/assets/logo.png"
+      ]
+    },
+    {
+      "groupe": "powerup-toys",
+      "status": "ok",
+      "home": "https://www.poweruptoys.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=94797_1797966387_b6fa87e7185c20458345f7aecba063e7&awc=94797_1797966387_b6fa87e7185c20458345f7aecba063e7",
+      "source": "https://www.poweruptoys.com/cdn/shop/files/logo.svg?v=1795417716&width=52",
+      "bytes": 1484
+    },
+    {
+      "groupe": "refoss",
+      "status": "ok",
+      "home": "https://refoss.net/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=123182_1797966388_254938e23d0144c66fd7d2e8aec8da58",
+      "source": "http://refoss.net/cdn/shop/files/refoss-logo-amazon.jpg?crop=center&height=1200&v=1683611344&width=1200",
+      "bytes": 2428
+    },
+    {
+      "groupe": "refurbished",
+      "status": "ok",
+      "home": "https://www.refurbished.nl/?utm_source=awin&source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=112024_1797966388_d57329fab969dc8ff75a68a6dd564271",
+      "source": "https://www.refurbished.nl/themes/refurbished/images/refur.svg",
+      "bytes": 2588
+    },
+    {
+      "groupe": "revolution-soft",
+      "status": "ok",
+      "home": "https://awin1.com/closedMerchant.html?mid=51891&aid=3126073",
+      "source": "https://website-assets.awin.com/awin/image/upload/c_limit,w_1200/f_auto/q_auto/v1770217604/awin-new/GtM_SocialShare_General?_a=BBGAGRcN0",
+      "bytes": 2814
+    },
+    {
+      "groupe": "revopoint-3d-technologies-inc",
+      "status": "ok",
+      "home": "https://www.revopoint3d.com/?sv1=affiliate&sv_campaign_id=3126073&utm_source=shareasale&sscid=73435_1797966390_557412da5885d353d591c337b0ba6db9&awc=73435_1797966390_557412da5885d353d591c337b0ba6db9",
+      "source": "https://www.revopoint3d.com/cdn/shop/files/revo_logo_light.svg?v=1738996874&width=144",
+      "bytes": 2260
+    },
+    {
+      "groupe": "robotime",
+      "status": "ok",
+      "home": "https://www.robotimeonline.com/?sv1=affiliate&sv_campaign_id=3126073&utm_source=Affiliate&utm_medium=Marketing&utm_campaign=ShareASale&sscid=93543_1797966391_1aab2f34ccabf7fc884658e038c49500&awc=93543_1797966391_1aab2f34ccabf7fc884658e038c49500",
+      "source": "https://www.robotimeonline.com/cdn/shop/files/robotime-logo_3da567ec-f3b9-4ed6-9822-47c2cda29cdf.png?v=1732597440&width=467",
+      "bytes": 7574
+    },
+    {
+      "groupe": "rowenta",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.rowenta.it/?utm_source=Awin&utm_medium=affiliate_marketing&utm_content=other&utm_campaign=1VVzXe_IT_ROW_NSP_.NSF_.NSSFP_PU_AFFMK_OTHER&sv1=affiliate&sv_campaign_id=3126073&awc=23309_1797966395_a336c843bd19ee13612b968d8657a924",
+      "tried": [
+        "https://www.rowenta.it/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "sainsmart",
+      "status": "ok",
+      "home": "https://www.sainsmart.com/?sv1=affiliate&sv_campaign_id=3126073&sscid=59085_1797966396_03ed44f47ff406126b320052065cbeb9&awc=59085_1797966396_03ed44f47ff406126b320052065cbeb9",
+      "source": "https://www.sainsmart.com/cdn/shop/files/christmas-2026-home-logo.webp?v=1795422542&width=600",
+      "bytes": 5928
+    },
+    {
+      "groupe": "sharkninja",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.sharkninja.it/?source=aw&utm_source=awin&utm_medium=Robot+%C3%89ducatif&utm_campaign=Robot+%C3%89ducatif&utm_term=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=32299_1797966400_086ee53507996c07bcc43d6d5f79132d",
+      "tried": [
+        "https://www.sharkninja.it/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "shelly",
+      "status": "ok",
+      "home": "https://www.shelly.com/?source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=128973_1797966400_18cd57f45ad3bd6f66dde4c136db1686",
+      "source": "https://www.shelly.com/cdn/shop/files/shelly_logo_sq.png?crop=center&height=48&v=1724856658&width=48",
+      "bytes": 1202
+    },
+    {
+      "groupe": "shifter",
+      "status": "ok",
+      "home": "https://www.shifter.shop/?utm_source=awin&utm_medium=affiliate&utm_content=robot-educatif.info&sv1=affiliate&sv_campaign_id=3126073&awc=16937_1797966401_9d6f6d48cadcee75cbe1161fa6a3df08&sPartner=awin&utm_source=awin&utm_medium=affiliate&utm_content=robot-educatif.info",
+      "source": "https://www.shifter.shop/themes/Frontend/ShifterRelaunch/frontend/_public/src/img/logos/shifter-logo-neu.png",
+      "bytes": 2026
+    },
+    {
+      "groupe": "shining-3d",
+      "status": "ok",
+      "home": "https://www.shining3d.com/",
+      "source": "https://www.shining3d.com/hs-fs/hubfs/shining%203d%20homepage%20logo.png?width=213&name=shining%203d%20homepage%20logo.png",
+      "bytes": 2238
+    },
+    {
+      "groupe": "sk-led",
+      "status": "ok",
+      "home": "https://sk-led.com/?source=aw&awc=120289_1797966404_6061fa7e013cf2ae0e42e0365ba93879",
+      "source": "https://sk-led.com/media/c7/c1/e6/1753966044/SK-LEDLogomain.png?ts=1754581965",
+      "bytes": 3640
+    },
+    {
+      "groupe": "sparkblocks",
+      "status": "ok",
+      "home": "https://sparkblocks.ca/?source=aw&awc=130419_1797966408_cc9ccf5ca09de27408a2860a8a5cd4dc",
+      "source": "https://sparkblocks.ca/cdn/shop/files/Spark-blocks-logo-gen.png?v=1768073407&width=600",
+      "bytes": 4174
+    },
+    {
+      "groupe": "stecker-express",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://stex24.com/de/?em_src=affiliate&em_cmp=3126073&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&aw_affid=3126073&awc=27417_1797966408_681e4195cc03551b89b10727d38da639",
+      "tried": []
+    },
+    {
+      "groupe": "stepmotech",
+      "status": "ok",
+      "home": "https://awin1.com/closedMerchant.html?mid=116843&aid=3126073",
+      "source": "https://website-assets.awin.com/awin/image/upload/c_limit,w_1200/f_auto/q_auto/v1770217604/awin-new/GtM_SocialShare_General?_a=BBGAGRcN0",
+      "bytes": 2814
+    },
+    {
+      "groupe": "stormforce-gaming",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "http://www.stormforcegaming.co.uk/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=24882_1797966410_29dc955cdf1a7cd12da5f62bcc727719",
+      "tried": [
+        "http://www.stormforcegaming.co.uk/logo.svg",
+        "http://www.stormforcegaming.co.uk/assets/logo.svg",
+        "http://www.stormforcegaming.co.uk/images/logo.svg",
+        "http://www.stormforcegaming.co.uk/logo.png",
+        "http://www.stormforcegaming.co.uk/assets/logo.png"
+      ]
+    },
+    {
+      "groupe": "technaxx",
+      "status": "ok",
+      "home": "https://shop-technaxx.com/?source=aw&sv1=affiliate&sv_campaign_id=3126073&awc=131150_1797966411_70f53fcc69e0cee3b62316b801af485d&shpxid=003f74e4-e979-4324-b1bc-a7c1a506df75",
+      "source": "https://shop-technaxx.com/cdn/shop/files/logo_2_32x32.png?v=1694706659",
+      "bytes": 192
+    },
+    {
+      "groupe": "tesmart",
+      "status": "ok",
+      "home": "https://tesmart.de/?awin=source&sv1=affiliate&sv_campaign_id=3126073&awc=100407_1797966412_e62e6fd75b8cc9a4152592c2d848c550",
+      "source": "https://cdn.shopify.com/extensions/01a29db8-577e-7d47-a342-00b7b42b0dde/eu-widerruf-button-123-59d1c0f0a4e56bb3e41c79e02f049f46d11be60037d2bcc40c264c257b9b26b9/assets/withdrawal_logo_128px.png",
+      "bytes": 4182
+    },
+    {
+      "groupe": "tessan",
+      "status": "ok",
+      "home": "https://tessan.com/?source=aw&utm_source=awin&awc=122030_1797966414_cdaf74ae8c7a3b3d49effb578482afe3",
+      "source": "https://tessan.com/cdn/shop/files/logo180x45_280x.png?v=1701763159",
+      "bytes": 1438
+    },
+    {
+      "groupe": "thephonelab",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://thephonelab.nl/?source=aw&sv1=affiliate&sv_campaign_id=3126073&utm_source=awin&awc=125678_1797966415_63b893047a5fd51cfa190737e4418495",
+      "tried": [
+        "https://thephonelab.nl/favicon.ico"
+      ]
+    },
+    {
+      "groupe": "toolmacher",
+      "status": "ok",
+      "home": "https://toolmacher.com/?source=aw&awc=120988_1797966417_77f09af3b3a22ca6b8e3b1328cd59ecd",
+      "source": "https://toolmacher.com/cdn/shop/files/BF_Media_Brands_FOL_Logo.png?v=1757713582&width=400",
+      "bytes": 4844
+    },
+    {
+      "groupe": "torro",
+      "status": "ok",
+      "home": "https://torro-de.com/?sv1=affiliate&sv_campaign_id=3126073&source=aw&utm_source=awin&aw_affid=3126073&awc=117937_1797966418_72fe5c05cb7412ca4b8f579fd0379ad1",
+      "source": "https://torro-de.com/cdn/shop/t/24/assets/torro-favicon_32x32.png?v=73223052638735919011793961680",
+      "bytes": 518
+    },
+    {
+      "groupe": "ubuy-be",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.ubuy.com/en/",
+      "tried": []
+    },
+    {
+      "groupe": "ubuy",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://www.ubuy.com/",
+      "tried": []
+    },
+    {
+      "groupe": "ugovaper",
+      "status": "ok",
+      "home": "https://www.ugovaper.com/?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129591_1797966421_76e64b3e7cc577134551e3cdae66895e",
+      "source": "https://www.ugovaper.com/designs/default/empty_loading.png?v=51ba92483a4282450a82bd1e58a7b541122312",
+      "bytes": 246
+    },
+    {
+      "groupe": "ugovapor",
+      "status": "failed",
+      "reason": "no usable logo",
+      "home": "https://ugovapor.com/?utm_source=awin&sv1=affiliate&sv_campaign_id=3126073&awc=129597_1797966421_c2c6960c7c5be992ef79b5304898715e",
+      "tried": []
+    },
+    {
+      "groupe": "wirkaufens",
+      "status": "ok",
+      "home": "https://wirkaufens.de/?dyntr=WK-DE-Affilinet&utm_source=affilinet&utm_medium=pps&utm_content=0&utm_campaign=3126073&sv1=affiliate&sv_campaign_id=3126073&awc=14133_1797966421_302aac6062cc6aac63b7f64fe86c9060",
+      "source": "https://wirkaufens.de/images/logos/logo-wkfs-by-agan-de.svg?1797959911921",
+      "bytes": 5406
+    },
+    {
+      "groupe": "xppen",
+      "status": "ok",
+      "home": "https://www.storexppen.de/?utm_medium=affiliate&channel=awin&utm_source=awin&utm_content=3126073&clickid=44051_1797966425_91c82c01e7fdec906a73d3d4e8d044cd&sv1=affiliate&sv_campaign_id=3126073&awc=44051_1797966425_91c82c01e7fdec906a73d3d4e8d044cd",
+      "source": "https://resource.xp-pen.com/img/xppen/logomoblie.svg",
+      "bytes": 398
+    },
+    {
+      "groupe": "xrshop-tienda-de-vr-ar-mr-y-ai-glasses",
+      "status": "ok",
+      "home": "https://xrshop.store/?utm_source=awin&aw_affid=3126073&awc=31806_1797966426_398f32b614b970e8668414ef68a58869",
+      "source": "https://xrshop.store/cdn/shop/files/Logo-XRshop_a9bdf643-b213-499c-95b0-6edad8528cd9.png?v=1675854134&width=600",
+      "bytes": 4618
+    },
+    {
+      "groupe": "yose-power",
+      "status": "ok",
+      "home": "https://yosepower.com/?source=aw&aw_affid=3126073&awc=113160_1797966429_fbb75f803d571b21894fed447d29d7ce",
+      "source": "https://yosepower.com/cdn/shop/files/4faebb5763e91856b5008c8aa10a7e28_5a51c74a-2b4d-42dc-b623-b2c9cbcf6ee8.png?v=1755483844&width=2363",
+      "bytes": 7866
+    },
+    {
+      "groupe": "zosi",
+      "status": "ok",
+      "home": "https://zosisecurity.com/?source=aw&utm_source=awin&utm_medium=affiliate&utm_campaign=3126073&utm_content=Editorial+Content&sv1=affiliate&sv_campaign_id=3126073&awc=54951_1797966430_479e1b7dbba74dc0529f7f32644141cb",
+      "source": "https://zosisecurity.com/cdn/shop/files/ZOSI_LOGO_5b8b7f48-3880-4706-854b-93e17acd1516.png?v=1659408720&width=95",
+      "bytes": 754
+    }
+  ]
+}

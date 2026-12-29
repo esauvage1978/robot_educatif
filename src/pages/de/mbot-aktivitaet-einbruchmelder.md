@@ -14,7 +14,7 @@ faqSchema:
   - question: "Doppelzählen der Intrusionen vermeiden?"
     answer: "Nach dem Alarm etwa 1 Sekunde warten, bevor die Schleife weiterläuft."
 ---
-<nav class="breadcrumb" aria-label="Brotkrümel"><a href="/de/">Startseite</a> · <a href="/de/kategorie/mbot/">mBot</a> · Einbruchmelder</nav>
+<nav class="breadcrumb" aria-label="Brotkrümel"><a href="/de/">Startseite</a> · <a href="/categorie/mbot/">mBot</a> · Einbruchmelder</nav>
 
 <section class="gt-answer">
 <div class="gt-answer__body">

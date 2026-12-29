@@ -2,6 +2,7 @@
 import '../../styles/guide-template.css';
 import AffiliateDisclosure from '../AffiliateDisclosure.astro';
 import GuideIcon from '../guide-template/GuideIcon.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
 import SmartHomeProtocolFilterMatrix from '../SmartHomeProtocolFilterMatrix.astro';
 import SmartHomeInstallCostCalculator from '../SmartHomeInstallCostCalculator.astro';
 import {
@@ -14,6 +15,7 @@ import {
 	hubGoLinks,
 } from '../../data/smartHomeProtocolHub.mjs';
 import EditorialReadAlso from '../EditorialReadAlso.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
 import { PROTOCOL_HUB_PATHS } from '../../data/smartHomeProtocolHub.mjs';
 import { withBase } from '../../lib/siteUrl';
 
@@ -49,17 +51,15 @@ function ecoCell(row, key) {
 	</ul>
 </nav>
 
-<section id="cat-answer" class="gt-answer gt-answer--refonte" aria-labelledby="cat-answer-title">
-	<div class="gt-answer__copy">
-		<div class="gt-answer__head">
-			<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
-			<h2 id="cat-answer-title" class="gt-answer__title">{meta.shortAnswerTitle}</h2>
-		</div>
-		<div class="gt-answer__body">
-			<p set:html={meta.catAnswer} />
-		</div>
-	</div>
-</section>
+<GuideRxmAnswer
+	title={meta.shortAnswerTitle}
+	titleId="cat-answer-title"
+	html={meta.catAnswer}
+	ctaLabel={meta.hubTableTitle}
+	ctaHref="#phh-hubs"
+	ctaProductHref="#phh-calc"
+	ctaProductLabel={meta.calcTitle}
+/>
 
 <section id="phh-hubs">
 	<h2>{meta.hubTableTitle}</h2>
@@ -147,19 +147,12 @@ function ecoCell(row, key) {
 	</div>
 </section>
 
-<section class="gt-readalso" aria-labelledby="phh-readalso-title">
-	<h2 id="phh-readalso-title" class="gt-h2">{meta.readAlsoTitle}</h2>
-	<ul class="gt-readalso__grid">
-		{also.map((link) => (
-			<li>
-				<a class="gt-readalso__card" href={withBase(link.href)}>
-					<span class="gt-readalso__title">{link.title}</span>
-				</a>
-			</li>
-		))}
-	</ul>
-	<EditorialReadAlso pathname={articlePath} />
-</section>
+<GtReadAlsoRxm
+	id="phh-readalso-title"
+	title={meta.readAlsoTitle}
+	cards={also.map((link) => ({ href: link.href, title: link.title }))}
+/>
+<EditorialReadAlso pathname={articlePath} />
 
 <style>
 	.phh-toc {

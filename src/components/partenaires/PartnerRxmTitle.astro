@@ -1,0 +1,25 @@
+---
+interface Props {
+	id: string;
+	title: string;
+	/** Rotations décoratives RXM : y | v | fq | none */
+	tone?: 'y' | 'v' | 'fq' | 'none';
+	icon?: string;
+}
+
+const { id, title, tone = 'y', icon = 'rxc-ti-star' } = Astro.props;
+---
+
+<div class="rx rxm-h">
+	<h2 class:list={['st', tone]} id={id}>
+		<span class="st-bubble">
+			<svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true">
+				<use width="24" height="24" href={`#${icon}`} />
+			</svg>
+		</span>
+		<span class="st-band">{title}</span>
+		<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true">
+			<use href="#rxc-ti-sparks" />
+		</svg>
+	</h2>
+</div>

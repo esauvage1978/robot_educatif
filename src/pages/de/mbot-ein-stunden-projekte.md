@@ -79,9 +79,9 @@ Verketten Sie LED-Sequenz und Abstandsschwelle, wenn die Gruppe schnell vorankom
 
 Wenn Methode und Ideen klar sind, hier das gängigste Material für diese Workshops. Amazon-Preise ändern sich: Prüfen Sie das Angebot am Kauftag.
 
-**Makeblock mBot** — ca. 8–12 Jahre · Scratch und Arduino · schneller Aufbau für einen Workshop · LEDs und Ultraschallsensor passend zu 1-Stunden-Challenges · [Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
+**Makeblock mBot** — ca. 8–12 Jahre · Scratch und Arduino · schneller Aufbau für einen Workshop · LEDs und Ultraschallsensor passend zu 1-Stunden-Challenges · [Amazon.de](/go/az-de-022942ee9b/)
 
-**ELEGOO Penguin Bot** (Budget-Alternative, kein mBot) — ca. 8–14 Jahre · Arduino C · origineller zweibeiniger Roboter für andere Workshop-Formate · [Amazon.de](https://www.amazon.de/dp/B07GVD6GQH?tag=roboteducat00-21)
+**ELEGOO Penguin Bot** (Budget-Alternative, kein mBot) — ca. 8–14 Jahre · Arduino C · origineller zweibeiniger Roboter für andere Workshop-Formate · [Amazon.de](/go/az-de-08fc950eef/)
 
 ## 3. Weiterführendes
 

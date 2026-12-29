@@ -60,8 +60,16 @@ function cleanAmazonUrl(url) {
 	return { url: u, changed };
 }
 
-/** Ids US hors prod, suppression explicite autorisée (revue v3). */
-const REMOVABLE_IDS = ['az-us-1ff0be97a8'];
+/** Ids hors prod, suppression explicite autorisée (revue v3). Ne pas supprimer les ids canoniques sha1(URL tag site). */
+const REMOVABLE_IDS = [
+	// Homepages Awin erronées (mauvais marchand ou affid) — ne pas réintroduire.
+	'aw-113876-bbaf77a8c5',
+	'aw-11447-65e3029c78',
+	'aw-11447-b1e68a60bc',
+	'aw-10951-2d6adea7f3',
+];
+const SITE_AFFID = '3126073';
+const FOREIGN_AFFID = '2818852';
 let removed = 0;
 for (const id of REMOVABLE_IDS) {
 	if (links[id]) {
@@ -91,6 +99,19 @@ for (const [id, entry] of Object.entries(links)) {
 		if (next !== entry.url) {
 			entry.url = next;
 			entry.tag = tag;
+			fixed++;
+		}
+	}
+	if (id.startsWith('aw-') || entry.merchant === 'awin') {
+		const url = entry.url || '';
+		if (
+			entry.affid === FOREIGN_AFFID ||
+			new RegExp(`awinaffid=${FOREIGN_AFFID}|(?:^|[?&])id=${FOREIGN_AFFID}`).test(url)
+		) {
+			entry.url = url
+				.replaceAll(`awinaffid=${FOREIGN_AFFID}`, `awinaffid=${SITE_AFFID}`)
+				.replaceAll(`id=${FOREIGN_AFFID}`, `id=${SITE_AFFID}`);
+			entry.affid = SITE_AFFID;
 			fixed++;
 		}
 	}

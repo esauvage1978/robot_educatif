@@ -1,0 +1,92 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import GuideIcon from '../guide-template/GuideIcon.astro';
+
+interface Illustration {
+	src: string;
+	srcSmall?: string;
+	width: number;
+	height: number;
+	alt: string;
+}
+
+interface Props {
+	title: string;
+	titleId?: string;
+	html: string;
+	illustration?: Illustration;
+	ctaLabel: string;
+	ctaHref: string;
+	ctaProductHref?: string;
+	ctaProductLabel?: string;
+}
+
+const {
+	title,
+	titleId = 'gt-answer-title',
+	html,
+	illustration,
+	ctaLabel,
+	ctaHref,
+	ctaProductHref,
+	ctaProductLabel,
+} = Astro.props;
+
+const ctaHash = ctaHref.startsWith('#');
+const resolvedCta = ctaHash ? ctaHref : withBase(ctaHref);
+---
+
+<section id="cat-answer">
+	<div class="rx">
+		<div class:list={['ans', 'rx-ans', !illustration && 'rxm-noimg']}>
+			<div class="ans-t">
+				<h2 class="st y" id={titleId}>
+					<span class="st-bubble">
+						<svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true">
+							<use width="24" height="24" href="#rxc-ti-watch" />
+						</svg>
+					</span>
+					<span class="st-band">{title}</span>
+					<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true">
+						<use href="#rxc-ti-sparks" />
+					</svg>
+				</h2>
+				<p set:html={html} />
+			</div>
+			{illustration && (
+				<div class="ans-i">
+					<img
+						src={withBase(illustration.src)}
+						srcset={
+							illustration.srcSmall
+								? `${withBase(illustration.srcSmall)} 720w, ${withBase(illustration.src)} 1200w`
+								: undefined
+						}
+						sizes="(max-width: 900px) 92vw, 360px"
+						width={600}
+						height={450}
+						alt={illustration.alt}
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+						data-nozoom
+					/>
+				</div>
+			)}
+		</div>
+	</div>
+	<div class="gt-answer__ctas">
+		{ctaProductHref && ctaProductLabel && (
+			<a
+				class="gp-btn gp-btn--primary gt-answer__cta"
+				href={withBase(ctaProductHref)}
+				rel="sponsored nofollow noopener"
+			>
+				{ctaProductLabel} <GuideIcon name="arrow" size={18} />
+			</a>
+		)}
+		<a class="gp-btn gp-btn--primary gt-answer__cta" href={resolvedCta}>
+			{ctaLabel} <GuideIcon name="arrow" size={18} />
+		</a>
+	</div>
+</section>

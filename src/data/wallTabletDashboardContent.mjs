@@ -1,7 +1,8 @@
 import { amazonSearchUrl } from '../lib/amazonAffiliate.mjs';
+import { goPathForAsinMarket } from '../lib/goAmazonHref.mjs';
 
 function amzDp(asin) {
-	return `https://www.amazon.fr/dp/${asin}?tag=manuso06-21`;
+	return goPathForAsinMarket(asin, 'fr') || amazonSearchUrl('fr', asin);
 }
 
 function amzSearch(q) {

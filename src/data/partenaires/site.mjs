@@ -6,4 +6,6 @@ export const PREFIX = {
   it: '/it/partner/',
   es: '/es/socios/',
   nl: '/nl/partners/',
+  uk: '/uk/partners/',
+  ca: '/ca/partners/',
 };

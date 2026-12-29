@@ -12,7 +12,6 @@ import ArticleTemplateShell from '../components/article-template/ArticleTemplate
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
-import TutorialProductBox from '../components/TutorialProductBox.astro';
 import GuideOfferRail from '../components/GuideOfferRail.astro';
 import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import ChooseRobotBox from '../components/ChooseRobotBox.astro';
@@ -20,7 +19,7 @@ import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
 import PinterestShare from '../components/PinterestShare.astro';
 import ArticleByline from '../components/ArticleByline.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
-import { categoryToSlug } from '../lib/categories';
+import { categoryHref } from '../lib/categories';
 import { resolveHeroImage } from '../lib/contentHeroImage';
 import { resolveArticleImage } from '../lib/articleThumbnail';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
@@ -35,6 +34,8 @@ import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { gscIntentForPath, gscIntentForSlug } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
+import EditorialProductRail from '../components/EditorialProductRail.astro';
+import { editorialMonetizationProductIds } from '../lib/editorialMonetization.mjs';
 
 type Props = CollectionEntry<'blog'>['data'] & {
 	/** Obligatoire pour les articles ; sur les pages type « À propos », laisser vide pour des suggestions générales */
@@ -42,6 +43,8 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	/** Questions/réponses de la FAQ visible (rehype-faq-schema) → JSON-LD FAQPage */
 	faqSchema?: { question: string; answer: string }[];
 	minutes?: number;
+	/** Pas de bannière héros quand l’article a déjà un bloc #cat-answer (alignement guide 5 ans). */
+	hideHeroMedia?: boolean;
 };
 
 const {
@@ -58,6 +61,7 @@ const {
 	articleSlug = '',
 	faqSchema = [],
 	minutes,
+	hideHeroMedia = false,
 } = Astro.props;
 
 // Résoudre l'image pour la bannière et og:image selon les mêmes priorités
@@ -122,8 +126,12 @@ const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntentRaw = articleSlug ? gscIntentForSlug(articleSlug) : gscIntentForPath(Astro.url.pathname);
 /** Pages déjà structurées avec comparatif en tête : conclusion layout seulement. */
-const GSC_LAYOUT_CONCLUSION_ONLY = new Set(['meilleur-robot-programmable-enfant-2026']);
+const GSC_LAYOUT_CONCLUSION_ONLY = new Set([
+	'meilleur-robot-programmable-enfant-2026',
+	'meilleur-robot-programmable-enfant-2027',
+]);
 const conclusionOnly = Boolean(articleSlug && gscIntentRaw && GSC_LAYOUT_CONCLUSION_ONLY.has(articleSlug));
+const editorialAffiliateIds = editorialMonetizationProductIds(Astro.url.pathname);
 const gscIntent = gscIntentRaw
 	? {
 			...gscIntentRaw,
@@ -219,18 +227,18 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 		)}
 	</head>
 
-	<body class="guide-tpl-body">
+	<body class="rxm catalog-pilot rxm-gt guide-tpl-body">
 		<Header />
 		<ArticleTemplateShell
 			lang="fr"
 			title={title}
 			description={description}
 			crumbs={articleSlug ? [{ label: 'Accueil', href: '/' }, { label: 'Blog', href: '/blog/' }, { label: title }] : []}
-			relatedLinks={relatedLinks}
 			proseClass={articleSlug ? `prose--slug-${articleSlug}` : false}
 		>
 			<Fragment slot="byline">
 				<ArticleByline
+					variant="rxm"
 					lang="fr"
 					date={updatedDate ?? pubDate}
 					updated={Boolean(updatedDate)}
@@ -252,7 +260,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 						<ul class="hero-categories gt-cats" aria-label="Catégories de l’article">
 							{categories.map((cat) => (
 								<li>
-									<a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a>
+									<a href={withBase(categoryHref(cat))}>{cat}</a>
 								</li>
 							))}
 						</ul>
@@ -269,12 +277,12 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					)}
 				</Fragment>
 			)}
-			{heroIsImageMetadata && (
+			{heroIsImageMetadata && !hideHeroMedia && (
 				<Fragment slot="media">
 					<Image width={1600} height={760} src={resolvedImageForMeta} alt={title} data-pagefind-meta="image" />
 				</Fragment>
 			)}
-			{!heroIsImageMetadata && heroImagePathWithVersion && (
+			{!hideHeroMedia && !heroIsImageMetadata && heroImagePathWithVersion && (
 				<Fragment slot="media">
 					{illustration ? (
 						<>
@@ -291,19 +299,18 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxm />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxm />}
 			{showCulturaBanners && <CulturaBannerArticle />}
 			<PartenaireNoelEncarts />
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{!gscIntent && editorialAffiliateIds.length > 0 && (
+				<EditorialProductRail productIds={editorialAffiliateIds} lang="fr" />
+			)}
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 			{tutorialProducts && tutorialProducts.length > 0 && (
-				<TutorialProductBox
-					productIds={tutorialProducts}
-					guideUrl={tutorialGuide?.url}
-					guideTitle={tutorialGuide?.title}
-				/>
+				<EditorialProductRail productIds={tutorialProducts} lang="fr" />
 			)}
 			<Fragment slot="readalso">
 				<EditorialReadAlso pathname={Astro.url.pathname} supplementalLinks={relatedLinks} />

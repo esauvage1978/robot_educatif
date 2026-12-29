@@ -101,10 +101,10 @@ Sie brauchen ein Gehirn: die Zentrale [Home Assistant Green](/de/smart-home/home
 
 Der SONOFF ZBDongle-E ist ein USB-Koordinator, der mit ZHA oder Zigbee2MQTT arbeitet und eine externe Antenne hat. Der SONOFF SNZB-02D misst Temperatur und Luftfeuchtigkeit, hat ein kleines Display und läuft mit Batterie. Die TP-Link Tapo P110 ist eine WLAN-Steckdose, die den Verbrauch misst und anfangs ohne Zentrale genutzt werden kann. Suchlinks bei Amazon.de, um den aktuellen Preis und das Modell zu prüfen:
 
-- [Home Assistant Green](https://www.amazon.de/dp/B0CXVKSG19?tag=roboteducat00-21)
-- [SONOFF ZBDongle-E](https://www.amazon.de/dp/B0B6P22YJC?tag=roboteducat00-21)
-- [SONOFF SNZB-02D](https://www.amazon.de/dp/B0BYZP8NK2?tag=roboteducat00-21)
-- [TP-Link Tapo P110](https://www.amazon.de/dp/B0CDCLMC6W?tag=roboteducat00-21)
+- [Home Assistant Green](/go/az-de-3341464c7e/)
+- [SONOFF ZBDongle-E](/go/az-de-268943419b/)
+- [SONOFF SNZB-02D](/go/az-de-017ff8c5c7/)
+- [TP-Link Tapo P110](/go/az-de-0f4ed6d977/)
 
 ### Mit Homey
 
@@ -122,7 +122,7 @@ Wenn Sie ein bestimmtes Projekt im Blick haben (Garage, Rollläden...), wählen 
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee oder WLAN zuerst?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>WLAN ohne Zentrale; Zigbee mit HA/Homey für Batterie-Sensoren und lokale Regeln — [Protokolle](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/).</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie viele Zigbee-Repeater?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oft eine netzbetriebene Steckdose alle 8–10 m; RSSI in ZHA/Z2M messen statt raten.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Marken mischen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Unter Zigbee meist ja — [Kompatibilitätsmatrix](/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/) und ZHA-Listen prüfen.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Erste Automationen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>[Zehn Einstiege](/de/smart-home/erste-smart-home-automatisierungen/) und [Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Erste Automationen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>[Zehn Einstiege](/de/smart-home/erste-smart-home-automatisierungen/) und [Leitfaden](/de/smart-home/einstieg/).</p></div></details>
 </div>
 </section>
 

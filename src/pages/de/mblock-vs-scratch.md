@@ -223,7 +223,7 @@ mBlock erkennt den mBot (Fahrroboter von Makeblock), den mBot2 (die erweiterte F
 
 Der Makeblock mBot ist der übliche erste Roboter für mBlock, etwa für 8 bis 12 Jahre. Er wird in Scratch-artigen Blöcken und in Arduino programmiert. Die Blöcke sind zugänglich, und mehrere Sensoren liegen schon im Kasten. Auf Amazon.de kostet er 89,99 €, Stand 6. November 2026.
 
-[mBot bei Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21) — aktuellen Preis und Angebot prüfen.
+[mBot bei Amazon.de](/go/az-de-022942ee9b/) — aktuellen Preis und Angebot prüfen.
 
 *Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für Sie.*
 

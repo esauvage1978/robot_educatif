@@ -4,12 +4,12 @@ import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 export const COVERAGE_PAGE_PATHS = {
 	fr: '/domotique/simulateur-couverture-zigbee/',
 	en: '/en/smart-home/zigbee-coverage-simulator/',
-	uk: '/uk/smart-home/zigbee-coverage-simulator/',
-	ca: '/ca/smart-home/zigbee-coverage-simulator/',
+	uk: '/en/smart-home/zigbee-coverage-simulator/',
+	ca: '/en/smart-home/zigbee-coverage-simulator/',
 	de: '/de/smart-home/zigbee-reichweiten-simulator/',
 	es: '/es/domotica/simulador-cobertura-zigbee/',
 	it: '/it/domotica/simulatore-copertura-zigbee/',
-	nl: '/nl/domotica/zigbee-bereik-simulator/',
+	nl: '/en/smart-home/zigbee-coverage-simulator/',
 };
 
 const hubFr = '/domotique/';
@@ -329,7 +329,9 @@ export const COVERAGE_UI = {
 		},
 		coord: 'Coordinateur / box',
 		repeater: 'Répéteur',
+		wall: 'Mur',
 		delete: 'Supprimer',
+		deleteHint: 'Supprime le mur ou le répéteur sélectionné (touche Suppr)',
 		suggest: 'Suggérer où placer un répéteur',
 		applySuggest: 'Placer ici',
 		statsExcellent: 'Excellent',
@@ -350,7 +352,7 @@ export const COVERAGE_UI = {
 			dead: 'Zone morte',
 		},
 		hint:
-			'Glissez le coordinateur (icône antenne). Mode mur : cliquez-déplacez. Répéteurs : choisissez l’outil puis cliquez sur le plan.',
+			'Glissez le coordinateur (C). En sélection, cliquez un mur pour le surligner puis Supprimer ou Suppr. Tracez des murs (outil dédié). Répéteurs : outil puis clic sur le plan.',
 	},
 	en: {
 		protocol: 'Protocol',
@@ -377,7 +379,9 @@ export const COVERAGE_UI = {
 		},
 		coord: 'Coordinator / hub',
 		repeater: 'Repeater',
+		wall: 'Wall',
 		delete: 'Remove',
+		deleteHint: 'Removes the selected wall or repeater (Delete key)',
 		suggest: 'Suggest repeater placement',
 		applySuggest: 'Place here',
 		statsExcellent: 'Excellent',
@@ -397,7 +401,8 @@ export const COVERAGE_UI = {
 			marginal: 'Marginal',
 			dead: 'Dead zone',
 		},
-		hint: 'Drag the antenna icon. Wall mode: click-drag. Repeaters: pick the tool, then tap the plan.',
+		hint:
+			'Drag the coordinator (C). In Select mode, click a wall to highlight it, then Remove or press Delete. Draw walls with the wall tool. Repeaters: tool then click the plan.',
 	},
 	de: {
 		protocol: 'Protokoll',
@@ -424,7 +429,9 @@ export const COVERAGE_UI = {
 		},
 		coord: 'Koordinator',
 		repeater: 'Repeater',
+		wall: 'Wand',
 		delete: 'Entfernen',
+		deleteHint: 'Ausgewählte Wand oder Repeater löschen (Entf-Taste)',
 		suggest: 'Repeater-Position vorschlagen',
 		applySuggest: 'Hier platzieren',
 		statsExcellent: 'Exzellent',
@@ -444,7 +451,8 @@ export const COVERAGE_UI = {
 			marginal: 'Grenzwertig',
 			dead: 'Tote Zone',
 		},
-		hint: 'Antenne ziehen. Wandmodus: ziehen. Repeater: Werkzeug wählen, dann klicken.',
+		hint:
+			'Koordinator (C) ziehen. Im Auswahlmodus Wand anklicken, dann Entfernen oder Entf. Wände zeichnen mit dem Wand-Werkzeug. Repeater: Werkzeug und Klick.',
 	},
 	es: {
 		protocol: 'Protocolo',
@@ -471,7 +479,9 @@ export const COVERAGE_UI = {
 		},
 		coord: 'Coordinador',
 		repeater: 'Repetidor',
+		wall: 'Pared',
 		delete: 'Eliminar',
+		deleteHint: 'Elimina la pared o repetidor seleccionado (tecla Supr)',
 		suggest: 'Sugerir ubicación',
 		applySuggest: 'Colocar aquí',
 		statsExcellent: 'Excelente',
@@ -491,7 +501,8 @@ export const COVERAGE_UI = {
 			marginal: 'Límite',
 			dead: 'Zona muerta',
 		},
-		hint: 'Arrastre la antena. Pared: arrastrar. Repetidores: herramienta y clic.',
+		hint:
+			'Arrastre el coordinador (C). En selección, clic en una pared y luego Eliminar o Supr. Dibuje paredes con la herramienta. Repetidores: herramienta y clic.',
 	},
 	it: {
 		protocol: 'Protocollo',
@@ -518,7 +529,9 @@ export const COVERAGE_UI = {
 		},
 		coord: 'Coordinatore',
 		repeater: 'Ripetitore',
+		wall: 'Parete',
 		delete: 'Rimuovi',
+		deleteHint: 'Rimuove la parete o il ripetitore selezionato (tasto Canc)',
 		suggest: 'Suggerisci posizione',
 		applySuggest: 'Posiziona qui',
 		statsExcellent: 'Eccellente',
@@ -538,7 +551,8 @@ export const COVERAGE_UI = {
 			marginal: 'Limite',
 			dead: 'Zona morta',
 		},
-		hint: 'Trascinate l’antenna. Parete: trascina. Ripetitori: strumento e clic.',
+		hint:
+			'Trascinate il coordinatore (C). In selezione, clic su una parete poi Rimuovi o Canc. Disegnate pareti con lo strumento. Ripetitori: strumento e clic.',
 	},
 	nl: {
 		protocol: 'Protocol',
@@ -565,7 +579,9 @@ export const COVERAGE_UI = {
 		},
 		coord: 'Coördinator',
 		repeater: 'Repeater',
+		wall: 'Muur',
 		delete: 'Verwijderen',
+		deleteHint: 'Verwijdert de geselecteerde muur of repeater (Delete-toets)',
 		suggest: 'Repeater-locatie voorstellen',
 		applySuggest: 'Hier plaatsen',
 		statsExcellent: 'Uitstekend',
@@ -585,7 +601,8 @@ export const COVERAGE_UI = {
 			marginal: 'Grensgebied',
 			dead: 'Dode zone',
 		},
-		hint: 'Sleep het antenne-icoon. Muur: klik-sleep. Repeaters: gereedschap en klik.',
+		hint:
+			'Sleep de coördinator (C). In selectiemodus: klik op een muur, dan Verwijderen of Delete. Teken muren met het muur-gereedschap. Repeaters: gereedschap en klik.',
 	},
 };
 

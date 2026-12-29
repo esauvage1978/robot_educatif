@@ -58,7 +58,7 @@ faqSchema:
 
 Cette activité en **deux temps** guide pour :
 
-1. **Lire la distance** renvoyée par le **capteur à ultrason** du [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) et la voir **sur l’ordinateur** (variable + mode **Live**) ;
+1. **Lire la distance** renvoyée par le **capteur à ultrason** du [mBot](/go/az-fr-0b15bc9655/) et la voir **sur l’ordinateur** (variable + mode **Live**) ;
 2. **Afficher cette distance sur la matrice LED** du robot en **mode autonome** (sans câble), en gérant le passage **nombre → texte**.
 
 Les libellés exacts des blocs peuvent varier selon la **version de mBlock** et la **langue** de l’interface ; l’**enchaînement logique** reste le même.

@@ -63,15 +63,15 @@ export const haVsHomeyProNl: GuideTemplate = {
 	faqTitle: 'FAQ — Home Assistant or Homey Pro?',
 	faq: [
 		{ question: 'Can you move from Homey to HA later?', answerHtml: 'Yes, often device by device; expect <strong>re-pairing time</strong> for Zigbee/Z-Wave.' },
-		{ question: 'Is Green enough without a Raspberry Pi?', answerHtml: 'Yes: it is an <strong>HA OS appliance</strong>. See <a href="/nl/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a>.' },
+		{ question: 'Is Green enough without a Raspberry Pi?', answerHtml: 'Yes: it is an <strong>HA OS appliance</strong>. See <a href="/en/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a>.' },
 		{ question: 'Does Homey Pro need a subscription?', answerHtml: '<strong>Core Flows</strong> work without a subscription; cloud extras may evolve per Athom.' },
-		{ question: 'What about Homey Pro mini?', answerHtml: 'Smaller and fewer radios — see <a href="/nl/smart-home/homey-pro-vs-homey-pro-mini/">Homey Pro vs mini</a> if budget is tight.' },
+		{ question: 'What about Homey Pro mini?', answerHtml: 'Smaller and fewer radios — see <a href="/en/smart-home/homey-pro-vs-homey-pro-mini/">Homey Pro vs mini</a> if budget is tight.' },
 	],
 	readAlsoTitle: 'Read also',
 	readAlso: [
-		{ title: 'HA, Jeedom or Homey', href: '/nl/smart-home/home-assistant-jeedom-homey-which-hub/', text: 'Hub landscape.', image: '/images/domotique/homey/homey-pro-boite.webp' },
-		{ title: 'Getting started', href: '/nl/smart-home/getting-started/', text: 'First sensors and protocols.', image: '/images/products/home-assistant-green.webp' },
-		{ title: 'Homey Pro unboxing', href: '/nl/smart-home/homey-pro-unboxing-setup/', text: 'Our setup diary.', image: '/images/models/homey-pro-2026.webp' },
-		{ title: 'Green vs Pi 5', href: '/nl/smart-home/home-assistant-green-vs-raspberry-pi-5/', text: 'Hardware to run HA.', image: '/images/products/home-assistant-green.webp' },
+		{ title: 'HA, Jeedom or Homey', href: '/en/smart-home/home-assistant-jeedom-homey-which-hub/', text: 'Hub landscape.', image: '/images/domotique/homey/homey-pro-boite.webp' },
+		{ title: 'Getting started', href: '/en/smart-home/getting-started/', text: 'First sensors and protocols.', image: '/images/products/home-assistant-green.webp' },
+		{ title: 'Homey Pro unboxing', href: '/en/smart-home/homey-pro-unboxing-setup/', text: 'Our setup diary.', image: '/images/models/homey-pro-2026.webp' },
+		{ title: 'Green vs Pi 5', href: '/en/smart-home/home-assistant-green-vs-raspberry-pi-5/', text: 'Hardware to run HA.', image: '/images/products/home-assistant-green.webp' },
 	],
 };

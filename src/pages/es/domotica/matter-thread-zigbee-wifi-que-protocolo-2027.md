@@ -63,25 +63,25 @@ faqSchema:
 <td data-label="Producto"><span class="td-val">Home Assistant Green</span></td>
 <td data-label="Uso">Hub HA local</td>
 <td data-label="Precio orientativo"><span class="td-val" data-amazon-price="1">Ver el precio del día</span></td>
-<td data-label=""><a href="https://www.amazon.es/dp/B0CXVKSG19?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
+<td data-label=""><a href="/go/az-es-1d841ba8de/" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
 </tr>
 <tr>
 <td data-label="Producto"><span class="td-val">SONOFF ZBDongle-E</span></td>
 <td data-label="Uso">Coordinador Zigbee</td>
 <td data-label="Precio orientativo"><span class="td-val" data-amazon-price="1">21,99 €</span></td>
-<td data-label=""><a class="btn btn-action btn-sm" href="https://www.amazon.es/dp/B0B6P22YJC?tag=roboteducat07-21" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" target="_blank" rel="sponsored nofollow noopener">Ver oferta →</a></td>
+<td data-label=""><a class="btn btn-action btn-sm" href="/go/az-es-2035357ee8/" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" target="_blank" rel="sponsored nofollow noopener">Ver oferta →</a></td>
 </tr>
 <tr>
 <td data-label="Producto"><span class="td-val">Aqara FP2 / mmWave</span></td>
 <td data-label="Uso">Presencia mmWave</td>
 <td data-label="Precio orientativo"><span class="td-val">Presence sensor ≈ 45–90 €</span></td>
-<td data-label=""><a href="https://www.amazon.es/dp/B0BSXCLR8R?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
+<td data-label=""><a href="/go/az-es-12109f3167/" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
 </tr>
 <tr>
 <td data-label="Producto"><span class="td-val">Tapo P110M Matter</span></td>
 <td data-label="Uso">Enchufe Matter</td>
 <td data-label="Precio orientativo"><span class="td-val">Matter plug ≈ 18–35 €</span></td>
-<td data-label=""><a href="https://www.amazon.es/dp/B0CDCLMC6W?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
+<td data-label=""><a href="/go/az-es-14dc6be0fa/" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
 </tr>
 </tbody></table></div>
 <p class="re-dom-gear-note">Verify price and stock · affiliate links.</p>

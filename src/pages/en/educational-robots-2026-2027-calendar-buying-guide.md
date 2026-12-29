@@ -57,15 +57,15 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 </tr><tr>
 <td data-label="Product"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
 <td data-label="Indicative price (Oct 2026)"><span class="td-val">~$49–$149</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B08FJ7G1TG?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-us-12e5161445/" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
 </tr><tr>
 <td data-label="Product"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
 <td data-label="Indicative price (Oct 2026)"><span class="td-val">~$200–$350</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-us-33100d4517/" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
 </tr><tr>
 <td data-label="Product"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
 <td data-label="Indicative price (Oct 2026)"><span class="td-val">~$25–$35</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0BB949JCP?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-us-2697f7775a/" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
 </tr><tr>
 <td data-label="Product"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
 <td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">See today's price</span></td>

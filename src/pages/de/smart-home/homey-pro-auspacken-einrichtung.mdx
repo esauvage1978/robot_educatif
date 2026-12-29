@@ -14,8 +14,6 @@ faqSchema:
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
-import QuickAnswer from '../../../components/article/QuickAnswer.astro';
-import TestedProductCard from '../../../components/article/TestedProductCard.astro';
 import InTheBox from '../../../components/article/InTheBox.astro';
 import ProtocolBadges from '../../../components/article/ProtocolBadges.astro';
 
@@ -73,7 +71,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 *Test begonnen am 3. November 2026.*
 
-<TestedProductCard lang="de" transparency="Athom hat mir diesen Homey Pro kostenlos geschickt, damit ich ihn zu Hause ausprobiere. Ich schreibe, was ich feststelle. Das ist keine Anzeige." />
+<p class="gt-section-intro">Athom hat mir diesen Homey Pro kostenlos geschickt, damit ich ihn zu Hause ausprobiere. Ich schreibe, was ich feststelle. Das ist keine Anzeige.</p>
 
 <InTheBox lang="de" items={['Homey Pro Zentrale', 'Kurzanleitung (QR-Code setup.homey.app)', 'Netzteil und Kabel']}>
   <strong>Der Ethernet-Adapter liegt nicht in der Schachtel.</strong> Für Kabelnetz den offiziellen USB-C-Adapter extra kaufen. WLAN reicht zum Start.

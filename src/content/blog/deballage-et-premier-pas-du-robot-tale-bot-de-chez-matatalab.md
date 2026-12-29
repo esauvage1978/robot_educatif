@@ -63,7 +63,7 @@ Le robot tale-bot de chez [Matatalab](/marque-matatalab/) est un outil éducatif
 3. Appuyez sur **Programmer**, enchaînez **Avancer × 2**, **Reculer × 1**, **Danser** — validez avec **Lecture**.
 4. Testez le mode **Histoire** (ex. balade au zoo) — voir [FAQ Tale-Bot](/le-robot-tale-bot-de-chez-matatalab-questions-reponses/) si la voix reste en anglais.
 
-<p style="margin:1rem 0;"><a href="https://www.amazon.fr/dp/B0CZ6R182M?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank"><strong>Voir le Tale-Bot Pro sur Amazon</strong></a> · <a href="https://www.matatalab.com/" target="_blank" rel="noopener">Site Matatalab</a></p>
+<p style="margin:1rem 0;"><a href="/go/az-fr-27156032d5/" rel="sponsored nofollow noopener" target="_blank"><strong>Voir le Tale-Bot Pro sur Amazon</strong></a> · <a href="https://www.matatalab.com/" target="_blank" rel="noopener">Site Matatalab</a></p>
 
 Pour découvrir ce qu’est le robot Talebot pro en détail : [Le robot Tale-bot de chez Matatalab : un outil éducatif pour enfants](/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/).
 
@@ -141,7 +141,7 @@ Pour en savoir plus : le [site officiel de Matatalab](https://www.matatalab.com/
 
 Boutique en ligne de Matatalab Tale-bot pro
 
-ou sur Amazon : [Tale-Bot Pro sur Amazon](https://www.amazon.fr/dp/B0CZ6R182M?tag=manuso06-21)
+ou sur Amazon : [Tale-Bot Pro sur Amazon](/go/az-fr-27156032d5/)
 
 ## Conclusion
 

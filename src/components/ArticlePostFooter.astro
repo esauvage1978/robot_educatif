@@ -2,7 +2,7 @@
 import ChooseRobotBox from './ChooseRobotBox.astro';
 import FollowBlock from './FollowBlock.astro';
 import ShareButtons from './ShareButtons.astro';
-import TutorialProductBox from './TutorialProductBox.astro';
+import EditorialProductRail from './EditorialProductRail.astro';
 import { CHOOSE_ROBOT_BUYING_GUIDE_SLUGS, CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
 import type { ChooseRobotLang } from '../lib/chooseRobotLinks';
 import { withBase } from '../lib/siteUrl';
@@ -87,15 +87,10 @@ const shareUrl = new URL(withBase(pathNorm), siteOrigin).href;
 ---
 
 {showPythonTutorialBox && (
-	<TutorialProductBox
-		lang={lang}
-		productIds={['mbot2', 'raspberry-pi-5-8gb', 'cyberpi']}
-		guideUrl={withBase(tutorialGuide.url)}
-		guideTitle={tutorialGuide.title}
-	/>
+	<EditorialProductRail lang={lang} productIds={['mbot2', 'raspberry-pi-5-8gb', 'cyberpi']} />
 )}
 {showMbotTutorialBox && (
-	<TutorialProductBox
+	<EditorialProductRail
 		lang={lang}
 		productIds={
 			frSlug === 'activite-mbot-faire-clignoter-les-leds' ||
@@ -106,9 +101,6 @@ const shareUrl = new URL(withBase(pathNorm), siteOrigin).href;
 					? ['mbot', 'mbot2']
 					: ['mbot2', 'mbot']
 		}
-		guideUrl={withBase(mbotGuide.url)}
-		guideTitle={mbotGuide.title}
-		title={mbotGuide.boxTitle}
 	/>
 )}
 {chooseAges && chooseAges.length > 0 && <ChooseRobotBox ages={chooseAges} lang={lang} />}

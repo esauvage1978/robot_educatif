@@ -61,7 +61,7 @@ Neu bei Robotern? Zuerst <a href="/de/bester-programmierbarer-roboter-fuer-kinde
 <li><strong>Erster Roboter zu Hause?</strong> → <a href="/de/mbot-vs-mbot2/">mBot vs mBot2</a></li>
 <li><strong>Ohne Bildschirm vs Blöcke?</strong> → <a href="/de/mbot-vs-codey-rocky/">mBot vs Codey Rocky</a> oder <a href="/de/lernroboter-6-jahre/">Altersguide</a></li>
 <li><strong>Server oder Smart Home?</strong> → <a href="/de/raspberry-pi-3-vs-4-vs-5/">Pi 3 vs 4 vs 5</a> dann Green vs Pi 5</li>
-<li><strong>Python auf Hardware?</strong> → <a href="/de/bester-python-programmierbarer-roboter/">bester Python-Roboter</a></li>
+<li><strong>Python auf Hardware?</strong> → <a href="/de/bester-programmierbarer-roboter-fuer-kinder/">bester Python-Roboter</a></li>
 <li><strong>LEGO-Klassenzimmer?</strong> → <a href="/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/">SPIKE-Alternativen</a></li>
 </ul>
 

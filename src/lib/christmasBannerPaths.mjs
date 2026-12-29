@@ -3,7 +3,6 @@ export const NOEL_GUIDE_PATHS = new Set([
 	'/robot-educatif-cadeau-noel-2026/',
 	'/en/educational-robot-christmas-gifts-2026/',
 	'/uk/educational-robot-christmas-gifts-2026/',
-	'/us/educational-robot-christmas-gifts-2026/',
 	'/ca/educational-robot-christmas-gifts-2026/',
 	'/de/lernroboter-weihnachtsgeschenke-2026/',
 	'/it/regalo-natale-robot-educativo-2026/',

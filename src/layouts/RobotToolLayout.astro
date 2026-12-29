@@ -4,7 +4,6 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
-import Sidebar from '../components/Sidebar.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import ToolResolutionBanner from '../components/ToolResolutionBanner.astro';
 import { ARTICLE_AUTHOR } from '../consts';
@@ -26,6 +25,8 @@ interface Props {
 	faqSchema?: { question: string; answer: string }[];
 	/** Chemin image produit (public/) pour JSON-LD et illustration */
 	heroImage?: string;
+	/** Masquer le bandeau diagnostic domotique (outils robot). */
+	hideResolutionBanner?: boolean;
 }
 
 const {
@@ -38,6 +39,7 @@ const {
 	hubPath = '/meilleur-robot-programmable-enfant-2026/',
 	faqSchema = [],
 	heroImage,
+	hideResolutionBanner = false,
 } = Astro.props;
 const displayDate = updatedDate ?? pubDate;
 const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
@@ -102,10 +104,10 @@ const breadcrumbJsonLd = [
 			}
 		</style>
 	</head>
-	<body>
+	<body class="rxm catalog-pilot rxm-layout">
 		<Header />
 		<main>
-			<div class="page-layout page-layout--with-sidebar">
+			<div class="page-layout page-layout--sans-sommaire">
 			<article>
 				<header class="article-header">
 					<span class="category-badge">{hubLabel}</span>
@@ -123,7 +125,7 @@ const breadcrumbJsonLd = [
 					</p>
 				</header>
 				<div class="article-content prose">
-					<ToolResolutionBanner variant="to-troubleshooting" />
+					{!hideResolutionBanner && <ToolResolutionBanner variant="to-troubleshooting" />}
 					<slot />
 					<EditorialReadAlso pathname={articlePath} />
 				</div>
@@ -149,7 +151,6 @@ const breadcrumbJsonLd = [
 <ArticleQuestionForm lang="fr" pageTitle={title} />
 				</div>
 			</article>
-			<Sidebar variant="guide" />
 			</div>
 		</main>
 		<Footer />

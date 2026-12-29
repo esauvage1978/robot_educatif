@@ -3,6 +3,7 @@ import BaseHead from './BaseHead.astro';
 import Footer from './Footer.astro';
 import Header from './Header.astro';
 import PageColumns from './PageColumns.astro';
+import StructuredDataFaq from './StructuredDataFaq.astro';
 import { getCollection } from 'astro:content';
 import { articleSlugFromId } from '../lib/articleSlug';
 import { withBase } from '../lib/siteUrl';
@@ -22,6 +23,11 @@ export interface SeriesHubFallbackLesson {
 	desc: string;
 }
 
+export interface FaqSchemaItem {
+	question: string;
+	answer: string;
+}
+
 interface Props {
 	metaTitle: string;
 	metaDescription: string;
@@ -31,9 +37,12 @@ interface Props {
 	pageTitle: string;
 	/** Si aucun article ne matche (après normalisation), afficher ces liens à la place */
 	fallbackLessons?: SeriesHubFallbackLesson[];
+	/** FAQ visible + JSON-LD FAQPage */
+	faqSchema?: FaqSchemaItem[];
 }
 
-const { metaTitle, metaDescription, series, breadcrumbLast, pageTitle, fallbackLessons = [] } = Astro.props;
+const { metaTitle, metaDescription, series, breadcrumbLast, pageTitle, fallbackLessons = [], faqSchema = [] } =
+	Astro.props;
 
 const all = await getCollection('blog');
 const posts = all
@@ -49,8 +58,9 @@ const slug = articleSlugFromId;
 <html lang="fr">
 	<head>
 		<BaseHead title={metaTitle} description={metaDescription} />
+		<StructuredDataFaq items={faqSchema} />
 	</head>
-	<body>
+	<body class="rxm catalog-pilot rxm-layout">
 		<Header />
 		<main class="series-hub">
 			<PageColumns>
@@ -90,8 +100,23 @@ const slug = articleSlugFromId;
 							))
 				}
 			</ol>
+			{
+				faqSchema.length > 0 && (
+					<section class="hub-faq" aria-labelledby="hub-faq-title">
+						<h2 id="hub-faq-title">FAQ</h2>
+						{faqSchema.map((item) => (
+							<details class="gt-fold gt-fold--faq">
+								<summary>{item.question}</summary>
+								<div class="gt-fold__answer">
+									<p set:html={item.answer} />
+								</div>
+							</details>
+						))}
+					</section>
+				)
+			}
 			<p class="back">
-				<a href={withBase('/programmation')}>← Toutes les rubriques programmation</a>
+				<a href={withBase('/programmation/')}>← Toutes les rubriques programmation</a>
 			</p>
 			</PageColumns>
 		</main>

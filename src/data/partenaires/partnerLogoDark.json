@@ -1,0 +1,955 @@
+{
+  "generated": "scripts/detect-partner-logo-light.py",
+  "light_luma_threshold": 200,
+  "slugs": [
+    "acer-gadget-partner-newease",
+    "agm-mobile-limited",
+    "air-q",
+    "airdroid",
+    "amazon",
+    "anthbot",
+    "anycubic",
+    "back-to-the-office-ie",
+    "baseus-technology-us-inc",
+    "beatbot",
+    "blazevideo",
+    "botslab",
+    "creality-3d-technology-llc",
+    "creality-falcon",
+    "cultura",
+    "cyber-suite-saas",
+    "digitnow",
+    "ecoflow",
+    "ecovacs",
+    "esseeffe",
+    "eurekakids",
+    "getgoods",
+    "handy24zubehor",
+    "hannto-technology-co-ltd",
+    "hifi-regler",
+    "honiture",
+    "keysoff",
+    "meross-smarthome",
+    "minoston",
+    "mvolo",
+    "nexters",
+    "paj-gps-es-pt",
+    "paj-gps-france",
+    "paj-gps-italy",
+    "porton-private-cloud-storage",
+    "powerplanet",
+    "refoss",
+    "revopoint-3d-technologies-inc",
+    "sainsmart",
+    "shifter",
+    "ugovaper"
+  ],
+  "details": [
+    {
+      "slug": "1fodiscount",
+      "avg_luma": 86.6,
+      "light_ratio": 0.193,
+      "needs_dark": false
+    },
+    {
+      "slug": "3dmakerpro",
+      "avg_luma": 67.6,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "abacus",
+      "avg_luma": 181.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "acer-ch",
+      "avg_luma": 160.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "acer-gadget-partner-newease",
+      "avg_luma": 233.0,
+      "light_ratio": 0.832,
+      "needs_dark": true
+    },
+    {
+      "slug": "acer-ie",
+      "avg_luma": 160.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "acer",
+      "avg_luma": 160.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "agm-mobile-limited",
+      "avg_luma": 213.7,
+      "light_ratio": 0.42,
+      "needs_dark": true
+    },
+    {
+      "slug": "air-q",
+      "avg_luma": 255.0,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "airdroid",
+      "avg_luma": 247.0,
+      "light_ratio": 0.965,
+      "needs_dark": true
+    },
+    {
+      "slug": "akko",
+      "avg_luma": 124.4,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "aliexpress",
+      "avg_luma": 178.4,
+      "light_ratio": 0.093,
+      "needs_dark": false
+    },
+    {
+      "slug": "allpowers",
+      "avg_luma": 59.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "amazon",
+      "avg_luma": 188.8,
+      "light_ratio": 0.662,
+      "needs_dark": true
+    },
+    {
+      "slug": "anker-solix",
+      "avg_luma": 126.1,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "anthbot",
+      "avg_luma": 255.0,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "anycubic",
+      "avg_luma": 255.0,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "aosu-life",
+      "avg_luma": 102.1,
+      "light_ratio": 0.022,
+      "needs_dark": false
+    },
+    {
+      "slug": "aosu",
+      "avg_luma": 102.1,
+      "light_ratio": 0.022,
+      "needs_dark": false
+    },
+    {
+      "slug": "apolosign",
+      "avg_luma": 0.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "applian-llc",
+      "avg_luma": 91.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "arzopa",
+      "avg_luma": 44.2,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "atomstack",
+      "avg_luma": 1.3,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "autelpilot",
+      "avg_luma": 80.4,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "back-to-the-office-ie",
+      "avg_luma": 209.1,
+      "light_ratio": 0.782,
+      "needs_dark": true
+    },
+    {
+      "slug": "baseus-technology-us-inc",
+      "avg_luma": 174.4,
+      "light_ratio": 0.802,
+      "needs_dark": true
+    },
+    {
+      "slug": "batterie-boutique",
+      "avg_luma": 82.5,
+      "light_ratio": 0.103,
+      "needs_dark": false
+    },
+    {
+      "slug": "beatbot",
+      "avg_luma": 255.0,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "bissell",
+      "avg_luma": 59.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "blazevideo",
+      "avg_luma": 254.9,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "bluetti",
+      "avg_luma": 32.4,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "botslab",
+      "avg_luma": 221.8,
+      "light_ratio": 0.796,
+      "needs_dark": true
+    },
+    {
+      "slug": "cambuy",
+      "avg_luma": 86.4,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "carverall-laser-engraving",
+      "avg_luma": 36.4,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "cheapfixit",
+      "avg_luma": 156.7,
+      "light_ratio": 0.12,
+      "needs_dark": false
+    },
+    {
+      "slug": "circuitmess",
+      "avg_luma": 23.8,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "comspot",
+      "avg_luma": 23.7,
+      "light_ratio": 0.081,
+      "needs_dark": false
+    },
+    {
+      "slug": "creality-3d-technology-llc",
+      "avg_luma": 156.6,
+      "light_ratio": 0.566,
+      "needs_dark": true
+    },
+    {
+      "slug": "creality-falcon",
+      "avg_luma": 156.6,
+      "light_ratio": 0.566,
+      "needs_dark": true
+    },
+    {
+      "slug": "creality",
+      "avg_luma": 90.1,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "crealityofficialstore",
+      "avg_luma": 90.1,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "cultura",
+      "avg_luma": 203.6,
+      "light_ratio": 0.755,
+      "needs_dark": true
+    },
+    {
+      "slug": "cyber-suite-saas",
+      "avg_luma": 201.4,
+      "light_ratio": 0.672,
+      "needs_dark": true
+    },
+    {
+      "slug": "datouboss",
+      "avg_luma": 0.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "digitnow",
+      "avg_luma": 223.9,
+      "light_ratio": 0.8,
+      "needs_dark": true
+    },
+    {
+      "slug": "ecoflow",
+      "avg_luma": 255.0,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "ecovacs",
+      "avg_luma": 255.0,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "einstar",
+      "avg_luma": 38.2,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "eksa-inc",
+      "avg_luma": 160.2,
+      "light_ratio": 0.392,
+      "needs_dark": false
+    },
+    {
+      "slug": "elegoo",
+      "avg_luma": 73.6,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "elv-at",
+      "avg_luma": 112.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "elv-ch",
+      "avg_luma": 112.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "elv",
+      "avg_luma": 112.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "enabot",
+      "avg_luma": 0.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "eompos-com",
+      "avg_luma": 90.7,
+      "light_ratio": 0.143,
+      "needs_dark": false
+    },
+    {
+      "slug": "esseeffe",
+      "avg_luma": 235.7,
+      "light_ratio": 0.974,
+      "needs_dark": true
+    },
+    {
+      "slug": "eurekakids",
+      "avg_luma": 209.4,
+      "light_ratio": 0.998,
+      "needs_dark": true
+    },
+    {
+      "slug": "euronics",
+      "avg_luma": 114.0,
+      "light_ratio": 0.402,
+      "needs_dark": false
+    },
+    {
+      "slug": "fast-technology-limited",
+      "avg_luma": 107.2,
+      "light_ratio": 0.004,
+      "needs_dark": false
+    },
+    {
+      "slug": "fitbag",
+      "avg_luma": 117.3,
+      "light_ratio": 0.24,
+      "needs_dark": false
+    },
+    {
+      "slug": "gardepro",
+      "avg_luma": 144.6,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "gearvita",
+      "avg_luma": 66.4,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "geekbuying",
+      "avg_luma": 147.2,
+      "light_ratio": 0.413,
+      "needs_dark": false
+    },
+    {
+      "slug": "geekom",
+      "avg_luma": 3.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "geekvape",
+      "avg_luma": 114.7,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "getdigital",
+      "avg_luma": 144.9,
+      "light_ratio": 0.369,
+      "needs_dark": false
+    },
+    {
+      "slug": "getgoods",
+      "avg_luma": 236.1,
+      "light_ratio": 0.832,
+      "needs_dark": true
+    },
+    {
+      "slug": "gl-inet",
+      "avg_luma": 88.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "gl-technologies-hong-kong-limited",
+      "avg_luma": 88.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "gmk-tec-mini-pc",
+      "avg_luma": 108.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "goldenegg-usa",
+      "avg_luma": 183.2,
+      "light_ratio": 0.48,
+      "needs_dark": false
+    },
+    {
+      "slug": "growatt",
+      "avg_luma": 102.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "gsmnet",
+      "avg_luma": 107.1,
+      "light_ratio": 0.049,
+      "needs_dark": false
+    },
+    {
+      "slug": "handy24zubehor",
+      "avg_luma": 240.5,
+      "light_ratio": 0.906,
+      "needs_dark": true
+    },
+    {
+      "slug": "hannto-technology-co-ltd",
+      "avg_luma": 244.2,
+      "light_ratio": 0.906,
+      "needs_dark": true
+    },
+    {
+      "slug": "hero-wars-france",
+      "avg_luma": 160.6,
+      "light_ratio": 0.383,
+      "needs_dark": false
+    },
+    {
+      "slug": "hero-wars-germany",
+      "avg_luma": 160.6,
+      "light_ratio": 0.383,
+      "needs_dark": false
+    },
+    {
+      "slug": "hifi-regler",
+      "avg_luma": 235.9,
+      "light_ratio": 0.889,
+      "needs_dark": true
+    },
+    {
+      "slug": "hm-sat-de-heimkino-und-satelliten-technik",
+      "avg_luma": 58.1,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "hong-kong-growatt-new-energy-co-ltd",
+      "avg_luma": 145.2,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "hongkong-elegoo-technology-limited",
+      "avg_luma": 73.6,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "honiture",
+      "avg_luma": 246.3,
+      "light_ratio": 0.923,
+      "needs_dark": true
+    },
+    {
+      "slug": "iegeek",
+      "avg_luma": 36.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "ikier",
+      "avg_luma": 0.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "imou",
+      "avg_luma": 158.6,
+      "light_ratio": 0.096,
+      "needs_dark": false
+    },
+    {
+      "slug": "inffni",
+      "avg_luma": 86.5,
+      "light_ratio": 0.072,
+      "needs_dark": false
+    },
+    {
+      "slug": "ingnok",
+      "avg_luma": 134.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "irobot",
+      "avg_luma": 152.1,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "it-versand-com-de-at",
+      "avg_luma": 176.8,
+      "light_ratio": 0.454,
+      "needs_dark": false
+    },
+    {
+      "slug": "jubee",
+      "avg_luma": 119.4,
+      "light_ratio": 0.277,
+      "needs_dark": false
+    },
+    {
+      "slug": "juguetesonline",
+      "avg_luma": 109.4,
+      "light_ratio": 0.008,
+      "needs_dark": false
+    },
+    {
+      "slug": "kaspersky",
+      "avg_luma": 50.2,
+      "light_ratio": 0.005,
+      "needs_dark": false
+    },
+    {
+      "slug": "kawa-electronics",
+      "avg_luma": 148.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "keysfan",
+      "avg_luma": 112.6,
+      "light_ratio": 0.117,
+      "needs_dark": false
+    },
+    {
+      "slug": "keysoff",
+      "avg_luma": 197.5,
+      "light_ratio": 0.562,
+      "needs_dark": true
+    },
+    {
+      "slug": "lagenio",
+      "avg_luma": 158.2,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "layerline",
+      "avg_luma": 41.5,
+      "light_ratio": 0.074,
+      "needs_dark": false
+    },
+    {
+      "slug": "lockin",
+      "avg_luma": 102.1,
+      "light_ratio": 0.022,
+      "needs_dark": false
+    },
+    {
+      "slug": "mactrade-apple-store",
+      "avg_luma": 43.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "makerfire",
+      "avg_luma": 139.5,
+      "light_ratio": 0.032,
+      "needs_dark": false
+    },
+    {
+      "slug": "mediamarkt-ch",
+      "avg_luma": 66.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "meross-smarthome",
+      "avg_luma": 241.2,
+      "light_ratio": 0.904,
+      "needs_dark": true
+    },
+    {
+      "slug": "mibro",
+      "avg_luma": 141.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "minddo-ai",
+      "avg_luma": 141.3,
+      "light_ratio": 0.331,
+      "needs_dark": false
+    },
+    {
+      "slug": "minoston",
+      "avg_luma": 151.4,
+      "light_ratio": 0.631,
+      "needs_dark": true
+    },
+    {
+      "slug": "mint-outdoor",
+      "avg_luma": 172.1,
+      "light_ratio": 0.011,
+      "needs_dark": false
+    },
+    {
+      "slug": "mondo-robotics-beni",
+      "avg_luma": 93.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "moulinex",
+      "avg_luma": 93.2,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "mvolo",
+      "avg_luma": 225.7,
+      "light_ratio": 0.776,
+      "needs_dark": true
+    },
+    {
+      "slug": "my-mini-maker",
+      "avg_luma": 132.4,
+      "light_ratio": 0.032,
+      "needs_dark": false
+    },
+    {
+      "slug": "narwal",
+      "avg_luma": 79.7,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "netzwerkartikel",
+      "avg_luma": 155.8,
+      "light_ratio": 0.013,
+      "needs_dark": false
+    },
+    {
+      "slug": "nexters",
+      "avg_luma": 255.0,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "outin-germany",
+      "avg_luma": 44.1,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "paj-gps-es-pt",
+      "avg_luma": 228.4,
+      "light_ratio": 0.798,
+      "needs_dark": true
+    },
+    {
+      "slug": "paj-gps-france",
+      "avg_luma": 228.4,
+      "light_ratio": 0.798,
+      "needs_dark": true
+    },
+    {
+      "slug": "paj-gps-italy",
+      "avg_luma": 228.4,
+      "light_ratio": 0.798,
+      "needs_dark": true
+    },
+    {
+      "slug": "phrozen",
+      "avg_luma": 54.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "porton-private-cloud-storage",
+      "avg_luma": 201.8,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "powerplanet",
+      "avg_luma": 255.0,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "powerup-toys",
+      "avg_luma": 133.8,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "refoss",
+      "avg_luma": 227.8,
+      "light_ratio": 0.76,
+      "needs_dark": true
+    },
+    {
+      "slug": "refurbished",
+      "avg_luma": 33.8,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "revolution-soft",
+      "avg_luma": 102.1,
+      "light_ratio": 0.022,
+      "needs_dark": false
+    },
+    {
+      "slug": "revopoint-3d-technologies-inc",
+      "avg_luma": 220.3,
+      "light_ratio": 0.705,
+      "needs_dark": true
+    },
+    {
+      "slug": "robotime",
+      "avg_luma": 16.3,
+      "light_ratio": 0.002,
+      "needs_dark": false
+    },
+    {
+      "slug": "rowenta",
+      "avg_luma": 31.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "sainsmart",
+      "avg_luma": 216.8,
+      "light_ratio": 0.761,
+      "needs_dark": true
+    },
+    {
+      "slug": "sharkninja",
+      "avg_luma": 31.3,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "shelly",
+      "avg_luma": 131.5,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "shifter",
+      "avg_luma": 217.9,
+      "light_ratio": 0.484,
+      "needs_dark": true
+    },
+    {
+      "slug": "shining-3d",
+      "avg_luma": 135.0,
+      "light_ratio": 0.192,
+      "needs_dark": false
+    },
+    {
+      "slug": "sk-led",
+      "avg_luma": 81.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "sparkblocks",
+      "avg_luma": 57.4,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "stepmotech",
+      "avg_luma": 102.1,
+      "light_ratio": 0.022,
+      "needs_dark": false
+    },
+    {
+      "slug": "stormforce-gaming",
+      "avg_luma": 194.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "technaxx",
+      "avg_luma": 157.3,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "tesmart",
+      "avg_luma": 119.5,
+      "light_ratio": 0.154,
+      "needs_dark": false
+    },
+    {
+      "slug": "tessan",
+      "avg_luma": 93.8,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "thephonelab",
+      "avg_luma": 112.2,
+      "light_ratio": 0.099,
+      "needs_dark": false
+    },
+    {
+      "slug": "toolmacher",
+      "avg_luma": 73.6,
+      "light_ratio": 0.024,
+      "needs_dark": false
+    },
+    {
+      "slug": "torro",
+      "avg_luma": 24.2,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "ubuy-be",
+      "avg_luma": 178.4,
+      "light_ratio": 0.206,
+      "needs_dark": false
+    },
+    {
+      "slug": "ubuy",
+      "avg_luma": 178.4,
+      "light_ratio": 0.206,
+      "needs_dark": false
+    },
+    {
+      "slug": "ugovaper",
+      "avg_luma": 239.9,
+      "light_ratio": 1.0,
+      "needs_dark": true
+    },
+    {
+      "slug": "ugovapor",
+      "avg_luma": 24.9,
+      "light_ratio": 0.066,
+      "needs_dark": false
+    },
+    {
+      "slug": "wirkaufens",
+      "avg_luma": 195.5,
+      "light_ratio": 0.008,
+      "needs_dark": false
+    },
+    {
+      "slug": "xppen",
+      "avg_luma": 0.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "xrshop-tienda-de-vr-ar-mr-y-ai-glasses",
+      "avg_luma": 29.9,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "yose-power",
+      "avg_luma": 30.7,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    },
+    {
+      "slug": "zosi",
+      "avg_luma": 0.0,
+      "light_ratio": 0.0,
+      "needs_dark": false
+    }
+  ]
+}

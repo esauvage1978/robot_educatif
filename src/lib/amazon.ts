@@ -1,14 +1,22 @@
 import { AMAZON_AFFILIATE_TAG } from '../consts';
+import { amazonDpUrl, amazonStorefrontUrl } from './amazonMarket.mjs';
+import { buildSearchAsinIndex, isGenericPythonBookQuery, resolveSearchQuery } from './amazonSearchResolve.mjs';
 
 export { AMAZON_AFFILIATE_TAG };
 
-/** URL de recherche Amazon.fr avec suivi d'affiliation. */
+let _searchIndex: ReturnType<typeof buildSearchAsinIndex> | undefined;
+
+function searchIndex() {
+	if (!_searchIndex) _searchIndex = buildSearchAsinIndex();
+	return _searchIndex;
+}
+
+/** Recherche Amazon.fr : résout en fiche /dp/ASIN et lien /go/ quand possible. */
 export function amazonSearchUrl(keywords: string): string {
-	const params = new URLSearchParams({
-		k: keywords,
-		tag: AMAZON_AFFILIATE_TAG,
-	});
-	return `https://www.amazon.fr/s?${params.toString()}`;
+	if (!keywords || isGenericPythonBookQuery(keywords)) return amazonStorefrontUrl('fr');
+	const asin = resolveSearchQuery(keywords, searchIndex());
+	if (asin) return amazonDpUrl(asin, 'fr');
+	return amazonStorefrontUrl('fr');
 }
 
 /**
@@ -18,12 +26,12 @@ export function amazonSearchUrl(keywords: string): string {
  */
 export function amazonProductUrl(asin: string | null, searchQuery?: string): string {
 	if (asin) {
-		return `https://www.amazon.fr/dp/${asin}?tag=${AMAZON_AFFILIATE_TAG}`;
+		return amazonDpUrl(asin, 'fr');
 	}
 	if (searchQuery) {
 		return amazonSearchUrl(searchQuery);
 	}
-	return `https://www.amazon.fr/gp/browse.html?node=340861031&tag=${AMAZON_AFFILIATE_TAG}`;
+	return amazonStorefrontUrl('fr');
 }
 
 const hasAffiliateTag = (url: string) =>

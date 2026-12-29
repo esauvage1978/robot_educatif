@@ -18,7 +18,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
-<p>This <strong>glossary</strong> explains smart-home terms (hub, Zigbee, MQTT, Matter, automation…) with a <strong>real-home example</strong> each. Use the alphabetical index below — path: <a href="/en/smart-home/begin-smart-home-complete-guide/">beginner guide</a>.</p>
+<p>This <strong>glossary</strong> explains smart-home terms (hub, Zigbee, MQTT, Matter, automation…) with a <strong>real-home example</strong> each. Use the alphabetical index below — path: <a href="/en/smart-home/getting-started/">beginner guide</a>.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="Smart home glossary overview" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>

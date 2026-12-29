@@ -1,0 +1,55 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { readAlsoCoverAlt } from '../../lib/rxmImageAlt.mjs';
+
+export interface GtReadAlsoCard {
+	href: string;
+	title: string;
+	image?: string;
+	text?: string;
+}
+
+interface Props {
+	title: string;
+	cards: GtReadAlsoCard[];
+	id?: string;
+}
+
+const { title, cards, id = 'gt-readalso-title' } = Astro.props;
+const raClass = cards.length >= 5 ? 'rx-ra5' : 'rx-ra3';
+const FALLBACK = '/images/mascotte/b0t-idee.webp';
+---
+
+{
+	cards.length > 0 && (
+		<section class:list={['gt-readalso', 'rx', raClass]} aria-labelledby={id} data-pagefind-ignore="all">
+			<h2 class="st" id={id}>
+				<span class="st-bubble">
+					<svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true">
+						<use width="24" height="24" href="#rxc-ti-robot" />
+					</svg>
+				</span>
+				<span class="st-band">{title}</span>
+				<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true">
+					<use href="#rxc-ti-sparks" />
+				</svg>
+			</h2>
+			<div class="ac-grid">
+				{cards.map((card) => {
+					const img = card.image ? withBase(card.image) : withBase(FALLBACK);
+					return (
+						<a class="ac" href={withBase(card.href)}>
+							<div class="ac-cover">
+								<img src={img} alt={readAlsoCoverAlt(card.title)} width="1200" height="630" loading="lazy" decoding="async" data-nozoom />
+							</div>
+							<div class="ac-body">
+								<h3>{card.title}</h3>
+								{card.text && <p>{card.text}</p>}
+							</div>
+						</a>
+					);
+				})}
+			</div>
+		</section>
+	)
+}

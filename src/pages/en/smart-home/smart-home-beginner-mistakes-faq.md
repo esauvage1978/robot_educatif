@@ -93,7 +93,7 @@ No. Two Wi-Fi plugs to try for a week can be enough. As soon as you want several
 
 ### Is Home Assistant too difficult for me?
 
-There is a learning curve: updates, vocabulary. The [short version of the path](/en/smart-home/getting-started/) and the [complete guide](/en/smart-home/begin-smart-home-complete-guide/) take you through it step by step. Homey remains a less technical alternative.
+There is a learning curve: updates, vocabulary. The [short version of the path](/en/smart-home/getting-started/) and the [complete guide](/en/smart-home/getting-started/) take you through it step by step. Homey remains a less technical alternative.
 
 ### Can I do everything with Matter alone?
 
@@ -101,7 +101,7 @@ Not yet for every need: the catalogue of devices and the maturity vary. Matter i
 
 ### How do I replace a first hub that does not suit me?
 
-If your devices speak Zigbee or Matter, moving to Home Assistant or Homey is realistic. The real trap is devices that depend entirely on their brand's servers. Hence the value of choosing well from the start, with the [complete guide](/en/smart-home/begin-smart-home-complete-guide/).
+If your devices speak Zigbee or Matter, moving to Home Assistant or Homey is realistic. The real trap is devices that depend entirely on their brand's servers. Hence the value of choosing well from the start, with the [complete guide](/en/smart-home/getting-started/).
 
 ### Are the "about X" prices found on the web reliable?
 

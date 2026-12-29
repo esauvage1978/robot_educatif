@@ -292,8 +292,7 @@ python main.py</code></pre>
 <div class="exercise-solution__body">
 <pre class="exercise-solution__pre"><code class="language-text"># requirements.txt
 requests==2.31.0
-
-# pip install -r requirements.txt</code></pre>
+pip install -r requirements.txt</code></pre>
 </div>
 </details>
 

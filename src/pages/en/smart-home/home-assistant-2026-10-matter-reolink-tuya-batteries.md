@@ -65,6 +65,6 @@ Local snapshots, NAS recording and person detection on supported models — idea
 
 Prefer Matter or ESP plugs for heating-critical loads. Alert below 20 % battery before winter.
 
-Pair with a [cloud-free architecture](/domotique/debuter-en-domotique-guide-complet/) and [Matter 1.6 overview](/en/smart-home/matter-1-6-new-features-nfc-setup/).
+Pair with a [cloud-free architecture](/domotique/debuter-domotique-par-ou-commencer/) and [Matter 1.6 overview](/en/smart-home/matter-1-6-new-features-nfc-setup/).
 
 [All smart-home guides](/en/smart-home/)

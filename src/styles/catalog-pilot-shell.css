@@ -1,0 +1,63 @@
+/**
+ * Largeur et gouttières RXM — source unique pour tout le site catalog-pilot
+ * (guides .gt-wrap, hubs .page-layout, fiches partenaires, etc.).
+ * Les tokens sont lus par public/rxm/rxm-v1.css (.rxm-layout) via les mêmes noms.
+ */
+.catalog-pilot {
+	--container: 1280px;
+	--pad: clamp(16px, 4vw, 40px);
+	--prose: 760px;
+}
+
+@media (width >= 1920px) {
+	.catalog-pilot {
+		--container: 1520px;
+	}
+}
+
+/* Conteneur horizontal commun (même bord gauche/droit que les guides d'achat). */
+.catalog-pilot :is(.gt-wrap, main > .page-layout) {
+	max-width: var(--container) !important;
+	width: 100% !important;
+	margin-inline: auto !important;
+	padding-inline: var(--pad) !important;
+	box-sizing: border-box;
+}
+
+.catalog-pilot main.guide-tpl {
+	max-width: none !important;
+	width: 100% !important;
+	margin-inline: auto !important;
+	padding-inline: 0 !important;
+}
+
+.catalog-pilot .guide-tpl {
+	padding-top: 16px;
+}
+
+.catalog-pilot main > .page-layout {
+	padding-top: 16px;
+	padding-bottom: 0;
+}
+
+/* Outils pleine largeur conteneur (configurateur, catalogues). */
+.catalog-pilot .article-content.wide {
+	max-width: none !important;
+	width: 100% !important;
+}
+
+/* Annule global.css (min(1200px, 2em)) et le padding vertical du main legacy. */
+.catalog-pilot .page-layout {
+	width: 100% !important;
+	max-width: var(--container) !important;
+}
+
+.catalog-pilot main:has(> .page-layout) {
+	padding: 0 0 2.5rem !important;
+}
+
+.rxm-layout.rxm-partner main .gt-wrap > .pp,
+.rxm-layout.rxm-partner main .gt-wrap .pp-meta {
+	width: 100%;
+	max-width: none;
+}

@@ -128,7 +128,7 @@ As a rough guide, a mains-powered Zigbee plug or bulb every eight to ten metres 
 Often yes on Zigbee with Home Assistant, but each device has its own small quirks (pairing method, battery, specific behaviour). The [compatibility table](/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/) and the device lists of ZHA and Zigbee2MQTT help you check.
 
 **Where can I see automations using this equipment?**
-In our [first automations](/en/smart-home/first-smart-home-automations/). To pick up the general thread again, go back to the [complete beginner guide](/en/smart-home/begin-smart-home-complete-guide/).
+In our [first automations](/en/smart-home/first-smart-home-automations/). To pick up the general thread again, go back to the [complete beginner guide](/en/smart-home/getting-started/).
 
 ---
 

@@ -32,7 +32,7 @@ Du suchst einen **mBot-Roboter** für den ersten Kontakt mit der Robotik? Der **
 
 > **Auf das Modell achten** — Dieser Artikel behandelt den **klassischen mBot** (Platine **mCore**, **RJ25**-Anschlüsse). Der **mBot2** ist eine andere Generation (Platine **CyberPi**, Bus **mBuild**). Die Kauflinks unten führen zur Suche nach dem **klassischen mBot**. Den Vergleich findest du hier: [mBot vs mBot2](/de/mbot-vs-mbot2/).
 
-Den aktuellen Preis siehst du auf der [Makeblock-mBot-Seite bei Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21) (Affiliate-Link). Preise ändern sich – prüfe das Angebot vor dem Kauf.
+Den aktuellen Preis siehst du auf der [Makeblock-mBot-Seite bei Amazon.de](/go/az-de-022942ee9b/) (Affiliate-Link). Preise ändern sich – prüfe das Angebot vor dem Kauf.
 
 Zur Einordnung: der [mBot bei Wikipedia](https://de.wikipedia.org/wiki/MBot) und die offizielle Hilfe auf [Makeblock Support](https://support.makeblock.com/).
 
@@ -161,6 +161,6 @@ Prüfe das **richtige Gerät** in mBlock und die **Verbindung** (USB zum Testen)
 
 ### Wo kaufe ich den klassischen mBot (nicht den mBot2)?
 
-Der Produktlink für den **klassischen mBot** ist dieser: [mBot Makeblock auf Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21). Lies vor der Bestellung den **Titel des Angebots** (mBot / mBot2) und die Fotos und vergleiche die Händler.
+Der Produktlink für den **klassischen mBot** ist dieser: [mBot Makeblock auf Amazon.de](/go/az-de-022942ee9b/). Lies vor der Bestellung den **Titel des Angebots** (mBot / mBot2) und die Fotos und vergleiche die Händler.
 
 *Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für Sie.*

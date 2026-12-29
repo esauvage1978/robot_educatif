@@ -35,7 +35,7 @@ Non comprare un modulo <strong>solo mBuild</strong> aspettandoti che si colleghi
 
 ### Primo acquisto consigliato dopo il kit
 
-Quando il robot funziona già, la coppia più utile è spesso <strong>pile ricaricabili</strong> più un <strong>telemetro a ultrasuoni</strong> (un sensore che misura la distanza con le onde sonore), per [misurare le distanze](/it/attivita-mbot-misurare-distanze/). Il kit mBot classico include già ultrasuoni, seguilinea e telecomando a infrarossi. Un secondo sensore serve solo a un altro robot o a un ricambio, e solo se la scheda indica <strong>RJ25</strong>. [mBot su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21), 89,99 € il 9 novembre 2026.
+Quando il robot funziona già, la coppia più utile è spesso <strong>pile ricaricabili</strong> più un <strong>telemetro a ultrasuoni</strong> (un sensore che misura la distanza con le onde sonore), per [misurare le distanze](/it/attivita-mbot-misurare-distanze/). Il kit mBot classico include già ultrasuoni, seguilinea e telecomando a infrarossi. Un secondo sensore serve solo a un altro robot o a un ricambio, e solo se la scheda indica <strong>RJ25</strong>. [mBot su Amazon.it](/go/az-it-0ad7cc089e/), 89,99 € il 9 novembre 2026.
 
 ## 1. Un ordine di priorità ragionevole
 
@@ -77,7 +77,7 @@ Sì, se comprare i pezzi separatamente ti costerebbe di più <strong>e</strong> 
 
 ## Link Amazon (affiliazione)
 
-- [Makeblock mBot su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) — 89,99 € il 9 novembre 2026. Gli ultrasuoni sono già nel kit.
+- [Makeblock mBot su Amazon.it](/go/az-it-0ad7cc089e/) — 89,99 € il 9 novembre 2026. Gli ultrasuoni sono già nel kit.
 
 *Partner Amazon — commissione possibile sugli acquisti idonei.*
 

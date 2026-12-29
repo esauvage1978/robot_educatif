@@ -1,0 +1,178 @@
+---
+import ProductBox from '../ProductBox.astro';
+import ProductBoxGrid from '../ProductBoxGrid.astro';
+import { marketFromPathname } from '../../lib/amazonMarket.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+}
+
+const { lang = 'fr' } = Astro.props;
+const market = marketFromPathname(Astro.url.pathname);
+const angloRetail = market === 'uk' || market === 'us';
+const showHomey = market !== 'uk';
+const showSchukoPlug = !angloRetail;
+
+const COPY = {
+	fr: {
+		waveshare: {
+			desc: 'Carte du tutoriel : ESP32-C6, écran ST7789 1,47″, LED RGB et USB-C.',
+			pros: ['Écran et LED RGB intégrés', 'Zigbee End Device sous Arduino 3.3.12', 'Portable à la powerbank'],
+			cons: ['Firmware Arduino requis (pas ESPHome)', 'Écran indispensable pour ce projet'],
+			badge: 'Carte du projet',
+		},
+		homey: {
+			desc: 'Coordinateur Zigbee 3.0 utilisé pour les mesures terrain de cet article.',
+			pros: ['Zigbee, Matter, Thread intégrés', 'Outils développeur Zigbee', 'Flows locaux'],
+			cons: ['Budget hub à part', 'Pas de prise RJ45 sans adaptateur'],
+			official: 'https://homey.app/fr-fr/homey-pro/',
+		},
+		nous: {
+			name: 'NOUS A1Z (prise routeur Zigbee)',
+			desc: 'Exemple de prise Zigbee always-on pour étendre le maillage si une pièce reste en FAIBLE.',
+			pros: ['Fonction routeur Zigbee', 'Mesure W/kWh', 'Compacte'],
+			cons: ['Format Schuko à vérifier', 'Non testée dans ce parcours précis'],
+		},
+	},
+	en: {
+		waveshare: {
+			desc: 'Tutorial board: ESP32-C6, ST7789 1.47″ screen, RGB LED and USB-C.',
+			pros: ['Built-in screen and RGB LED', 'Zigbee End Device on Arduino 3.3.12', 'USB-C power bank friendly'],
+			cons: ['Arduino firmware required (not ESPHome)', 'Screen required for this project'],
+			badge: 'Project board',
+		},
+		homey: {
+			desc: 'Zigbee 3.0 coordinator used for the field measurements in this article.',
+			pros: ['Zigbee, Matter, Thread built in', 'Zigbee developer tools', 'Local flows'],
+			cons: ['Hub budget on top', 'No RJ45 without an adapter'],
+			official: 'https://homey.app/en-us/homey-pro/',
+		},
+		nous: {
+			name: 'NOUS A1Z (Zigbee router plug)',
+			desc: 'Example mains Zigbee plug to extend the mesh when a room stays WEAK.',
+			pros: ['Zigbee router role', 'Energy metering (W/kWh)', 'Compact'],
+			cons: ['Schuko format — check your socket type', 'Not tested in this exact walkthrough'],
+		},
+	},
+	de: {
+		waveshare: {
+			desc: 'Platine des Tutorials: ESP32-C6, ST7789-Display 1,47″, RGB-LED und USB-C.',
+			pros: ['Integriertes Display und RGB-LED', 'Zigbee End Device mit Arduino 3.3.12', 'Powerbank-tauglich'],
+			cons: ['Arduino-Firmware nötig (kein ESPHome)', 'Display für dieses Projekt Pflicht'],
+			badge: 'Projektplatine',
+		},
+		homey: {
+			desc: 'Zigbee-3.0-Koordinator für die Messungen in diesem Artikel.',
+			pros: ['Zigbee, Matter, Thread integriert', 'Zigbee-Entwicklerwerkzeuge', 'Lokale Flows'],
+			cons: ['Hub extra budgetieren', 'Kein RJ45 ohne Adapter'],
+			official: 'https://homey.app/de-de/homey-pro/',
+		},
+		nous: {
+			name: 'NOUS A1Z (Zigbee-Router-Steckdose)',
+			desc: 'Beispiel für eine netzbetriebene Zigbee-Steckdose, um das Mesh zu erweitern.',
+			pros: ['Zigbee-Router', 'Energiemessung W/kWh', 'Kompakt'],
+			cons: ['Schuko-Format prüfen', 'In diesem Durchgang nicht getestet'],
+		},
+	},
+	es: {
+		waveshare: {
+			desc: 'Placa del tutorial: ESP32-C6, pantalla ST7789 1,47″, LED RGB y USB-C.',
+			pros: ['Pantalla y LED RGB integrados', 'Zigbee End Device con Arduino 3.3.12', 'Con powerbank USB-C'],
+			cons: ['Firmware Arduino (no ESPHome)', 'Pantalla imprescindible'],
+			badge: 'Placa del proyecto',
+		},
+		homey: {
+			desc: 'Coordinador Zigbee 3.0 usado en las mediciones de este artículo.',
+			pros: ['Zigbee, Matter, Thread', 'Herramientas Zigbee para desarrolladores', 'Flows locales'],
+			cons: ['Hub con coste aparte', 'Sin RJ45 sin adaptador'],
+			official: 'https://homey.app/es-es/homey-pro/',
+		},
+		nous: {
+			name: 'NOUS A1Z (enchufe router Zigbee)',
+			desc: 'Enchufe Zigbee en red para ampliar la malla si una estancia queda en DÉBIL.',
+			pros: ['Router Zigbee', 'Medición W/kWh', 'Compacto'],
+			cons: ['Formato Schuko a comprobar', 'No probado en este recorrido'],
+		},
+	},
+	it: {
+		waveshare: {
+			desc: 'Scheda del tutorial: ESP32-C6, display ST7789 1,47″, LED RGB e USB-C.',
+			pros: ['Display e LED RGB integrati', 'Zigbee End Device con Arduino 3.3.12', 'Con powerbank USB-C'],
+			cons: ['Firmware Arduino (non ESPHome)', 'Display indispensabile'],
+			badge: 'Scheda del progetto',
+		},
+		homey: {
+			desc: 'Coordinatore Zigbee 3.0 usato per le misure descritte nell’articolo.',
+			pros: ['Zigbee, Matter, Thread', 'Strumenti sviluppatore Zigbee', 'Flow locali'],
+			cons: ['Budget hub a parte', 'Niente RJ45 senza adattatore'],
+			official: 'https://homey.app/it-it/homey-pro/',
+		},
+		nous: {
+			name: 'NOUS A1Z (presa router Zigbee)',
+			desc: 'Presa Zigbee sempre alimentata per estendere la mesh se una stanza resta DEBOLE.',
+			pros: ['Router Zigbee', 'Misura W/kWh', 'Compatta'],
+			cons: ['Formato Schuko da verificare', 'Non testata in questo percorso'],
+		},
+	},
+	nl: {
+		waveshare: {
+			desc: 'Tutorialbord: ESP32-C6, ST7789-scherm 1,47″, RGB-led en USB-C.',
+			pros: ['Ingebouwd scherm en RGB-led', 'Zigbee End Device met Arduino 3.3.12', 'Werkt op USB-C-powerbank'],
+			cons: ['Arduino-firmware vereist (geen ESPHome)', 'Scherm is nodig voor dit project'],
+			badge: 'Projectbord',
+		},
+		homey: {
+			desc: 'Zigbee-3.0-coördinator voor de metingen in deze gids.',
+			pros: ['Zigbee, Matter, Thread', 'Zigbee-ontwikkelaarstools', 'Lokale flows'],
+			cons: ['Hub apart budgetteren', 'Geen RJ45 zonder adapter'],
+			official: 'https://homey.app/nl-nl/homey-pro/',
+		},
+		nous: {
+			name: 'NOUS A1Z (Zigbee-routerstekker)',
+			desc: 'Voorbeeld van een netgestuurde Zigbee-stekker om het mesh uit te breiden bij ZWAK signaal.',
+			pros: ['Zigbee-router', 'Energiemeting W/kWh', 'Compact'],
+			cons: ['Schuko-formaat controleren', 'Niet getest in deze walkthrough'],
+		},
+	},
+} as const;
+
+const L = COPY[lang in COPY ? lang : 'fr'];
+const nCards = 1 + (showHomey ? 1 : 0) + (showSchukoPlug ? 1 : 0);
+---
+
+<ProductBoxGrid lang={lang} count={nCards}>
+	<ProductBox
+		layout="pick"
+		lang={lang}
+		productId="waveshare-esp32-c6-lcd-147"
+		preferLocalImage
+		description={L.waveshare.desc}
+		pros={L.waveshare.pros}
+		cons={L.waveshare.cons}
+		badge={L.waveshare.badge}
+	/>
+	{showHomey && (
+		<ProductBox
+			layout="pick"
+			lang={lang}
+			productId="homey-pro-2026-agent"
+			preferLocalImage
+			description={L.homey.desc}
+			pros={L.homey.pros}
+			cons={L.homey.cons}
+			officialUrl={L.homey.official}
+		/>
+	)}
+	{showSchukoPlug && (
+		<ProductBox
+			layout="pick"
+			lang={lang}
+			productId="nous-a1z"
+			preferLocalImage
+			name={L.nous.name}
+			description={L.nous.desc}
+			pros={L.nous.pros}
+			cons={L.nous.cons}
+		/>
+	)}
+</ProductBoxGrid>

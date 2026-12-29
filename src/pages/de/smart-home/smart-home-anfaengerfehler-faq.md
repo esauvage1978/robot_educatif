@@ -101,7 +101,7 @@ Nein. Zwei WLAN-Steckdosen zum Ausprobieren für eine Woche können genügen. So
 
 ### Ist Home Assistant zu schwer für mich?
 
-Es gibt eine Lernkurve: Updates, Vokabular. Die [Kurzfassung des Pfads](/de/smart-home/einstieg/) und der [komplette Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/) führen Sie Schritt für Schritt. Homey bleibt eine weniger technische Alternative.
+Es gibt eine Lernkurve: Updates, Vokabular. Die [Kurzfassung des Pfads](/de/smart-home/einstieg/) und der [komplette Leitfaden](/de/smart-home/einstieg/) führen Sie Schritt für Schritt. Homey bleibt eine weniger technische Alternative.
 
 ### Kann ich alles allein mit Matter machen?
 
@@ -109,7 +109,7 @@ Noch nicht für jeden Bedarf: Der Gerätekatalog und der Reifegrad schwanken. Ma
 
 ### Wie ersetze ich eine erste Zentrale, die nicht passt?
 
-Wenn Ihre Geräte Zigbee oder Matter sprechen, ist der Wechsel zu Home Assistant oder Homey realistisch. Die eigentliche Falle sind Geräte, die ganz von den Servern ihrer Marke abhängen. Deshalb lohnt es sich, von Anfang an gut zu wählen, mit dem [kompletten Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/).
+Wenn Ihre Geräte Zigbee oder Matter sprechen, ist der Wechsel zu Home Assistant oder Homey realistisch. Die eigentliche Falle sind Geräte, die ganz von den Servern ihrer Marke abhängen. Deshalb lohnt es sich, von Anfang an gut zu wählen, mit dem [kompletten Leitfaden](/de/smart-home/einstieg/).
 
 ### Sind die „ungefähr so viel“-Preise aus dem Web verlässlich?
 

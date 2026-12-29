@@ -26,6 +26,8 @@ import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
+import EditorialProductRail from '../components/EditorialProductRail.astro';
+import { editorialMonetizationProductIds } from '../lib/editorialMonetization.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 const fm = Astro.props.frontmatter ?? Astro.props;
@@ -33,6 +35,7 @@ const { title, description, updated, shareTitle, shareDescription, lang: htmlLan
 const pageLang =
 	htmlLang === 'nl' ? 'nl' : htmlLang === 'uk' ? 'uk' : htmlLang === 'ca' ? 'ca' : 'en';
 const isNlPage = pageLang === 'nl';
+const hideHeroMedia = Boolean(fm.hideHeroMedia);
 const minutesRead = Number(fm.minutesRead);
 const readingMinutes = Number.isFinite(minutesRead) && minutesRead > 0 ? minutesRead : undefined;
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -54,6 +57,7 @@ const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntent = gscIntentForPath(Astro.url.pathname);
+const editorialAffiliateIds = editorialMonetizationProductIds(Astro.url.pathname);
 const homeUrl = isNlPage ? '/nl/' : _n.startsWith('/uk/') ? '/uk/' : _n.startsWith('/ca/') ? '/ca/' : '/en/';
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: _n, frontmatter: fm });
 const noelHref =
@@ -288,19 +292,18 @@ const noelHref =
 		}
 		</style>
 	</head>
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+	<body class:list={['rxm', 'catalog-pilot', 'rxm-gt', 'guide-tpl-body', articleRefonte && 'article-refonte--on']}>
 		<Header />
 		<ArticleTemplateShell
 			lang={pageLang}
 			title={title}
 			description={description}
 			crumbs={[{ label: 'Home', href: homeUrl }, { label: title }]}
-			relatedLinks={hubRelated}
 		>
 			<Fragment slot="byline">
-				<ArticleByline lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
+				<ArticleByline variant="rxm" lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
 			</Fragment>
-			{ill && (
+			{ill && !hideHeroMedia && (
 				<Fragment slot="media">
 					<img src={withBase(ill.src)} alt={ill.alt || title} width="960" height="540" fetchpriority="high" decoding="async" />
 					{!ill.real && (
@@ -314,10 +317,13 @@ const noelHref =
 				</Fragment>
 			)}
 			<HubEssentials />
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxm />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxm />}
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{!gscIntent && editorialAffiliateIds.length > 0 && (
+				<EditorialProductRail productIds={editorialAffiliateIds} lang="en" />
+			)}
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			<Fragment slot="readalso">
 				<EditorialReadAlso supplementalLinks={hubRelated} />
 			</Fragment>

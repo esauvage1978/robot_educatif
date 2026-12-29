@@ -1,5 +1,9 @@
 ---
-layout: ../../layouts/EsPost.astro
+layout: ../../layouts/GuideMdxPage.astro
+lang: es
+homeHref: /es/
+market: es
+pubDate: 2026-03-15
 title: "10 proyectos mBot gratis para el aula (fichas PDF + soluciones)"
 description: "10 actividades mBot progresivas para primaria y primer ciclo de secundaria: duración, competencias y reto por sesión, fichas de alumnos y soluciones mBlock en PDF gratuitas."
 updated: "30 de octubre de 2026"
