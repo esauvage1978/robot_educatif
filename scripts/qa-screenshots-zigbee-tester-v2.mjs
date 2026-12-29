@@ -39,8 +39,16 @@ await prepare(page);
 await page.setViewportSize({ width: 1440, height: 900 });
 await page.goto(BASE + PAGES.fr, { waitUntil: 'networkidle' });
 await captureRegion(page, 'fr-1440-top');
-const products = page.locator('.rxm-prods .rx-pick').first();
-await products.scrollIntoViewIfNeeded();
+const productGrid = page.locator('.re-buy-separate .rxm-prods').first();
+await productGrid.scrollIntoViewIfNeeded();
+await page.evaluate(() =>
+	document.querySelectorAll('.re-buy-separate .rx-pick-img img').forEach((img) => {
+		img.loading = 'eager';
+		const s = img.getAttribute('src');
+		if (s) img.src = s;
+	}),
+);
+await page.waitForTimeout(600);
 await captureRegion(page, 'fr-1440-products');
 const measures = page.locator('.tableau.empile').first();
 await measures.scrollIntoViewIfNeeded();
@@ -59,10 +67,18 @@ while (y < scrollHeight) {
 // FR mobile
 await page.setViewportSize({ width: 390, height: 844 });
 await page.goto(BASE + PAGES.fr, { waitUntil: 'networkidle' });
-const productsM = page.locator('.rxm-prods .rx-pick').first();
+const productGridM = page.locator('.re-buy-separate .rxm-prods').first();
 const measuresM = page.locator('.tableau.empile').first();
 await captureRegion(page, 'fr-390-top');
-await productsM.scrollIntoViewIfNeeded();
+await productGridM.scrollIntoViewIfNeeded();
+await page.evaluate(() =>
+	document.querySelectorAll('.re-buy-separate .rx-pick-img img').forEach((img) => {
+		img.loading = 'eager';
+		const s = img.getAttribute('src');
+		if (s) img.src = s;
+	}),
+);
+await page.waitForTimeout(600);
 await captureRegion(page, 'fr-390-products');
 await measuresM.scrollIntoViewIfNeeded();
 await captureRegion(page, 'fr-390-measures-table');
@@ -83,8 +99,16 @@ for (const [key, pathSeg] of Object.entries(PAGES)) {
 	await page.setViewportSize({ width: 1440, height: 900 });
 	await page.goto(BASE + pathSeg, { waitUntil: 'networkidle' });
 	await captureRegion(page, `${key}-1440-top`);
-	const grid = page.locator('.rxm-prods').first();
+	const grid = page.locator('.re-buy-separate .rxm-prods').first();
 	await grid.scrollIntoViewIfNeeded();
+	await page.evaluate(() =>
+		document.querySelectorAll('.re-buy-separate .rx-pick-img img').forEach((img) => {
+			img.loading = 'eager';
+			const s = img.getAttribute('src');
+			if (s) img.src = s;
+		}),
+	);
+	await page.waitForTimeout(600);
 	await captureRegion(page, `${key}-1440-products`);
 }
 
