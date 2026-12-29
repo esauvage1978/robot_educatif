@@ -30,13 +30,13 @@ faqSchema:
 </ul>
 </section>
 
-Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti. Comprueba el precio en [Amazon.es](/go/az-es-03f6bf6325/) — no inventamos precios del día.
+Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti. Comprueba el precio en [Amazon.es](/go/az-es-03f6bf6325/), no inventamos precios del día.
 
-> **Respuesta directa (octubre 2026)** — En **mBlock 5** (editor por bloques de Makeblock, parecido a **Scratch** del MIT): **Dispositivos** → **Añadir (+)** → **mBot** (kit clásico **mCore**) o **mBot2** (**CyberPi**) → **OK**. Aparecen los bloques **naranjas** (motores, sensores, LED, zumbador). Sin este paso solo ves Scratch estándar. Antes: [Instalar mBlock 5 en Windows](/es/instalar-mblock-5-windows/) o [Descargar mBlock 5 gratis](/es/descargar-mblock-5-gratis/). Después: [Primeros pasos en mBlock 5](/es/primeros-pasos-mblock-5/) y [Primer programa mBot](/es/primer-programa-mbot/).
+> **Respuesta directa (octubre 2026)**, En **mBlock 5** (editor por bloques de Makeblock, parecido a **Scratch** del MIT): **Dispositivos** → **Añadir (+)** → **mBot** (kit clásico **mCore**) o **mBot2** (**CyberPi**) → **OK**. Aparecen los bloques **naranjas** (motores, sensores, LED, zumbador). Sin este paso solo ves Scratch estándar. Antes: [Instalar mBlock 5 en Windows](/es/instalar-mblock-5-windows/) o [Descargar mBlock 5 gratis](/es/descargar-mblock-5-gratis/). Después: [Primeros pasos en mBlock 5](/es/primeros-pasos-mblock-5/) y [Primer programa mBot](/es/primer-programa-mbot/).
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot.webp" alt="Captura mBlock 5: biblioteca de dispositivos con la ficha mBot en la cuadrícula Makeblock." width="960" height="540" loading="eager" decoding="async" />
-  <figcaption>Biblioteca de dispositivos mBlock 5 — la ficha **mBot** (segunda fila) es el robot azul clásico. Captura — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <figcaption>Biblioteca de dispositivos mBlock 5, la ficha **mBot** (segunda fila) es el robot azul clásico. Captura, Emmanuel Sauvage, Robot Éducatif, octubre 2026.</figcaption>
 </figure>
 
 | Criterio | Valor |
@@ -61,9 +61,9 @@ Para programar el [mBot educativo Makeblock](/es/mbot-mi-primer-robot-educativo/
 
 ## Requisitos previos
 
-- **mBlock 5** instalado — [Instalar mBlock 5 en Windows](/es/instalar-mblock-5-windows/).
+- **mBlock 5** instalado, [Instalar mBlock 5 en Windows](/es/instalar-mblock-5-windows/).
 - Conocer la interfaz: [Primeros pasos con mBlock 5](/es/primeros-pasos-mblock-5/).
-- **USB** / **Bluetooth** después para probar; no obligatorios solo para los bloques.
+- USB / Bluetooth después para probar; no obligatorios solo para los bloques.
 
 **Tablet / iPad:** procedimiento para **mBlock de escritorio**. En iPad usa la app oficial mBlock.
 
@@ -75,7 +75,7 @@ Etiquetas habituales: **Dispositivos**, **Añadir**, **Conectar**, **En directo*
 
 <figure class="article-figure">
   <img src="/capture/mblock_appareil.png" alt="Captura mBlock 5: panel Dispositivos con botón Añadir (+)." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Panel **Dispositivos** — **Añadir (+)** abre la biblioteca. Puede aparecer otro robot (p. ej. CyberPi). Captura — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <figcaption>Panel **Dispositivos**, **Añadir (+)** abre la biblioteca. Puede aparecer otro robot (p. ej. CyberPi). Captura, Emmanuel Sauvage, Robot Éducatif, octubre 2026.</figcaption>
 </figure>
 
 Clic en **Añadir** (o **+**).
@@ -86,7 +86,7 @@ Ventana **Biblioteca de dispositivos**: **mBot**, **mBot2**, **Ranger**, **Cyber
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot.webp" alt="Captura mBlock 5: cuadrícula de biblioteca con icono mBot." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Ficha **mBot**. Usa **Buscar** si la lista es larga. Captura — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <figcaption>Ficha **mBot**. Usa **Buscar** si la lista es larga. Captura, Emmanuel Sauvage, Robot Éducatif, octubre 2026.</figcaption>
 </figure>
 
 ## 3. Confirmar con OK
@@ -95,16 +95,16 @@ Selecciona **mBot** (o **mBot2**) → **OK**.
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot_validation.webp" alt="Captura mBlock 5: mBot seleccionado, botón OK activo." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>**mBot** resaltado antes de **OK**. Captura — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <figcaption>**mBot** resaltado antes de **OK**. Captura, Emmanuel Sauvage, Robot Éducatif, octubre 2026.</figcaption>
 </figure>
 
 ## 4. Comprobar los bloques mBot
 
-**mBot** aparece en **Dispositivos** — clic para dejarlo **activo**. Paleta: **avanzar**, **matriz LED**, **ultrasonido** / **línea**, **zumbador**…
+**mBot** aparece en **Dispositivos**, clic para dejarlo **activo**. Paleta: **avanzar**, **matriz LED**, **ultrasonido** / **línea**, **zumbador**…
 
 <figure class="article-figure">
   <img src="/capture/mbot_verification_bloc.webp" alt="Captura mBlock 5: mBot activo y bloques de motor/LED en el script." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Con **mBot** activo aparecen bloques de movimiento y LED. Captura — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <figcaption>Con **mBot** activo aparecen bloques de movimiento y LED. Captura, Emmanuel Sauvage, Robot Éducatif, octubre 2026.</figcaption>
 </figure>
 
 **Comprobación rápida:** mBot seleccionado · bloques **mBot** / **mCore** · sigue con [Primer programa mBot](/es/primer-programa-mbot/).
@@ -120,28 +120,28 @@ Selecciona **mBot** (o **mBot2**) → **OK**.
 | Robot no responde después | Conexión | [Bluetooth mBlock](/es/mblock-bluetooth-solucion/); prueba **USB** |
 | Sin instalación | Navegador | [mBlock online](/es/mblock-online-sin-instalar/) |
 
-**Extensiones:** **Extension** / **+ Extension** — [support.makeblock.com](https://support.makeblock.com).
+**Extensiones:** **Extension** / **+ Extension**, [support.makeblock.com](https://support.makeblock.com).
 
 ## Preguntas frecuentes
 
 **¿Los bloques bastan para mover el robot?**  
-No — luego **conecta** y **carga**: [Primeros pasos mBlock 5](/es/primeros-pasos-mblock-5/).
+No, luego **conecta** y **carga**: [Primeros pasos mBlock 5](/es/primeros-pasos-mblock-5/).
 
 **¿Scratch oficial en lugar de mBlock?**  
-Scratch solo no controla el hardware Makeblock — [mBlock vs Scratch](/es/mblock-vs-scratch/).
+Scratch solo no controla el hardware Makeblock, [mBlock vs Scratch](/es/mblock-vs-scratch/).
 
 ## Precios orientativos (octubre 2026)
 
-[mBot Makeblock en Amazon.es](/go/az-es-03f6bf6325/) — verifica mBot vs mBot2 en la ficha.
+[mBot Makeblock en Amazon.es](/go/az-es-03f6bf6325/), verifica mBot vs mBot2 en la ficha.
 
 ---
 
 **Siguiente paso:** [Primer programa mBot](/es/primer-programa-mbot/).
 
-*Revisión 31 de octubre de 2026 — Emmanuel Sauvage.*
+*Revisión 31 de octubre de 2026, Emmanuel Sauvage.*
 
 
-**Trampa frecuente:** arrastrar bloques de « evento » sin elegir el firmware correcto en mBlock — el robot no responde aunque el script parezca válido.
+**Trampa frecuente:** arrastrar bloques de « evento » sin elegir el firmware correcto en mBlock, el robot no responde aunque el script parezca válido.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Confirme mBot frente a mBot2 antes de la clase.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Solo bloques Scratch?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Repita Añadir → mBot → OK.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿No aparece mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Actualice mBlock desde mblock.cc.</p></div></details>

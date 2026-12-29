@@ -30,13 +30,13 @@ faqSchema:
 </ul>
 </section>
 
-Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, possiamo ricevere una commissione senza costi aggiuntivi per te. Verifica il prezzo su [Amazon.it](/go/az-it-0ad7cc089e/) — non inventiamo prezzi del giorno.
+Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, possiamo ricevere una commissione senza costi aggiuntivi per te. Verifica il prezzo su [Amazon.it](/go/az-it-0ad7cc089e/), non inventiamo prezzi del giorno.
 
-> <strong>Risposta diretta (ottobre 2026)</strong> — In <strong>mBlock 5</strong> (editor a blocchi Makeblock simile a <strong>Scratch</strong> del MIT): <strong>Dispositivi</strong> → <strong>Aggiungi (+)</strong> → <strong>mBot</strong> (kit classico <strong>mCore</strong>) o <strong>mBot2</strong> (<strong>CyberPi</strong>) → <strong>OK</strong>. Compare la palette <strong>arancione</strong> (motori, sensori, LED, buzzer). Senza questo passo restano solo i blocchi Scratch standard. Prima: [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/) o [Scaricare mBlock 5 gratis](/it/scaricare-mblock-5-gratis/). Poi: [Primi passi mBlock 5](/it/primi-passi-mblock-5/) e [Primo programma mBot](/it/primo-programma-mbot/).
+> <strong>Risposta diretta (ottobre 2026)</strong>, In <strong>mBlock 5</strong> (editor a blocchi Makeblock simile a <strong>Scratch</strong> del MIT): <strong>Dispositivi</strong> → <strong>Aggiungi (+)</strong> → <strong>mBot</strong> (kit classico <strong>mCore</strong>) o <strong>mBot2</strong> (<strong>CyberPi</strong>) → <strong>OK</strong>. Compare la palette <strong>arancione</strong> (motori, sensori, LED, buzzer). Senza questo passo restano solo i blocchi Scratch standard. Prima: [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/) o [Scaricare mBlock 5 gratis](/it/scaricare-mblock-5-gratis/). Poi: [Primi passi mBlock 5](/it/primi-passi-mblock-5/) e [Primo programma mBot](/it/primo-programma-mbot/).
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot.webp" alt="Screenshot mBlock 5: libreria dispositivi con la tessera mBot nella griglia Makeblock." width="960" height="540" loading="eager" decoding="async" />
-  <figcaption>Libreria dispositivi mBlock 5 — la tessera <strong>mBot</strong> (seconda riga) è il robot blu classico. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption>Libreria dispositivi mBlock 5, la tessera <strong>mBot</strong> (seconda riga) è il robot blu classico. Screenshot, Emmanuel Sauvage, Robot Éducatif, ottobre 2026.</figcaption>
 </figure>
 
 | Criterio | Valore |
@@ -61,7 +61,7 @@ Menu diversi? Leggi [mBot vs mBot2](/it/mbot-vs-mbot2/).
 
 ## Prerequisiti
 
-- <strong>mBlock 5</strong> installato — [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/).
+- <strong>mBlock 5</strong> installato, [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/).
 - Conoscere l’interfaccia: [Primi passi con mBlock 5](/it/primi-passi-mblock-5/).
 - <strong>USB</strong> / <strong>Bluetooth</strong> servono <strong>dopo</strong> per testare; non obbligatori solo per i blocchi.
 
@@ -75,7 +75,7 @@ Etichette tipiche: <strong>Dispositivi</strong>, <strong>Aggiungi</strong>, <str
 
 <figure class="article-figure">
   <img src="/capture/mblock_appareil.png" alt="Screenshot mBlock 5: pannello Dispositivi con pulsante Aggiungi (+)." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Pannello <strong>Dispositivi</strong> — <strong>Aggiungi (+)</strong> apre la libreria. Può comparire un altro robot (es. CyberPi). Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption>Pannello <strong>Dispositivi</strong>, <strong>Aggiungi (+)</strong> apre la libreria. Può comparire un altro robot (es. CyberPi). Screenshot, Emmanuel Sauvage, Robot Éducatif, ottobre 2026.</figcaption>
 </figure>
 
 Clic su <strong>Aggiungi</strong> (o <strong>+</strong>).
@@ -86,7 +86,7 @@ Finestra <strong>Libreria dispositivi</strong>: <strong>mBot</strong>, <strong>m
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot.webp" alt="Screenshot mBlock 5: griglia libreria con icona mBot." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Tessera <strong>mBot</strong>. Usa <strong>Cerca</strong> se l’elenco è lungo. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption>Tessera <strong>mBot</strong>. Usa <strong>Cerca</strong> se l’elenco è lungo. Screenshot, Emmanuel Sauvage, Robot Éducatif, ottobre 2026.</figcaption>
 </figure>
 
 ## 3. Confermare con OK
@@ -95,16 +95,16 @@ Seleziona <strong>mBot</strong> (o <strong>mBot2</strong>) → <strong>OK</stron
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot_validation.webp" alt="Screenshot mBlock 5: mBot selezionato, pulsante OK attivo." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption><strong>mBot</strong> evidenziato prima di <strong>OK</strong>. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption><strong>mBot</strong> evidenziato prima di <strong>OK</strong>. Screenshot, Emmanuel Sauvage, Robot Éducatif, ottobre 2026.</figcaption>
 </figure>
 
 ## 4. Verificare i blocchi mBot
 
-<strong>mBot</strong> compare in <strong>Dispositivi</strong> — clic per tenerlo <strong>attivo</strong>. Palette: <strong>avanti</strong>, <strong>matrice LED</strong>, <strong>ultrasuoni</strong> / <strong>linea</strong>, <strong>buzzer</strong>…
+<strong>mBot</strong> compare in <strong>Dispositivi</strong>, clic per tenerlo <strong>attivo</strong>. Palette: <strong>avanti</strong>, <strong>matrice LED</strong>, <strong>ultrasuoni</strong> / <strong>linea</strong>, <strong>buzzer</strong>…
 
 <figure class="article-figure">
   <img src="/capture/mbot_verification_bloc.webp" alt="Screenshot mBlock 5: mBot attivo e blocchi motore/LED nello script." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Con <strong>mBot</strong> attivo compaiono blocchi di movimento e LED. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption>Con <strong>mBot</strong> attivo compaiono blocchi di movimento e LED. Screenshot, Emmanuel Sauvage, Robot Éducatif, ottobre 2026.</figcaption>
 </figure>
 
 <strong>Verifica rapida:</strong> mBot selezionato · blocchi <strong>mBot</strong> / <strong>mCore</strong> · prosegui con [Primo programma mBot](/it/primo-programma-mbot/).
@@ -120,18 +120,18 @@ Seleziona <strong>mBot</strong> (o <strong>mBot2</strong>) → <strong>OK</stron
 | Robot muto dopo | Connessione | [Bluetooth mBlock](/it/mblock-bluetooth-problemi/); prova <strong>USB</strong> |
 | Senza installazione | Browser | [mBlock online](/it/mblock-online-senza-installazione/) |
 
-<strong>Estensioni:</strong> <strong>Extension</strong> / <strong>+ Extension</strong> — [support.makeblock.com](https://support.makeblock.com).
+<strong>Estensioni:</strong> <strong>Extension</strong> / <strong>+ Extension</strong>, [support.makeblock.com](https://support.makeblock.com).
 
 
 ## Prezzi indicativi (ottobre 2026)
 
-[Makeblock mBot su Amazon.it](/go/az-it-0ad7cc089e/) — verifica mBot vs mBot2 sulla scheda prodotto.
+[Makeblock mBot su Amazon.it](/go/az-it-0ad7cc089e/), verifica mBot vs mBot2 sulla scheda prodotto.
 
 ---
 
 <strong>Passo successivo:</strong> [Primo programma mBot](/it/primo-programma-mbot/).
 
-*Revisione 31 ottobre 2026 — Emmanuel Sauvage.*
+*Revisione 31 ottobre 2026, Emmanuel Sauvage.*
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>

@@ -13,7 +13,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">The answer in 30 seconds</h2>
-<p><strong>Matatalab</strong> (since 2017) sells <strong>Tale-Bot Pro</strong> for ages 3–8 and the <strong>Pro Set</strong> for 9–12 — screen-free tiles first, then coding tiles.</p>
+<p><strong>Matatalab</strong> (since 2017) sells <strong>Tale-Bot Pro</strong> for ages 3–8 and the <strong>Pro Set</strong> for 9–12, screen-free tiles first, then coding tiles.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="1200" height="800" loading="lazy" decoding="async" /></figure>
 </section>
@@ -59,7 +59,7 @@ Or on Amazon: [Check today's price on Amazon](/go/az-us-e701b5b396/) (Matatalab 
 
 <section class="gt-faq">
 <h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>When was Matatalab founded?</summary><p>2017 — STEM toys for young children.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>When was Matatalab founded?</summary><p>2017, STEM toys for young children.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Tale-Bot Pro age?</summary><p>About 3–8 with tiles and stories.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Pro Set age?</summary><p>About 9–12 with more advanced tiles.</p></details>
 </section>

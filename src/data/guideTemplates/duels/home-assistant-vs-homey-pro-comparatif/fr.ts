@@ -35,7 +35,7 @@ export const haVsHomeyProFr: GuideTemplate = {
 		{ icon: 'family', title: 'Qui utilise l’appli', text: 'Homey est plus <strong>famille-friendly</strong> ; HA demande souvent un <strong>admin maison</strong> pour maintenir les intégrations.' },
 	],
 	productsTitle: 'Les deux centrales comparées',
-	productsIntro: 'Prix Amazon.fr de Home Assistant Green et Homey Pro 2026, d’après nos pages produit.',
+	productsIntro: 'Prix Amazon.fr de Home Assistant Green et Homey Pro 2026, relevés sur Amazon.fr.',
 	products: [
 		{
 			id: 'home-assistant-green',

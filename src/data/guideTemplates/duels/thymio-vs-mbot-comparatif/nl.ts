@@ -30,7 +30,7 @@ export const thymioVsMbotNl: GuideTemplate = {
 	pointsIntro: 'Controleer deze vier punten voordat u bij Mobsya of Amazon bestelt.',
 	points: [
 		{ icon: 'learn', title: 'Leeftijdsgroep', text: 'Thymio richt zich op de <strong>basisschool</strong> en het begin van het voortgezet onderwijs; de mBot past vanaf <strong>8–10 jaar</strong> met montage en mBlock.' },
-		{ icon: 'puzzle', title: 'Waar kopen', text: 'Thymio: <strong>winkel thymio.org</strong> (officiële winkel; hier niet via Amazon). mBot: <strong>Amazon</strong> — affiliatelink in ons productoverzicht.' },
+		{ icon: 'puzzle', title: 'Waar kopen', text: 'Thymio: <strong>winkel thymio.org</strong> (officiële winkel; via de Mobsya-winkel). mBot: <strong>Amazon</strong>. Amazon-knop hieronder.' },
 		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, blokken, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/nl/mblock-software-welke-kiezen/">welke software kiezen</a>.' },
 		{ icon: 'family', title: 'Lesstijl', text: 'Thymio blinkt uit in <strong>sensoren en gedrag</strong>. De mBot in <strong>modulaire rijdende robots</strong> en het pad naar mBot2/CyberPi.' },
 	],
@@ -47,7 +47,7 @@ export const thymioVsMbotNl: GuideTemplate = {
 			imageHeight: 400,
 			forWho: 'Basisschoolklassen en gezinnen die veel sensoren willen zonder via Amazon te kopen.',
 			strengths: 'Nabijheid, bodem, licht, microfoon, tactiele VPL, Thymio-suites en MicroPython.',
-			toKnow: 'Hogere instapprijs dan de mBot; niet via Amazon in onze catalogus — levertijden van de officiële winkel.',
+			toKnow: 'Hogere instapprijs dan de mBot; via de officiële winkel, niet op Amazon — levertijden van de officiële winkel.',
 			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '237 € incl. btw', date: '28/10/2026' },
 		},
 		{
@@ -66,7 +66,7 @@ export const thymioVsMbotNl: GuideTemplate = {
 	],
 	faqTitle: 'FAQ — Thymio of mBot?',
 	faq: [
-		{ question: 'Staat Thymio op Amazon?', answerHtml: 'Niet in onze selectie: we linken de <strong>officiële winkel</strong> thymio.org voor 237 € incl. btw.' },
+		{ question: 'Staat Thymio op Amazon?', answerHtml: 'We linken de we linken de <strong>officiële winkel</strong> thymio.org voor 237 € incl. btw.' },
 		{ question: 'Is de mBot verouderd tegenover de mBot2?', answerHtml: 'Niet voor een <strong>eerste budget</strong>: zie <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> als u Python en CyberPi wilt.' },
 		{ question: 'Welke robot voor een groep 7?', answerHtml: '<strong>Thymio</strong> als het budget het toelaat en het team de suite kent. <strong>mBot</strong> voor een goedkoper pad met montage en mBlock.' },
 		{ question: 'Kun je in Python programmeren?', answerHtml: 'Thymio: <strong>MicroPython</strong>. Klassieke mBot: vooral blokken; Python met de <strong>mBot2</strong>.' },

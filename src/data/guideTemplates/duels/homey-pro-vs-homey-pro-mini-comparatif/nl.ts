@@ -35,7 +35,7 @@ export const homeyProVsMiniNl: GuideTemplate = {
 		{ icon: 'family', title: 'Keuze van ecosysteem', text: 'Twijfelt u tussen HA en Homey? Lees eerst <a href="/nl/home-assistant-vs-homey-pro/">Home Assistant vs Homey Pro</a>.' },
 	],
 	productsTitle: 'Pro en mini naast elkaar',
-	productsIntro: 'Catalogusprijzen op Amazon.nl voor beide modellen, volgens ons productoverzicht.',
+	productsIntro: 'Catalogusprijzen op Amazon.nl voor beide modellen, op Amazon.nl.',
 	products: [
 		{
 			id: 'homey-pro-2026',

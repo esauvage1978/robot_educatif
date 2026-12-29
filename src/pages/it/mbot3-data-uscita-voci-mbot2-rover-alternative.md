@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/ItPost.astro
 title: "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
-description: "mBot3 nel 2026? Makeblock non ha una data ufficiale. Voci, kit mBot2 Rover e robot da comprare ora: mBot2, Ranger, Thymio 3 — guida per scuola e casa."
+description: "mBot3 nel 2026? Makeblock non ha una data ufficiale. Voci, kit mBot2 Rover e robot da comprare ora: mBot2, Ranger, Thymio 3, guida per scuola e casa."
 
 heroImage: "/images/products/mbot2.webp"
 schemaUpdated: "2026-12-19"
@@ -12,12 +12,12 @@ faqSchema:
   - question: "Rover al posto di mBot3?"
     answer: "Estende mBot2 fuoristrada."
   - question: "mBot Ranger?"
-    answer: "Linea 3-in-1 precedente — diversa da mBot2."
+    answer: "Linea 3-in-1 precedente, diversa da mBot2."
 ---
 
-Alcuni link Amazon possono generare una commissione senza costi aggiuntivi. I prezzi cambiano spesso — verificate sempre la scheda il giorno dell'ordine.
+Alcuni link Amazon possono generare una commissione senza costi aggiuntivi. I prezzi cambiano spesso, verificate sempre la scheda il giorno dell'ordine.
 
-> <strong>Risposta diretta (ottobre 2026)</strong> — <strong>Al 28 ottobre 2026</strong> Makeblock <strong>non ha annunciato un mBot3</strong> con data confermata—investite in <strong>mBot2</strong> o <strong>mBot2 Rover</strong> se avete CyberPi, altrimenti la [guida robot](/it/miglior-robot-programmabile-per-bambini/).
+> <strong>Risposta diretta (ottobre 2026)</strong>, <strong>Al 28 ottobre 2026</strong> Makeblock <strong>non ha annunciato un mBot3</strong> con data confermata, investite in <strong>mBot2</strong> o <strong>mBot2 Rover</strong> se avete CyberPi, altrimenti la [guida robot](/it/miglior-robot-programmabile-per-bambini/).
 
 <section class="gt-answer">
 <div class="gt-answer__body"><h2 id="cat-answer">La risposta in 30 secondi</h2><p><strong>Nessun mBot3 confermato</strong> (19/12/2026). Acquistate <strong>mBot2</strong> o <strong>Rover</strong> invece di attendere voci.</p></div>
@@ -102,17 +102,17 @@ Forum e rivenditori citano un « mBot3 » per il <strong>2027</strong>, senza sc
 
 ## Alternative nel 2026
 
-1. <strong>mBot2</strong> — Python, Wi-Fi, [mBot vs mBot2](/en/mbot-vs-mbot2/).
-2. <strong>mBot Ranger</strong> — tre forme.
-3. <strong>Thymio 3</strong> (237 €) — VPL.
+1. <strong>mBot2</strong>, Python, Wi-Fi, [mBot vs mBot2](/en/mbot-vs-mbot2/).
+2. <strong>mBot Ranger</strong>, tre forme.
+3. <strong>Thymio 3</strong> (237 €), VPL.
 
 [Guida robot](/it/miglior-robot-programmabile-per-bambini/) per età.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Non rimandare l’acquisto per voci — <strong>mBot2</strong> è la piattaforma attuale.</p>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Non rimandare l’acquisto per voci, <strong>mBot2</strong> è la piattaforma attuale.</p>
 <p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Data di uscita mBot3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nessuna data ufficiale (dicembre 2026).</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Rover al posto di mBot3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Estende mBot2 fuoristrada.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot Ranger?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Linea 3-in-1 precedente — diversa da mBot2.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot Ranger?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Linea 3-in-1 precedente, diversa da mBot2.</p></div></details>
 </div></section>

@@ -12,19 +12,19 @@ faqSchema:
   - question: "Does Rover replace mBot3?"
     answer: "It extends mBot2 off-road without a new brain."
   - question: "mBot Ranger instead?"
-    answer: "Ranger is the older 3-in-1 line — different from mBot2/CyberPi."
+    answer: "Ranger is the older 3-in-1 line, different from mBot2/CyberPi."
 ---
 
-*Affiliate disclosure: Amazon links on this page may earn us a commission at no extra cost to you. Prices change often—check the retailer before buying.*
+*Affiliate disclosure: Amazon links on this page may earn us a commission at no extra cost to you. Prices change often, check the retailer before buying.*
 
 <section class="gt-answer">
-<div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2><p>**No confirmed mBot3** from Makeblock as of 19 December 2026. Buy **mBot2** or add **Rover** on CyberPi instead of waiting on rumors.</p></div>
+<div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2><p>No confirmed mBot3 from Makeblock as of 19 December 2026. Buy mBot2 or add Rover on CyberPi instead of waiting on rumors.</p></div>
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
 <section class="gt-points"><h2 id="points">What to check</h2><p class="gt-section-intro">Before chasing mBot3 leaks.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Official news</h3><p class="gt-point__text">Only Makeblock product pages count — forums are speculation.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">CyberPi fleet</h3><p class="gt-point__text">Rover upgrades existing mBot2 — no full replacement needed.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Official news</h3><p class="gt-point__text">Only Makeblock product pages count, forums are speculation.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">CyberPi fleet</h3><p class="gt-point__text">Rover upgrades existing mBot2, no full replacement needed.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Budget now</h3><p class="gt-point__text">mBot2 + mBuild modules beat a hypothetical premium mBot3.</p></div>
 </div></section>
 <section class="gt-products" aria-labelledby="gt-products-title">
@@ -50,25 +50,25 @@ faqSchema:
 <tr><td>mBot classic</td><td>≈ $95</td><td><a href="/go/az-us-d15f4ee758/">→</a></td></tr>
 </tbody></table></div>
 
-Teacher forums and a few resellers mention an « mBot3 » for **2027**, with no Makeblock product sheet or dedicated mBlock device profile. Makeblock's public roadmap instead pushes **mBot2** (CyberPi, Python, mBuild bus) and the **mBot2 Rover** add-on — off-road tracks that reuse the same brain, not a new generation.
+Teacher forums and a few resellers mention an « mBot3 » for **2027**, with no Makeblock product sheet or dedicated mBlock device profile. Makeblock's public roadmap instead pushes **mBot2** (CyberPi, Python, mBuild bus) and the **mBot2 Rover** add-on, off-road tracks that reuse the same brain, not a new generation.
 
 ## Why Rover fills the mBot3 gap
 
-- **CyberPi** stays the brain—no need to replace the whole fleet.
+- **CyberPi** stays the brain, no need to replace the whole fleet.
 - Extra **mBuild** modules beat waiting for a new generation.
 - **Cost**: Rover + mBot2 often undercuts a hypothetical premium mBot3.
 
 ## Alternatives when buying in 2026
 
-1. **mBot2** — Python, Wi-Fi, [mBot vs mBot2](/en/mbot-vs-mbot2/).
-2. **mBot Ranger** — three forms, rugged wheels.
-3. **Thymio 3** (around $264) — dense sensors, VPL.
+1. **mBot2**, Python, Wi-Fi, [mBot vs mBot2](/en/mbot-vs-mbot2/).
+2. **mBot Ranger**, three forms, rugged wheels.
+3. **Thymio 3** (around $264), dense sensors, VPL.
 
 Use our [programmable robot guide](/en/best-programmable-robot-for-kids/) by age.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Buy **mBot2** (ASIN B0919F9CKS) for the documented **mBlock + Python** line; add **Rover** for outdoor traction without replacing CyberPi. **mBot Ranger** remains a separate **RJ25 / 3-in-1** line — not mBot2 accessories. Use our [programmable robot guide](/en/best-programmable-robot-for-kids/) if the child is under 10.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Buy mBot2 for the documented mBlock and Python line; add Rover for outdoor traction without replacing CyberPi. mBot Ranger remains a separate RJ25 three-in-one line, not mBot2 accessories. Use our [programmable robot guide](/en/best-programmable-robot-for-kids/) if the child is under 10.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Is there an mBot3 release date?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No official date from Makeblock as of December 2026.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Does Rover replace mBot3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>It extends mBot2 off-road without a new brain.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot Ranger instead?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ranger is the older 3-in-1 line — different from mBot2/CyberPi.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot Ranger instead?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ranger is the older 3-in-1 line, different from mBot2/CyberPi.</p></div></details>
 </div></section>

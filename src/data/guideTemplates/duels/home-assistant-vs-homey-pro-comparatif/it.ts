@@ -35,7 +35,7 @@ export const haVsHomeyProIt: GuideTemplate = {
 		{ icon: 'family', title: 'Chi usa l’app', text: 'Homey è più <strong>semplice per tutta la famiglia</strong>; HA richiede spesso qualcuno che <strong>mantenga le integrazioni</strong>.' },
 	],
 	productsTitle: 'Le due centraline a confronto',
-	productsIntro: 'Prezzi di listino su Amazon.it per Green e Homey Pro 2026, dalla nostra panoramica prodotti.',
+	productsIntro: 'Prezzi di listino su Amazon.it per Green e Homey Pro 2026, su Amazon.it.',
 	products: [
 		{
 			id: 'home-assistant-green',

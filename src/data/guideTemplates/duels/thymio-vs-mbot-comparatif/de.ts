@@ -30,7 +30,7 @@ export const thymioVsMbotDe: GuideTemplate = {
 	pointsIntro: 'Bevor Sie bei Mobsya oder Amazon bestellen, prüfen Sie diese vier Punkte.',
 	points: [
 		{ icon: 'learn', title: 'Altersgruppe', text: 'Thymio richtet sich an die <strong>Grundschule</strong> und den Beginn der Sekundarstufe; der mBot passt ab <strong>8–10 Jahren</strong> mit Montage und mBlock.' },
-		{ icon: 'puzzle', title: 'Wo kaufen', text: 'Thymio: <strong>Shop thymio.org</strong> (offizieller Store, hier nicht bei Amazon). mBot: <strong>Amazon</strong> — Partnerlink in unserer Produktübersicht.' },
+		{ icon: 'puzzle', title: 'Wo kaufen', text: 'Thymio: <strong>Shop thymio.org</strong> (offizieller Store, über die Mobsya-Boutique). mBot: <strong>Amazon</strong>. Amazon-Schaltfläche unten.' },
 		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, Blöcke, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/de/mblock-software-welche-waehlen/">welche Software wählen</a>.' },
 		{ icon: 'family', title: 'Unterrichtsstil', text: 'Thymio glänzt bei <strong>Sensoren und Verhalten</strong>. Der mBot bei <strong>modularen Fahrrobotern</strong> und dem Weg zu mBot2/CyberPi.' },
 	],
@@ -47,7 +47,7 @@ export const thymioVsMbotDe: GuideTemplate = {
 			imageHeight: 400,
 			forWho: 'Grundschulklassen und Familien, die viele Sensoren ohne Amazon-Kauf wollen.',
 			strengths: 'Nähe, Boden, Licht, Mikrofon, taktiles VPL, Thymio-Suiten und MicroPython.',
-			toKnow: 'Höherer Einstiegspreis als der mBot; in unserem Katalog nicht bei Amazon — Lieferzeiten im offiziellen Shop.',
+			toKnow: 'Höherer Einstiegspreis als der mBot; über die offizielle Boutique, nicht bei Amazon — Lieferzeiten im offiziellen Shop.',
 			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '237 € inkl. MwSt.', date: '28.10.2026' },
 		},
 		{
@@ -66,7 +66,7 @@ export const thymioVsMbotDe: GuideTemplate = {
 	],
 	faqTitle: 'FAQ — Thymio oder mBot?',
 	faq: [
-		{ question: 'Gibt es Thymio bei Amazon?', answerHtml: 'Nicht in unserer Auswahl: Wir verlinken den <strong>offiziellen Shop</strong> thymio.org zu 237 € inkl. MwSt.' },
+		{ question: 'Gibt es Thymio bei Amazon?', answerHtml: 'Wir verlinken den Wir verlinken den <strong>offiziellen Shop</strong> thymio.org zu 237 € inkl. MwSt.' },
 		{ question: 'Ist der mBot gegenüber dem mBot2 veraltet?', answerHtml: 'Nicht für ein <strong>erstes Budget</strong>: siehe <a href="/de/mbot-vs-mbot2/">mBot vs mBot2</a> für Python und CyberPi.' },
 		{ question: 'Welcher Roboter für eine Klasse der Jahrgangsstufe 5?', answerHtml: '<strong>Thymio</strong>, wenn das Budget reicht und das Team die Suite kennt. <strong>mBot</strong> für den günstigeren Weg mit Montage und mBlock.' },
 		{ question: 'Kann man in Python programmieren?', answerHtml: 'Thymio: <strong>MicroPython</strong>. Klassischer mBot: vor allem Blöcke; Python mit dem <strong>mBot2</strong>.' },

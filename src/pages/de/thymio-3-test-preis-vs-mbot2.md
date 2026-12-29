@@ -8,7 +8,7 @@ faqSchema:
   - question: "Thymio 3 oder mBot2 als erster Heimroboter?"
     answer: "mBot2 für Scratch und Python auf CyberPi. Thymio 3 wenn die Schule VPL nutzt und Sie sensorreiche Robotik ohne Kind-Display wollen."
   - question: "Hat Thymio 3 Python?"
-    answer: "Nein wie mBot2 — VPL3 auf dem Roboter, Aseba Studio am PC."
+    answer: "Nein wie mBot2, VPL3 auf dem Roboter, Aseba Studio am PC."
 updated: "28. Oktober 2026"
 ---
 
@@ -20,14 +20,14 @@ updated: "28. Oktober 2026"
 <h2 id="kaufkriterien">Was vor dem Kauf prüfen</h2>
 <div class="gt-points__grid">
 <div class="gt-point"><h3>Schule vs. Zuhause</h3><p><strong>Thymio</strong> wenn die Klasse <strong>VPL</strong> nutzt. <strong>mBot2</strong> für Scratch→Python zu Hause.</p></div>
-<div class="gt-point"><h3>Budget Klassensatz</h3><p>Thymio 3 kostet pro Einheit oft ~70 € mehr — bei 10 Robotern schnell spürbar.</p></div>
+<div class="gt-point"><h3>Budget Klassensatz</h3><p>Thymio 3 kostet pro Einheit oft ~70 € mehr, bei 10 Robotern schnell spürbar.</p></div>
 <div class="gt-point"><h3>WLAN / Python</h3><p>Nur <strong>mBot2</strong> mit CyberPi für WLAN und ernsthaftes Python in mBlock.</p></div>
 </div>
 </section>
 
-*Hinweis: Amazon-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Preise ändern sich häufig—bitte vor dem Kauf prüfen.*
+*Hinweis: Amazon-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Preise ändern sich häufig, bitte vor dem Kauf prüfen.*
 
-> **Kurzantwort (Oktober 2026)** — **Thymio 3** (Sept. 2026, **237 €**) richtet sich an **Sekundarstufe** mit **VPL** und vielen Sensoren; **mBot2** (~**168 €**) lohnt sich stärker für **Python**, **CyberPi** und **Makeblock/mBlock**.
+> **Kurzantwort (Oktober 2026)**, **Thymio 3** (Sept. 2026, **237 €**) richtet sich an **Sekundarstufe** mit **VPL** und vielen Sensoren; **mBot2** (~**168 €**) lohnt sich stärker für **Python**, **CyberPi** und **Makeblock/mBlock**.
 
 ![Makeblock mBot2: blaues Aluminium-Chassis, zwei Räder und Sensoren an der Front](/images/models/makeblock-mbot2.webp)
 
@@ -75,10 +75,10 @@ Der **mBot2** oben ist der Roboter dieser Gegenüberstellung: Amazon.de nannte i
 
 ## Was sich am Thymio 3 ändert
 
-- **Sensoren**: Nähe, Boden, Beschleunigung, Mikro — ca. **39 Sensorfunktionen** in VPL.
-- **Akku**: USB-C Li-ion (Hersteller nennt **2–3 h** Unterricht).
-- **Programmierung**: **VPL3**, Export nach **Aseba Studio**; kein natives Python wie CyberPi.
-- **Ökosystem**: Thymio-II-Material nutzbar; kein Makeblock **mBuild**.
+- Sensoren: Nähe, Boden, Beschleunigung, Mikro, ca. 39 Sensorfunktionen in VPL.
+- Akku: USB-C Li-ion (Hersteller nennt 2–3 h Unterricht).
+- Programmierung: VPL3, Export nach Aseba Studio; kein natives Python wie CyberPi.
+- Ökosystem: Thymio-II-Material nutzbar; kein Makeblock mBuild.
 
 ## Thymio 3 oder mBot2: was kaufen?
 
@@ -116,7 +116,7 @@ Der **mBot2** oben ist der Roboter dieser Gegenüberstellung: Amazon.de nannte i
 <div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
 <article class="cmp-c"><div class="brand"><b>Mobsya</b> · Thymio 3</div><div><h3 class="pname">Thymio 3</h3></div>
 <div class="cmp-body"><img src="/images/models/makeblock-mbot2.webp" alt="Thymio 3" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
-<p class="when">Offizielle Vertriebskanäle — kein /go/-Eintrag</p></article>
+<p class="when">Offizielle Vertriebskanäle, kein /go/-Eintrag</p></article>
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div><div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body"><img src="/images/products/mbot2.webp" alt="mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
 <div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div><p class="when rx-affl">Partnerlink</p></article>
@@ -126,7 +126,7 @@ Für den **ersten Heimroboter**: [bester programmierbarer Roboter](/de/bester-pr
 
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Thymio 3 oder mBot2 zu Hause?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>mBot2</strong> für Python und mBlock; <strong>Thymio 3</strong> wenn die Schule VPL vorgibt.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hat Thymio Python?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — <strong>VPL3</strong> und <strong>Aseba</strong>, nicht CyberPi-Python wie beim mBot2.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hat Thymio Python?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein, <strong>VPL3</strong> und <strong>Aseba</strong>, nicht CyberPi-Python wie beim mBot2.</p></div></details>
 </section>
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
 <div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>mBot2</strong> für die meisten Familien (Python, WLAN, Amazon.de). <strong>Thymio 3</strong> wenn VPL und Sensorfülle den ~70 € Aufpreis pro Einheit rechtfertigen.</p></div>

@@ -55,7 +55,7 @@ export const mbot2VsSpheroNl: GuideTemplate = {
 		},
 	],
 	productsTitle: 'De twee robots naast elkaar',
-	productsIntro: 'Catalogusprijzen op Amazon.nl, gecontroleerd in november 2026 voor de mBot2; Sphero: BOLT-familie in ons productoverzicht.',
+	productsIntro: 'Catalogusprijzen op Amazon.nl, gecontroleerd in november 2026 voor de mBot2; Sphero: BOLT-familie op Amazon.nl.',
 	products: [
 		{
 			id: 'mbot2',

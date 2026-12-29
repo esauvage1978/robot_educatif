@@ -35,7 +35,7 @@ export const haVsHomeyProNl: GuideTemplate = {
 		{ icon: 'family', title: 'Wie de app gebruikt', text: 'Homey is <strong>vriendelijker voor het hele gezin</strong>; bij HA is vaak iemand nodig die <strong>integraties onderhoudt</strong>.' },
 	],
 	productsTitle: 'Beide hubs vergeleken',
-	productsIntro: 'Catalogusprijzen op Amazon.nl voor Green en Homey Pro 2026, volgens ons productoverzicht.',
+	productsIntro: 'Catalogusprijzen op Amazon.nl voor Green en Homey Pro 2026, op Amazon.nl.',
 	products: [
 		{
 			id: 'home-assistant-green',

@@ -32,8 +32,8 @@ export const homeyProVsMiniEn: GuideTemplate = {
 		{ icon: 'shield', title: 'Ethernet', text: 'Big Pro often needs a separate <strong>Ethernet adapter</strong>; mini relies on <strong>Wi-Fi</strong> for flexible placement.' },
 		{ icon: 'family', title: 'Ecosystem choice', text: 'Unsure between HA and Homey? Read <a href="/en/smart-home/home-assistant-vs-homey-pro/">Home Assistant vs Homey Pro</a> first.' },
 	],
-	productsTitle: 'Pro and mini product cards',
-	productsIntro: 'Amazon France list prices from our product cards for both models.',
+	productsTitle: 'Homey Pro and Homey Pro mini at a glance',
+	productsIntro: 'Prices checked on Amazon.fr for both models.',
 	products: [
 		{
 			id: 'homey-pro-2026',

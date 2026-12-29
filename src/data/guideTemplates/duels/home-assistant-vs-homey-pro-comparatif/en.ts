@@ -33,7 +33,7 @@ export const haVsHomeyProEn: GuideTemplate = {
 		{ icon: 'family', title: 'Who uses the app', text: 'Homey is more <strong>family-friendly</strong>; HA often needs a <strong>house admin</strong> to maintain integrations.' },
 	],
 	productsTitle: 'Both hubs compared',
-	productsIntro: 'Amazon France list prices from our product cards for Green and Homey Pro 2026.',
+	productsIntro: 'Prices checked on Amazon.fr for Green and Homey Pro 2026.',
 	products: [
 		{
 			id: 'home-assistant-green',

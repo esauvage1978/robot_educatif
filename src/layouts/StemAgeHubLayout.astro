@@ -165,6 +165,7 @@ const isFr = lang === 'fr';
 
 						<section class="gt-points" aria-labelledby="gt-points-title">
 							<h2 id="gt-points-title" class="gt-h2">{guide.pointsTitle}</h2>
+							{guide.pointsIntro && <p class="gt-section-intro">{guide.pointsIntro}</p>}
 							<div class="gt-points__grid">
 								{guide.points.map((p) => (
 									<div class="gt-point">
@@ -172,18 +173,6 @@ const isFr = lang === 'fr';
 										<h3 class="gt-point__title">{p.title}</h3>
 										<p class="gt-point__text" set:html={p.text} />
 									</div>
-								))}
-							</div>
-							<div class="gt-points__list">
-								{guide.points.map((p) => (
-									<details class="gt-fold">
-										<summary>
-											<span class="gt-point__icon"><GuideIcon name={p.icon} size={22} /></span>
-											<span class="gt-fold__label">{p.title}</span>
-											<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
-										</summary>
-										<p set:html={p.text} />
-									</details>
 								))}
 							</div>
 						</section>

@@ -1,6 +1,6 @@
 ---
 title: "mBot2 Makeblock : prix et ce qu'il apprend (2026)"
-description: "mBot2 Makeblock : relevé Amazon.fr à 127,48 € le 10 novembre 2026, Scratch et Python dans mBlock, CyberPi, Wi-Fi, âge 10 ans et plus — comparatif avec le mBot."
+description: "mBot2 Makeblock : relevé Amazon.fr à 127,48 € le 10 novembre 2026, Scratch et Python dans mBlock, CyberPi, Wi-Fi, âge 10 ans et plus, comparatif avec le mBot."
 pubDate: "2023-04-10"
 updatedDate: "2026-12-19"
 heroImage: "../../assets/mbot2/mbot2-hero.jpg"
@@ -67,7 +67,7 @@ faqSchema:
 <p>Le titre de la fiche indique <strong>10 ans et plus</strong>. Pour un enfant de cet âge, le <a href="/quel-robot-acheter-enfant-10-ans-guide-achat/">guide 10 ans</a> compare ce robot aux autres kits du même moment. Le logiciel est <a href="/logiciel-mblock-makeblock-mbot-quel-choisir/">mBlock</a> : blocs d'abord, Python ensuite, sur le même robot.</p>
 
 <ul>
-<li><strong>Algorithmique</strong> : séquences, boucles, conditions — comme sur le mBot, avec plus de capteurs possibles via mBuild.</li>
+<li><strong>Algorithmique</strong> : séquences, boucles, conditions, comme sur le mBot, avec plus de capteurs possibles via mBuild.</li>
 <li><strong>Affichage</strong> : écran CyberPi pour texte, graphiques simples ou scores de défi.</li>
 <li><strong>Python</strong> : transition vers un langage texte sans changer de matériel, utile en 4e–3e (voir <a href="/robots-technologie-college-guide/">robots au collège</a>).</li>
 <li><strong>Connectivité</strong> : Wi-Fi pour des échanges entre robots ou vers un serveur, si le réseau de la maison ou du collège l'autorise.</li>
