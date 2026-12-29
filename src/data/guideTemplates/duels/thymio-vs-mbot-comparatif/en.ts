@@ -33,7 +33,7 @@ export const thymioVsMbotEn: GuideTemplate = {
 		{ icon: 'family', title: 'Teaching style', text: 'Thymio shines on <strong>sensors and behaviours</strong>. mBot on <strong>modular mobile robots</strong> and a path toward mBot2/CyberPi.' },
 	],
 	productsTitle: 'Thymio and mBot side by side',
-	productsIntro: 'mBot Amazon price checked 04 Nov 2026; Thymio €237 (Thymio 3 article, Oct 2026).',
+	productsIntro: 'mBot Amazon price checked 04 Nov 2026; Thymio 237 EUR (Thymio 3 article, Oct 2026).',
 	products: [
 		{
 			id: 'thymio',
@@ -46,7 +46,7 @@ export const thymioVsMbotEn: GuideTemplate = {
 			forWho: 'Primary classes and families who want rich sensors without buying on Amazon.',
 			strengths: 'Proximity, ground, light, mic, tactile VPL, Thymio suites and MicroPython.',
 			toKnow: 'Higher entry price than the mBot. Sold through the official shop, so check its delivery times.',
-			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '€237', date: '28/10/2026' },
+			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '237 EUR', date: '28/10/2026' },
 		},
 		{
 			id: 'mbot',
@@ -63,7 +63,7 @@ export const thymioVsMbotEn: GuideTemplate = {
 	],
 	faqTitle: 'FAQ — Thymio or mBot?',
 	faq: [
-		{ question: 'Is Thymio on Amazon?', answerHtml: 'We don’t offer it through Amazon here. Instead, we link to the <strong>official shop</strong> at thymio.org, where it costs €237.' },
+		{ question: 'Is Thymio on Amazon?', answerHtml: 'We don’t offer it through Amazon here. Instead, we link to the <strong>official shop</strong> at thymio.org, where it costs 237 EUR.' },
 		{ question: 'Is mBot outdated vs mBot2?', answerHtml: 'Not for a <strong>first budget</strong>: see <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> for Python and CyberPi.' },
 		{ question: 'Which for a Year 5 class?', answerHtml: '<strong>Thymio</strong> if budget allows and staff know the suite. <strong>mBot</strong> for cheaper build + mBlock path.' },
 		{ question: 'Can you code in Python?', answerHtml: 'Thymio: <strong>MicroPython</strong>. Classic mBot: mainly blocks; Python with <strong>mBot2</strong>.' },

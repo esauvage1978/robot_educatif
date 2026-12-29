@@ -9,7 +9,7 @@ faqSchema:
   - question: "Ce contenu cible-t-il Home Assistant en local ?"
     answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
   - question: "Faut-il un abonnement cloud ?"
-    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations dépendant uniquement du cloud."
   - question: "Quel budget indicatif ?"
     answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
@@ -30,13 +30,13 @@ import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
 </section>
 
 <ArticleMascotTip variant="smart-home" lang="fr" label="Comment on a comparé">
-Tests des deux modèles chez nous, fiches Athom et ASIN du site (Pro B0G1ZJHG9Y, mini B0G1ZKHX1W).
+Tests des deux modèles chez nous, fiches Athom et fiches produit du site.
 </ArticleMascotTip>
 
 <div class="tableau empile"><table>
 <thead><tr><th scope="col">Critère</th><th scope="col">Homey Pro 2026</th><th scope="col">Homey Pro mini</th></tr></thead>
 <tbody>
-<tr><td data-label="Critère"><span class="td-val"><strong>ASIN Amazon FR</strong></span></td><td data-label="Pro"><span class="td-val"><a href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow">B0G1ZJHG9Y</a></span></td><td data-label="mini"><span class="td-val"><a href="/go/az-fr-0c5f2e9151/" rel="sponsored nofollow">B0G1ZKHX1W</a></span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Où acheter</strong></span></td><td data-label="Pro"><span class="td-val"><a href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow">Voir sur Amazon</a></span></td><td data-label="mini"><span class="td-val"><a href="/go/az-fr-0c5f2e9151/" rel="sponsored nofollow">Voir sur Amazon</a></span></td></tr>
 <tr><td data-label="Critère"><span class="td-val"><strong>Z-Wave / 433 MHz / IR</strong></span></td><td data-label="Pro"><span class="td-val">Oui</span></td><td data-label="mini"><span class="td-val">Non</span></td></tr>
 <tr><td data-label="Critère"><span class="td-val"><strong>Zigbee / Matter / Thread</strong></span></td><td data-label="Pro"><span class="td-val">Oui</span></td><td data-label="mini"><span class="td-val">Oui</span></td></tr>
 <tr><td data-label="Critère"><span class="td-val"><strong>Format</strong></span></td><td data-label="Pro"><span class="td-val">Hub salon</span></td><td data-label="mini"><span class="td-val">Boîtier compact</span></td></tr>
@@ -50,13 +50,13 @@ Tests des deux modèles chez nous, fiches Athom et ASIN du site (Pro B0G1ZJHG9Y,
 
 - Parc **Z-Wave** (serrures, vannes) ou télécommandes **433 MHz** / **infrarouge** déjà en service.
 - Maison multi-étages avec **dizaines de Flows** et apps tierces (Aqara, Shelly, Heatzy, etc.).
-- Besoin d’**Ethernet** stable (adaptateur USB-C selon bundle Athom).
+- Besoin d’**Ethernet** stable (adaptateur USB-C selon le pack Athom).
 
 Retour terrain : [test Homey Pro](/domotique/test-homey-pro-deballage-installation/).
 
 ## Quand le mini suffit
 
-Appartement **Zigbee + Matter** sans Z-Wave : capteurs à pile, prises routeurs, quelques ampoules. Le mini partage la même application Homey ; l’onboarding est identique, seule la liste des radios change.
+Appartement **Zigbee + Matter** sans Z-Wave : capteurs à pile, prises routeurs, quelques ampoules. Le mini partage la même application Homey ; la mise en route est identique, seule la liste des radios change.
 
 Limite pratique : au-delà d’environ **40–60 appareils** actifs et de Flows lourds (caméras, IA), surveillez la réactivité de l’appli — la Pro a plus de marge processeur et mémoire.
 

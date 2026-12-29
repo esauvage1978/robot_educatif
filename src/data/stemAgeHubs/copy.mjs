@@ -70,20 +70,20 @@ const SHARED_UI = {
 	de: {
 		guidesNav: 'Kaufberater',
 		guidesHref: '/de/kaufberater/',
-		hubCrumb: 'Nach Altersband',
+		hubCrumb: 'Nach Altersgruppe',
 		methodTitle: 'So haben wir ausgewählt',
 		learningDefault: 'Was Kinder wirklich lernen',
-		pointsTitle: 'Vier Punkte vor dem Kauf',
+		pointsTitle: 'Vier Punkte, die Sie vor dem Kauf prüfen sollten',
 		answerTitle: 'Die Antwort in 30 Sekunden',
-		faqTitle: 'FAQ',
+		faqTitle: 'Häufige Fragen',
 		readAlso: 'Weiterlesen',
-		authorRole: 'Redaktion zu Lernrobotern und digitalem Lernen für Kinder',
-		ctaModels: 'Ausführliche Produktfiches',
-		ctaGuides: 'Einzelne Altersratgeber öffnen',
+		authorRole: 'Redakteur für Lernroboter und digitales Lernen für Kinder',
+		ctaModels: 'Modelle im Detail ansehen',
+		ctaGuides: 'Ratgeber nach Alter öffnen',
 		gscCompareTitle: 'Aktuelle Modelle vergleichen',
 		gscCompareIntro:
-			'Preise von Amazon am Tag Ihres Besuchs. Datumsangaben nennen wir nur, wenn sie im Produktkatalog hinterlegt sind.',
-		productsTitle: 'Ausführliche Produktfiches',
+			'Die Preise stammen von Amazon und gelten am Tag Ihres Besuchs. Preise mit Datum nennen wir nur, wenn sie in unserem Produktkatalog hinterlegt sind.',
+		productsTitle: 'Die Modelle im Detail',
 	},
 	it: {
 		guidesNav: "Guide all'acquisto",
@@ -91,16 +91,16 @@ const SHARED_UI = {
 		hubCrumb: 'Per fascia d’età',
 		methodTitle: 'Come abbiamo scelto',
 		learningDefault: 'Cosa impara davvero il bambino',
-		pointsTitle: 'Quattro controlli prima dell’acquisto',
+		pointsTitle: 'Quattro cose da controllare prima dell’acquisto',
 		answerTitle: 'La risposta in 30 secondi',
-		faqTitle: 'FAQ',
-		readAlso: 'Da leggere anche',
-		authorRole: 'Redazione su robot educativi e apprendimento digitale',
-		ctaModels: 'Schede prodotto dettagliate',
+		faqTitle: 'Domande frequenti',
+		readAlso: 'Leggi anche',
+		authorRole: 'Redattore specializzato in robot educativi e apprendimento digitale',
+		ctaModels: 'Vedi le schede dettagliate',
 		ctaGuides: 'Apri le guide per età',
 		gscCompareTitle: 'Confronta i modelli del momento',
 		gscCompareIntro:
-			'Prezzi da Amazon il giorno della visita. Indichiamo importi datati solo se presenti nel catalogo prodotti.',
+			'I prezzi provengono da Amazon e si riferiscono al giorno della tua visita. Indichiamo prezzi datati solo se sono presenti nel nostro catalogo.',
 		productsTitle: 'Schede prodotto dettagliate',
 	},
 	es: {
@@ -109,35 +109,35 @@ const SHARED_UI = {
 		hubCrumb: 'Por franja de edad',
 		methodTitle: 'Cómo elegimos',
 		learningDefault: 'Lo que el niño aprende de verdad',
-		pointsTitle: 'Cuatro comprobaciones antes de comprar',
+		pointsTitle: 'Cuatro cosas que revisar antes de comprar',
 		answerTitle: 'La respuesta en 30 segundos',
-		faqTitle: 'FAQ',
+		faqTitle: 'Preguntas frecuentes',
 		readAlso: 'También te puede interesar',
-		authorRole: 'Redacción sobre robots educativos y aprendizaje digital',
-		ctaModels: 'Fichas de producto detalladas',
-		ctaGuides: 'Abrir guías por edad',
+		authorRole: 'Redactor especializado en robots educativos y aprendizaje digital',
+		ctaModels: 'Ver las fichas detalladas',
+		ctaGuides: 'Abrir las guías por edad',
 		gscCompareTitle: 'Comparar los modelos actuales',
 		gscCompareIntro:
-			'Precios de Amazon el día de tu visita. Solo mencionamos importes fechados si están en el catálogo de productos.',
+			'Los precios proceden de Amazon y corresponden al día de tu visita. Solo indicamos precios con fecha si figuran en nuestro catálogo.',
 		productsTitle: 'Fichas de producto detalladas',
 	},
 	nl: {
 		guidesNav: 'Koopgidsen',
-		guidesHref: '/en/buying-guides/',
-		hubCrumb: 'Per leeftijdsband',
+		guidesHref: '/nl/beste-programmeerbare-robot-voor-kinderen/',
+		hubCrumb: 'Per leeftijdsgroep',
 		methodTitle: 'Zo kozen we',
 		learningDefault: 'Wat kinderen echt leren',
-		pointsTitle: 'Vier checks vóór je koopt',
+		pointsTitle: 'Vier aandachtspunten voordat je koopt',
 		answerTitle: 'Het antwoord in 30 seconden',
-		faqTitle: 'FAQ',
+		faqTitle: 'Veelgestelde vragen',
 		readAlso: 'Lees ook',
-		authorRole: 'Redactie over leerrobots en STEM voor kinderen',
-		ctaModels: 'Gedetailleerde productkaarten',
-		ctaGuides: 'Open leeftijdsgidsen',
+		authorRole: 'Redacteur gespecialiseerd in leerrobots en techniek voor kinderen',
+		ctaModels: 'Bekijk de modellen in detail',
+		ctaGuides: 'Open de gidsen per leeftijd',
 		gscCompareTitle: 'Vergelijk actuele modellen',
 		gscCompareIntro:
-			'Prijzen van Amazon op de dag van je bezoek. Datumprijzen noemen we alleen als ze in de productcatalogus staan.',
-		productsTitle: 'Gedetailleerde productkaarten',
+			'De prijzen komen van Amazon en gelden op de dag van je bezoek. Prijzen met een datum vermelden we alleen als ze in onze catalogus staan.',
+		productsTitle: 'De modellen in detail',
 	},
 };
 
@@ -371,10 +371,11 @@ export const BAND_COPY = {
 
 export function copyFor(band, lang) {
 	const contentLang = lang === 'uk' || lang === 'ca' ? 'en' : lang;
-	let row = BAND_COPY[band]?.[contentLang];
-	if (!row && contentLang !== 'en') row = BAND_COPY[band]?.en;
-	if (!row) throw new Error(`Missing copy ${band}/${contentLang}`);
-	const ui = SHARED_UI[contentLang] || SHARED_UI.en;
+	const ui = SHARED_UI[contentLang];
+	const rows = BAND_COPY[band];
+	if (!ui || !rows) throw new Error(`Missing copy ${band}/${contentLang}`);
+	// de, it, es, nl : les textes viennent d’EXTRA_LOCALE (buildStemAgeHubGuide.mjs).
+	const row = rows[contentLang] || { readAlsoKeys: rows.en.readAlsoKeys };
 	const illus = ILLUSTRATIONS[band];
 	return { ...ui, ...row, illustration: illus };
 }
