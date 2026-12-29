@@ -238,7 +238,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember Treiber',
 			it: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember',
 			es: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember',
-			nl: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember driver mismatch',
+			nl: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember-driver komt niet overeen',
 		},
 		symptoms: {
 			fr: 'Zigbee2MQTT affiche « failed to start adapter », ou ZHA (Zigbee Home Automation, intégration Zigbee native de Home Assistant) ne détecte pas la clé USB après branchement.',

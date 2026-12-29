@@ -1,8 +1,6 @@
 /** Fiches codes erreurs / forums communautaires (complément doc officielle) */
 
-function t(fr, en = fr, de, it, es, nl) {
-	return { fr, en, uk: en, ca: en, de: de ?? en, it: it ?? en, es: es ?? en, nl: nl ?? en };
-}
+import { errorEntryText as t } from './errorEntryText.mjs';
 
 function tools(label, de, it, es, nl) {
 	return { fr: label, en: label, uk: label, ca: label, de: de ?? label, it: it ?? label, es: es ?? label, nl: nl ?? label };
@@ -897,7 +895,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'Tapo P110 — error 1002 / KLAP handshake failed (HA)',
 			'Tapo P110 — Fehler 1002 / KLAP-Handshake fehlgeschlagen (HA)',
 			'Tapo P110 — errore 1002 / KLAP handshake failed (HA)',
-			'Tapo P110 — error 1002 / KLAP handshake failed (HA)',
+			'Tapo P110 — error 1002 / fallo handshake KLAP (HA)',
 			'Tapo P110 — fout 1002 / KLAP-handshake mislukt (HA)',
 		),
 		symptoms: t(
