@@ -8,7 +8,7 @@ export const haVsHomeyProFr: GuideTemplate = {
 	],
 	h1: 'Home Assistant Green vs Homey Pro (2026) : quelle centrale domotique choisir ?',
 	lede:
-		"Home Assistant sur boîtier Green (ASIN B0CXVKSG19) mise sur la maîtrise locale et l’open source ; la Homey Pro 2026 d’Athom simplifie Zigbee, Matter et les Flows dans une appli unique. Ce duel compare budget, courbe d’apprentissage et intégrations pour choisir votre hub en 2026.",
+		"Home Assistant sur boîtier Green mise sur la maîtrise locale et l’open source ; la Homey Pro 2026 d’Athom simplifie Zigbee, Matter et les Flows dans une appli unique. Ce duel compare budget, courbe d’apprentissage et intégrations pour choisir votre hub en 2026.",
 	authorRole: 'Teste la domotique à la maison, en famille',
 	illustration: {
 		src: '/images/products/home-assistant-green.webp',
@@ -35,7 +35,7 @@ export const haVsHomeyProFr: GuideTemplate = {
 		{ icon: 'family', title: 'Qui utilise l’appli', text: 'Homey est plus <strong>famille-friendly</strong> ; HA demande souvent un <strong>admin maison</strong> pour maintenir les intégrations.' },
 	],
 	productsTitle: 'Les deux centrales comparées',
-	productsIntro: 'Repères Amazon.fr : Home Assistant Green et Homey Pro 2026 (ASIN vérifiés sur ce site).',
+	productsIntro: 'Repères Amazon.fr : Home Assistant Green et Homey Pro 2026 (fiches produit vérifiées sur ce site).',
 	products: [
 		{
 			id: 'home-assistant-green',

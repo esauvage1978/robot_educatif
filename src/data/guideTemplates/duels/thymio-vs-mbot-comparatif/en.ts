@@ -28,7 +28,7 @@ export const thymioVsMbotEn: GuideTemplate = {
 	pointsIntro: 'Before ordering from Mobsya or Amazon, check these four points.',
 	points: [
 		{ icon: 'learn', title: 'Age band', text: 'Thymio targets <strong>primary</strong> and early secondary; mBot fits from <strong>8–10</strong> with assembly and mBlock.' },
-		{ icon: 'puzzle', title: 'Where to buy', text: 'Thymio: <strong>thymio.org shop</strong> (no ASIN on this site). mBot: <strong>Amazon</strong> — see product card ASIN B07XR98YYQ.' },
+		{ icon: 'puzzle', title: 'Where to buy', text: 'Thymio: <strong>thymio.org shop</strong> (official store, not on Amazon here). mBot: <strong>Amazon</strong> — affiliate link on our product card.' },
 		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, blocks, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/en/mblock-software-which-to-choose/">which software to choose</a>.' },
 		{ icon: 'family', title: 'Teaching style', text: 'Thymio shines on <strong>sensors and behaviours</strong>. mBot on <strong>modular mobile robots</strong> and a path toward mBot2/CyberPi.' },
 	],

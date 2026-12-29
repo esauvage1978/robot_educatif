@@ -8,7 +8,7 @@ export const homeyProVsMiniFr: GuideTemplate = {
 	],
 	h1: 'Homey Pro 2026 vs Homey Pro mini : quelle box Athom pour votre logement ?',
 	lede:
-		"La Homey Pro 2026 (B0G1ZJHG9Y) reste la référence multiprotocole Athom ; la Homey Pro mini (B0G1ZKHX1W) compresse Zigbee, Thread et Wi-Fi dans un format salon. Ce duel compare radios, prix et cas d’usage pour éviter d’acheter trop — ou pas assez — de hub.",
+		"La Homey Pro 2026 reste la référence multiprotocole Athom ; la Homey Pro mini compresse Zigbee, Thread et Wi-Fi dans un format salon. Ce duel compare radios, prix et cas d’usage pour éviter d’acheter trop — ou pas assez — de hub.",
 	authorRole: 'Teste la domotique à la maison, en famille',
 	illustration: {
 		src: '/images/models/homey-pro-2026.webp',

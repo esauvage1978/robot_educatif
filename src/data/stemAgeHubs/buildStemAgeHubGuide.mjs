@@ -18,11 +18,11 @@ const EXTRA_LOCALE = {
 			h1: 'Lernroboter für 4–7 Jahre',
 			lede: 'Pfeiler-Hub: Jahresratgeber, drei getestete Roboter und Links zu den Guides für 4, 5, 6 und 7 Jahre—ohne Doppelungen.',
 			metaTitle: 'Lernroboter 4–7 Jahre: Hub (2026)',
-			metaDesc: 'Welcher Roboter zwischen 4 und 7? Botley 2.0, Code & Go, Links zu den Einzelalters-Guides. Ohne Bildschirm, geprüfte ASINs.',
+			metaDesc: 'Welcher Roboter zwischen 4 und 7? Botley 2.0, Code & Go, Links zu den Einzelalters-Guides. Ohne Bildschirm, geprüfte Modellreferenzen.',
 			answerHtml:
 				'Zwischen <strong>4 und 7 Jahren</strong> zuerst einen <strong>bildschirmfreien</strong> Bodenroboter mit Pfeiltasten oder Karten. <strong>Botley 2.0</strong> reicht bis etwa 7; <strong>Code &amp; Go</strong> ist der sanfte Einstieg. Danach den exakten Altersguide öffnen.',
 			methodHtml:
-				'Wir testen mit Kindern, prüfen ASINs auf Amazon.de und speichern Preise nur aus <code>products.json</code>. Einzelalters-Guides liefern die Tiefe—dieser Hub nur die Orientierung.',
+				'Wir testen mit Kindern, gleichen die Modellreferenzen mit Amazon.de ab und speichern Preise nur aus unserem Produktkatalog. Einzelalters-Guides liefern die Tiefe — dieser Hub nur die Orientierung.',
 			learningHtml: 'Kurze Sequenzen, links/rechts, Fehler korrigieren—Grundlage für Algorithmik vor Scratch oder Python.',
 			pillarTitle: 'Guides pro Jahr (4 bis 7)',
 			faq: [
@@ -39,7 +39,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Programmierbarer Roboter 6–9: Botley ohne Bildschirm, Codey Rocky für Blöcke, Code & Go günstig. Links zu den Guides 5–8.',
 			answerHtml:
 				'Mit <strong>6–9 Jahren</strong> <strong>Botley 2.0</strong> ohne Bildschirm, sobald <strong>Codey Rocky</strong> für Blöcke passt. <strong>Code &amp; Go</strong> bleibt der Budget-Tipp.',
-			methodHtml: 'Schulstufe, Bildschirmzeit und Weg zu Scratch werden mit verifizierten ASINs und 15–25-Minuten-Tests abgeglichen.',
+			methodHtml: 'Schulstufe, Bildschirmzeit und Weg zu Scratch werden mit geprüften Modellreferenzen und 15–25-Minuten-Tests abgeglichen.',
 			learningHtml: 'Schleifen, einfache Bedingungen, Symbole lesen—ohne Python zu erzwingen.',
 			pillarTitle: 'Guides pro Jahr (5 bis 8)',
 			faq: [
@@ -73,7 +73,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Roboter 10–14: mBot2 Scratch/Python, ELEGOO Robot Car, CyberPi. Guides 10/12/14, mBot vs mBot2.',
 			answerHtml:
 				'Für <strong>10–14</strong> ist <strong>mBot2</strong> die Scratch-Python-Drehscheibe. <strong>ELEGOO Robot Car</strong> für Arduino; <strong>CyberPi</strong> oder <strong>mBot</strong> als sanftere Einstieg.',
-			methodHtml: 'Software-Lebensdauer (mBlock 5), IoT-Sensoren und realistische Wochenendprojekte mit geprüften ASINs.',
+			methodHtml: 'Software-Lebensdauer (mBlock 5), IoT-Sensoren und realistische Wochenendprojekte mit geprüften Modellreferenzen.',
 			learningHtml: 'Python, Live-Daten, Linienfolger oder Wetterstation—Projekte mit Sinn.',
 			pillarTitle: 'Guides pro Jahr (10 bis 14)',
 			faq: [
@@ -93,7 +93,7 @@ const EXTRA_LOCALE = {
 			answerHtml:
 				'Tra <strong>4 e 7 anni</strong> scegli un robot <strong>senza schermo</strong> con frecce o carte. <strong>Botley 2.0</strong> fino a ~7 anni; <strong>Code &amp; Go</strong> è l’ingresso più dolce. Poi apri la guida dell’età esatta.',
 			methodHtml:
-				'Test con bambini, ASIN verificati su Amazon.it, prezzi solo da <code>products.json</code>. Le guide per età contengono il dettaglio.',
+				'Test con bambini, riferimenti prodotto verificati su Amazon.it, prezzi solo dal nostro catalogo. Le guide per età contengono il dettaglio.',
 			learningHtml: 'Sequenze brevi, sinistra/destra, correggere errori—base del pensiero computazionale.',
 			pillarTitle: 'Guide per anno (4–7)',
 			faq: [
@@ -110,7 +110,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Robot 6–9 anni: Botley senza schermo, Codey Rocky, Code & Go economico. Link guide 5, 6, 7 e 8 anni.',
 			answerHtml:
 				'A <strong>6–9 anni</strong> <strong>Botley 2.0</strong> senza schermo, poi <strong>Codey Rocky</strong> quando i blocchi sono pronti. <strong>Code &amp; Go</strong> resta il budget.',
-			methodHtml: 'Età scolastica, tempo senza schermo e percorso verso Scratch con ASIN verificati.',
+			methodHtml: 'Età scolastica, tempo senza schermo e percorso verso Scratch con riferimenti prodotto verificati.',
 			learningHtml: 'Cicli, condizioni semplici, simboli—senza correre verso Python.',
 			pillarTitle: 'Guide per anno (5–8)',
 			faq: [
@@ -144,7 +144,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Robot 10–14: mBot2 Scratch/Python, ELEGOO Robot Car, CyberPi. Guide 10/12/14, mBot vs mBot2.',
 			answerHtml:
 				'Per <strong>10–14</strong> <strong>mBot2</strong> è il perno Scratch/Python. <strong>ELEGOO Robot Car</strong> per Arduino; <strong>CyberPi</strong> o <strong>mBot</strong> come rampa dolce.',
-			methodHtml: 'Longevità software, sensori IoT e kit finibili nel weekend—ASIN controllati.',
+			methodHtml: 'Longevità software, sensori IoT e kit finibili nel weekend — riferimenti controllati.',
 			learningHtml: 'Python strutturato, dati live, progetti tipo line follower.',
 			pillarTitle: 'Guide per anno (10–14)',
 			faq: [
@@ -163,7 +163,7 @@ const EXTRA_LOCALE = {
 			metaDesc: '¿Qué robot entre 4 y 7? Botley 2.0, Code & Go y enlaces a guías por edad. Sin pantalla, enlaces verificados.',
 			answerHtml:
 				'Entre <strong>4 y 7 años</strong> elige un robot <strong>sin pantalla</strong> con flechas o cartas. <strong>Botley 2.0</strong> hasta ~7; <strong>Code &amp; Go</strong> es la entrada más suave.',
-			methodHtml: 'Pruebas con niños, ASIN en Amazon.es, precios solo en <code>products.json</code>. Las guías por edad dan el detalle.',
+			methodHtml: 'Pruebas con niños, referencias comprobadas en Amazon.es, precios solo en nuestro catálogo. Las guías por edad dan el detalle.',
 			learningHtml: 'Secuencias cortas, izquierda/derecha, corregir fallos—base del pensamiento computacional.',
 			pillarTitle: 'Guías por año (4–7)',
 			faq: [
@@ -180,7 +180,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Robot 6–9: Botley sin pantalla, Codey Rocky, Code & Go económico. Guías 5, 6, 7 y 8 años.',
 			answerHtml:
 				'A <strong>6–9</strong> <strong>Botley 2.0</strong> sin pantalla; <strong>Codey Rocky</strong> cuando encajen los bloques. <strong>Code &amp; Go</strong> sigue siendo el presupuesto.',
-			methodHtml: 'Etapa escolar, tiempo sin pantalla y camino a Scratch con ASIN verificados.',
+			methodHtml: 'Etapa escolar, tiempo sin pantalla y camino a Scratch con referencias verificadas.',
 			learningHtml: 'Bucles, condiciones simples, símbolos—sin forzar Python.',
 			pillarTitle: 'Guías por año (5–8)',
 			faq: [
@@ -214,7 +214,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Robot 10–14: mBot2 Scratch/Python, ELEGOO Robot Car, CyberPi. Guías y comparativa mBot.',
 			answerHtml:
 				'Para <strong>10–14</strong> <strong>mBot2</strong> es el eje Scratch/Python. <strong>ELEGOO Robot Car</strong> para Arduino; <strong>CyberPi</strong> o <strong>mBot</strong> como rampa suave.',
-			methodHtml: 'Longevidad de software, sensores IoT y kits de fin de semana—ASIN comprobados.',
+			methodHtml: 'Longevidad de software, sensores IoT y kits de fin de semana — referencias comprobadas.',
 			learningHtml: 'Python estructurado, datos en vivo, proyectos tipo seguidor de línea.',
 			pillarTitle: 'Guías por año (10–14)',
 			faq: [
@@ -233,7 +233,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Welke robot tussen 4 en 7? Botley 2.0, Code & Go, links naar leeftijdsgidsen. Zonder scherm, geverifieerde links.',
 			answerHtml:
 				'Tussen <strong>4 en 7</strong> kies een <strong>schermvrije</strong> robot met pijlen of kaarten. <strong>Botley 2.0</strong> tot ~7 jaar; <strong>Code &amp; Go</strong> is de zachtste start.',
-			methodHtml: 'Testen met kinderen, ASINs op Amazon.nl, prijzen alleen uit <code>products.json</code>. Leeftijdsgidsen geven detail.',
+			methodHtml: 'Testen met kinderen, productreferenties op Amazon.nl, prijzen alleen uit onze catalogus. Leeftijdsgidsen geven detail.',
 			learningHtml: 'Korte reeksen, links/rechts, fouten herstellen—basis van computational thinking.',
 			pillarTitle: 'Gidsen per jaar (4–7)',
 			faq: [
@@ -250,7 +250,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Robot 6–9: Botley zonder scherm, Codey Rocky, goedkope Code & Go. Links naar gidsen 5–8.',
 			answerHtml:
 				'Met <strong>6–9</strong> eerst <strong>Botley 2.0</strong> zonder scherm; daarna <strong>Codey Rocky</strong> als blokken passen. <strong>Code &amp; Go</strong> blijft budget.',
-			methodHtml: 'Schoolleeftijd, schermvrije sessies en pad naar Scratch met geverifieerde ASINs.',
+			methodHtml: 'Schoolleeftijd, schermvrije sessies en pad naar Scratch met geverifieerde productreferenties.',
 			learningHtml: 'Lussen, simpele voorwaarden, symbolen—zonder Python te forceren.',
 			pillarTitle: 'Gidsen per jaar (5–8)',
 			faq: [
@@ -284,7 +284,7 @@ const EXTRA_LOCALE = {
 			metaDesc: 'Robot 10–14: mBot2 Scratch/Python, ELEGOO Robot Car, CyberPi. Gidsen en mBot vs mBot2.',
 			answerHtml:
 				'Voor <strong>10–14</strong> is <strong>mBot2</strong> de Scratch-Python-as. <strong>ELEGOO Robot Car</strong> voor Arduino; <strong>CyberPi</strong> of <strong>mBot</strong> als zachtere instap.',
-			methodHtml: 'Softwarelevensduur, IoT-sensoren en weekendprojecten—ASINs gecontroleerd.',
+			methodHtml: 'Softwarelevensduur, IoT-sensoren en weekendprojecten — referenties gecontroleerd.',
 			learningHtml: 'Gestructureerd Python, live data, lijnvolger-projecten.',
 			pillarTitle: 'Gidsen per jaar (10–14)',
 			faq: [

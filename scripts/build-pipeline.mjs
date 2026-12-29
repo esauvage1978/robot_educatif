@@ -32,6 +32,7 @@ function node(script, ...args) {
 
 /** @type {Array<{ label: string, fn: () => void }>} */
 const STEPS = [
+	{ label: "check-duel-guide-locales", fn: () => node("check-duel-guide-locales.mjs") },
 	{
 		label: "astro build",
 		fn: () => {
