@@ -4,7 +4,7 @@ import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
 import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
 import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
 import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
-import { PARCOURS_PAGE, PARCOURS_FAQ, PARCOURS_WEEKS } from '../../data/scratchPython6Weeks.mjs';
+import { PARCOURS_PAGE, PARCOURS_FAQ } from '../../data/scratchPython6Weeks.mjs';
 import { robotFrToolShell } from '../../data/robotToolShellsFr.mjs';
 import { withBase } from '../../lib/siteUrl';
 
@@ -36,43 +36,6 @@ const extendedFaq = [
 	ctaHref="#checklist"
 />
 
-<p>{PARCOURS_PAGE.intro}</p>
-
-<p>
-	Kit robot pour les séances matériel :
-	<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot sur Amazon.fr</a>
-	·
-	<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>
-	· <a href={withBase('/calculateur-budget-robot-classe/')}>calculateur budget classe</a>.
-</p>
-
-<section id="tutoriel" aria-labelledby="tutoriel-title">
-	<RxmSectionTitle id="tutoriel-title" title={shell.tutorielTitle} icon="ti-watch" variant="v" />
-	<p>
-		Chaque bloc ci-dessous reprend l’objectif pédagogique et les liens du site à traiter dans l’ordre. La{' '}
-		<strong>checklist interactive</strong> plus bas enregistre vos cases cochées localement.
-	</p>
-	{
-		PARCOURS_WEEKS.map((w) => (
-			<div class="parcours-week">
-				<h3>
-					Semaine {w.week} — {w.title}
-				</h3>
-				<p>
-					<strong>Objectif :</strong> {w.goal}
-				</p>
-				<ul>
-					{w.items.map((item) => (
-						<li>
-							<a href={withBase(item.href)}>{item.label}</a>
-						</li>
-					))}
-				</ul>
-			</div>
-		))
-	}
-</section>
-
 <section id="checklist" aria-labelledby="checklist-title">
 	<RxmSectionTitle id="checklist-title" title={shell.checklistTitle} icon="ti-target" variant="y" />
 	<div class="scratch-python-checklist">
@@ -103,10 +66,3 @@ const extendedFaq = [
 />
 
 <GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />
-
-<style>
-	.parcours-week h3 {
-		margin: 1.15rem 0 0.35rem;
-		font-size: 1.05rem;
-	}
-</style>

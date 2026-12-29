@@ -4,12 +4,12 @@ export const QUIZ_SHELL_EN = {
 		'Three questions — <strong>age, screen preference, budget</strong> — then a robot to start with and links to our detailed buying guides.',
 	answerCta: 'Start the quiz',
 	guidesTitle: 'Match each age band to a longer guide',
-	readAlsoTitle: 'Read also',
+	readAlsoTitle: 'Further reading',
 	readAlso: [
 		{
 			href: '/en/best-robot-for-a-5-year-old/',
 			title: 'Guide age 5',
-			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/en/educational-robot-finder/',
@@ -19,7 +19,7 @@ export const QUIZ_SHELL_EN = {
 		{
 			href: '/en/best-programmable-robot-for-kids/',
 			title: 'Best robots 2026',
-			image: '/images/models/makeblock-mbot2.webp',
+			image: '/images/products/mbot2.webp',
 		},
 	],
 };
@@ -27,7 +27,7 @@ export const QUIZ_SHELL_EN = {
 export const QUIZ_PAGE_EN = {
 	title: 'Which educational robot fits this age?',
 	description:
-		'Three questions — age, screen or no screen, budget — then a robot to start with, links to our buying guides, and Amazon /go/ buttons.',
+		'Three questions — age, screen or no screen, budget — then a robot to start with and links to our buying guides and partner stores.',
 	intro:
 		'Pick an age, say whether you want coding **without a screen** (buttons and cards) or **with a tablet or computer** (Scratch, mBlock, Python), and set a rough budget. The quiz suggests one robot, a couple of alternatives, and links to our [2026 buying guides](/en/best-programmable-robot-for-kids/).',
 };

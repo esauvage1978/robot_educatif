@@ -6,6 +6,7 @@ import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
 import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
 import { QUIZ_PAGE } from '../../data/robotAgeQuiz.mjs';
 import { QUIZ_PAGE_EN, QUIZ_SHELL_EN } from '../../data/robotAgeQuiz.en.mjs';
+import { localizeReadAlsoCards } from '../../lib/robotReadAlsoCards.mjs';
 import { robotFrToolShell } from '../../data/robotToolShellsFr.mjs';
 import { withBase } from '../../lib/siteUrl';
 
@@ -18,7 +19,13 @@ interface Props {
 const { lang } = Astro.props;
 const isFr = lang === 'fr';
 const page = isFr ? QUIZ_PAGE : QUIZ_PAGE_EN;
-const shell = isFr ? robotFrToolShell('quiz') : QUIZ_SHELL_EN;
+const shell = isFr
+	? robotFrToolShell('quiz')
+	: {
+			...QUIZ_SHELL_EN,
+			readAlso: localizeReadAlsoCards(QUIZ_SHELL_EN.readAlso, lang),
+			readAlsoTitle: lang === 'en' || lang === 'uk' || lang === 'ca' ? 'Further reading' : QUIZ_SHELL_EN.readAlsoTitle,
+		};
 
 const ageRowsFr = [
 	{
@@ -83,9 +90,6 @@ const faqEn = [
 	{ question: 'Amazon links?', answer: 'Partner buttons on product guides; check warranty and delivery for your region.' },
 ];
 
-const introHtml = page.intro
-	.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-	.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, t, u) => `<a href="${withBase(u)}">${t}</a>`);
 ---
 
 <GuideRxmAnswer
@@ -100,8 +104,6 @@ const introHtml = page.intro
 	ctaLabel={shell.answerCta}
 	ctaHref="#robot-age-quiz"
 />
-
-<p set:html={introHtml} />
 
 <section id="robot-age-quiz" aria-labelledby="robot-quiz-title">
 	<RxmSectionTitle id="robot-quiz-title" title={isFr ? 'Quiz interactif' : 'Interactive quiz'} icon="ti-target" variant="y" />

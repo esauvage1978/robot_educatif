@@ -1,5 +1,5 @@
 /**
- * Routes servies par RobotToolLayout / RobotToolLayoutI18n.
+ * Routes servies par RobotToolLayout.
  */
 export const ROBOT_TOOL_LAYOUT_ROUTES = [
 	'/quel-robot-educatif-choisir/',

@@ -25,17 +25,10 @@ const shell = robotFrToolShell('budget');
 	ctaHref="#budget-calculateur"
 />
 
-<p>{BUDGET_PAGE.intro}</p>
-
 <GuideRxmPoints pointsTitle={shell.pointsTitle} points={shell.points} />
 
 <section id="budget-kits" aria-labelledby="budget-kits-title">
 	<RxmSectionTitle id="budget-kits-title" title={shell.kitsTitle} icon="ti-cart" variant="v" />
-	<p>
-		Le tableau du calculateur reprend des ordres de grandeur TTC 2026 : le <strong>mBot</strong> est indiqué à{' '}
-		<strong>~89 €</strong> le kit neuf et le <strong>mBot2</strong> à <strong>~149 €</strong> (piles partagées et rangement s’ajoutent
-		ensuite dans le total). Vérifiez la fiche du jour :
-	</p>
 	<ul>
 		<li>
 			<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank"

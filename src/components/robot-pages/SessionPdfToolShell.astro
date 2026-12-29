@@ -13,19 +13,11 @@ const shell = robotFrToolShell('sessionPdf');
 <GuideRxmAnswer
 	title={shell.answerTitle}
 	html={shell.answerHtml}
-	illustration={{
-		src: '/images/schemas/fiche-seance.svg',
-		width: 780,
-		height: 560,
-		alt: 'Schéma des quatre blocs de la fiche de séance',
-	}}
 	ctaLabel={shell.answerCta}
 	ctaHref="#session-generator"
 />
 
-<p>{SESSION_PAGE.intro}</p>
-
-<figure class="rxm-hero-fig">
+<figure class="rxm-hero-fig session-schema-fig">
 	<img
 		src={withBase('/images/schemas/fiche-seance.svg')}
 		alt="Les quatre blocs de la fiche : cycle et robot, compétences, déroulé minuté, grille d’évaluation"

@@ -4,6 +4,8 @@ import { ROBOT_TOOL_PATHS } from '../lib/robotToolPaths.mjs';
 import { expandLangPair, findPair } from '../lib/i18n.mjs';
 import { BUDGET_LIMITS } from '../lib/robotFinderCore.mjs';
 import { requireShellLocales } from '../lib/domotiqueShellI18n.mjs';
+import { robotHighlightForLang } from '../lib/robotFinderHighlights.mjs';
+import { localizeReadAlsoCard } from '../lib/robotReadAlsoCards.mjs';
 
 export const FINDER_PAGE_PATHS = ROBOT_TOOL_PATHS.robotFinder;
 
@@ -57,9 +59,9 @@ const guides = {
 		class: '/equiper-classe-robots-budget-packs-2026/',
 	},
 	nl: {
-		age4: '/en/best-robot-for-a-4-year-old/',
-		age8: '/en/best-robot-for-an-8-year-old/',
-		age10: '/en/best-robot-for-a-10-year-old/',
+		age4: '/nl/educatieve-robots-4-7-jaar/',
+		age8: '/nl/educatieve-robots-8-12-jaar/',
+		age10: '/nl/educatieve-robots-10-14-jaar/',
 		quiz: '/en/which-educational-robot-by-age/',
 		class: '/equiper-classe-robots-budget-packs-2026/',
 	},
@@ -253,7 +255,34 @@ const PAGE_ES = {
 	],
 	guidesTitle: 'Seguir leyendo',
 	guidesIntro: 'El buscador preselecciona; las guías detallan montaje, software y precios.',
-	guideLinks: PAGE_EN.guideLinks,
+	guideLinks: (lang) => {
+		const gl = guideLinks(lang);
+		return [
+			{ href: gl('age4'), label: 'Desde 4 años' },
+			{ href: gl('age8'), label: 'Guía 8 años' },
+			{ href: gl('age10'), label: 'Guía 10 años' },
+			{ href: gl('quiz'), label: 'Quiz rápido' },
+			{ href: gl('class'), label: 'Equipar una clase' },
+		];
+	},
+	faq: [
+		{
+			question: '¿Los precios son en tiempo real?',
+			answer: 'No — son cifras orientativas de 2026. Comprueba el precio del día en la ficha o en la tienda.',
+		},
+		{
+			question: '¿Scratch o Python primero?',
+			answer: 'Bloques tipo Scratch desde unos 8 años; Python en texto a partir de 10–11 años.',
+		},
+		{
+			question: '¿Buscador o quiz por edad?',
+			answer: 'El quiz es más rápido (tres preguntas). Usa el buscador para presupuesto, lenguaje o uso en clase.',
+		},
+		{
+			question: '¿Falta algún robot?',
+			answer: 'Solo aparecen los modelos que documentamos. Amplía los filtros o consulta el panorama 2026.',
+		},
+	],
 };
 
 const PAGE_IT = {
@@ -276,7 +305,34 @@ const PAGE_IT = {
 	],
 	guidesTitle: 'Approfondimenti',
 	guidesIntro: 'Il comparatore restringe la scelta; le guide spiegano montaggio e software.',
-	guideLinks: PAGE_EN.guideLinks,
+	guideLinks: (lang) => {
+		const gl = guideLinks(lang);
+		return [
+			{ href: gl('age4'), label: 'Da 4 anni' },
+			{ href: gl('age8'), label: 'Guida 8 anni' },
+			{ href: gl('age10'), label: 'Guida 10 anni' },
+			{ href: gl('quiz'), label: 'Quiz rapido' },
+			{ href: gl('class'), label: 'Classe scolastica' },
+		];
+	},
+	faq: [
+		{
+			question: 'I prezzi sono aggiornati in tempo reale?',
+			answer: 'No — sono ordini di grandezza 2026. Controlla il prezzo del giorno prima dell’acquisto.',
+		},
+		{
+			question: 'Scratch o Python per primo?',
+			answer: 'Blocchi Scratch verso gli 8 anni; Python testuale dai 10–11 anni.',
+		},
+		{
+			question: 'Comparatore o quiz per età?',
+			answer: 'Il quiz è più veloce. Usa il comparatore per budget, linguaggio o uso in classe.',
+		},
+		{
+			question: 'Manca un robot?',
+			answer: 'Elenco limitato ai modelli documentati sul sito. Allarga i filtri o apri la guida 2026.',
+		},
+	],
 };
 
 const PAGE_NL = {
@@ -292,10 +348,50 @@ const PAGE_NL = {
 	intro:
 		'Rankt robots uit onze redactionele catalogus (indicatieve prijzen 2026). Stel leeftijd, budget, scherm, code en context in en open de gids.',
 	howTitle: 'Filters lezen',
-	howBlocks: PAGE_EN.howBlocks,
+	howBlocks: [
+		{
+			title: 'Leeftijd en budget',
+			body: 'Leeftijd is het belangrijkste criterium. Budget = typische straatprijzen — controleer altijd de actuele prijs.',
+		},
+		{
+			title: 'Met of zonder scherm',
+			body: 'Zonder scherm: knoppen, kaarten, markers. Met scherm: tablet of pc voor Scratch, mBlock of Python.',
+		},
+		{
+			title: 'Relatieve score',
+			body: 'Sortering bevoordeelt leeftijdspassing, actieve filters en vaak aanbevolen modellen. Vergelijk twee of drie kandidaten.',
+		},
+	],
 	guidesTitle: 'Verder lezen',
 	guidesIntro: 'De zoekhulp maakt een shortlist; de gidsen behandelen montage en software.',
-	guideLinks: PAGE_EN.guideLinks,
+	guideLinks: (lang) => {
+		const gl = guideLinks(lang);
+		return [
+			{ href: gl('age4'), label: 'Robot vanaf 4 jaar' },
+			{ href: gl('age8'), label: 'Gids 8 jaar' },
+			{ href: gl('age10'), label: 'Gids 10 jaar' },
+			{ href: gl('quiz'), label: 'Snelle leeftijdsquiz' },
+			{ href: gl('class'), label: 'Klas uitrusten' },
+		];
+	},
+	faq: [
+		{
+			question: 'Zijn de prijzen live?',
+			answer: 'Nee — indicatieve bedragen uit 2026. Controleer de prijs bij de verkoper vóór aankoop.',
+		},
+		{
+			question: 'Scratch of Python eerst?',
+			answer: 'Scratch-blokken vanaf ongeveer 8 jaar; Python-tekst vanaf 10–11 jaar.',
+		},
+		{
+			question: 'Zoekhulp vs. leeftijdsquiz?',
+			answer: 'De quiz is sneller (drie vragen). Gebruik de zoekhulp voor budget, taal of klasgebruik.',
+		},
+		{
+			question: 'Ontbreekt een robot?',
+			answer: 'Alleen gedocumenteerde modellen staan in de lijst. Verbreed filters of open de gids 2026.',
+		},
+	],
 };
 
 export const FINDER_PAGE = {
@@ -352,6 +448,7 @@ export const FINDER_UI = {
 		score: 'Score',
 		ages: 'Âge',
 		price: 'Budget indicatif',
+		priceAsOf: 'au',
 		codingLabel: 'Code',
 		screenLabel: 'Écran',
 		seeGuide: 'Fiche sur le site',
@@ -406,6 +503,7 @@ export const FINDER_UI = {
 		score: 'Score',
 		ages: 'Age',
 		price: 'Indicative price',
+		priceAsOf: 'as of',
 		codingLabel: 'Coding',
 		screenLabel: 'Screen',
 		seeGuide: 'Read our guide',
@@ -461,6 +559,7 @@ export const FINDER_UI = {
 		score: 'Score',
 		ages: 'Alter',
 		price: 'Richtpreis',
+		priceAsOf: 'Stand',
 		codingLabel: 'Code',
 		screenLabel: 'Bildschirm',
 		seeGuide: 'Ratgeber lesen',
@@ -516,6 +615,7 @@ export const FINDER_UI = {
 		score: 'Puntuación',
 		ages: 'Edad',
 		price: 'Precio orientativo',
+		priceAsOf: 'a',
 		codingLabel: 'Código',
 		screenLabel: 'Pantalla',
 		seeGuide: 'Guía en el sitio',
@@ -571,6 +671,7 @@ export const FINDER_UI = {
 		score: 'Punteggio',
 		ages: 'Età',
 		price: 'Prezzo indicativo',
+		priceAsOf: 'al',
 		codingLabel: 'Codice',
 		screenLabel: 'Schermo',
 		seeGuide: 'Guida sul sito',
@@ -626,6 +727,7 @@ export const FINDER_UI = {
 		score: 'Score',
 		ages: 'Leeftijd',
 		price: 'Indicatieve prijs',
+		priceAsOf: 'per',
 		codingLabel: 'Code',
 		screenLabel: 'Scherm',
 		seeGuide: 'Gids op de site',
@@ -704,7 +806,7 @@ const FINDER_READ_ALSO = {
 		{
 			href: '/en/best-robot-for-a-5-year-old/',
 			title: 'Guide age 5',
-			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/en/which-educational-robot-by-age/',
@@ -714,14 +816,48 @@ const FINDER_READ_ALSO = {
 		{
 			href: '/en/best-programmable-robot-for-kids/',
 			title: 'Best robots 2026',
+			image: '/images/products/mbot2.webp',
+		},
+	],
+	uk: [
+		{
+			href: '/uk/best-robot-for-a-5-year-old/',
+			title: 'Guide age 5',
+			image: '/images/products/botley-2.webp',
+		},
+		{
+			href: '/uk/which-educational-robot-by-age/',
+			title: 'Quick age quiz',
 			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/uk/best-programmable-robot-for-kids/',
+			title: 'Best robots 2026',
+			image: '/images/products/mbot2.webp',
+		},
+	],
+	ca: [
+		{
+			href: '/ca/best-robot-for-a-5-year-old/',
+			title: 'Guide age 5',
+			image: '/images/products/botley-2.webp',
+		},
+		{
+			href: '/ca/which-educational-robot-by-age/',
+			title: 'Quick age quiz',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/ca/best-programmable-robot-for-kids/',
+			title: 'Best robots 2026',
+			image: '/images/products/mbot2.webp',
 		},
 	],
 	de: [
 		{
 			href: '/de/lernroboter-5-jahre/',
 			title: 'Ratgeber 5 Jahre',
-			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/de/bester-programmierbarer-roboter-fuer-kinder/',
@@ -738,7 +874,7 @@ const FINDER_READ_ALSO = {
 		{
 			href: '/it/robot-programmabile-5-anni/',
 			title: 'Guida 5 anni',
-			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/it/miglior-robot-programmabile-per-bambini/',
@@ -763,16 +899,16 @@ const FINDER_READ_ALSO = {
 			image: '/images/models/makeblock-mbot2.webp',
 		},
 		{
-			href: '/quel-robot-acheter-enfant-8-ans-guide-achat/',
-			title: 'Guide 8 ans (FR)',
-			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+			href: '/es/robot-programable-8-anos/',
+			title: 'Guía 8 años',
+			image: '/images/products/mbot2.webp',
 		},
 	],
 	nl: [
 		{
-			href: '/en/best-robot-for-a-5-year-old/',
+			href: '/nl/beste-educatieve-robot-5-jaar/',
 			title: 'Gids 5 jaar',
-			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
@@ -787,8 +923,6 @@ const FINDER_READ_ALSO = {
 	],
 };
 
-FINDER_READ_ALSO.uk = FINDER_READ_ALSO.en;
-FINDER_READ_ALSO.ca = FINDER_READ_ALSO.en;
 
 const FINDER_TOOL_SHELL = {
 	fr: {
@@ -818,7 +952,7 @@ const FINDER_TOOL_SHELL = {
 			{ icon: 'ti-watch', title: 'Score', text: 'Relative ranking from active filters and our long-form guides.' },
 		],
 		howTitle: 'Understanding the filters',
-		readAlsoTitle: 'Read also',
+		readAlsoTitle: 'Further reading',
 		readAlso: FINDER_READ_ALSO.en,
 	},
 	de: {
@@ -883,8 +1017,8 @@ const FINDER_TOOL_SHELL = {
 	},
 };
 
-FINDER_TOOL_SHELL.uk = { ...FINDER_TOOL_SHELL.en, readAlso: FINDER_READ_ALSO.uk };
-FINDER_TOOL_SHELL.ca = { ...FINDER_TOOL_SHELL.en, readAlso: FINDER_READ_ALSO.ca };
+FINDER_TOOL_SHELL.uk = { ...FINDER_TOOL_SHELL.en, readAlso: FINDER_READ_ALSO.uk, readAlsoTitle: 'Further reading' };
+FINDER_TOOL_SHELL.ca = { ...FINDER_TOOL_SHELL.en, readAlso: FINDER_READ_ALSO.ca, readAlsoTitle: 'Further reading' };
 
 requireShellLocales('FINDER_TOOL_SHELL', FINDER_TOOL_SHELL, TOOL_SHELL_LANGS);
 requireShellLocales('FINDER_READ_ALSO', FINDER_READ_ALSO, TOOL_SHELL_LANGS);
@@ -894,7 +1028,11 @@ export function finderToolShell(lang) {
 	if (!FINDER_TOOL_SHELL[lang]) {
 		throw new Error(`finderToolShell: langue inconnue « ${lang} »`);
 	}
-	return FINDER_TOOL_SHELL[lang];
+	const shell = FINDER_TOOL_SHELL[lang];
+	return {
+		...shell,
+		readAlso: shell.readAlso.map((card) => localizeReadAlsoCard(card, lang)),
+	};
 }
 
 /** Payload robots pour le client (sans URL Amazon brutes). */
@@ -920,7 +1058,7 @@ export function buildFinderRobotsForLang(lang) {
 			coding,
 			context: r.context,
 			longevityYears: r.longevityYears || 3,
-			highlight: r.highlightFr || r.tags?.[0] || '',
+			highlight: robotHighlightForLang(r, lang),
 			forWho:
 				lang === 'fr'
 					? `${r.ageMin}–${r.ageMax} ans`

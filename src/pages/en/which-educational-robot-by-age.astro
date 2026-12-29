@@ -1,5 +1,5 @@
 ---
-import RobotToolLayoutI18n from '../../layouts/RobotToolLayoutI18n.astro';
+import RobotToolLayout from '../../layouts/RobotToolLayout.astro';
 import RobotAgeQuizToolShell from '../../components/robot-pages/RobotAgeQuizToolShell.astro';
 import { QUIZ_PAGE_EN } from '../../data/robotAgeQuiz.en.mjs';
 import { ROBOT_TOOL_PATHS } from '../../lib/robotToolPaths.mjs';
@@ -8,7 +8,7 @@ const lang = 'en';
 const pubDate = new Date('2026-11-03T00:00:00Z');
 ---
 
-<RobotToolLayoutI18n
+<RobotToolLayout
 	title={QUIZ_PAGE_EN.title}
 	description={QUIZ_PAGE_EN.description}
 	lang={lang}
@@ -19,4 +19,4 @@ const pubDate = new Date('2026-11-03T00:00:00Z');
 	heroImage="/images/models/makeblock-mbot2.webp"
 >
 	<RobotAgeQuizToolShell lang={lang} />
-</RobotToolLayoutI18n>
+</RobotToolLayout>

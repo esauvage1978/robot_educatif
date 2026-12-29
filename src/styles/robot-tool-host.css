@@ -65,6 +65,59 @@
 	font-family: var(--font-heading, 'Baloo 2', system-ui, sans-serif);
 }
 
+.catalog-pilot .guide-tpl .robot-tool-host .gt-points .gt-points__grid {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 1060px) {
+	.catalog-pilot .guide-tpl .robot-tool-host .gt-points .gt-points__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.catalog-pilot .guide-tpl .gt-prose--rxm-host.robot-tool-host {
+	overflow-wrap: normal;
+	word-break: normal;
+}
+
+.catalog-pilot .guide-tpl .robot-tool-host .tool-inline-links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.35rem 0.55rem;
+}
+
+.catalog-pilot .guide-tpl .robot-tool-host .msvg-tags li {
+	color: #fff !important;
+}
+
+.catalog-pilot .guide-tpl .robot-tool-host .ssg-sheet h2 {
+	display: block;
+	background: transparent !important;
+	padding: 0 !important;
+	color: #0b1f2a !important;
+}
+
+.catalog-pilot .guide-tpl .robot-tool-host .ssg-banner,
+.catalog-pilot .guide-tpl .robot-tool-host .ssg-banner span {
+	color: #f8fffd !important;
+}
+
+.catalog-pilot .guide-tpl .robot-tool-host .session-schema-fig img {
+	display: block;
+	width: 100%;
+	max-width: 780px;
+	height: auto;
+	margin: 0 auto;
+}
+
+.catalog-pilot .guide-tpl .robot-tool-host .mbot-compat-matrix .mbx-table th {
+	white-space: nowrap;
+	hyphens: manual;
+	overflow-wrap: normal;
+	word-break: normal;
+}
+
 .catalog-pilot .guide-tpl .robot-tool-host .encart-affilie {
 	margin: 1.25rem 0;
 	padding: 0.85rem 1rem;

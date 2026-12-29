@@ -53,16 +53,6 @@ const localeDate =
 	<RobotEducationalFinder lang={lang} />
 </section>
 
-<section id="rfp-how" aria-labelledby="rfp-how-title">
-	<RxmSectionTitle id="rfp-how-title" title={shell.howTitle} icon="ti-watch" variant="v" />
-	{page.howBlocks.map((block) => (
-		<div class="rfp-how-block">
-			<h3>{block.title}</h3>
-			<p>{block.body}</p>
-		</div>
-	))}
-</section>
-
 <GuideRxmFaq
 	title={page.tocFaq}
 	items={page.faq.map((item) => ({
@@ -86,25 +76,5 @@ const localeDate =
 			offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
 			inLanguage: localeDate.split('-')[0],
 		},
-		{
-			'@type': 'FAQPage',
-			mainEntity: page.faq.map((item) => ({
-				'@type': 'Question',
-				name: item.question,
-				acceptedAnswer: { '@type': 'Answer', text: item.answer },
-			})),
-		},
 	],
 })} />
-
-<style>
-	.rfp-how-block h3 {
-		margin: 1.15rem 0 0.35rem;
-		font-size: 1.05rem;
-		font-weight: 600;
-	}
-	.rfp-how-block p {
-		margin: 0 0 0.5rem;
-		max-width: 42rem;
-	}
-</style>

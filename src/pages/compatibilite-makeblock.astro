@@ -1,26 +1,11 @@
 ---
 import RobotToolLayout from '../layouts/RobotToolLayout.astro';
 import MakeblockCompatToolShell from '../components/robot-pages/MakeblockCompatToolShell.astro';
-import { MAKEBLOCK_PAGE } from '../data/makeblockCompat.mjs';
+import { MAKEBLOCK_FAQ, MAKEBLOCK_PAGE } from '../data/makeblockCompat.mjs';
 import { withBase } from '../lib/siteUrl';
 
 const pubDate = new Date('2026-10-24T00:00:00Z');
 const updatedDate = new Date('2026-12-19T00:00:00Z');
-const makeblockFaq = [
-	{
-		question: 'RJ25 ou mBuild : comment choisir ?',
-		answer:
-			'Le mBot classique utilise des capteurs RJ25 sur la carte mCore. Le mBot2 et la plupart des extensions récentes passent par le bus mBuild.',
-	},
-	{
-		question: 'mBot ou mBot2 pour un premier achat ?',
-		answer: 'mBot pour découvrir mBlock ; mBot2 si vous visez Python, CyberPi et le Wi-Fi.',
-	},
-	{
-		question: 'Où acheter un mBot compatible ?',
-		answer: 'Lien partenaire Amazon.fr /go/az-fr-1d10774f85/ — vérifiez RJ25 vs mBuild avant commande.',
-	},
-];
 ---
 
 <RobotToolLayout
@@ -31,7 +16,7 @@ const makeblockFaq = [
 	articlePath="/compatibilite-makeblock/"
 	hubLabel="Makeblock & mBot"
 	hubPath="/accessoires-mbot-par-ou-commencer/"
-	faqSchema={makeblockFaq}
+	faqSchema={MAKEBLOCK_FAQ}
 	heroImage={withBase('/images/models/makeblock-mbot2.webp')}
 >
 	<MakeblockCompatToolShell />

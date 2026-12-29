@@ -1,5 +1,7 @@
 /** Gabarits RXM des outils robot (FR uniquement). */
 
+import { localizeReadAlsoCards } from '../lib/robotReadAlsoCards.mjs';
+
 const FR_SHELLS = {
 	budget: {
 		answerTitle: 'La réponse en 30 secondes',
@@ -234,5 +236,7 @@ export const ROBOT_FR_TOOL_SHELL = FR_SHELLS;
 
 export function robotFrToolShell(key) {
 	if (!FR_SHELLS[key]) throw new Error(`robotFrToolShell: clé inconnue « ${key} »`);
-	return FR_SHELLS[key];
+	const shell = FR_SHELLS[key];
+	if (!shell.readAlso) return shell;
+	return { ...shell, readAlso: localizeReadAlsoCards(shell.readAlso, 'fr') };
 }
