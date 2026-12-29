@@ -199,4 +199,36 @@ function room(id: string) {
 	.zcs-cell--landing .zcs-cell__name {
 		padding-right: 2rem;
 	}
+	.zcs-cell__name {
+		hyphens: manual;
+		overflow-wrap: normal;
+		word-break: normal;
+	}
+
+	@media (max-width: 480px) {
+		.zcs-floor--ground {
+			grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr) minmax(0, 1fr);
+			grid-template-rows: minmax(5rem, auto) minmax(5.75rem, auto) minmax(6.25rem, auto);
+		}
+		/* Couloir escalier : largeur des colonnes 2 + 3 (l’escalier ne commence qu’en rangée 3) */
+		.zcs-cell--corridor-point {
+			grid-area: 2 / 2 / 3 / 4;
+			z-index: 1;
+		}
+		.zcs-cell--stairs {
+			grid-area: 3 / 3 / 4 / 4;
+		}
+		.zcs-cell--corridor-narrow .zcs-cell__name {
+			white-space: nowrap;
+			font-size: 0.78em;
+			text-align: center;
+		}
+		.zcs-cell--corridor-point .zcs-cell__name {
+			font-size: 0.72em;
+			line-height: 1.2;
+		}
+		.zcs-open__inner {
+			gap: 0.35rem;
+		}
+	}
 </style>
