@@ -16,6 +16,8 @@ faqSchema:
     answer: "Not for local automations. Remote access can be DIY or optional Home Assistant Cloud."
   - question: "Are ESP32 projects listed here?"
     answer: "Pi GPIO/I2C builds are here; ESP32 walkthroughs live in the ESP32 section."
+  - question: "Do I need Nabu Casa?"
+    answer: "No for home-only use. Optional for easy remote access without a VPN."
 ---
 
 Install paths, Zigbee choices and Pi sensor builds are grouped below — open **one row per weekend** (Green vs Pi 5, then dongle, then your first sensor).
@@ -93,21 +95,3 @@ See also [ESP32 projects](/en/smart-home/esp32-projects/) and [buying guides](/e
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
 <p><strong>Install first, pick Zigbee second, add one sensor project at a time.</strong> This hub is the backbone of our smart-home tutorials—local control without mandatory subscriptions.</p>
 </section>
-
-## Frequently asked questions
-
-### Green or Pi 5 to start?
-
-Green for plug-and-play. Pi 5 if you already live in the Raspberry ecosystem.
-
-### Zigbee2MQTT or ZHA?
-
-ZHA is simpler initially; Zigbee2MQTT sometimes tracks exotic devices faster—see the comparison.
-
-### Do I need Nabu Casa?
-
-No for home-only use. Optional for easy remote access.
-
-### Where are ESP32 tutorials?
-
-Under ESP32 projects; this page focuses on Pi-attached sensors.
