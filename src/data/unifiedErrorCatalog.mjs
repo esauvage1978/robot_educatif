@@ -1,6 +1,13 @@
 import { TROUBLE_ENTRIES } from './smartHomeTroubleshooting.mjs';
 import { FORUM_ERROR_ENTRIES } from './forumErrorEntries.mjs';
 import { ESSENTIAL_ERROR_ENTRIES } from './essentialErrorEntries.mjs';
+import {
+	buildCauseParagraphsForLang,
+	buildPreventionParagraphsForLang,
+	buildDefaultFaqForLang,
+	buildStepsIntroForLang,
+	ERROR_EDITORIAL_LANGS,
+} from './errorPageEditorialLocales.mjs';
 
 /** @typedef {{ slug: string, category_slug: string, brand_slug: string, product_slug: string|null, applicable_products?: string[], error_code: string, difficulty: number, time: string, cost: string, tools: Record<string,string>, ecosystem: string[], title: Record<string,string>, symptoms: Record<string,string>, fix: Record<string,string>, caution?: Record<string,string>, savNote?: Record<string,string> }} CatalogErrorEntry */
 
@@ -15,6 +22,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Unterputzmodule & Relais',
 		name_it: 'Micromoduli & relè a incasso',
 		name_es: 'Micromódulos y relés empotrados',
+		name_nl: 'Inbouwmodules & relais',
 	},
 	{
 		slug: 'coordinateurs-cles',
@@ -24,6 +32,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Zigbee/Thread-Coordinators & Sticks',
 		name_it: 'Coordinatori e chiavette Zigbee/Thread',
 		name_es: 'Coordinadores y dongles Zigbee/Thread',
+		name_nl: 'Zigbee/Thread-coördinatoren & -sticks',
 	},
 	{
 		slug: 'box-passerelles',
@@ -33,6 +42,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Smart-Home-Boxen & Gateways',
 		name_it: 'Box e gateway domotici',
 		name_es: 'Centrales y pasarelas domóticas',
+		name_nl: 'Domoticahubs & gateways',
 	},
 	{
 		slug: 'capteurs-detecteurs',
@@ -42,6 +52,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Sensoren & Detektoren',
 		name_it: 'Sensori e rilevatori',
 		name_es: 'Sensores y detectores',
+		name_nl: 'Sensoren & detectoren',
 	},
 	{
 		slug: 'tetes-thermostatiques',
@@ -51,6 +62,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Thermostatköpfe & Heizung',
 		name_it: 'Teste termostatiche e riscaldamento',
 		name_es: 'Cabezales termostáticos y calefacción',
+		name_nl: 'Thermostaatknoppen & verwarming',
 	},
 	{
 		slug: 'robots-educatifs',
@@ -60,6 +72,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Lernroboter & mBot/Arduino-Karten',
 		name_it: 'Robot educativi e schede mBot/Arduino',
 		name_es: 'Robots educativos y placas mBot/Arduino',
+		name_nl: 'Leerrobots & mBot/Arduino-boards',
 	},
 ];
 
@@ -380,6 +393,30 @@ const TOOLS_FR_EN = {
 	'PC + câble USB': 'PC + USB cable',
 };
 
+const TOOLS_FR_NL = {
+	'Navigateur web': 'Webbrowser',
+	'Carte réseau Z2M': 'Netwerkoverzicht van Zigbee2MQTT',
+	'Home Assistant': 'Home Assistant',
+	'Appli Shelly / navigateur': 'Shelly-app / webbrowser',
+	'Box internet': 'Internetrouter',
+	'PC + câble USB': 'Pc + USB-kabel',
+	'App Homey': 'Homey-app',
+	'Câble USB': 'USB-kabel',
+	'Gestionnaire de périphériques': 'Apparaatbeheer',
+	Aucun: 'Geen',
+	Tournevis: 'Schroevendraaier',
+	Terminal: 'Terminal',
+	'Appli Tapo': 'Tapo-app',
+	Routeur: 'Router',
+	Thermomètre: 'Thermometer',
+	'Appli SwitchBot': 'SwitchBot-app',
+	'Chargeur USB-C 5 V 2 A': 'USB-C-oplader 5 V 2 A',
+	'PC + USB Recovery Tool': 'Pc + USB Recovery Tool',
+	'Appli Shelly': 'Shelly-app',
+	'Aqara Home': 'Aqara Home-app',
+	'App Hue': 'Hue-app',
+};
+
 const COST_FR_EN = {
 	'0 €': 'No extra parts cost',
 	'0–8 €': 'about $0–10',
@@ -413,6 +450,17 @@ const COST_FR_EURO_IT = {
 	'0–5 €': 'circa 0–8 €',
 };
 
+const COST_FR_EURO_NL = {
+	'0 €': 'Geen extra kosten',
+	'0–8 €': 'ca. 0–8 €',
+	'0–12 €': 'ca. 0–12 €',
+	'0–15 €': 'ca. 0–15 €',
+	'0–25 €': 'ca. 0–25 €',
+	'0–40 €': 'ca. 0–40 €',
+	'0–25 € (prise routeur)': 'ca. 0–25 € (stekker als router)',
+	'0–5 €': 'ca. 0–5 €',
+};
+
 const COST_FR_EURO_ES = {
 	'0 €': 'Sin coste extra',
 	'0–8 €': 'unos 0–10 €',
@@ -438,6 +486,24 @@ const ERROR_CODE_FR_EN = {
 	'Ultrason 0 / 400 cm': 'Ultrasonic stuck at 0 or 400 cm',
 };
 
+const ERROR_CODE_FR_NL = {
+	'LED rouge fixe / bootloop': 'Continu brandende rode LED / herstartlus',
+	'Port COM invisible': 'COM-poort niet zichtbaar',
+	'Wi-Fi 2.4GHz Offline': 'Wi-Fi 2,4 GHz niet verbonden',
+};
+
+const ERROR_CODE_FR_DE = {
+	'LED rouge fixe / bootloop': 'Dauerhaft rote LED / Bootloop',
+};
+
+const ERROR_CODE_FR_IT = {
+	'LED rouge fixe / bootloop': 'LED rosso fisso / riavvio continuo',
+};
+
+const ERROR_CODE_FR_ES = {
+	'LED rouge fixe / bootloop': 'LED rojo fijo / reinicio en bucle',
+};
+
 export function pickLocalized(value, lang) {
 	if (value == null) return '';
 	if (typeof value === 'object') {
@@ -450,8 +516,18 @@ export function pickLocalized(value, lang) {
 		return v ?? '';
 	}
 	if (lang === 'fr') return String(value);
-	if (lang === 'uk' || lang === 'ca' || lang === 'nl') {
+	if (lang === 'uk' || lang === 'ca') {
 		return ERROR_CODE_FR_EN[value] ?? TOOLS_FR_EN[value] ?? COST_FR_EN[value] ?? String(value);
+	}
+	if (lang === 'nl') {
+		return (
+			ERROR_CODE_FR_EN[value] ??
+			TOOLS_FR_NL[value] ??
+			TOOLS_FR_EN[value] ??
+			COST_FR_EURO_NL[value] ??
+			COST_FR_EN[value] ??
+			String(value)
+		);
 	}
 	if (lang === 'en') {
 		return ERROR_CODE_FR_EN[value] ?? TOOLS_FR_EN[value] ?? COST_FR_EN[value] ?? String(value);
@@ -470,7 +546,8 @@ export function pickLocalized(value, lang) {
 
 const toolI18n = (fr) => {
 	const en = TOOLS_FR_EN[fr] ?? fr;
-	return { fr, en, de: en, it: en, es: en, nl: en };
+	const nl = TOOLS_FR_NL[fr] ?? en;
+	return { fr, en, de: en, it: en, es: en, nl };
 };
 
 const costI18n = (fr) => ({
@@ -479,10 +556,15 @@ const costI18n = (fr) => ({
 	de: COST_FR_EURO[fr] ?? COST_FR_EN[fr] ?? fr,
 	it: COST_FR_EURO_IT[fr] ?? COST_FR_EN[fr] ?? fr,
 	es: COST_FR_EURO_ES[fr] ?? COST_FR_EN[fr] ?? fr,
+	nl: COST_FR_EURO_NL[fr] ?? COST_FR_EURO[fr] ?? COST_FR_EN[fr] ?? fr,
 });
 
 export function errorCodeForLang(code, lang) {
 	if (lang === 'fr') return code;
+	if (lang === 'nl' && ERROR_CODE_FR_NL[code]) return ERROR_CODE_FR_NL[code];
+	if (lang === 'de' && ERROR_CODE_FR_DE[code]) return ERROR_CODE_FR_DE[code];
+	if (lang === 'it' && ERROR_CODE_FR_IT[code]) return ERROR_CODE_FR_IT[code];
+	if (lang === 'es' && ERROR_CODE_FR_ES[code]) return ERROR_CODE_FR_ES[code];
 	return ERROR_CODE_FR_EN[code] ?? code;
 }
 
@@ -506,6 +588,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBlock / Arduino — stk500_getsync(): not in sync',
 			it: 'mBlock / Arduino — stk500_getsync(): not in sync',
 			es: 'mBlock / Arduino — stk500_getsync(): not in sync',
+			nl: 'mBlock / Arduino — stk500_getsync(): not in sync',
 		},
 		symptoms: {
 			fr: 'À la fin du téléversement : avrdude stk500_getsync() ou « programmer not responding ».',
@@ -513,6 +596,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Upload endet mit stk500_getsync() oder « programmer not responding ».',
 			it: 'Upload con stk500_getsync() o « programmer not responding ».',
 			es: 'Carga termina con stk500_getsync() o « programmer not responding ».',
+			nl: 'Aan het einde van het uploaden verschijnt avrdude stk500_getsync() of ‘programmer not responding’.',
 		},
 		fix: {
 			fr: 'Branchez en USB direct, choisissez le bon port COM dans mBlock, fermez le moniteur série, redémarrez le mBot. Testez un autre câble données (pas charge seule).',
@@ -520,6 +604,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Direktes USB, richtigen COM-Port wählen, Serial Monitor schließen, mBot neu starten, Datenkabel testen.',
 			it: 'USB diretto, porta COM corretta, chiudere monitor seriale, riavviare mBot, cavo dati.',
 			es: 'USB directo, puerto COM correcto, cerrar monitor serie, reiniciar mBot, cable de datos.',
+			nl: 'Sluit de robot rechtstreeks via USB aan, kies in mBlock de juiste COM-poort, sluit de seriële monitor en herstart de mBot. Probeer een andere datakabel (geen kabel die alleen oplaadt).',
 		},
 		caution: {
 			fr: "Carte mCore endommagée sous garantie : SAV Makeblock — n'ouvrez pas le châssis.",
@@ -527,6 +612,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Defekte mCore in Garantie: Makeblock-Support — Gehäuse nicht öffnen.',
 			it: 'mCore danneggiata in garanzia: supporto Makeblock — non aprite il telaio.',
 			es: 'mCore dañada en garantía: soporte Makeblock — no abra el chasis.',
+			nl: 'Is het mCore-board beschadigd en valt het onder de garantie, neem dan contact op met de klantenservice van Makeblock en open het chassis niet.',
 		},
 	},
 	{
@@ -547,6 +633,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBlock — COM-Port fehlt',
 			it: 'mBlock — porta COM assente',
 			es: 'mBlock — puerto COM no visible',
+			nl: 'mBlock — COM-poort niet zichtbaar (Windows / macOS)',
 		},
 		symptoms: {
 			fr: 'Aucun port série dans mBlock quand le robot est branché.',
@@ -554,6 +641,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Kein serieller Port in mBlock sichtbar.',
 			it: 'Nessuna porta seriale in mBlock.',
 			es: 'Sin puerto serie en mBlock.',
+			nl: 'In mBlock verschijnt geen seriële poort terwijl de robot is aangesloten.',
 		},
 		fix: {
 			fr: 'Installez le pilote CH340/CP2102, port USB arrière PC, autorisez USB sur macOS pour mBlock Web.',
@@ -561,6 +649,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'CH340/CP2102-Treiber installieren, USB hinten am PC.',
 			it: 'Driver CH340/CP2102, porta USB posteriore.',
 			es: 'Driver CH340/CP2102, puerto USB trasero.',
+			nl: 'Installeer het stuurprogramma voor CH340/CP2102, gebruik een USB-poort aan de achterkant van de pc en geef op macOS USB-toegang voor mBlock Web.',
 		},
 	},
 	{
@@ -580,6 +669,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBot — Motor dreht rückwärts',
 			it: 'mBot — motore al contrario',
 			es: 'mBot — motor al revés',
+			nl: 'mBot — motor draait de verkeerde kant op',
 		},
 		symptoms: {
 			fr: 'Le robot recule quand le programme demande d’avancer, ou tourne dans le mauvais sens en classe.',
@@ -587,6 +677,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Roboter fährt rückwärts bei Vorwärts-Befehl.',
 			it: 'Il robot va indietro invece che avanti.',
 			es: 'El robot retrocede al pedir avance.',
+			nl: 'De robot rijdt achteruit als het programma vooruit vraagt, of draait in de klas de verkeerde kant op.',
 		},
 		fix: {
 			fr: 'Dans mBlock, inversez le signe de la vitesse moteur (bloc « moteur M1/M2 » en négatif) ou permutez les connecteurs RJ25 sur la carte mCore. Vérifiez aussi que le bloc « avancer » cible bien M1 et M2 avec la même polarité.',
@@ -594,6 +685,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Geschwindigkeit negieren oder M1/M2 tauschen.',
 			it: 'Velocità negativa o invertire M1/M2.',
 			es: 'Velocidad negativa o intercambiar M1/M2.',
+			nl: 'Keer in mBlock het teken van de motorsnelheid om (negatieve waarde in het blok ‘motor M1/M2’) of verwissel de RJ25-stekkers op het mCore-board. Controleer ook of het blok ‘vooruit’ M1 en M2 met dezelfde polariteit aanstuurt.',
 		},
 	},
 	{
@@ -613,6 +705,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBot — Ultraschall bleibt bei 0 oder 400 cm',
 			it: 'mBot — ultrasuoni fissi a 0 o 400 cm',
 			es: 'mBot — ultrasonido fijo en 0 o 400 cm',
+			nl: 'mBot — ultrasone sensor blijft hangen op 0 of 400 cm',
 		},
 		symptoms: {
 			fr: 'La variable distance ne change plus.',
@@ -620,6 +713,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Distanzwert ändert sich nicht.',
 			it: 'La distanza non cambia.',
 			es: 'La distancia no cambia.',
+			nl: 'De afstandsvariabele verandert niet meer.',
 		},
 		fix: {
 			fr: 'Vérifiez le câble RJ25, éloignez du mur (<2 cm), mettez à jour le firmware mBot.',
@@ -627,6 +721,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'RJ25 prüfen, Abstand zur Wand, Firmware aktualisieren.',
 			it: 'Cavo RJ25, distanza dal muro, firmware.',
 			es: 'Cable RJ25, distancia a la pared, firmware.',
+			nl: 'Controleer de RJ25-kabel, zet de robot verder van de muur (<2 cm) en werk de firmware van de mBot bij.',
 		},
 		caution: {
 			fr: 'Moteur ou mCore défectueux : SAV Makeblock uniquement.',
@@ -634,6 +729,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Defekter Motor/mCore: nur Makeblock-SAV.',
 			it: 'Motore o mCore guasti: solo SAV Makeblock.',
 			es: 'Motor o mCore defectuosos: solo SAV Makeblock.',
+			nl: 'Is de motor of het mCore-board defect, wend u dan uitsluitend tot de klantenservice van Makeblock.',
 		},
 	},
 	{
@@ -653,6 +749,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Arduino — permission denied (Linux)',
 			it: 'Arduino — permission denied (Linux)',
 			es: 'Arduino — permission denied (Linux)',
+			nl: 'Arduino / mBlock — permission denied op de seriële poort (Linux)',
 		},
 		symptoms: {
 			fr: 'Téléversement refusé : accès au port /dev/ttyUSB0 refusé.',
@@ -660,6 +757,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Upload scheitert: kein Zugriff auf /dev/ttyUSB0.',
 			it: 'Upload fallito: accesso negato a /dev/ttyUSB0.',
 			es: 'Carga fallida: acceso denegado a /dev/ttyUSB0.',
+			nl: 'Uploaden wordt geweigerd: geen toegang tot de poort /dev/ttyUSB0.',
 		},
 		fix: {
 			fr: 'Ajoutez l’utilisateur au groupe dialout (`sudo usermod -aG dialout $USER`), déconnectez-vous complètement de la session Linux, reconnectez le câble USB, choisissez le bon port série dans Arduino IDE ou mBlock. Ne lancez jamais l’IDE en root.',
@@ -667,6 +765,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Benutzer zu dialout hinzufügen, Session neu anmelden, USB-Port wählen, nicht als root starten.',
 			it: 'Aggiungere utente a dialout, nuovo login, porta seriale corretta, non avviare come root.',
 			es: 'Añadir usuario a dialout, cerrar sesión, puerto serie correcto, no ejecutar como root.',
+			nl: 'Voeg de gebruiker toe aan de groep dialout (`sudo usermod -aG dialout $USER`), meld u volledig af bij Linux, sluit de USB-kabel opnieuw aan en kies de juiste seriële poort in de Arduino IDE of mBlock. Start de IDE nooit als root.',
 		},
 	},
 ];
@@ -691,6 +790,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Tapo P110 — Steckdose nicht erreichbar',
 			it: 'Tapo P110 — presa non raggiungibile',
 			es: 'Tapo P110 — enchufe inalcanzable',
+			nl: 'Tapo P110 — stekker onbereikbaar in Home Assistant',
 		},
 		symptoms: {
 			fr: 'Entité « unavailable » dans Home Assistant alors que la prise répond au ping ou à l’app Tapo. Les automatisations ne basculent plus l’état.',
@@ -698,6 +798,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Entität unavailable trotz Ping.',
 			it: 'Entità unavailable.',
 			es: 'Entidad unavailable.',
+			nl: 'De entiteit staat in Home Assistant op ‘unavailable’, terwijl de stekker wel reageert op een ping of in de Tapo-app. Automatiseringen schakelen de stekker niet meer.',
 		},
 		fix: {
 			fr: 'Étape 1 : ouvrez l’app Tapo sur le téléphone — la prise doit être en ligne. Étape 2 : notez l’IP locale (routeur ou app) et réservez-la en DHCP statique. Étape 3 : dans Home Assistant, Paramètres → Appareils → intégration Tapo → Recharger. Étape 4 : sur le routeur Wi-Fi, désactivez l’isolement AP / « client isolation » pour le VLAN IoT. Étape 5 : si le compte cloud Tapo a changé de mot de passe, reconnectez l’intégration avec le nouveau compte.',
@@ -705,6 +806,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Tapo-Konto, feste IP, Integration neu laden.',
 			it: 'Account Tapo, IP fissa, integrazione ricaricata.',
 			es: 'Cuenta Tapo, IP fija, recargar integración.',
+			nl: 'Stap 1: open de Tapo-app op uw telefoon; de stekker moet online zijn. Stap 2: noteer het lokale IP-adres (via de router of de app) en leg het vast met een DHCP-reservering. Stap 3: ga in Home Assistant naar Instellingen → Apparaten → Tapo-integratie → Opnieuw laden. Stap 4: schakel op de Wi-Fi-router AP-isolatie of ‘client isolation’ uit voor het IoT-VLAN. Stap 5: is het wachtwoord van het Tapo-cloudaccount gewijzigd, koppel de integratie dan opnieuw met het nieuwe account.',
 		},
 	},
 	{
@@ -724,6 +826,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Hue Bridge — nicht erreichbar',
 			it: 'Hue Bridge — non raggiungibile',
 			es: 'Hue Bridge — inalcanzable',
+			nl: 'Philips Hue Bridge — bridge niet bereikbaar',
 		},
 		symptoms: {
 			fr: 'Home Assistant ou Z2M ne découvre plus le Bridge.',
@@ -731,6 +834,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Bridge wird nicht gefunden.',
 			it: 'Bridge non scoperto.',
 			es: 'Bridge no detectado.',
+			nl: 'Home Assistant of Z2M vindt de Bridge niet meer.',
 		},
 		fix: {
 			fr: 'Câble Ethernet direct, même sous-réseau, bouton pairing sur le Bridge, redémarrez le routeur.',
@@ -738,6 +842,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Ethernet direkt, gleiches Subnetz, Link-Taste.',
 			it: 'Ethernet diretto, stessa subnet.',
 			es: 'Ethernet directo, misma subred.',
+			nl: 'Sluit de Bridge rechtstreeks met een ethernetkabel aan, zorg dat alles in hetzelfde subnet zit, druk op de koppelknop van de Bridge en herstart de router.',
 		},
 	},
 	{
@@ -757,6 +862,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Aqara T1 — Temperaturabweichung',
 			it: 'Aqara T1 — scostamento temperatura',
 			es: 'Aqara T1 — desviación de temperatura',
+			nl: 'Aqara T1 — temperatuurafwijking / tikkende klep',
 		},
 		symptoms: {
 			fr: 'Pièce trop chaude ou froide malgré consigne correcte.',
@@ -764,6 +870,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Raum zu warm/kalt trotz Sollwert.',
 			it: 'Stanza troppo calda/fredda.',
 			es: 'Habitación demasiado caliente/fría.',
+			nl: 'De ruimte is te warm of te koud, hoewel de ingestelde temperatuur klopt.',
 		},
 		fix: {
 			fr: 'Calibrage offset dans Aqara Home / Z2M, mode vanne adapté (NC/NO), recalibrage après purge radiateur.',
@@ -771,6 +878,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Offset in App setzen, Ventilmodus prüfen.',
 			it: 'Offset in app, modalità valvola.',
 			es: 'Offset en app, modo válvula.',
+			nl: 'Stel de temperatuurafwijking in via Aqara Home of Z2M, kies de juiste klepmodus (NC/NO) en kalibreer opnieuw nadat u de radiator hebt ontlucht.',
 		},
 	},
 	{
@@ -791,6 +899,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'SwitchBot Curtain — Motor-Timeout',
 			it: 'SwitchBot Curtain — timeout motore',
 			es: 'SwitchBot Curtain — timeout motor',
+			nl: 'SwitchBot Curtain — time-out van de motor',
 		},
 		symptoms: {
 			fr: 'Rideau s’arrête à mi-course, erreur dans l’app.',
@@ -798,6 +907,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Vorhang stoppt mittig.',
 			it: 'Tenda si ferma a metà.',
 			es: 'Cortina se detiene a mitad.',
+			nl: 'Het gordijn stopt halverwege en de app toont een foutmelding.',
 		},
 		fix: {
 			fr: 'Recalibrage des limites dans l’app, vérifiez rail et charge, Hub 2 à portée Bluetooth.',
@@ -805,6 +915,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Grenzen neu kalibrieren, Hub-Reichweite.',
 			it: 'Ricalibrare limiti, Hub vicino.',
 			es: 'Recalibrar límites, Hub cercano.',
+			nl: 'Kalibreer de eindposities opnieuw in de app, controleer de rail en de belasting en zorg dat de Hub 2 binnen Bluetooth-bereik staat.',
 		},
 	},
 ];
@@ -844,6 +955,7 @@ function troubleEntryToCatalog(entry) {
 		fix: entry.fix,
 		caution: entry.caution,
 		savNote: entry.savNote,
+		...(entry.answer30 ? { answer30: entry.answer30 } : {}),
 	};
 }
 
@@ -1245,9 +1357,9 @@ function autoAnswer30(entry, lang, ctx) {
 		fr: `**Diagnostic express :** ${symShort} **Première action :** ${firstStep}${stacks ? ` (contexte : ${stacks}).` : '.'}`,
 		en: `**Quick read:** ${symShort} **First step:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
 		de: `**Kurzdiagnose:** ${symShort} **Erster Schritt:** ${firstStep}${stacks ? ` (System: ${stacks}).` : '.'}`,
-		it: `**Diagnosi rapida:** ${symShort} **Primo passo:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
-		es: `**Diagnóstico rápido:** ${symShort} **Primer paso:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
-		nl: `**Snelle diagnose:** ${symShort} **Eerste stap:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
+		it: `**Diagnosi rapida${stacks ? ` (${stacks})` : ''}:** ${symShort} **Primo passo:** ${firstStep}`,
+		es: `**Diagnóstico rápido${stacks ? ` (${stacks})` : ''}:** ${symShort} **Primer paso:** ${firstStep}`,
+		nl: `**Snelle diagnose${stacks ? ` (${stacks})` : ''}:** ${symShort} **Eerste stap:** ${firstStep}`,
 	};
 	return templates[lang] ?? templates.en;
 }
@@ -1258,6 +1370,17 @@ function buildCauseParagraphs(entry, lang, ctx) {
 	const cat = entry.category_slug;
 	const mains = cat === 'micromodules-relais';
 	const robot = cat === 'robots-educatifs';
+	if (ERROR_EDITORIAL_LANGS.includes(lang)) {
+		return buildCauseParagraphsForLang(lang, {
+			productLabel: ctx.productLabel,
+			brandName: ctx.brandName,
+			code: ctx.code,
+			symFirst: firstSentence(symptoms),
+			stacks,
+			mains,
+			robot,
+		});
+	}
 	const textByLang = {
 		fr: [
 			`Sur ${ctx.productLabel || ctx.brandName}, le message « ${ctx.code} » apparaît le plus souvent lorsque la configuration (réseau, alimentation ou paramétrage logiciel) ne correspond plus à ce que l’appareil attend. Les symptômes décrits ici : ${firstSentence(symptoms)}`,
@@ -1284,29 +1407,29 @@ function buildCauseParagraphs(entry, lang, ctx) {
 			`Cross-check the site’s error-code index: similar wording on another brand (Sonoff, Shelly, Homey, Arduino/mBot) often points to the same network or power issue class.`,
 		],
 	};
-	const pack = textByLang[lang] ?? textByLang.en;
-	if (lang !== 'fr' && lang !== 'en') {
-		return pack;
-	}
-	return pack;
+	return textByLang[lang] ?? textByLang.en;
 }
 
 function buildPreventionParagraphs(entry, lang, ctx) {
-	const fix = pickEntryField(entry, 'fix', lang);
+	if (ERROR_EDITORIAL_LANGS.includes(lang)) {
+		return buildPreventionParagraphsForLang(lang, {
+			productLabel: ctx.productLabel,
+			brandName: ctx.brandName,
+			code: ctx.code,
+		});
+	}
 	const templates = {
 		fr: [
 			`Après résolution, documentez la version firmware, le canal Zigbee ou le VLAN utilisé, et la position des routeurs alimentés (prises ou ampoules sur secteur). Une capture d’écran de l’app ou de Home Assistant accélère le prochain diagnostic.`,
 			`Planifiez une vérification légère chaque trimestre : pile des capteurs, disque du serveur Home Assistant, sauvegardes, et suppression des appareils retirés physiquement. Cela limite la réapparition de « ${ctx.code} » sur ${ctx.productLabel || ctx.brandName}.`,
 			`Conservez le lien vers cette fiche et le hub de codes erreurs ; en cas de doute sur le câblage 230 V ou la garantie constructeur, arrêtez-vous et utilisez le SAV officiel plutôt qu’une manipulation risquée.`,
 			`Pour les installations Home Assistant auto-hébergées, surveillez aussi l’espace disque du Recorder et la charge CPU lors des mises à jour : une base SQLite saturée peut provoquer des timeouts qui ressemblent à une panne d’appareil Zigbee ou Wi-Fi.`,
-			firstSentence(fix),
 		],
 		en: [
 			`After it works again, note firmware versions, Zigbee channel, VLAN layout, and where mains-powered routers sit. Screenshots from the vendor app or Home Assistant save time next incident.`,
 			`Quarterly housekeeping helps: sensor batteries, HA disk space, backups, and deleting hardware you removed. That keeps « ${ctx.code} » from returning on ${ctx.productLabel || ctx.brandName}.`,
 			`Bookmark this article and the error-code hub. If wiring or warranty is unclear, stop and use official support instead of risky guesses.`,
 			`On self-hosted Home Assistant, watch Recorder disk use and CPU during updates—a full SQLite database can cause timeouts that mimic flaky Zigbee or Wi-Fi gear.`,
-			firstSentence(fix),
 		],
 	};
 	return templates[lang] ?? templates.en;
@@ -1324,44 +1447,64 @@ function buildAutoConclusion(entry, lang, ctx) {
 	return templates[lang] ?? templates.en;
 }
 
+function faqSymptomSupplement(symptoms) {
+	const parts = stripMdBold(symptoms)
+		.trim()
+		.split(/(?<=[.!?])\s+/)
+		.filter((p) => p.length > 10);
+	if (parts.length <= 1) return null;
+	return parts.slice(1).join(' ').trim();
+}
+
 function buildDefaultFaq(entry, lang, ctx) {
+	if (ERROR_EDITORIAL_LANGS.includes(lang)) {
+		return buildDefaultFaqForLang(lang, { entry, pickLocalized, splitFixSteps, stripMdBold, firstSentence }, ctx);
+	}
 	const symptoms = pickEntryField(entry, 'symptoms', lang);
 	const fix = pickEntryField(entry, 'fix', lang);
 	const caution = pickEntryField(entry, 'caution', lang);
 	const sav = pickEntryField(entry, 'savNote', lang);
+	const time = pickLocalized(entry.time, lang);
+	const meaningExtra = faqSymptomSupplement(symptoms);
+	const device = ctx.productLabel || ctx.brandName;
+	const buildFrEn = (labels) => {
+		const items = [];
+		if (meaningExtra) {
+			items.push({ question: labels.meaning, answer: meaningExtra });
+		}
+		items.push(
+			{ question: labels.first, answer: splitFixSteps(fix)[0] || fix },
+			{
+				question: labels.support,
+				answer:
+					sav ||
+					(caution
+						? `${caution} ${labels.supportHint}`
+						: labels.supportFallback),
+			},
+			{ question: labels.duration, answer: labels.durationAnswer },
+		);
+		return items;
+	};
 	const q = {
-		fr: [
-			{ question: `Que signifie « ${ctx.code} » sur ${ctx.productLabel || ctx.brandName} ?`, answer: symptoms },
-			{ question: `Quelle est la première chose à essayer ?`, answer: splitFixSteps(fix)[0] || fix },
-			{
-				question: `Faut-il contacter le SAV constructeur ?`,
-				answer:
-					sav ||
-					(caution
-						? `${caution} Si l’appareil est sous garantie, privilégiez le support officiel avant d’ouvrir le boîtier.`
-						: `Si les étapes ci-dessus échouent deux fois, contactez le support ${ctx.brandName} avec photos et version firmware.`),
-			},
-			{
-				question: `Combien de temps prend la réparation ?`,
-				answer: `Comptez environ ${pickLocalized(entry.time, lang) || entry.time} pour un diagnostic méthodique (difficulté ${entry.difficulty}/5).`,
-			},
-		],
-		en: [
-			{ question: `What does « ${ctx.code} » mean on ${ctx.productLabel || ctx.brandName}?`, answer: symptoms },
-			{ question: `What should I try first?`, answer: splitFixSteps(fix)[0] || fix },
-			{
-				question: `Should I contact manufacturer support?`,
-				answer:
-					sav ||
-					(caution
-						? `${caution} If the device is in warranty, use official support before opening the enclosure.`
-						: `If the steps above fail twice, contact ${ctx.brandName} support with photos and firmware version.`),
-			},
-			{
-				question: `How long does troubleshooting take?`,
-				answer: `Plan roughly ${pickLocalized(entry.time, lang) || entry.time} for a careful pass (difficulty ${entry.difficulty}/5).`,
-			},
-		],
+		fr: buildFrEn({
+			meaning: `Que signifie « ${ctx.code} » sur ${device} ?`,
+			first: `Quelle est la première chose à essayer ?`,
+			support: `Faut-il contacter le SAV constructeur ?`,
+			duration: `Combien de temps prend la réparation ?`,
+			supportHint: `Si l’appareil est sous garantie, privilégiez le support officiel avant d’ouvrir le boîtier.`,
+			supportFallback: `Si les étapes ci-dessus échouent deux fois, contactez le support ${ctx.brandName} avec photos et version firmware.`,
+			durationAnswer: `Comptez environ ${time} pour un diagnostic méthodique (difficulté ${entry.difficulty}/5).`,
+		}),
+		en: buildFrEn({
+			meaning: `What does « ${ctx.code} » mean on ${device}?`,
+			first: `What should I try first?`,
+			support: `Should I contact manufacturer support?`,
+			duration: `How long does troubleshooting take?`,
+			supportHint: `If the device is in warranty, use official support before opening the enclosure.`,
+			supportFallback: `If the steps above fail twice, contact ${ctx.brandName} support with photos and firmware version.`,
+			durationAnswer: `Plan roughly ${time} for a careful pass (difficulty ${entry.difficulty}/5).`,
+		}),
 	};
 	const pack = q[lang] ?? q.en;
 	return pack.map((item) => ({ question: item.question, answer: stripMdBold(item.answer) }));
@@ -1429,8 +1572,18 @@ export function buildErrorPageModel(entry, lang, ctx) {
 	const context = { ...ctx, code, brandName: ctx.brandName, productLabel: ctx.productLabel };
 	const sub =
 		pickEntryField(entry, 'subheadline', lang).trim() || autoSubheadline(entry, lang, context);
-	const answer30 =
-		pickEntryField(entry, 'answer30', lang).trim() || autoAnswer30(entry, lang, context);
+	const answer30Pack = entry.answer30;
+	let answer30;
+	if (answer30Pack != null && typeof answer30Pack === 'object') {
+		const answerLang = lang === 'uk' || lang === 'ca' ? 'en' : lang;
+		const custom = answer30Pack[answerLang];
+		answer30 =
+			custom != null && String(custom).trim()
+				? String(custom).trim()
+				: autoAnswer30(entry, lang, context);
+	} else {
+		answer30 = autoAnswer30(entry, lang, context);
+	}
 	const fixText = pickEntryField(entry, 'fix', lang);
 	const steps = splitFixSteps(fixText);
 	const sections = [
@@ -1439,9 +1592,10 @@ export function buildErrorPageModel(entry, lang, ctx) {
 			id: 'steps',
 			title: locale.ui.steps,
 			paragraphs: [
-				lang === 'fr'
-					? `Prévoyez ${pickLocalized(entry.time, lang) || entry.time} et ${pickLocalized(entry.tools, lang) || 'les outils adaptés'}. Cochez chaque étape avant de passer à la suivante pour éviter les régressions (surtout sur Zigbee où un appairage partiel crée des doublons).`
-					: `Allow about ${pickLocalized(entry.time, lang) || entry.time} and gather ${pickLocalized(entry.tools, lang) || 'the right tools'}. Check off each step—partial Zigbee interviews create ghost devices.`,
+				buildStepsIntroForLang(lang, {
+					time: pickLocalized(entry.time, lang) || entry.time,
+					tools: pickLocalized(entry.tools, lang),
+				}),
 			],
 			steps,
 		},

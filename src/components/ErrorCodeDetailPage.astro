@@ -28,6 +28,7 @@ import { withBase } from '../lib/siteUrl';
 import { ARTICLE_AUTHOR } from '../consts';
 import { buildErrorCodeSeoTitle } from '../lib/pageTitle';
 import { resolveErrorCodeOgImage } from '../lib/errorCodeOgImage';
+import { errorPageDateLocale } from '../lib/errorPageDateLocale.mjs';
 import TroubleshootingProductRail from './TroubleshootingProductRail.astro';
 
 type PageLang = 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
@@ -101,7 +102,7 @@ const savText = pickLocalized(entry.savNote, pageLang);
 const category = categoryBySlug[entry.category_slug];
 const categoryLabel =
 	category &&
-	(category[`name_${pageLang === 'nl' ? 'en' : pageLang}`] ||
+	(category[`name_${pageLang}`] ||
 		category.name_fr ||
 		category.name_en);
 
@@ -113,8 +114,7 @@ const howToSteps = (stepsSection?.steps ?? []).map((text, i) => ({
 	text,
 }));
 
-const dateLocale =
-	pageLang === 'fr' ? 'fr-FR' : pageLang === 'de' ? 'de-DE' : pageLang === 'uk' ? 'en-GB' : 'en-GB';
+const dateLocale = errorPageDateLocale(pageLang);
 
 const jsonLd = {
 	'@context': 'https://schema.org',

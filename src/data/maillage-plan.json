@@ -3371,7 +3371,7 @@
       },
       {
         "href": "/en/smart-home/error/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       }
     ],
     "/en/advertise/": [
@@ -14095,7 +14095,7 @@
     "/marques/": [
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/",
@@ -14197,7 +14197,7 @@
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/programmation/puissance-4/",
@@ -14515,7 +14515,7 @@
     "/projet-inter-agenda-1-cahier-des-charges/": [
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/matter-commission-expired/",
@@ -15019,7 +15019,7 @@
     "/python-listes-et-chaines/": [
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/test-avis-sajuworlds-createur-jeux-ia-enfants/",
@@ -16203,7 +16203,7 @@
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       }
     ],
     "/domotique/mises-a-jour-ota-esphome/": [
@@ -16785,7 +16785,7 @@
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       }
     ],
     "/en/smart-home/error/z2m-no-route/": [
@@ -16901,7 +16901,7 @@
     "/domotique/code-erreur/shelly-offline/": [
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/esphome-ota-magic-byte/",
@@ -17037,7 +17037,7 @@
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/sonoff-dongle-ezsp-ember/",
@@ -17789,7 +17789,7 @@
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/shelly-dimmer-calibration-failed/",
@@ -18009,7 +18009,7 @@
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/aqara-thermostat-calibration/",
@@ -18141,7 +18141,7 @@
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/hue-motion-red-led-zigbee/",
@@ -18815,7 +18815,7 @@
     "/en/smart-home/error/arduino-uno-r3-getsync/": [
       {
         "href": "/en/smart-home/error/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/en/smart-home/error/roborock-error-4-dust/",
@@ -18969,7 +18969,7 @@
     "/domotique/code-erreur/z2m-data-request-207/": [
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/roborock-error-1-lds/",
@@ -19057,7 +19057,7 @@
     "/domotique/code-erreur/ha-setup-failed-integration/": [
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/shelly-offline/",
@@ -19453,7 +19453,7 @@
     "/domotique/code-erreur/matter-commission-expired/": [
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/matter-thread-ipv6-mdns/",
@@ -19557,7 +19557,7 @@
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       }
     ],
     "/en/smart-home/error/tuya-1106-localkey/": [
@@ -19717,7 +19717,7 @@
     "/domotique/code-erreur/roborock-error-4-dust/": [
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/domotique/code-erreur/homey-mini-thread-br-unavailable/",
@@ -19791,7 +19791,7 @@
       },
       {
         "href": "/en/smart-home/error/ha-usb-probe-yellow/",
-        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
         "href": "/en/smart-home/error/z2m-mac-no-ack-233/",
