@@ -59,7 +59,7 @@ function auditHub2027(html) {
 	const rxmProds = (vis.match(/\brxm-prods\b/g) || []).length;
 	if (rxmProds !== 1) issues.push(`rxm-prods count ${rxmProds} (expected 1)`);
 	const fiches = new Set([...vis.matchAll(/\bid="fiche-[^"]+"/g)].map((m) => m[0]));
-	if (fiches.size < 5 || fiches.size > 7) issues.push(`fiche count ${fiches.size} (expected 5–7)`);
+	if (fiches.size < 5 || fiches.size > 9) issues.push(`fiche count ${fiches.size} (expected 5–9)`);
 	if (/\bmnz-choix\b/.test(vis)) issues.push('mnz-choix');
 	return issues;
 }

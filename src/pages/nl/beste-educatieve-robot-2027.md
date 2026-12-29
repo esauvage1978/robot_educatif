@@ -36,13 +36,26 @@ Sommige links zijn affiliate-links (Amazon.nl). Prijzen zijn richtprijzen — co
 <div class="gt-points__grid">
 <div class="gt-point"><h3>LEGO SPIKE</h3><p>Directe verkoop gestopt <strong>30/06/2026</strong> — <a href="/nl/mbot-vs-lego-robot/">mBot vs LEGO</a>.</p></div>
 <div class="gt-point"><h3>mBot → Neo</h3><p><strong>mBot2 Neo</strong>-lijn via Amazon.nl — geen standaard mBot v1.</p></div>
-<div class="gt-point"><h3>Valkuilen</h3><p>Vector / Miko: abo-IA. Lextronic sluit — alleen geverifieerde <strong>/go/</strong>.</p></div>
+<div class="gt-point"><h3>Valkuilen</h3><p><strong>Vector</strong> en <strong>Miko</strong> zijn cloud-metgezellen met abonnement — geen echt leerpad in code. Pas op met « STEM »-dozen zonder actuele software.</p></div>
 </div>
 </section>
 
-<h2 id="comparatif-hub-2027">Vergelijkingstabel</h2>
+<h2 id="comparatif-hub-2027">Vergelijkingstabel per leeftijd</h2>
 
-<div class="rx rxm-b1" id="comparatif-hub-2027"><div class="tbl-wrap"><table class="rtable rx-t2" aria-labelledby="comparatif-hub-2027"><thead><tr><th scope="col" style="text-align:left;vertical-align:bottom"><span style="font:800 1rem var(--f-head);color:var(--ink)">Leeftijd</span></th><th scope="col"><b>Robot</b></th><th scope="col"><b>Talen</b></th><th scope="col"><b>Prijsband</b></th><th scope="col"><b>Sterkte</b></th></tr></thead><tbody><tr><th scope="row" data-label="Leeftijd">4–6</th><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Talen"><span class="td-val">Knoppen, kaarten</span></td><td data-label="Prijs"><span class="td-val">~€120–140</span></td><td data-label="Sterkte"><span class="td-val">Schermvrij — geen nl-/go/</span></td></tr></tbody></table></div></div>
+<p>Robots die we in deze gids het vaakst noemen. Controleer de prijs op Amazon.nl op de besteldag.</p>
+
+<div class="rx rxm-b1" id="comparatif-hub-2027"><div class="tbl-wrap"><table class="rtable rx-t2" aria-labelledby="comparatif-hub-2027"><thead><tr><th scope="col" style="text-align:left;vertical-align:bottom"><span style="font:800 1rem var(--f-head);color:var(--ink)">Leeftijd</span></th><th scope="col"><b>Robot</b></th><th scope="col"><b>Programmeren</b></th><th scope="col"><b>Richtprijs</b></th><th scope="col"><b>Sterk punt</b></th></tr></thead><tbody>
+<tr><th scope="row" data-label="Leeftijd">4–6 jaar</th><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Programmeren"><span class="td-val">Kaarten, knoppen</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Verhalen zonder verplichte tablet</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">5–7 jaar</th><td data-label="Robot"><span class="td-val"><strong>Botley 2.0</strong></span></td><td data-label="Programmeren"><span class="td-val">Afstandsbediening, kaarten</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Stevig en schermvrij</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">4–6 jaar</th><td data-label="Robot"><span class="td-val"><strong>Code &amp; Go</strong></span></td><td data-label="Programmeren"><span class="td-val">Knoppen, doolhof</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Instap met klein budget</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">6–8 jaar</th><td data-label="Robot"><span class="td-val"><strong>Codey Rocky</strong></span></td><td data-label="Programmeren"><span class="td-val">mBlock-blokken</span></td><td data-label="Richtprijs"><span class="td-val">~115 €</span></td><td data-label="Sterk punt"><span class="td-val">Compact vóór een groot kit</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">6–10 jaar</th><td data-label="Robot"><span class="td-val"><strong>Ozobot Evo</strong></span></td><td data-label="Programmeren"><span class="td-val">Stiften, daarna blokken</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Mini-robot voor op tafel</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">8–12 jaar</th><td data-label="Robot"><span class="td-val"><strong>mBot2 Neo</strong></span></td><td data-label="Programmeren"><span class="td-val">mBlock, Python</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Huidige Makeblock-lijn (CyberPi)</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">8–14 jaar</th><td data-label="Robot"><span class="td-val"><strong>micro:bit V2 Go</strong></span></td><td data-label="Programmeren"><span class="td-val">MakeCode, Python</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Modulair (chassis optioneel)</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">8–14 jaar</th><td data-label="Robot"><span class="td-val"><strong>Sphero BOLT+</strong></span></td><td data-label="Programmeren"><span class="td-val">Blokken, JavaScript</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Waterdichte bal met sensoren</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">12+</th><td data-label="Robot"><span class="td-val"><strong>ELEGOO Robot Car V4</strong></span></td><td data-label="Programmeren"><span class="td-val">Arduino C++</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Maker-kit met camera</span></td></tr>
+<tr><th scope="row" data-label="Leeftijd">12+</th><td data-label="Robot"><span class="td-val"><strong>SunFounder PiCar-X</strong></span></td><td data-label="Programmeren"><span class="td-val">Python</span></td><td data-label="Richtprijs"><span class="td-val">Zie productpagina</span></td><td data-label="Sterk punt"><span class="td-val">Camera-auto (Raspberry Pi niet inbegrepen)</span></td></tr>
+</tbody></table></div></div>
 
 <p>Op Amazon.nl verwijzen we naar de Makeblock <strong>mBot2</strong>-listing voor de Neo/CyberPi-lijn — bevestig de SKU vóór betaling.</p>
 
@@ -102,7 +115,7 @@ Sommige links zijn affiliate-links (Amazon.nl). Prijzen zijn richtprijzen — co
 </article>
 </div></div>
 
-<p><strong>Tale-Bot Pro:</strong> geen /go/ voor NL — zie <a href="/en/matatalab-brand/">Matatalab (EN)</a>. <strong>micro:bit:</strong> geen nl-/go/ in de repo — <a href="/go/az-us-ed6d69c5d8/">micro:bit EN (Amazon.com)</a> of schoolkanalen.</p>
+<p>Voor <strong>Tale-Bot Pro</strong> en <strong>micro:bit</strong> op de Nederlandse markt: gebruik de Engelstalige productkaarten of schoolkanalen als Amazon.nl geen passende aanbieding toont. Zie ook <a href="/en/matatalab-brand/">Matatalab (EN)</a>.</p>
 
 <h2 id="age-4-6">4–6 jaar</h2>
 
@@ -121,7 +134,7 @@ Sommige links zijn affiliate-links (Amazon.nl). Prijzen zijn richtprijzen — co
 - [ELEGOO](#fiche-elegoo) · [PiCar-X](#fiche-picar).
 
 <section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusie</h2>
-<p>Kies op <strong>leeftijd</strong> en <strong>leerdoel</strong>. De kaarten zijn onze vaste Amazon.nl-links; de tabel geeft context (VinciBot, Tale-Bot zonder nl-/go/). Installeer software vóór het cadeau — <a href="/en/best-educational-robot-2026/">gids 2026 (EN)</a>.</p>
+<p>Kies op <strong>leeftijd</strong>, <strong>schermtijd</strong> en of u richting <strong>Python</strong> wilt. Gebruik de kaarten voor Amazon.nl en de tabel voor het volledige overzicht. Installeer software vóór het uitpakken — en zie de <a href="/en/best-educational-robot-2026/">gids 2026 (EN)</a> als u nog mBot v1 of SPIKE vergelijkt.</p>
 </section>
 
 <h2 id="faq">Veelgestelde vragen</h2>

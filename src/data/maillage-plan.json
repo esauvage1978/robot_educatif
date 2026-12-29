@@ -1621,7 +1621,7 @@
       },
       {
         "href": "/de/smart-home/",
-        "title": "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
+        "title": "Smart Home"
       },
       {
         "href": "/de/smart-home/esp32-smart-home-projektideen/",
@@ -1705,7 +1705,7 @@
       },
       {
         "href": "/de/smart-home/",
-        "title": "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
+        "title": "Smart Home"
       },
       {
         "href": "/de/lernroboter-unter-100-euro/",
@@ -2549,7 +2549,7 @@
       },
       {
         "href": "/de/smart-home/",
-        "title": "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
+        "title": "Smart Home"
       }
     ],
     "/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/": [
@@ -5897,7 +5897,7 @@
     "/en/robots-for-middle-school-technology/": [
       {
         "href": "/en/smart-home/",
-        "title": "Smart home guides for UK and US homes: where to start"
+        "title": "Smart home — guides and projects"
       },
       {
         "href": "/en/educational-robot-under-100/",
@@ -6031,7 +6031,7 @@
       },
       {
         "href": "/en/smart-home/",
-        "title": "Smart home guides for UK and US homes: where to start"
+        "title": "Smart home — guides and projects"
       }
     ],
     "/en/smart-home/buying-guides/": [
@@ -7663,7 +7663,7 @@
     "/es/domotica/home-assistant-green-vs-raspberry-pi-5/": [
       {
         "href": "/es/domotica/",
-        "title": "Guías de domótica para el hogar en España"
+        "title": "Domotica"
       },
       {
         "href": "/es/domotica/unboxing-kit-electrohobby-esp32/",
@@ -9863,7 +9863,7 @@
       },
       {
         "href": "/it/domotica/",
-        "title": "Guide alla domotica per la casa in Italia"
+        "title": "Domotica"
       }
     ],
     "/it/domotica/": [
@@ -11025,7 +11025,7 @@
       },
       {
         "href": "/it/domotica/",
-        "title": "Guide alla domotica per la casa in Italia"
+        "title": "Domotica"
       }
     ],
     "/it/progetti-mbot-un-ora/": [
@@ -11147,7 +11147,7 @@
       },
       {
         "href": "/it/domotica/",
-        "title": "Guide alla domotica per la casa in Italia"
+        "title": "Domotica"
       },
       {
         "href": "/it/domotica/robot-aspirapolvere-home-assistant/",
