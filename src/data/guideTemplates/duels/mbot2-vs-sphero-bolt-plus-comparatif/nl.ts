@@ -3,136 +3,141 @@ import type { GuideTemplate } from '../../types';
 export const mbot2VsSpheroNl: GuideTemplate = {
 	breadcrumb: [
 		{ label: 'Home', href: '/nl/' },
-		{ label: 'Comparisons', href: '/nl/beste-programmeerbare-robot-voor-kinderen/' },
+		{ label: 'Vergelijkingen', href: '/nl/beste-programmeerbare-robot-voor-kinderen/' },
 		{ label: 'mBot2 vs Sphero BOLT+' },
 	],
-	h1: 'mBot2 vs Sphero BOLT+: which programmable robot should you buy in 2026?',
+	h1: 'mBot2 vs Sphero BOLT+: welke programmeerbare robot kiest u in 2026?',
 	lede:
-		"Makeblock’s mBot2 is a buildable robot with CyberPi and a path to Python; Sphero’s BOLT+ is a tough rolling sphere with block coding out of the box. Age, budget and teaching goals differ — this duel guide helps you choose before the holidays or a new term.",
-	authorRole: 'Writes about educational robots and children’s coding',
+		'Twee benaderingen: de Makeblock mBot2, een zelf te bouwen robot met CyberPi-kaart en Python, tegenover de Sphero BOLT+, een waterdichte bol met blokken en ingebouwde sensoren. Budget, leeftijd en leerdoelen verschillen — deze vergelijking helpt u kiezen vóór de feestdagen of een nieuw schooljaar.',
+	authorRole: 'Schrijft over leerrobots en programmeren voor kinderen',
 	illustration: {
 		src: '/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg',
 		srcSmall: '/images/products/mbot2.webp',
 		width: 1200,
 		height: 800,
-		alt: 'Makeblock mBot2 robot and Sphero BOLT+ sphere on a coding mat.',
+		alt: 'Makeblock-mBot2-robot en Sphero-BOLT+-bol op een programmeermat.',
 	},
 	answer: {
-		title: 'The 30-second answer',
+		title: 'Het antwoord in 30 seconden',
 		html:
-			"<strong>Pick the mBot2</strong> if you want a <strong>kit to build</strong>, <strong>sensors on the chassis</strong>, a clear <strong>Scratch → Python</strong> path with <strong>CyberPi</strong> and a price around <strong>168 EUR</strong> on Amazon. <strong>Pick the Sphero BOLT+</strong> if you prefer a <strong>ready-to-roll sphere</strong>, <strong>short workshops without screws</strong>, <strong>water resistance</strong> and <strong>race-and-maze</strong> fun straight from the box — accepting a higher entry price and fewer mechanical add-ons.",
-		ctaLabel: 'See both models',
+			'<strong>Kies de mBot2</strong> als u een <strong>chassis wilt bouwen</strong>, <strong>sensoren op de robot</strong>, het geleidelijke pad <strong>Scratch → Python</strong> met de <strong>CyberPi</strong> en een budget rond <strong>168&nbsp;€</strong> op Amazon wilt. <strong>Kies de Sphero BOLT+</strong> als u een <strong>kant-en-klare rolbol</strong>, <strong>speelse workshops zonder montage</strong>, <strong>waterbestendigheid</strong> en <strong>race- en doolhofactiviteiten</strong> direct uit de doos verkiest — met vaak hogere instapprijs en minder mechanische uitbreidingen.',
+		ctaLabel: 'Beide modellen bekijken',
 		ctaHref: '#modeles',
+		ctaProductLabel: 'mBot2 op Amazon bekijken',
+		ctaProductHref: '/go/az-nl-0dd3b05ed2/',
 	},
-	pointsTitle: '4 things to check',
-	pointsIntro: 'Before you buy either robot, these four checks prevent the wrong gift on the shelf.',
+	pointsTitle: 'De 4 punten om te controleren',
+	pointsIntro: 'Voordat u een van beide koopt, voorkomen deze vier criteria de verkeerde robot op de plank.',
 	points: [
 		{
 			icon: 'learn',
-			title: 'Age and independence',
+			title: 'Leeftijd en zelfstandigheid',
 			text:
-				'mBot2 fits best from about <strong>9–10</strong> (assembly, cables, longer projects). BOLT+ works from <strong>8</strong> with visual blocks and instant driving.',
+				'De mBot2 past beter vanaf <strong>9–10 jaar</strong> (montage, kabels, langere projecten). De BOLT+ werkt vanaf <strong>8 jaar</strong> met visuele blokken en direct rijden op tafel of vloer.',
 		},
 		{
 			icon: 'puzzle',
-			title: 'Build or zero tools',
+			title: 'Bouwen of zonder gereedschap',
 			text:
-				'mBot2 needs <strong>~20 minutes of assembly</strong> — good for understanding motors and sensors. Sphero is <strong>ready to pair</strong> for a one-day workshop or surprise gift.',
+				'De mBot2 vraagt <strong>ongeveer 20 minuten montage</strong> — leerzaam om motoren en sensoren te begrijpen. Sphero is <strong>direct klaar</strong>: ideaal voor een korte workshop of een cadeau op de dag zelf.',
 		},
 		{
 			icon: 'screen',
-			title: 'Software ecosystem',
+			title: 'Software-ecosysteem',
 			text:
-				'Both use <strong>blocks</strong>, but mBot2 lives in <strong>mBlock 5</strong> (firmware, Python, IoT). Sphero uses <strong>Sphero Edu</strong> around the sphere — see <a href="/nl/mblock-software-welke-kiezen/">which mBlock software to choose</a> for Makeblock.',
+				'Beide werken met <strong>blokken</strong>, maar de mBot2 zit in <strong>mBlock 5</strong> (firmware, Python, IoT). Sphero gebruikt de <strong>Sphero Edu-app</strong> rond de bol — zie ook onze gids <a href="/nl/mblock-software-welke-kiezen/">welke mBlock-software kiezen</a>.',
 		},
 		{
 			icon: 'battery',
-			title: 'Budget and longevity',
+			title: 'Budget en levensduur',
 			text:
-				'mBot2 offers the <strong>best extension/value ratio</strong> for secondary school (mBuild, Python). BOLT+ buys <strong>instant fun</strong> with fewer mechanical upgrades.',
+				'De mBot2 biedt de <strong>beste verhouding uitbreidingen / prijs</strong> voor de bovenbouw (mBuild, Python). De BOLT+ koopt <strong>direct plezier</strong>; reken op opladen of batterijen en minder mechanische aanpassingen.',
 		},
 	],
-	productsTitle: 'The two robots side by side',
-	productsIntro: 'Amazon list prices checked for France in November 2026 for mBot2; Sphero BOLT family on site ASIN.',
+	productsTitle: 'De twee robots vergeleken',
+	productsIntro:
+		'Prijzen op Amazon.nl op 4-11-2026 voor de mBot2; Sphero: BOLT-familie volgens de productkaarten op deze site.',
 	products: [
 		{
 			id: 'mbot2',
 			name: 'Makeblock mBot2',
 			kicker: 'Makeblock · CyberPi, Wi-Fi, Python',
+			asin: 'B0919F9CKS',
 			image: '/images/products/mbot2.webp',
-			imageAlt: 'Makeblock mBot2 educational robot',
+			imageAlt: 'Educatieve robot Makeblock mBot2',
 			imageWidth: 600,
 			imageHeight: 600,
 			forWho:
-				'Kids and teens who want to build a robot, wire sensors and grow into Python and IoT projects.',
+				'Kinderen en scholieren die een robot willen bouwen, sensoren aansluiten en doorgroeien naar Python- en IoT-projecten.',
 			strengths:
-				'CyberPi board with display, ultrasonic and line follower, mBuild ecosystem, Scratch then Python in mBlock 5.',
+				'CyberPi-kaart met scherm, ultrasoon en lijnvolger, mBuild-ecosysteem, Scratch en daarna Python in mBlock 5.',
 			toKnow:
-				'First assembly and USB/Bluetooth need an adult; less “instant toy” than a rolling sphere.',
+				'Eerste montage en USB/Bluetooth vragen in het begin een volwassene; minder „direct speelgoed“ dan een rolbol.',
 		},
 		{
 			id: 'sphero-bolt-plus',
 			name: 'Sphero BOLT+',
-			kicker: 'Sphero · programmable waterproof sphere',
+			kicker: 'Sphero · programmeerbare waterdichte bol',
+			asin: 'B07R7L98K1',
 			image: '/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg',
-			imageAlt: 'Sphero BOLT+ on a colour coding mat',
+			imageAlt: 'Sphero-BOLT+-bol op kleurcodemat',
 			imageWidth: 800,
 			imageHeight: 600,
 			forWho:
-				'Families and classes who want to code motion in a rugged sphere without a chassis build.',
+				'Gezinnen en klassen die beweging in een robuuste bol willen programmeren, zonder schroeven of chassis.',
 			strengths:
-				'LED matrix, motion sensors, Sphero Edu activities, motivating rolling form for younger kids.',
+				'LED-matrix, bewegingssensoren, Sphero Edu-activiteiten, motiverende bolvorm voor jongere kinderen.',
 			toKnow:
-				'Few mechanical add-ons; high entry price for a single rolling body and mostly digital follow-on activities.',
+				'Weinig mechanische uitbreidingen; hoge instapprijs voor één lichaam, vervolg vooral via digitale activiteiten.',
 		},
 	],
-	faqTitle: 'FAQ — mBot2 or Sphero BOLT+?',
+	faqTitle: 'FAQ — mBot2 of Sphero BOLT+?',
 	faq: [
 		{
-			question: 'Which is better for learning Python?',
+			question: 'Welke is beter om Python te leren?',
 			answerHtml:
-				'<strong>mBot2</strong> with mBlock 5: Python on CyberPi with real sensors. BOLT+ stays mainly on blocks and Sphero Edu lessons.',
+				'De <strong>mBot2</strong> met mBlock 5: Python-modus op de CyberPi, echte sensoren en Makeblock-projecten. De BOLT+ blijft vooral bij blokken en Sphero Edu-lessen.',
 		},
 		{
-			question: 'Do I have to build the robot?',
+			question: 'Moet je de robot zelf bouwen?',
 			answerHtml:
-				'Yes for <strong>mBot2</strong> (aluminium chassis). No for <strong>Sphero BOLT+</strong> — charge and pair.',
+				'Ja voor de <strong>mBot2</strong> (aluminiumchassis, enkele schroeven). Nee voor de <strong>Sphero BOLT+</strong> — opladen, koppelen en gaan.',
 		},
 		{
-			question: 'Which for a primary classroom?',
+			question: 'Welk model voor een basisschoolklas?',
 			answerHtml:
-				'<strong>BOLT+</strong> when time is short. <strong>mBot2</strong> for a multi-week project with assembly and sensors.',
+				'De <strong>BOLT+</strong> als tijd krap is en u meteen wilt rijden. De <strong>mBot2</strong> bij een project over meerdere weken met montage en sensoren.',
 		},
 		{
-			question: 'Do both work on tablets?',
+			question: 'Werken beide op een tablet?',
 			answerHtml:
-				'Mobile apps exist for both; for mBot2 firmware, the <strong>desktop app</strong> is most reliable — see <a href="/nl/mblock-software-welke-kiezen/">our software guide</a>.',
+				'Sphero Edu en mBlock hebben mobiele apps; voor mBot2-firmware is de <strong>desktop-app</strong> het betrouwbaarst — zie <a href="/nl/mblock-software-welke-kiezen/">onze softwaregids</a>.',
 		},
 	],
-	readAlsoTitle: 'Read also',
+	readAlsoTitle: 'Lees ook',
 	readAlso: [
 		{
 			title: 'mBot vs mBot2',
-			href: '/en/mbot-vs-mbot2/',
-			text: 'If you are still choosing between Makeblock generations.',
+			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
+			text: 'Als u nog tussen de Makeblock-generaties twijfelt.',
 			image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp',
 		},
 		{
-			title: 'Best robot for a 10-year-old',
+			title: 'Robot voor 10-jarigen',
 			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
-			text: 'More age-matched ideas around mBot2.',
+			text: 'Meer ideeën rond de leeftijd van de mBot2.',
 			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-10-ans-guide-achat.webp',
 		},
 		{
-			title: 'Which mBlock software?',
+			title: 'Welke mBlock-software?',
 			href: '/nl/mblock-software-welke-kiezen/',
-			text: 'App, browser or Python to connect mBot2.',
+			text: 'App, browser of Python om de mBot2 aan te sluiten.',
 			image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp',
 		},
 		{
-			title: 'Programmable robot guide 2026',
+			title: 'Gids programmeerbare robot 2026',
 			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
-			text: 'Overview by age band.',
+			text: 'Overzicht per leeftijdsgroep.',
 			image: '/images/blog-thumbnails/meilleur-robot-programmable-enfant-2026.webp',
 		},
 	],

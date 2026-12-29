@@ -3,76 +3,137 @@ import type { GuideTemplate } from '../../types';
 export const thymioVsMbotNl: GuideTemplate = {
 	breadcrumb: [
 		{ label: 'Home', href: '/nl/' },
-		{ label: 'Comparisons', href: '/nl/beste-programmeerbare-robot-voor-kinderen/' },
+		{ label: 'Vergelijkingen', href: '/nl/beste-programmeerbare-robot-voor-kinderen/' },
 		{ label: 'Thymio vs mBot' },
 	],
-	h1: 'Thymio II/III vs Makeblock mBot: which educational robot for school and home?',
+	h1: 'Thymio II/III vs Makeblock mBot: welke robot voor school en thuis?',
 	lede:
-		'Thymio (official shop, 237 EUR) and the classic Makeblock mBot (~90 EUR on Amazon) reflect two cultures: a sensor-rich Swiss robot with VPL and MicroPython versus an aluminium kit with mBlock. This duel helps teachers and parents match age, software and budget.',
-	authorRole: 'Writes about educational robots and children’s coding',
+		'Thymio (officiële shop, 237 € incl. btw) en de klassieke Makeblock mBot (~90 € op Amazon) vertegenwoordigen twee culturen: een Zwitserse robot rijk aan sensoren met VPL en MicroPython tegen een modulair aluminiumkit met mBlock. Deze vergelijking helpt leerkrachten en ouders leeftijd en software niet te verwarren.',
+	authorRole: 'Schrijft over leerrobots en programmeren voor kinderen',
 	illustration: {
 		src: '/images/products/mbot.webp',
 		srcSmall: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp',
 		width: 1200,
 		height: 800,
-		alt: 'Classic Makeblock mBot educational robot.',
+		alt: 'Klassieke Makeblock-mBot-leerrobot met aluminiumchassis.',
 	},
 	answer: {
-		title: 'The 30-second answer',
+		title: 'Het antwoord in 30 seconden',
 		html:
-			"<strong>Choose Thymio</strong> (III or used II) for <strong>primary / lower secondary</strong>, <strong>dense onboard sensors</strong>, <strong>VPL</strong> and <strong>MicroPython</strong> without Amazon, at about <strong>237 EUR</strong> from Mobsya. <strong>Choose the classic mBot</strong> for a <strong>Makeblock build</strong>, <strong>mBlock</strong>, an entry price near <strong>90 EUR</strong> and a large tutorial ecosystem on this site.",
-		ctaLabel: 'See both models',
+			'<strong>Kies Thymio</strong> (III of tweedehands II) voor <strong>basisschool / onderbouw</strong>, <strong>veel ingebouwde sensoren</strong>, <strong>VPL</strong> en <strong>MicroPython</strong> zonder Amazon, met een budget rond <strong>237&nbsp;€</strong> bij Mobsya. <strong>Kies de klassieke mBot</strong> voor een <strong>Makeblock-bouwkit</strong>, <strong>mBlock</strong>, een instapprijs rond <strong>90&nbsp;€</strong> en veel tutorials op onze site.',
+		ctaLabel: 'Modellen bekijken',
 		ctaHref: '#modeles',
+		ctaProductLabel: 'mBot op Amazon bekijken',
+		ctaProductHref: '/go/az-nl-b3a60197ff/',
 	},
-	pointsTitle: '4 things to check',
-	pointsIntro: 'Before ordering from Mobsya or Amazon, check these four points.',
+	pointsTitle: 'De 4 punten om te controleren',
+	pointsIntro: 'Controleer deze vier punten voordat u bij Mobsya of Amazon bestelt.',
 	points: [
-		{ icon: 'learn', title: 'Age band', text: 'Thymio targets <strong>primary</strong> and early secondary; mBot fits from <strong>8–10</strong> with assembly and mBlock.' },
-		{ icon: 'puzzle', title: 'Where to buy', text: 'Thymio: <strong>thymio.org shop</strong> (no ASIN on this site). mBot: <strong>Amazon</strong> — see product card ASIN B07XR98YYQ.' },
-		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, blocks, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/nl/mblock-software-welke-kiezen/">which software to choose</a>.' },
-		{ icon: 'family', title: 'Teaching style', text: 'Thymio shines on <strong>sensors and behaviours</strong>. mBot on <strong>modular mobile robots</strong> and a path toward mBot2/CyberPi.' },
+		{
+			icon: 'learn',
+			title: 'Leeftijdsgroep',
+			text: 'Thymio richt zich op de <strong>basisschool</strong> en het begin van de middelbare school; de mBot past vanaf <strong>8–10 jaar</strong> met montage en mBlock-blokken.',
+		},
+		{
+			icon: 'puzzle',
+			title: 'Waar kopen',
+			text: 'Thymio: <strong>shop thymio.org</strong> (geen Amazon-productkaart op deze site). mBot: <strong>Amazon</strong> en Makeblock-verkopers — /go/-link op de productkaart.',
+		},
+		{
+			icon: 'screen',
+			title: 'Software',
+			text: 'Thymio Suite (VPL, blokken, Aseba). mBot: <strong>mBlock 5</strong> — zie <a href="/nl/mblock-software-welke-kiezen/">welke software kiezen</a>.',
+		},
+		{
+			icon: 'family',
+			title: 'Didactiek',
+			text: 'Thymio blinkt uit in <strong>gedrag en sensoren</strong>. De mBot in de <strong>modulaire mobiele robot</strong> en de voorbereiding op mBot2/CyberPi.',
+		},
 	],
-	productsTitle: 'Thymio and mBot side by side',
-	productsIntro: 'mBot Amazon price checked 04 Nov 2026; Thymio 237 TTC (Thymio 3 article, Oct 2026).',
+	productsTitle: 'Thymio en mBot naast elkaar',
+	productsIntro: 'mBot-prijs op Amazon.nl op 4-11-2026; Thymio 237 € incl. btw (artikel Thymio 3, okt. 2026).',
 	products: [
 		{
 			id: 'thymio',
 			name: 'Thymio III',
-			kicker: 'Mobsya · sensors, VPL, MicroPython',
+			kicker: 'Mobsya · sensoren, VPL, MicroPython',
 			image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp',
-			imageAlt: 'Thymio robot illustration',
+			imageAlt: 'Illustratie Thymio-robot',
 			imageWidth: 600,
 			imageHeight: 400,
-			forWho: 'Primary classes and families who want rich sensors without buying on Amazon.',
-			strengths: 'Proximity, ground, light, mic, tactile VPL, Thymio suites and MicroPython.',
-			toKnow: 'Higher entry price than mBot; not sold on Amazon in our catalogue — official shop lead times.',
-			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '237 TTC', date: '28/10/2026' },
+			forWho:
+				'Basisschoolklassen en gezinnen die een zeer sensorrijke robot willen zonder via Amazon te kopen.',
+			strengths:
+				'Nabijheid, bodem, licht, microfoon, tactiele VPL, Thymio-suites en MicroPython voor de onderbouw.',
+			toKnow:
+				'Hogere instapprijs dan de mBot; niet op Amazon in onze catalogus — levertijd in de officiële shop.',
+			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '237,00 € incl. btw', date: '28/10/2026' },
 		},
 		{
 			id: 'mbot',
 			name: 'Makeblock mBot (v1.1)',
-			kicker: 'Makeblock · first buildable robot',
+			kicker: 'Makeblock · eerste robot om te bouwen',
+			asin: 'B07XR98YYQ',
 			image: '/images/products/mbot.webp',
-			imageAlt: 'Classic Makeblock mBot',
+			imageAlt: 'Klassieke Makeblock mBot',
 			imageWidth: 600,
 			imageHeight: 600,
-			forWho: 'Families and schools starting with assembly and mBlock on a tight budget.',
-			strengths: 'Aluminium chassis, ultrasonic, line follower, many mBlock tutorials on robot-educatif.info.',
-			toKnow: 'No onboard display — feedback on the PC; fewer native sensors than Thymio.',
+			forWho:
+				'Gezinnen en scholen die beginnen met montage en mBlock op een beperkt budget.',
+			strengths:
+				'Aluminiumchassis, ultrasoon, lijnvolger, veel mBlock-tutorials op robot-educatif.info.',
+			toKnow:
+				'Geen ingebouwd scherm — feedback op de pc; minder ingebouwde sensoren dan een Thymio.',
 		},
 	],
-	faqTitle: 'FAQ — Thymio or mBot?',
+	faqTitle: 'FAQ — Thymio of mBot?',
 	faq: [
-		{ question: 'Is Thymio on Amazon?', answerHtml: 'Not in our picks: we link the <strong>official shop</strong> thymio.org at 237 TTC.' },
-		{ question: 'Is mBot outdated vs mBot2?', answerHtml: 'Not for a <strong>first budget</strong>: see <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> for Python and CyberPi.' },
-		{ question: 'Which for a Year 5 class?', answerHtml: '<strong>Thymio</strong> if budget allows and staff know the suite. <strong>mBot</strong> for cheaper build + mBlock path.' },
-		{ question: 'Can you code in Python?', answerHtml: 'Thymio: <strong>MicroPython</strong>. Classic mBot: mainly blocks; Python with <strong>mBot2</strong>.' },
+		{
+			question: 'Staat Thymio op Amazon?',
+			answerHtml:
+				'Niet in onze selectie: we verwijzen naar de <strong>officiële shop</strong> thymio.org voor 237 € incl. btw.',
+		},
+		{
+			question: 'Is de mBot verouderd ten opzichte van de mBot2?',
+			answerHtml:
+				'Niet voor een <strong>eerste budget</strong>: zie <a href="/nl/beste-programmeerbare-robot-voor-kinderen/">onze robotgids</a> als u Python en CyberPi nastreeft.',
+		},
+		{
+			question: 'Welke robot voor een basisschoolklas?',
+			answerHtml:
+				'<strong>Thymio</strong> als het budget meevalt en de leerkracht de suite kent. <strong>mBot</strong> voor een goedkoper traject met montage en mBlock.',
+		},
+		{
+			question: 'Kun je in Python programmeren?',
+			answerHtml:
+				'Thymio: <strong>MicroPython</strong>. Klassieke mBot: vooral blokken; Python met de <strong>mBot2</strong>.',
+		},
 	],
-	readAlsoTitle: 'Read also',
+	readAlsoTitle: 'Lees ook',
 	readAlso: [
-		{ title: 'Thymio 3 vs mBot2', href: '/en/thymio-3-review-price-vs-mbot2/', text: 'If you are comparing newer Makeblock hardware.', image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp' },
-		{ title: 'mBot vs mBot2', href: '/en/mbot-vs-mbot2/', text: 'Stepping up within Makeblock.', image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp' },
-		{ title: 'Robot for an 8-year-old', href: '/nl/beste-programmeerbare-robot-voor-kinderen/', text: 'Typical age for a first mBot.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp' },
-		{ title: 'mBlock software', href: '/nl/mblock-software-welke-kiezen/', text: 'Connect mBot to the PC.', image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp' },
+		{
+			title: 'Thymio 3 vs mBot2',
+			href: '/nl/thymio-vs-mbot/',
+			text: 'Als u twijfelt met de recente Makeblock-generatie.',
+			image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp',
+		},
+		{
+			title: 'mBot vs mBot2',
+			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
+			text: 'Opwaarderen binnen Makeblock.',
+			image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp',
+		},
+		{
+			title: 'Robot voor 8-jarigen',
+			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
+			text: 'Typische leeftijd voor een eerste mBot.',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp',
+		},
+		{
+			title: 'mBlock-software',
+			href: '/nl/mblock-software-welke-kiezen/',
+			text: 'De mBot op de pc aansluiten.',
+			image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp',
+		},
 	],
 };

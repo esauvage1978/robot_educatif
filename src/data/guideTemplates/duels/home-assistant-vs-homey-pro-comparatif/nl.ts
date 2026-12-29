@@ -6,72 +6,135 @@ export const haVsHomeyProNl: GuideTemplate = {
 		{ label: 'Smart home', href: '/nl/smart-home/' },
 		{ label: 'Home Assistant vs Homey Pro' },
 	],
-	h1: 'Home Assistant Green vs Homey Pro (2026): which smart home hub should you pick?',
+	h1: 'Home Assistant Green vs Homey Pro (2026): welke smart-home-hub kiest u?',
 	lede:
-		'Home Assistant on the Green appliance (ASIN B0CXVKSG19) focuses on local control and open source; Athom’s Homey Pro 2026 streamlines Zigbee, Matter and visual Flows in one app. This duel compares budget, learning curve and integrations for 2026.',
-	authorRole: 'Tests smart home gear at home with family',
+		'Home Assistant op de Green-box draait op lokale controle en open source; de Homey Pro 2026 van Athom vereenvoudigt Zigbee, Matter en Flows in één app. Deze vergelijking legt budget, leercurve en integraties naast elkaar voor uw hubkeuze in 2026.',
+	authorRole: 'Test smart-home-apparatuur thuis, met het gezin',
 	illustration: {
 		src: '/images/products/home-assistant-green.webp',
 		srcSmall: '/images/models/homey-pro-2026.webp',
 		width: 1200,
 		height: 800,
-		alt: 'Home Assistant Green and Homey Pro 2026 hubs.',
+		alt: 'Home Assistant Green en Homey Pro 2026, twee smart-home-boxen.',
 	},
 	answer: {
-		title: 'The 30-second answer',
+		title: 'Het antwoord in 30 seconden',
 		html:
-			"<strong>Choose Home Assistant Green</strong> if you will <strong>tune things yourself</strong> (integrations, UI or YAML, USB Zigbee) for a <strong>local-first home</strong> and a <strong>huge community</strong>. <strong>Choose Homey Pro 2026</strong> if you want <strong>fast device pairing</strong>, <strong>Flows and Advanced Flows</strong> and <strong>built-in radios</strong> (Z-Wave, Zigbee, Matter, IR…) without learning Linux admin.",
-		ctaLabel: 'See both hubs',
+			'<strong>Kies Home Assistant Green</strong> als u bereid bent <strong>zelf te configureren</strong> (integraties, YAML of UI, USB-Zigbee) voor een <strong>lokaal huis</strong> zonder abonnement en een <strong>grote community</strong>. <strong>Kies de Homey Pro 2026</strong> als u <strong>apparaten in enkele klikken</strong> wilt toevoegen, <strong>Flows en Advanced Flows</strong> visueel gebruikt en <strong>ingebedde multiprotocol-radio</strong> (Z-Wave, Zigbee, Matter, IR …) wilt zonder Linux-kennis.',
+		ctaLabel: 'Beide hubs bekijken',
 		ctaHref: '#modeles',
+		ctaProductLabel: 'Home Assistant Green bekijken',
+		ctaProductHref: '/go/az-nl-d651e3b404/',
 	},
-	pointsTitle: '4 things to check',
-	pointsIntro: 'Before buying either hub, these four questions frame the project.',
+	pointsTitle: 'De 4 punten om te controleren',
+	pointsIntro: 'Voordat u in een van beide hubs investeert, kaderen deze vier vragen het project.',
 	points: [
-		{ icon: 'learn', title: 'Time budget', text: 'Home Assistant rewards <strong>hours of tuning</strong>; Homey targets a <strong>weekend setup</strong>.' },
-		{ icon: 'shield', title: 'Data and cloud', text: 'HA can stay <strong>fully local</strong>; Homey uses <strong>Athom cloud</strong> for remote app access.' },
-		{ icon: 'puzzle', title: 'Protocols', text: 'Green runs software + often a USB Zigbee stick; Homey Pro embeds <strong>radios</strong> including Z-Wave and Matter per Athom specs.' },
-		{ icon: 'family', title: 'Who uses the app', text: 'Homey is more <strong>family-friendly</strong>; HA often needs a <strong>house admin</strong> to maintain integrations.' },
+		{
+			icon: 'learn',
+			title: 'Beschikbare tijd',
+			text: 'Home Assistant beloont <strong>uren finetunen</strong>; Homey mikt op een <strong>start in het weekend</strong>.',
+		},
+		{
+			icon: 'shield',
+			title: 'Gegevens en cloud',
+			text: 'HA kan <strong>100 % lokaal</strong> blijven; Homey gebruikt de <strong>Athom-cloud</strong> voor de app op afstand (zie Homey-beleid).',
+		},
+		{
+			icon: 'puzzle',
+			title: 'Protocollen',
+			text: 'Green = softwarehub + vaak USB-Zigbee-stick; Homey Pro integreert <strong>radio</strong> en ondersteunt Z-Wave, Thread, Matter volgens Athom-specificaties.',
+		},
+		{
+			icon: 'family',
+			title: 'Wie de app gebruikt',
+			text: 'Homey is <strong>gezinsvriendelijker</strong>; HA vraagt vaak een <strong>huisbeheerder</strong> voor integraties.',
+		},
 	],
-	productsTitle: 'Both hubs compared',
-	productsIntro: 'Amazon France ASINs used on this site for Green and Homey Pro 2026.',
+	productsTitle: 'De twee centrales vergeleken',
+	productsIntro:
+		'Richtprijzen Amazon.nl: Home Assistant Green en Homey Pro 2026 (productkaarten op deze site).',
 	products: [
 		{
 			id: 'home-assistant-green',
 			name: 'Home Assistant Green',
-			kicker: 'Nabu Casa · HA OS appliance',
+			kicker: 'Nabu Casa · HA OS-appliance',
+			asin: 'B0CXVKSG19',
 			image: '/images/products/home-assistant-green.webp',
 			imageAlt: 'Home Assistant Green box',
 			imageWidth: 600,
 			imageHeight: 400,
-			forWho: 'Technical households who want HA OS hardware without building a Pi.',
-			strengths: 'Home Assistant ecosystem, local automations, no licence fee for core software.',
-			toKnow: 'USB dongles for Zigbee/Z-Wave on top; steeper learning curve than an all-in-one app.',
+			forWho:
+				'Makers en technische gezinnen die HA OS kant-en-klaar willen zonder een Pi te bouwen.',
+			strengths:
+				'Home Assistant-ecosysteem, lokale automatiseringen, geen licentie voor de kernsoftware.',
+			toKnow:
+				'Zigbee/Z-Wave via USB erbij; steilere leercurve dan één alles-in-één-app.',
 		},
 		{
 			id: 'homey-pro-2026',
 			name: 'Homey Pro (2026)',
-			kicker: 'Athom · Flows, multi-protocol',
+			kicker: 'Athom · Flows, multiprotocol',
+			asin: 'B0G1ZJHG9Y',
 			image: '/images/models/homey-pro-2026.webp',
 			imageAlt: 'Homey Pro 2026 hub',
 			imageWidth: 800,
 			imageHeight: 600,
-			forWho: 'Anyone who wants sensors, shutters and heating in one visual app.',
-			strengths: 'Zigbee, Z-Wave, Matter, Thread, Wi-Fi, IR — Flows and Advanced Flows, polished mobile apps.',
-			toKnow: 'Higher hub budget than Green alone; some cloud integrations depend on Athom.',
+			forWho:
+				'Wie sensoren, zonwering en verwarming wil bundelen zonder YAML-editor.',
+			strengths:
+				'Zigbee, Z-Wave, Matter, Thread, Wi-Fi, IR — Flows en Advanced Flows, verzorgde mobiele apps.',
+			toKnow:
+				'Hoger hubbudget dan alleen Green; sommige cloudintegraties hangen af van Athom.',
 		},
 	],
-	faqTitle: 'FAQ — Home Assistant or Homey Pro?',
+	faqTitle: 'FAQ — Home Assistant of Homey Pro?',
 	faq: [
-		{ question: 'Can you move from Homey to HA later?', answerHtml: 'Yes, often device by device; expect <strong>re-pairing time</strong> for Zigbee/Z-Wave.' },
-		{ question: 'Is Green enough without a Raspberry Pi?', answerHtml: 'Yes: it is an <strong>HA OS appliance</strong>. See <a href="/en/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a>.' },
-		{ question: 'Does Homey Pro need a subscription?', answerHtml: '<strong>Core Flows</strong> work without a subscription; cloud extras may evolve per Athom.' },
-		{ question: 'What about Homey Pro mini?', answerHtml: 'Smaller and fewer radios — see <a href="/en/smart-home/homey-pro-vs-homey-pro-mini/">Homey Pro vs mini</a> if budget is tight.' },
+		{
+			question: 'Kun je later van Homey naar HA overstappen?',
+			answerHtml:
+				'Ja, vaak apparaat voor apparaat; reken op <strong>tijd voor opnieuw koppelen</strong> bij Zigbee/Z-Wave.',
+		},
+		{
+			question: 'Volstaat Green zonder Raspberry Pi?',
+			answerHtml:
+				'Ja: het is een <strong>HA OS-appliance</strong>. Zie ook <a href="/nl/gmktec-m6-ultra-home-assistant-server/">onze hardwaregids</a> voor alternatieven naast Green.',
+		},
+		{
+			question: 'Heeft Homey Pro een abonnement nodig?',
+			answerHtml:
+				'<strong>Basis-Flows</strong> werken zonder abonnement; geavanceerde cloudfuncties kunnen bij Athom evolueren.',
+		},
+		{
+			question: 'En de Homey Pro mini?',
+			answerHtml:
+				'Compacter en minder radio’s; zie onze duel <a href="/nl/homey-pro-vs-homey-pro-mini/">Homey Pro vs mini</a> als het budget krap is.',
+		},
 	],
-	readAlsoTitle: 'Read also',
+	readAlsoTitle: 'Lees ook',
 	readAlso: [
-		{ title: 'HA, Jeedom or Homey', href: '/en/smart-home/home-assistant-jeedom-homey-which-hub/', text: 'Hub landscape.', image: '/images/domotique/homey/homey-pro-boite.webp' },
-		{ title: 'Getting started', href: '/en/smart-home/getting-started/', text: 'First sensors and protocols.', image: '/images/products/home-assistant-green.webp' },
-		{ title: 'Homey Pro unboxing', href: '/en/smart-home/homey-pro-unboxing-setup/', text: 'Our setup diary.', image: '/images/models/homey-pro-2026.webp' },
-		{ title: 'Green vs Pi 5', href: '/en/smart-home/home-assistant-green-vs-raspberry-pi-5/', text: 'Hardware to run HA.', image: '/images/products/home-assistant-green.webp' },
+		{
+			title: 'Protocollen en hubs',
+			href: '/nl/smart-home/protocollen-hubs-matrix-installatiekosten/',
+			text: 'Matrix en installatiekosten.',
+			image: '/images/domotique/homey/homey-pro-boite.webp',
+		},
+		{
+			title: 'Smart home starten',
+			href: '/nl/smart-home/',
+			text: 'Eerste sensoren en protocollen.',
+			image: '/images/products/home-assistant-green.webp',
+		},
+		{
+			title: 'Homey Pro vs mini',
+			href: '/nl/homey-pro-vs-homey-pro-mini/',
+			text: 'Athom grote en kleine hub.',
+			image: '/images/models/homey-pro-2026.webp',
+		},
+		{
+			title: 'GMKtec als HA-server',
+			href: '/nl/gmktec-m6-ultra-home-assistant-server/',
+			text: 'Alternatieve hardware voor Home Assistant.',
+			image: '/images/products/home-assistant-green.webp',
+		},
 	],
 };
