@@ -24,7 +24,7 @@ export const homeyProVsMiniDe: GuideTemplate = {
 		ctaLabel: 'Modelle vergleichen',
 		ctaHref: '#modeles',
 		ctaProductLabel: 'Homey Pro mini ansehen',
-		ctaProductHref: '/go/az-de-0c5f2e9151/',
+		ctaProductHref: '/go/az-de-2285c95e2d/',
 	},
 	pointsTitle: 'Vier Punkte vor dem Kauf',
 	pointsIntro: 'Bevor Sie die große oder kleine Box nehmen, prüfen Sie diese vier Kriterien.',

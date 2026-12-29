@@ -24,7 +24,7 @@ export const haVsHomeyProEs: GuideTemplate = {
 		ctaLabel: 'Ver las dos centrales',
 		ctaHref: '#modeles',
 		ctaProductLabel: 'Ver Home Assistant Green',
-		ctaProductHref: '/go/az-es-c30d633af6/',
+		ctaProductHref: '/go/az-es-1d841ba8de/',
 	},
 	pointsTitle: 'Los 4 puntos a comprobar',
 	pointsIntro: 'Antes de invertir en uno u otro hub, responde a estas cuatro preguntas.',
