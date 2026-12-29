@@ -348,3 +348,58 @@ export function presetWalls(presetId, floor, widthM, heightM) {
 	}
 	return walls;
 }
+
+/** Distance (m) d’un point au segment [x1,y1]–[x2,y2]. */
+export function pointToSegmentDistance(px, py, x1, y1, x2, y2) {
+	const dx = x2 - x1;
+	const dy = y2 - y1;
+	const lenSq = dx * dx + dy * dy;
+	if (lenSq < 1e-12) return Math.hypot(px - x1, py - y1);
+	let t = ((px - x1) * dx + (py - y1) * dy) / lenSq;
+	t = Math.max(0, Math.min(1, t));
+	return Math.hypot(px - (x1 + t * dx), py - (y1 + t * dy));
+}
+
+/** Mur le plus proche du point, sous le seuil maxDistM (défaut 0,35 m). */
+export function pickWallAtPoint(px, py, walls, maxDistM = 0.35) {
+	let best = null;
+	let bestD = maxDistM;
+	for (const w of walls) {
+		const d = pointToSegmentDistance(px, py, w.x1, w.y1, w.x2, w.y2);
+		if (d < bestD) {
+			bestD = d;
+			best = w;
+		}
+	}
+	return best;
+}
+
+/** Retire un mur par id ; retourne le nouveau tableau. */
+export function removeWallById(walls, wallId) {
+	return walls.filter((w) => w.id !== wallId);
+}
+
+const OUTLINE_TAG = '__outline__';
+
+/** Quatre murs porteurs du périmètre (plan vide). */
+export function outlineWallsForRect(widthM, heightM) {
+	const w = widthM;
+	const h = heightM;
+	const outline = [
+		{ x1: 0, y1: 0, x2: w, y2: 0, material: 'concrete' },
+		{ x1: w, y1: 0, x2: w, y2: h, material: 'concrete' },
+		{ x1: w, y1: h, x2: 0, y2: h, material: 'concrete' },
+		{ x1: 0, y1: h, x2: 0, y2: 0, material: 'concrete' },
+	];
+	return outline.map((seg, i) => ({ ...seg, id: `${OUTLINE_TAG}${i}` }));
+}
+
+export function isOutlineWallId(id) {
+	return typeof id === 'string' && id.startsWith(OUTLINE_TAG);
+}
+
+/** Plan vide : nouvelles dimensions, murs intérieurs (tracés) conservés. */
+export function wallsAfterCustomResize(walls, newWidthM, newHeightM) {
+	const interior = (walls || []).filter((w) => !isOutlineWallId(w.id));
+	return [...outlineWallsForRect(newWidthM, newHeightM), ...interior];
+}
