@@ -36,7 +36,7 @@ function statusLabel(st) {
 </select>
 </label>
 </div>
-<div class="cmx-table-wrap">
+<div class="cmx-table-wrap" tabindex="0" role="region" aria-label={ui.tableScrollLabel ?? 'Tableau de compatibilité'}>
 <table class="cmx-table">
 <thead>
 <tr>
@@ -69,6 +69,32 @@ function statusLabel(st) {
 			</tbody>
 </table>
 </div>
+<div class="cmx-cards" aria-label={ui.mobileCardsLabel ?? 'Liste des équipements'}>
+	{COMPAT_ROWS.map((row) => (
+		<article class="cmx-card" data-cmx-card="" data-proto={row.protocol}>
+			<h3 class="cmx-card__name">{row.name}</h3>
+			{(row.notes[lang] ?? row.notes.en) && <p class="cmx-note">{row.notes[lang] ?? row.notes.en}</p>}
+			<dl class="cmx-card__meta">
+				<div>
+					<dt>{ui.filterProto}</dt>
+					<dd>{ui.proto[row.protocol] ?? row.protocol}</dd>
+				</div>
+				<div>
+					<dt>{ui.consumption}</dt>
+					<dd>{row.powerW}</dd>
+				</div>
+			</dl>
+			<ul class="cmx-card__hubs">
+				{HUBS.map((h) => (
+					<li>
+						<span class="cmx-card__hub">{h.label[lang]}</span>
+						<span class="cmx-card__status">{statusLabel(row.hubs[h.id])}</span>
+					</li>
+				))}
+			</ul>
+		</article>
+	))}
+</div>
 </div>
 <style>
 	.cmx-filters {
@@ -92,12 +118,82 @@ function statusLabel(st) {
 	}
 	.cmx-table-wrap {
 		overflow-x: auto;
-		margin: 1rem 0 2rem;
+		-webkit-overflow-scrolling: touch;
+		margin: 1rem 0 1.25rem;
+		max-width: 100%;
+		border-radius: 10px;
+		box-shadow: inset 0 0 0 1px var(--surface-border, #e3e6dc);
 	}
 	.cmx-table {
-		width: 100%;
+		width: max-content;
+		min-width: 720px;
 		border-collapse: collapse;
 		font-size: 0.9rem;
+	}
+	.cmx-cards {
+		display: none;
+		flex-direction: column;
+		gap: 1rem;
+		margin: 1rem 0 2rem;
+	}
+	.cmx-card {
+		border: 1px solid var(--surface-border, #e3e6dc);
+		border-radius: 12px;
+		padding: 1rem 1.1rem;
+		background: #fff;
+	}
+	.cmx-card__name {
+		margin: 0 0 0.35rem;
+		font-size: 1.05rem;
+		font-weight: 600;
+	}
+	.cmx-card__meta {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.5rem 1rem;
+		margin: 0.75rem 0;
+		font-size: 0.88rem;
+	}
+	.cmx-card__meta dt {
+		font-weight: 600;
+		margin: 0;
+	}
+	.cmx-card__meta dd {
+		margin: 0.15rem 0 0;
+	}
+	.cmx-card__hubs {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		font-size: 0.88rem;
+	}
+	.cmx-card__hubs li {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.75rem;
+		border-top: 1px dashed rgba(0, 0, 0, 0.08);
+		padding-top: 0.35rem;
+	}
+	.cmx-card__hub {
+		color: rgb(var(--gray-dark, 60 60 65));
+	}
+	.cmx-card__status {
+		font-weight: 600;
+		text-align: right;
+	}
+	@media (max-width: 480px) {
+		.cmx-table-wrap {
+			display: none;
+		}
+		.cmx-cards {
+			display: flex;
+		}
+		.cmx-card[data-cmx-hidden='true'] {
+			display: none;
+		}
 	}
 	.cmx-table th,
 	.cmx-table td {
@@ -129,14 +225,17 @@ function statusLabel(st) {
 		const hubSel = root.querySelector('[data-cmx-hub]');
 		const protoSel = root.querySelector('[data-cmx-proto]');
 		const rows = root.querySelectorAll('[data-cmx-row]');
+		const cards = root.querySelectorAll('[data-cmx-card]');
 		const cols = root.querySelectorAll('[data-cmx-col]');
 		function apply() {
 			const hub = hubSel?.value || 'all';
 			const proto = protoSel?.value || 'all';
-			rows.forEach((row) => {
-				const p = row.getAttribute('data-proto');
-				row.setAttribute('data-cmx-hidden', proto !== 'all' && p !== proto ? 'true' : 'false');
-			});
+			const hideRow = (el) => {
+				const p = el.getAttribute('data-proto');
+				el.setAttribute('data-cmx-hidden', proto !== 'all' && p !== proto ? 'true' : 'false');
+			};
+			rows.forEach(hideRow);
+			cards.forEach(hideRow);
 			cols.forEach((th) => {
 				const id = th.getAttribute('data-cmx-col');
 				const dim = hub !== 'all' && id !== hub;

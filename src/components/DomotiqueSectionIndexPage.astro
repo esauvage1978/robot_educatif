@@ -1,10 +1,16 @@
 ---
 import DomotiqueToolLayout from '../layouts/DomotiqueToolLayout.astro';
+import GuideRxmAnswer from './guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from './guide-rxm/GuideRxmFaq.astro';
+import GuideRxmPoints from './guide-rxm/GuideRxmPoints.astro';
+import GtReadAlsoRxm from './guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from './guide-rxm/RxmSectionTitle.astro';
 import {
 	articlePathForSection,
 	buildSectionIndexItems,
 	hubPathForSection,
 	sectionCopy,
+	sectionIndexUi,
 } from '../data/domotiqueSectionIndexes.mjs';
 import { withBase } from '../lib/siteUrl';
 
@@ -15,6 +21,7 @@ interface Props {
 
 const { section, lang } = Astro.props;
 const copy = sectionCopy(lang, section);
+const ui = sectionIndexUi(lang, section);
 const items = buildSectionIndexItems(section, lang);
 const articlePath = articlePathForSection(section, lang);
 const hubPath = hubPathForSection(lang, section);
@@ -31,69 +38,66 @@ const hubLabel =
 					: lang === 'nl'
 						? 'Smart home'
 						: 'Smart home';
-const affiliate =
-	lang === 'fr'
-		? 'Certains liens de cette page sont affiliés (Amazon et partenaires) : une commission peut être versée sans surcoût. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.'
-		: lang === 'de'
-			? 'Einige Links sind Affiliate-Links (Amazon und Partner). Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.'
-			: lang === 'it'
-				? 'Alcuni link sono di affiliazione (Amazon e partner). In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei.'
-				: lang === 'es'
-					? 'Algunos enlaces son de afiliación (Amazon y socios). Como Afiliado de Amazon, obtengo ingresos por compras idóneas.'
-					: lang === 'nl'
-						? 'Sommige links zijn affiliate-links (Amazon en partners). Als Amazon Associate verdien ik aan in aanmerking komende aankopen.'
-						: 'Some links are affiliate links (Amazon and partners). As an Amazon Associate I earn from qualifying purchases.';
 const home =
 	lang === 'fr' ? '/' : lang === 'nl' ? '/nl/' : `/${lang}/`;
+const homeLabel = lang === 'fr' ? 'Accueil' : lang === 'nl' ? 'Home' : lang === 'de' ? 'Start' : lang === 'it' ? 'Home' : lang === 'es' ? 'Inicio' : 'Home';
+
+const listCards = items.slice(0, 24).map((item) => ({
+	href: withBase(item.href),
+	title: item.title,
+	text: item.meta ? String(item.meta) : undefined,
+}));
 ---
 
 <DomotiqueToolLayout
 	title={copy.title}
 	description={copy.description}
-	lang={lang === 'fr' ? 'fr' : lang === 'de' ? 'de' : lang === 'it' ? 'it' : lang === 'es' ? 'es' : 'en'}
+	lang={lang}
 	pubDate={pubDate}
 	articlePath={articlePath}
 	hubLabel={hubLabel}
 	breadcrumbItems={[
-		{ name: lang === 'fr' ? 'Accueil' : 'Home', url: withBase(home) },
+		{ name: homeLabel, url: withBase(home) },
 		{ name: hubLabel, url: withBase(hubPath) },
 		{ name: copy.title, url: withBase(articlePath) },
 	]}
-	contentProvidesH1={true}
+	guideTemplateStyle={true}
+	image={ui.heroImage}
+	faqSchema={ui.faqSchema}
 >
-	<div class="prose">
-		<h1>{copy.title}</h1>
-		<p>{copy.lead}</p>
-		<p>
-			<a href={withBase(hubPath)}>{copy.hubLabel}</a>
-		</p>
-		<p class="affiliate-disclosure">{affiliate}</p>
-		<ol class="section-index-list">
-			{items.map((item) => (
-				<li>
-					<a href={withBase(item.href)}>{item.title}</a>
-					{item.meta ? <span class="section-index-meta"> — {item.meta}</span> : null}
-				</li>
-			))}
-		</ol>
-	</div>
-</DomotiqueToolLayout>
+	<GuideRxmAnswer
+		title={ui.answerTitle}
+		html={ui.answerHtml}
+		illustration={{
+			src: ui.heroImage,
+			width: 1200,
+			height: 800,
+			alt: ui.heroAlt,
+		}}
+		ctaLabel={ui.answerCta}
+		ctaHref={ui.answerCtaHash}
+	/>
 
-<style>
-	.section-index-list {
-		list-style: decimal;
-		padding-left: 1.25rem;
-		margin: 1.5rem 0;
-	}
-	.section-index-list li {
-		margin: 0.35rem 0;
-	}
-	.section-index-meta {
-		color: rgb(var(--gray-dark, 80 80 90));
-		font-size: 0.92rem;
-	}
-	.affiliate-disclosure {
-		font-size: 0.9rem;
-		color: rgb(var(--gray-dark, 60 60 65));
-	}
-</style>
+	<GuideRxmPoints pointsTitle={ui.pointsTitle} points={ui.points} />
+
+	<section class="rxm-section-index-list" aria-labelledby="section-index-list-title">
+		<RxmSectionTitle id="section-index-list-title" title={ui.listTitle} icon="ti-list" variant="v" />
+		<p class="gt-section-intro">{copy.lead}</p>
+		<GtReadAlsoRxm title={ui.listTitle} cards={listCards} id="section-index-cards" hideTitle />
+	</section>
+
+	<section class="gsc-intent-conclusion rx" aria-labelledby="gsc-intent-conclusion-title">
+		<RxmSectionTitle id="gsc-intent-conclusion-title" title={ui.conclusionTitle} icon="ti-star" variant="v" />
+		<p set:html={ui.conclusionHtml} />
+	</section>
+
+	<GuideRxmFaq
+		title={ui.faqTitle}
+		items={ui.faqSchema.map((item) => ({
+			question: item.question,
+			answerHtml: item.answer,
+		}))}
+	/>
+
+	<GtReadAlsoRxm title={ui.readAlsoTitle} cards={ui.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />
+</DomotiqueToolLayout>

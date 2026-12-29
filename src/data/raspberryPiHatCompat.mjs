@@ -13,6 +13,57 @@ export const HAT_PAGE = {
 		'Ce tableau filtrable croise les modèles Raspberry Pi (3 B+, 4, 5, Zero 2 W) avec les HAT (cartes empilées), dongles Zigbee (réseau maillé pour capteurs) et kits d’alimentation. Les statuts reflètent l’usage domotique courant avec Home Assistant ; vérifiez la fiche constructeur avant d’acheter.',
 };
 
+export const HAT_TOOL_SHELL = {
+	answerTitle: 'La réponse en 30 secondes',
+	answerHtml:
+		'Ce tableau croise <strong>Pi 3, 4, 5 et Zero 2 W</strong> avec HAT, dongles Zigbee et alimentation pour la domotique. Vérifiez le statut <strong>ok / warn / no</strong> avant d’acheter — un HAT mécanique incompatible ne doit pas être forcé sur le GPIO.',
+	answerCta: 'Aller au tableau',
+	answerCtaHash: '#hat-matrix',
+	pointsTitle: 'Les points à vérifier',
+	pointsIntro: 'Avant d’empiler un HAT ou de brancher un dongle Zigbee sur le Pi :',
+	points: [
+		{
+			icon: 'shield',
+			title: 'Alimentation',
+			text: '3 A recommandés pour Pi 5 + périphériques.',
+		},
+		{
+			icon: 'puzzle',
+			title: 'HAT empilé',
+			text: 'Hauteur boîtier et dissipation thermique.',
+		},
+		{
+			icon: 'learn',
+			title: 'Zigbee',
+			text: 'Clé USB sur rallonge, loin du Wi-Fi 2,4 GHz.',
+		},
+	],
+	howToReadTitle: 'Comment lire le tableau',
+	conclusionTitle: 'Notre conclusion',
+	conclusionHtml:
+		'Choisissez le <strong>Pi</strong> selon RAM et stockage (NVMe pour Frigate), puis validez chaque HAT dans le tableau avant commande.',
+	faqTitle: 'FAQ',
+	readAlsoTitle: 'À lire aussi',
+	readAlso: [
+		{
+			href: '/domotique/meilleur-dongle-zigbee-home-assistant/',
+			title: 'Dongle Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/domotique/home-assistant-green-vs-raspberry-pi-5/',
+			title: 'Green vs Pi 5',
+			image: '/images/products/home-assistant-green.webp',
+		},
+		{
+			href: '/domotique/projets/installer-home-assistant/',
+			title: 'HA sur Raspberry Pi 5',
+			image: '/images/blog-thumbnails/domotique-hub.png',
+		},
+	],
+	productSectionTitle: 'Coordinateur Zigbee USB',
+};
+
 /** @type {Array<{ id: string, name: string, category: 'hat'|'zigbee'|'power', note?: string, guide?: string, asin?: string, search?: string, models: Record<string, 'ok'|'warn'|'no'> }>} */
 export const HAT_ROWS = [
 	{
