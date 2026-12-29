@@ -31,8 +31,8 @@ interface Props {
 	lang?: string;
 	ages?: string;
 	languages?: string[];
-	/** `stack` : carte étroite (grille). `row` : carte pleine largeur. */
-	layout?: 'row' | 'stack';
+	/** `row` : une fiche pleine largeur. `pick` : cellule pour ProductBoxGrid. `stack` : variante empilée legacy. */
+	layout?: 'row' | 'stack' | 'pick';
 	/** Priorise `/images/products/` au lieu de l’image Amazon distante. */
 	preferLocalImage?: boolean;
 	/** Ancre sur la fiche (ex. fiche-tale-bot-pro). */
@@ -383,7 +383,27 @@ const amazonLabelResolved = primary?.label || ui.amazon;
 
 ---
 
-{layout === 'row' ? (
+{layout === 'pick' ? (
+	<RxmProductPick
+		anchorId={anchorId}
+		brand=""
+		name={displayName}
+		badge={badgeText}
+		image={imageSrc}
+		imageAlt={displayName}
+		imageHref={primary?.href || imageSrc}
+		imageRel={primary?.sponsored ? sponsoredRel : plainRel}
+		meta={metaBits.join(' · ') || descText}
+		checks={rxmChecks}
+		price={rxmPrice}
+		when={rxmWhen}
+		amazonHref={amazonHrefResolved}
+		amazonLabel={amazonLabelResolved}
+		amazonRel={sponsoredRel}
+		partners={rxmPartners}
+		variant={true}
+	/>
+) : layout === 'row' ? (
 	<div class="rx rxm-prods product-box-rxm-host">
 		<div class="cmp rx-picks rxm-n1">
 			<RxmProductPick

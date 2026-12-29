@@ -2,6 +2,7 @@
 import '../../styles/guide-template.css';
 import AffiliateDisclosure from '../AffiliateDisclosure.astro';
 import GuideIcon from '../guide-template/GuideIcon.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
 import SmartHomeProtocolFilterMatrix from '../SmartHomeProtocolFilterMatrix.astro';
 import SmartHomeInstallCostCalculator from '../SmartHomeInstallCostCalculator.astro';
 import {
@@ -50,17 +51,15 @@ function ecoCell(row, key) {
 	</ul>
 </nav>
 
-<section id="cat-answer" class="gt-answer gt-answer--refonte" aria-labelledby="cat-answer-title">
-	<div class="gt-answer__copy">
-		<div class="gt-answer__head">
-			<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
-			<h2 id="cat-answer-title" class="gt-answer__title">{meta.shortAnswerTitle}</h2>
-		</div>
-		<div class="gt-answer__body">
-			<p set:html={meta.catAnswer} />
-		</div>
-	</div>
-</section>
+<GuideRxmAnswer
+	title={meta.shortAnswerTitle}
+	titleId="cat-answer-title"
+	html={meta.catAnswer}
+	ctaLabel={meta.hubTableTitle}
+	ctaHref="#phh-hubs"
+	ctaProductHref="#phh-calc"
+	ctaProductLabel={meta.calcTitle}
+/>
 
 <section id="phh-hubs">
 	<h2>{meta.hubTableTitle}</h2>

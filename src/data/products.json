@@ -512,6 +512,32 @@
     ],
     "priceRange": ""
   },
+  "waveshare-esp32-c6-lcd-147": {
+    "id": "waveshare-esp32-c6-lcd-147",
+    "name": "Waveshare ESP32-C6-LCD-1.47",
+    "asin": "B0DHTMYTCY",
+    "amazonSearchQuery": "Waveshare ESP32-C6-LCD-1.47",
+    "image": "/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp",
+    "description": "Carte ESP32-C6 avec écran ST7789 1,47″, LED RGB et USB-C (modèle ESP32-C6-LCD-1.47).",
+    "priceRange": ""
+  },
+  "nous-a1z": {
+    "id": "nous-a1z",
+    "name": "NOUS A1Z",
+    "asin": "B0054PSH0G",
+    "amazonSearchQuery": "NOUS A1Z Zigbee",
+    "image": "/images/products/nous-a1z.webp",
+    "description": "Prise connectée Zigbee 3.0 avec mesure d'énergie et fonction routeur.",
+    "priceRange": ""
+  },
+  "homey-pro-2026-agent": {
+    "id": "homey-pro-2026-agent",
+    "name": "Homey Pro (2026)",
+    "asin": "B0G1ZJHG9Y",
+    "image": "/images/domotique/homey/homey-pro-appareil-dans-boite.webp",
+    "description": "Hub domotique Athom (Zigbee, Matter, Thread).",
+    "priceRange": ""
+  },
   "microbit-v2-go": {
     "id": "microbit-v2-go",
     "name": "BBC micro:bit V2 Go",

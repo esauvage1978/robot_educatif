@@ -189,6 +189,7 @@ Con un cargador USB de 5 V de calidad (1 A suele bastar para un sensor) o una fu
 
 - [Tutorial: sensor de temperatura ESP32 + ESPHome](/es/domotica/esp32-esphome-sensor-temperatura/)
 - [Abrir la puerta del garaje desde el móvil (ESP32 + ESPHome)](/es/domotica/puerta-garaje-smartphone-esp32-esphome/)
+- [Probador de cobertura Zigbee para Homey Pro (ESP32-C6)](/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/)
 - [Instalar Home Assistant en Raspberry Pi 5](/es/domotica/instalar-home-assistant-raspberry-pi-5/)
 - [Domótica para principiantes](/es/domotica/como-empezar/)
 - [Todas las guías](/es/domotica/)

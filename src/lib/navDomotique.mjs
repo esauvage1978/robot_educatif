@@ -105,6 +105,7 @@ const GROUPS = [
 			article('esp32-esphome-capteur-temperature', L('Capteur de température', 'Temperature sensor', 'Temperatursensor', 'Sensore di temperatura', 'Sensor de temperatura', 'Temperatuursensor')),
 			article('projets-esp32-domotique', L('Idées de projets', 'Project ideas', 'Projektideen', 'Idee di progetti', 'Ideas de proyectos', 'Projectideeën')),
 			article('ouvrir-porte-garage-smartphone-esp32-esphome', L('Porte de garage', 'Garage door', 'Garagentor', 'Porta del garage', 'Puerta del garaje', 'Garagedeur')),
+			article('testeur-portee-zigbee-homey-pro-esp32-c6', L('Testeur Zigbee Homey', 'Zigbee range tester', 'Zigbee-Reichweiten-Tester', 'Tester portata Zigbee', 'Probador Zigbee Homey', 'Zigbee-bereiktester')),
 			article('unboxing-kit-electrohobby-esp32', L('Unboxing ElectroHobby', 'ElectroHobby unboxing', 'ElectroHobby ausgepackt', 'Unboxing ElectroHobby', 'Unboxing ElectroHobby', 'ElectroHobby unboxing')),
 		],
 	},

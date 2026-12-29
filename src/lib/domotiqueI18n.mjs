@@ -241,6 +241,13 @@ export const DOMOTIQUE_SLUGS = {
 		it: 'homey-pro-vs-homey-pro-mini',
 		es: 'homey-pro-vs-homey-pro-mini',
 	},
+	'testeur-portee-zigbee-homey-pro-esp32-c6': {
+		en: 'zigbee-range-tester-homey-pro-esp32-c6',
+		de: 'zigbee-reichweiten-tester-homey-pro-esp32-c6',
+		it: 'tester-portata-zigbee-homey-pro-esp32-c6',
+		es: 'probador-cobertura-zigbee-homey-pro-esp32-c6',
+		nl: 'zigbee-bereik-tester-homey-pro-esp32-c6',
+	},
 };
 
 export const DOMOTIQUE_BASE = {

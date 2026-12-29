@@ -1,14 +1,14 @@
 # Audit site 5 axes
 
-Généré : 2026-12-28T08:43:08.942Z
+Généré : 2026-12-29T10:02:47.900Z
 
 | Axe | Statut | Détail |
 |-----|--------|--------|
-| Visuel (RXM) | PASS | 3152/3152 pages OK |
-| SEO | FAIL | 3152/3152 pages OK |
-| Contenu | PASS | 3152/3152 pages OK |
-| Liens & partenaires | PASS | 3152/3152 pages OK |
+| Visuel (RXM) | PASS | 3153/3153 pages OK |
+| SEO | FAIL | 3153/3153 pages OK |
+| Contenu | PASS | 3153/3153 pages OK |
+| Liens & partenaires | PASS | 3153/3153 pages OK |
 
-Pages contenu : 3152 (ignorées : 206)
+Pages contenu : 3153 (ignorées : 207)
 
 Rapport JSON : `dist/audit-5axes-report.json`
