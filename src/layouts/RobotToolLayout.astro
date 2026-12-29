@@ -134,22 +134,9 @@ const breadcrumbJsonLd =
 	];
 
 const shellLang: ToolLang = lang;
+/** Comme GuideArticleLayout : FR /about/, miroirs uk/ca, sinon /en/about/ (pas de page auteur locale DE/ES/IT/NL). */
 const aboutHref =
-	lang === 'fr'
-		? '/about/'
-		: lang === 'de'
-			? '/de/about/'
-			: lang === 'it'
-				? '/it/about/'
-				: lang === 'es'
-					? '/es/about/'
-					: lang === 'nl'
-						? '/nl/about/'
-						: lang === 'uk'
-							? '/uk/about/'
-							: lang === 'ca'
-								? '/ca/about/'
-								: '/en/about/';
+	lang === 'fr' ? '/about/' : lang === 'uk' ? '/uk/about/' : lang === 'ca' ? '/ca/about/' : '/en/about/';
 const authorRole =
 	lang === 'fr'
 		? 'rédaction robots éducatifs'

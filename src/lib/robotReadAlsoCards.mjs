@@ -22,6 +22,16 @@ const THUMB_BY_FR_SLUG = {
 	'buscador-robot-educativo': {
 		default: '/images/models/makeblock-mbot2.webp',
 	},
+	'robot-educativo-menos-de-100-euros': {
+		default: '/images/blog-thumbnails/robot-moins-de-100-euros.webp',
+	},
+	'robot-moins-de-100-euros': {
+		fr: '/images/blog-thumbnails/robot-moins-de-100-euros.webp',
+		default: '/images/blog-thumbnails/robot-moins-de-100-euros.webp',
+	},
+	'educatieve-robots-8-12-jaar': {
+		default: '/images/models/makeblock-mbot-mcore.webp',
+	},
 	'lernroboter-finder': {
 		default: '/images/models/makeblock-mbot2.webp',
 	},

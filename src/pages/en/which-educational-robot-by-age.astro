@@ -2,6 +2,7 @@
 import RobotToolLayout from '../../layouts/RobotToolLayout.astro';
 import RobotAgeQuizToolShell from '../../components/robot-pages/RobotAgeQuizToolShell.astro';
 import { QUIZ_PAGE_EN } from '../../data/robotAgeQuiz.en.mjs';
+import { QUIZ_FAQ_EN } from '../../data/robotAgeQuizFaq.mjs';
 import { ROBOT_TOOL_PATHS } from '../../lib/robotToolPaths.mjs';
 
 const lang = 'en';
@@ -17,6 +18,7 @@ const pubDate = new Date('2026-11-03T00:00:00Z');
 	hubLabel="Buying guides"
 	hubPath="/en/best-programmable-robot-for-kids/"
 	heroImage="/images/models/makeblock-mbot2.webp"
+	faqSchema={QUIZ_FAQ_EN}
 >
 	<RobotAgeQuizToolShell lang={lang} />
 </RobotToolLayout>

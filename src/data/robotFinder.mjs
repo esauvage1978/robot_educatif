@@ -221,15 +221,25 @@ const PAGE_DE = {
 	guidesTitle: 'Weiterlesen',
 	guidesIntro: 'Zum Auswählen der Shortlist; die Ratgeber erklären Aufbau, Software und Preise.',
 	guideLinks: PAGE_EN.guideLinks,
-	faq: PAGE_EN.faq.map((f, i) =>
-		i === 0
-			? { question: 'Sind die Preise live?', answer: 'Nein — Richtwerte aus 2026. Vor dem Kauf beim Händler prüfen.' }
-			: i === 1
-				? { question: 'Scratch oder Python?', answer: 'Scratch-Blöcke ab ca. 8 Jahren; Python-Text ab 10–11 Jahren.' }
-				: i === 2
-					? { question: 'Finder vs. Quiz?', answer: 'Quiz = schnell. Finder für Budget, Sprache oder Schulbetrieb.' }
-					: f,
-	),
+	faq: [
+		{
+			question: 'Sind die Preise live?',
+			answer: 'Nein — Richtwerte aus 2026. Vor dem Kauf beim Händler prüfen.',
+		},
+		{
+			question: 'Scratch oder Python?',
+			answer: 'Scratch-Blöcke ab ca. 8 Jahren; Python-Text ab 10–11 Jahren.',
+		},
+		{
+			question: 'Finder vs. Quiz?',
+			answer: 'Quiz = schnell. Finder für Budget, Sprache oder Schulbetrieb.',
+		},
+		{
+			question: 'Fehlt ein Roboter?',
+			answer:
+				'Hier erscheinen nur Modelle, die wir dokumentieren. Erweitere die Filter oder öffne den Überblick 2026.',
+		},
+	],
 };
 
 const PAGE_ES = {
@@ -894,9 +904,9 @@ const FINDER_READ_ALSO = {
 			image: '/images/models/makeblock-mbot2.webp',
 		},
 		{
-			href: '/es/buscador-robot-educativo/',
-			title: 'Comparador educativo',
-			image: '/images/models/makeblock-mbot2.webp',
+			href: '/es/robot-educativo-menos-de-100-euros/',
+			title: 'Robots por menos de 100 €',
+			image: '/images/blog-thumbnails/robot-moins-de-100-euros.webp',
 		},
 		{
 			href: '/es/robot-programable-8-anos/',
@@ -916,9 +926,9 @@ const FINDER_READ_ALSO = {
 			image: '/images/models/makeblock-mbot2.webp',
 		},
 		{
-			href: '/nl/educatieve-robot-kiezer/',
-			title: 'Robot zoekhulp',
-			image: '/images/models/makeblock-mbot2.webp',
+			href: '/nl/educatieve-robots-8-12-jaar/',
+			title: 'Educatieve robots 8–12 jaar',
+			image: '/images/models/makeblock-mbot-mcore.webp',
 		},
 	],
 };

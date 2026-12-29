@@ -175,8 +175,7 @@ const FR_SHELLS = {
 		answerCta: 'Parcourir les schémas',
 		libraryTitle: 'Bibliothèque SVG',
 		conclusionTitle: 'Notre conclusion',
-		conclusionHtml:
-			'Téléchargez les SVG pour une séance, puis croisez avec le tableau de réglages mBot2 si vous calibrez les capteurs en classe.',
+		conclusionHtml: 'Téléchargez les SVG pour une séance, puis croisez-les avec le ',
 		readAlsoTitle: 'À lire aussi',
 		readAlso: [
 			{

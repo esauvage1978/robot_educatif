@@ -2,6 +2,7 @@
 import RobotToolLayout from '../layouts/RobotToolLayout.astro';
 import RobotAgeQuizToolShell from '../components/robot-pages/RobotAgeQuizToolShell.astro';
 import { QUIZ_PAGE } from '../data/robotAgeQuiz.mjs';
+import { QUIZ_FAQ_FR } from '../data/robotAgeQuizFaq.mjs';
 
 const pubDate = new Date('2026-11-03T00:00:00Z');
 ---
@@ -13,6 +14,7 @@ const pubDate = new Date('2026-11-03T00:00:00Z');
 	articlePath="/outil-quel-robot-enfant/"
 	hubLabel="Guides d'achat"
 	hubPath="/meilleur-robot-programmable-enfant-2026/"
+	faqSchema={QUIZ_FAQ_FR}
 >
 	<RobotAgeQuizToolShell lang="fr" />
 </RobotToolLayout>
