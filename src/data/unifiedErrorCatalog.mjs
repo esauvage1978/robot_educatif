@@ -486,6 +486,23 @@ const ERROR_CODE_FR_EN = {
 	'Ultrason 0 / 400 cm': 'Ultrasonic stuck at 0 or 400 cm',
 };
 
+const ERROR_CODE_FR_NL = {
+	'LED rouge fixe / bootloop': 'Vaste rode LED / opstartlus',
+	'Port COM invisible': 'COM-poort niet zichtbaar',
+};
+
+const ERROR_CODE_FR_DE = {
+	'LED rouge fixe / bootloop': 'Feste rote LED / Boot-Schleife',
+};
+
+const ERROR_CODE_FR_IT = {
+	'LED rouge fixe / bootloop': 'LED rossa fissa / riavvio in loop',
+};
+
+const ERROR_CODE_FR_ES = {
+	'LED rouge fixe / bootloop': 'LED rojo fijo / bucle de arranque',
+};
+
 export function pickLocalized(value, lang) {
 	if (value == null) return '';
 	if (typeof value === 'object') {
@@ -543,6 +560,10 @@ const costI18n = (fr) => ({
 
 export function errorCodeForLang(code, lang) {
 	if (lang === 'fr') return code;
+	if (lang === 'nl' && ERROR_CODE_FR_NL[code]) return ERROR_CODE_FR_NL[code];
+	if (lang === 'de' && ERROR_CODE_FR_DE[code]) return ERROR_CODE_FR_DE[code];
+	if (lang === 'it' && ERROR_CODE_FR_IT[code]) return ERROR_CODE_FR_IT[code];
+	if (lang === 'es' && ERROR_CODE_FR_ES[code]) return ERROR_CODE_FR_ES[code];
 	return ERROR_CODE_FR_EN[code] ?? code;
 }
 
