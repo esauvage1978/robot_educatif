@@ -54,6 +54,7 @@ const guideTemplate = guideTemplateFor(articleSlug);
 		faqSchema={remarkPluginFrontmatter?.faqSchema}
 		minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}
 		hideHeroMedia={Boolean(findMbot2SeriesPage(Astro.url.pathname)) || /\bclass=["'][^"']*gt-answer\b|id=["']cat-answer["']/.test(rawBody)}
+		articleTheme={post.data.articleTheme}
 	>
 		<Content />
 	</BlogPost>

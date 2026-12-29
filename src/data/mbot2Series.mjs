@@ -519,11 +519,15 @@ for (const lang of MBOT2_SERIES_LANGS) {
 	MBOT2_SERIES_PROGRAMS.forEach((program, index) => BY_PATH.set(mbot2ProgramPath(program, lang), { lang, index }));
 }
 
+const MIRROR_LANG = { uk: 'en', ca: 'en', 'fr-ca': 'fr' };
+
 /** Retrouve la page de la série à partir d'un chemin, avec ou sans préfixe de base. */
 export function findMbot2SeriesPage(pathname) {
 	const parts = String(pathname || '').replace(/index\.html$/, '').split('/').filter(Boolean);
 	const slug = parts.at(-1);
 	if (!slug) return undefined;
-	const lang = parts.at(-2);
-	return BY_PATH.get(`/${lang}/${slug}/`) ?? BY_PATH.get(`/${slug}/`);
+	const rawLang = parts.length > 1 ? parts.at(-2) : 'fr';
+	const lang = MIRROR_LANG[rawLang] ?? rawLang;
+	if (!MBOT2_SERIES_LANGS.includes(lang)) return undefined;
+	return BY_PATH.get(lang === 'fr' ? `/${slug}/` : `/${lang}/${slug}/`);
 }

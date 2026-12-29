@@ -19,6 +19,8 @@ interface Props {
 	ctaHref: string;
 	ctaProductHref?: string;
 	ctaProductLabel?: string;
+	/** Pilier et pages avec CTA ailleurs : masquer le bouton jaune pleine largeur. */
+	showCta?: boolean;
 }
 
 const {
@@ -30,6 +32,7 @@ const {
 	ctaHref,
 	ctaProductHref,
 	ctaProductLabel,
+	showCta = true,
 } = Astro.props;
 
 const ctaHash = ctaHref.startsWith('#');
@@ -75,6 +78,7 @@ const resolvedCta = ctaHash ? ctaHref : withBase(ctaHref);
 			)}
 		</div>
 	</div>
+	{showCta && (
 	<div class="gt-answer__ctas">
 		{ctaProductHref && ctaProductLabel && (
 			<a
@@ -89,4 +93,5 @@ const resolvedCta = ctaHash ? ctaHref : withBase(ctaHref);
 			{ctaLabel} <GuideIcon name="arrow" size={18} />
 		</a>
 	</div>
+	)}
 </section>

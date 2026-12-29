@@ -35,8 +35,8 @@ const { src, alt, width, height, caption, maxWidth = width } = Astro.props;
 	.article-figure img,
 	.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .article-figure img {
 		display: block;
-		width: 100%;
-		max-width: 100%;
+		width: auto;
+		max-width: min(100%, var(--article-figure-max));
 		box-sizing: border-box;
 		height: auto;
 		max-height: none;

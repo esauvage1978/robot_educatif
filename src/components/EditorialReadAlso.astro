@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import GtReadAlsoRxm from './guide-rxm/GtReadAlsoRxm.astro';
 import { READ_ALSO_HEADING, detectContentLang, MAILLAGE_EXCLUDE_PATHS, isPartnerHubPath } from '../lib/maillageLocales.mjs';
+import { mbot2SeriesReadAlsoLinks } from '../lib/mbot2SeriesExtras.mjs';
 import { isInvalidAnchorTitle, humanizeUrlPath, normalizeMaillageHref } from '../lib/maillagePageTitles.mjs';
 import { resolveRelatedThumbs } from '../lib/sidebarRelatedThumb';
 import { withBase } from '../lib/siteUrl';
@@ -25,7 +26,8 @@ if (MAILLAGE_EXCLUDE_PATHS.has(path) || isPartnerHubPath(path)) {
 	return null;
 }
 
-const rawPlan = (planData.outbound?.[path] ?? []) as Link[];
+const mbot2Only = mbot2SeriesReadAlsoLinks(path);
+const rawPlan = mbot2Only ? [] : ((planData.outbound?.[path] ?? []) as Link[]);
 const seen = new Set<string>();
 const merged: Link[] = [];
 
@@ -38,6 +40,9 @@ function pushLink(link: Link) {
 	merged.push({ href, title });
 }
 
+if (mbot2Only) {
+	for (const link of mbot2Only) pushLink(link);
+}
 for (const link of supplementalLinks) pushLink(link);
 for (const link of rawPlan) pushLink(link);
 
