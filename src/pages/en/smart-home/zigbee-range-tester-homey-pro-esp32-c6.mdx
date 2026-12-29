@@ -14,6 +14,8 @@ faqSchema:
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
+import ProductBoxGrid from '../../../components/ProductBoxGrid.astro';
+import GtReadAlsoRxm from '../../../components/guide-rxm/GtReadAlsoRxm.astro';
 
 export const IMG = '/images/domotique/zigbee-tester-homey/';
 export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
@@ -27,18 +29,16 @@ export const Photo = ({src, alt, caption, portrait, landscape, max}) => (
 
 *Also available in [French](/domotique/testeur-portee-zigbee-homey-pro-esp32-c6/).*
 
-> **Direct answer (December 2026)** — **Waveshare ESP32-C6-LCD-1.47** board as a **Zigbee End Device** on **Homey Pro**: active requests to the parent, **RSSI** and **LQI** on the screen, walk around the house on a power bank. Protocol **Zigbee 3.0**; coordinator **Homey Pro**. Board + power bank budget (often about $45–85 / £35–70 excluding Homey). **Verdict**: a field tool for placing sensors and routers.
-
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>The <strong>Waveshare ESP32-C6-LCD-1.47</strong> board joins the <strong>Homey Pro</strong> <strong>Zigbee</strong> network as an end device: every two seconds, a <strong>Node Descriptor</strong> request to the parent shows <strong>RSSI</strong> and <strong>LQI</strong> on the ST7789 screen. Raw spectrum readings that confuse silence with being out of range are no longer enough: you test the <em>real</em> link with your mesh. [Source code (ZIP)](/downloads/esp32c6_homey_zigbee_tester_src.zip) with Arduino 3.3.12 included.</p>
+<p>The <strong>Waveshare ESP32-C6-LCD-1.47</strong> board joins your <strong>Homey Pro</strong> <strong>Zigbee</strong> network as an end device. Every two seconds, a <strong>Node Descriptor</strong> request to its parent refreshes <strong>RSSI</strong> and <strong>LQI</strong> on the ST7789 display, so you measure your real mesh link—not just 2.4 GHz noise. With a USB-C power bank you can walk the house at sensor height. Arduino 3.3.12 firmware and the [source archive (ZIP)](/downloads/esp32c6_homey_zigbee_tester_src.zip) are included; budget mainly for the board and power bank (often tens of dollars or pounds, excluding the Homey hub).</p>
 </div><div class="ans-i"><img src="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp" alt="Zigbee tester next to the Homey Pro, EXCELLENT signal" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Key points to remember</h2>
-<p class="gt-section-intro">Three landmarks before you flash the board or walk around the house.</p>
+<p class="gt-section-intro">Before you flash the firmware or walk the house, keep these three ideas in mind.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Real parent link</h3><p class="gt-point__text">RSSI + LQI on the link with the coordinator or a router, not 2.4 GHz noise.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Active requests</h3><p class="gt-point__text">Without a periodic ping, the neighbour table can show stale values.</p></div>
@@ -105,46 +105,47 @@ All components are on the board. This pinout was already checked visually with t
 
 The screen is initialised with `init(172, 320)`, then `setRotation(1)` switches it to landscape, so **320 × 172 pixels**. This firmware does not use Wi-Fi or the microSD reader.
 
-### Recommended hardware (affiliate)
+### Recommended hardware
 
-<ProductBox
-  lang="en"
-  productId="esp32-c6-devkitc"
-  asin="B0F18J6G4C"
-  name="Waveshare ESP32-C6-LCD-1.47"
-  searchQuery="Waveshare ESP32-C6-LCD-1.47"
-  image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
-  description="Board used in this tutorial: ESP32-C6, 1.47″ ST7789 screen, RGB LED, and USB-C. The Amazon link targets this model (ASIN B0F18J6G4C), not the bare DevKitC."
-  pros={['Built-in screen and RGB LED', 'Zigbee End Device under Arduino 3.3.12', 'Portable on a power bank']}
-  cons={['Alternative: ESP32-C6-DevKitC-1 (ASIN B0C8HL2X9K) with no screen — different firmware', 'Arduino required, not ESPHome']}
-  badge="Project board"
-  position={1}
-/>
-
-<ProductBox
-  lang="en"
-  productId="homey-pro-2026-agent"
-  name="Homey Pro (2026)"
-  asin="B0G1ZJHG9Y"
-  image="/images/models/homey-pro-2026.webp"
-  description="Zigbee 3.0 coordinator used for the field measurements in this article."
-  pros={['Zigbee, Matter, and Thread built in', 'Zigbee developer tools', 'Local Flows']}
-  cons={['Hub budget is separate', 'No RJ45 socket without an adapter']}
-  officialUrl="https://homey.app/en-us/homey-pro/"
-  position={2}
-/>
-
-<ProductBox
-  lang="en"
-  productId="nous-a1z"
-  name="NOUS A1Z (Zigbee router plug)"
-  searchQuery="NOUS A1Z Zigbee"
-  image="/images/products/nous-a1z.webp"
-  description="Example of an always-on Zigbee plug to extend the mesh if a room stays FAIBLE."
-  pros={['Zigbee router function', 'W/kWh measurement', 'Compact']}
-  cons={['Check the Schuko format', 'Not tested on this exact walk']}
-  position={3}
-/>
+<ProductBoxGrid lang="en">
+  <ProductBox
+    lang="en"
+    layout="pick"
+    productId="esp32-c6-devkitc"
+    asin="B0F18J6G4C"
+    name="Waveshare ESP32-C6-LCD-1.47"
+    searchQuery="Waveshare ESP32-C6-LCD-1.47"
+    image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
+    description="Board used in this tutorial: ESP32-C6, 1.47″ ST7789 screen, RGB LED, and USB-C."
+    pros={['Built-in screen and RGB LED', 'Zigbee end device on Arduino 3.3.12', 'Portable on a power bank']}
+    cons={['Arduino firmware required (not ESPHome)', 'Display required for this project']}
+    badge="Project board"
+  />
+  <ProductBox
+    lang="en"
+    layout="pick"
+    productId="homey-pro-2026-agent"
+    name="Homey Pro (2026)"
+    asin="B0G1ZJHG9Y"
+    image="/images/domotique/homey/homey-pro-appareil-dans-boite.webp"
+    description="Zigbee 3.0 coordinator used for the field measurements in this article."
+    pros={['Zigbee, Matter, and Thread built in', 'Zigbee developer tools', 'Local Flows']}
+    cons={['Hub budget is separate', 'No RJ45 socket without an adapter']}
+    officialUrl="https://homey.app/en-us/homey-pro/"
+  />
+  <ProductBox
+    lang="en"
+    layout="pick"
+    productId="nous-a1z"
+    name="NOUS A1Z (Zigbee router plug)"
+    asin="B0CP9Q8V7G"
+    searchQuery="NOUS A1Z Zigbee"
+    image="/images/products/nous-a1z.webp"
+    description="Example of an always-on Zigbee plug to extend the mesh if a room stays FAIBLE."
+    pros={['Zigbee router function', 'W/kWh measurement', 'Compact']}
+    cons={['Check the Schuko format', 'Not tested on this exact walk']}
+  />
+</ProductBoxGrid>
 
 ## 3. Modular software architecture
 
@@ -431,12 +432,19 @@ Homey then showed **Unknown Zigbee device added**, because no compatible Homey a
 
 The walk was done with the tester powered by a RAVPower power bank. On every measurement photo, the tester was on channel **CH 20**, network **PAN ID 0x63B9**, and talking directly to the coordinator: **Parent 0x0000 (Homey)**.
 
-| Location | RSSI | LQI | Quality shown | Interpretation |
-| --- | --- | --- | --- | --- |
-| Next to the Homey Pro, on a RAVPower power bank | **−42 to −44 dBm** | **183–193** | **EXCELLENT** | Strong link, reference measurement |
-| Upstairs, directly above the Homey Pro | **−60 dBm** | **102** | **STABLE** | Usable link, attenuated by the floor |
-| Farther into the house | **−74 dBm** | **30** | **FAIBLE** | Fragile link |
-| At the edge of range | **−84 dBm** | **0** | **FAIBLE** | Plan a Zigbee router smart plug upstream |
+<div class="tableau empile">
+<table>
+<thead>
+<tr><th scope="col">Location</th><th scope="col">RSSI</th><th scope="col">LQI</th><th scope="col">Quality shown</th><th scope="col">Interpretation</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row" data-label="Location"><span class="td-val">Next to the Homey Pro, on a RAVPower power bank</span></th><td data-label="RSSI"><span class="td-val"><strong>−42 to −44 dBm</strong></span></td><td data-label="LQI"><span class="td-val"><strong>183–193</strong></span></td><td data-label="Quality shown"><span class="td-val"><strong>EXCELLENT</strong></span></td><td data-label="Interpretation"><span class="td-val">Strong link, reference measurement</span></td></tr>
+<tr><th scope="row" data-label="Location"><span class="td-val">Upstairs, directly above the Homey Pro</span></th><td data-label="RSSI"><span class="td-val"><strong>−60 dBm</strong></span></td><td data-label="LQI"><span class="td-val"><strong>102</strong></span></td><td data-label="Quality shown"><span class="td-val"><strong>STABLE</strong></span></td><td data-label="Interpretation"><span class="td-val">Usable link, attenuated by the floor</span></td></tr>
+<tr><th scope="row" data-label="Location"><span class="td-val">Farther into the house</span></th><td data-label="RSSI"><span class="td-val"><strong>−74 dBm</strong></span></td><td data-label="LQI"><span class="td-val"><strong>30</strong></span></td><td data-label="Quality shown"><span class="td-val"><strong>FAIBLE</strong></span></td><td data-label="Interpretation"><span class="td-val">Fragile link</span></td></tr>
+<tr><th scope="row" data-label="Location"><span class="td-val">At the edge of range</span></th><td data-label="RSSI"><span class="td-val"><strong>−84 dBm</strong></span></td><td data-label="LQI"><span class="td-val"><strong>0</strong></span></td><td data-label="Quality shown"><span class="td-val"><strong>FAIBLE</strong></span></td><td data-label="Interpretation"><span class="td-val">Plan a Zigbee router smart plug upstream</span></td></tr>
+</tbody>
+</table>
+</div>
 
 **Next to the Homey Pro.** Two successive readings gave −44 dBm / LQI 183 and −42 dBm / LQI 193. Small variations in the same place are normal.
 
@@ -481,8 +489,11 @@ These values are one-off readings from this house. Walls, floors, board orientat
 </div>
 </section>
 
-## Going further
-
-<div class="ac-grid"><a href="/en/smart-home/esp32-smart-home-project-ideas/"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>ESP32 + ESPHome projects hub</h3></a><a href="/en/esp32-esphome-homey-pro-getting-started/"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>First steps with ESP32 and Homey Pro</h3></a><a href="/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/"><img src="/images/blog-thumbnails/protocoles-domotique-zigbee-wifi-thread-matter.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Zigbee, Thread, Matter: which one to choose?</h3></a></div>
-
-Amazon links on this page go through our affiliate <a href="/go/az-fr-11e25c280d/">/go/</a> URLs.
+<GtReadAlsoRxm
+  title="Going further"
+  cards={[
+    { href: '/en/smart-home/esp32-smart-home-project-ideas/', title: 'ESP32 + ESPHome projects hub', image: '/images/illustrations/projets-esp32-domotique.webp' },
+    { href: '/en/esp32-esphome-homey-pro-getting-started/', title: 'First steps with ESP32 and Homey Pro', image: '/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp' },
+    { href: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/', title: 'Zigbee, Thread, Matter: which one to choose?', image: '/images/blog-thumbnails/protocoles-domotique-zigbee-wifi-thread-matter.webp' },
+  ]}
+/>

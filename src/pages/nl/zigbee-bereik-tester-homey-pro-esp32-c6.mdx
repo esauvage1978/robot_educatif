@@ -15,6 +15,8 @@ faqSchema:
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
+import ProductBoxGrid from '../../components/ProductBoxGrid.astro';
+import GtReadAlsoRxm from '../../components/guide-rxm/GtReadAlsoRxm.astro';
 
 export const IMG = '/images/domotique/zigbee-tester-homey/';
 export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
@@ -28,18 +30,16 @@ export const Photo = ({src, alt, caption, portrait, landscape, max}) => (
 
 *Ook in het [Frans](/domotique/testeur-portee-zigbee-homey-pro-esp32-c6/).*
 
-> **Direct antwoord (december 2026)** — Bord **Waveshare ESP32-C6-LCD-1.47** als **Zigbee End Device** op **Homey Pro**: actieve verzoeken naar de parent, **RSSI** en **LQI** op het scherm, rondgang door het huis op een powerbank. Protocol **Zigbee 3.0**; coördinator **Homey Pro**. Budget bord + powerbank (vaak ~40–80 € zonder Homey). **Oordeel**: veldgereedschap om sensoren en routers te plaatsen.
-
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Het antwoord in 30 seconden</h2>
-<p>Het bord <strong>Waveshare ESP32-C6-LCD-1.47</strong> treedt toe tot het <strong>Zigbee</strong>-netwerk van de <strong>Homey Pro</strong> als eindapparaat: elke twee seconden toont een <strong>Node Descriptor</strong>-verzoek naar de parent <strong>RSSI</strong> en <strong>LQI</strong> op het ST7789-scherm. Klaar met het ruwe spectrum dat stilte en buiten bereik door elkaar haalt: u test de <em>echte</em> verbinding met uw mesh. [Broncode (ZIP)](/downloads/esp32c6_homey_zigbee_tester_src.zip) met Arduino 3.3.12 inbegrepen.</p>
+<p>Het bord <strong>Waveshare ESP32-C6-LCD-1.47</strong> treedt toe tot het <strong>Zigbee</strong>-netwerk van uw <strong>Homey Pro</strong> als eindapparaat. Elke twee seconden werkt een <strong>Node Descriptor</strong>-verzoek naar de parent <strong>RSSI</strong> en <strong>LQI</strong> bij op het ST7789-scherm: u meet de echte verbinding van uw mesh, niet alleen de 2,4 GHz-ruis. Met een USB-C-powerbank loopt u het huis rond op sensorhoogte. De Arduino 3.3.12-firmware en het [bronarchief (ZIP)](/downloads/esp32c6_homey_zigbee_tester_src.zip) zijn inbegrepen; reken vooral op de prijs van het bord en een powerbank (vaak enkele tientallen euro's zonder Homey-hub).</p>
 </div><div class="ans-i"><img src="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp" alt="Zigbee-tester naast de Homey Pro, signaal EXCELLENT" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">De kernpunten om te onthouden</h2>
-<p class="gt-section-intro">Drie ankers voordat u flasht of het huis rondloopt.</p>
+<p class="gt-section-intro">Voordat u de firmware flasht of het huis rondloopt, houd deze drie ideeën in gedachten.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Echte parent-link</h3><p class="gt-point__text">RSSI + LQI op de verbinding met de coördinator of een router, niet de 2,4 GHz-ruis.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Actieve verzoeken</h3><p class="gt-point__text">Zonder periodieke ping kan de burentabel oude waarden tonen.</p></div>
@@ -104,46 +104,47 @@ Alle onderdelen zitten op het bord. Deze pinbezetting is al visueel gecontroleer
 
 Het scherm wordt geïnitialiseerd met `init(172, 320)`, daarna zet `setRotation(1)` het in landschap, dus **320 × 172 pixels**. Wifi en de microSD-lezer worden door deze firmware niet gebruikt.
 
-### Aanbevolen materiaal (affiliate)
+### Aanbevolen materiaal
 
-<ProductBox
-  productId="esp32-c6-devkitc"
-  asin="B0F18J6G4C"
-  name="Waveshare ESP32-C6-LCD-1.47"
-  searchQuery="Waveshare ESP32-C6-LCD-1.47"
-  image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
-  description="Bord van de tutorial: ESP32-C6, ST7789-scherm 1,47″, RGB-led en USB-C. De Amazon-link mikt op dit model (ASIN B0F18J6G4C), niet op de kale DevKitC."
-  pros={['Scherm en RGB-led geïntegreerd', 'Zigbee End Device onder Arduino 3.3.12', 'Draagbaar op de powerbank']}
-  cons={['Alternatief: ESP32-C6-DevKitC-1 (ASIN B0C8HL2X9K) zonder scherm — andere firmware', 'Arduino vereist, geen ESPHome']}
-  badge="Bord van het project"
-  lang="nl"
-  position={1}
-/>
-
-<ProductBox
-  productId="homey-pro-2026-agent"
-  name="Homey Pro (2026)"
-  asin="B0G1ZJHG9Y"
-  image="/images/models/homey-pro-2026.webp"
-  description="Zigbee 3.0-coördinator gebruikt voor de veldmetingen van dit artikel."
-  pros={['Zigbee, Matter, Thread ingebouwd', 'Zigbee-ontwikkelaarstools', 'Lokale Flows']}
-  cons={['Hubbudget apart', 'Geen RJ45-aansluiting zonder adapter']}
-  officialUrl="https://homey.app/nl-nl/homey-pro/"
-  lang="nl"
-  position={2}
-/>
-
-<ProductBox
-  productId="nous-a1z"
-  name="NOUS A1Z (Zigbee-routerstekker)"
-  searchQuery="NOUS A1Z Zigbee"
-  image="/images/products/nous-a1z.webp"
-  description="Voorbeeld van een always-on Zigbee-stekker om de mesh uit te breiden als een kamer op FAIBLE blijft."
-  pros={['Zigbee-routerfunctie', 'Meting W/kWh', 'Compact']}
-  cons={['Schuko-formaat controleren', 'Niet getest op dit precieze parcours']}
-  lang="nl"
-  position={3}
-/>
+<ProductBoxGrid lang="nl">
+  <ProductBox
+    lang="nl"
+    layout="pick"
+    productId="esp32-c6-devkitc"
+    asin="B0F18J6G4C"
+    name="Waveshare ESP32-C6-LCD-1.47"
+    searchQuery="Waveshare ESP32-C6-LCD-1.47"
+    image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
+    description="Bord van de tutorial: ESP32-C6, ST7789-scherm 1,47″, RGB-led en USB-C."
+    pros={['Scherm en RGB-led geïntegreerd', 'Zigbee End Device onder Arduino 3.3.12', 'Draagbaar op de powerbank']}
+    cons={['Arduino-firmware vereist (geen ESPHome)', 'Scherm onmisbaar voor dit project']}
+    badge="Bord van het project"
+  />
+  <ProductBox
+    lang="nl"
+    layout="pick"
+    productId="homey-pro-2026-agent"
+    name="Homey Pro (2026)"
+    asin="B0G1ZJHG9Y"
+    image="/images/domotique/homey/homey-pro-appareil-dans-boite.webp"
+    description="Zigbee 3.0-coördinator gebruikt voor de veldmetingen van dit artikel."
+    pros={['Zigbee, Matter, Thread ingebouwd', 'Zigbee-ontwikkelaarstools', 'Lokale Flows']}
+    cons={['Hubbudget apart', 'Geen RJ45-aansluiting zonder adapter']}
+    officialUrl="https://homey.app/nl-nl/homey-pro/"
+  />
+  <ProductBox
+    lang="nl"
+    layout="pick"
+    productId="nous-a1z"
+    name="NOUS A1Z (Zigbee-routerstekker)"
+    asin="B0CP9Q8V7G"
+    searchQuery="NOUS A1Z Zigbee"
+    image="/images/products/nous-a1z.webp"
+    description="Voorbeeld van een always-on Zigbee-stekker om de mesh uit te breiden als een kamer op FAIBLE blijft."
+    pros={['Zigbee-routerfunctie', 'Meting W/kWh', 'Compact']}
+    cons={['Schuko-formaat controleren', 'Niet getest op dit precieze parcours']}
+  />
+</ProductBoxGrid>
 
 ## 3. Modulaire softwarearchitectuur
 
@@ -430,12 +431,19 @@ Homey toonde daarna **Onbekend Zigbee-apparaat toegevoegd**, omdat er geen compa
 
 Het parcours is gelopen met de tester gevoed door een RAVPower-powerbank. Op alle meetfoto’s stond de tester op kanaal **CH 20**, netwerk **PAN ID 0x63B9**, en communiceerde hij rechtstreeks met de coördinator: **Parent 0x0000 (Homey)**.
 
-| Locatie | RSSI | LQI | Getoonde kwaliteit | Interpretatie |
-| --- | --- | --- | --- | --- |
-| Naast de Homey Pro, op RAVPower-powerbank | **−42 tot −44 dBm** | **183–193** | **EXCELLENT** | Sterke verbinding, referentiemeting |
-| Op de 1e verdieping, recht boven de Homey Pro | **−60 dBm** | **102** | **STABLE** | Bruikbare verbinding, gedempt door de vloer |
-| Verder in huis | **−74 dBm** | **30** | **FAIBLE** | Kwetsbare verbinding |
-| Aan de rand van het bereik | **−84 dBm** | **0** | **FAIBLE** | Voorzie stroomopwaarts een Zigbee-routerstekker |
+<div class="tableau empile">
+<table>
+<thead>
+<tr><th scope="col">Locatie</th><th scope="col">RSSI</th><th scope="col">LQI</th><th scope="col">Getoonde kwaliteit</th><th scope="col">Interpretatie</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row" data-label="Locatie"><span class="td-val">Naast de Homey Pro, op RAVPower-powerbank</span></th><td data-label="RSSI"><span class="td-val"><strong>−42 tot −44 dBm</strong></span></td><td data-label="LQI"><span class="td-val"><strong>183–193</strong></span></td><td data-label="Getoonde kwaliteit"><span class="td-val"><strong>EXCELLENT</strong></span></td><td data-label="Interpretatie"><span class="td-val">Sterke verbinding, referentiemeting</span></td></tr>
+<tr><th scope="row" data-label="Locatie"><span class="td-val">Op de 1e verdieping, recht boven de Homey Pro</span></th><td data-label="RSSI"><span class="td-val"><strong>−60 dBm</strong></span></td><td data-label="LQI"><span class="td-val"><strong>102</strong></span></td><td data-label="Getoonde kwaliteit"><span class="td-val"><strong>STABLE</strong></span></td><td data-label="Interpretatie"><span class="td-val">Bruikbare verbinding, gedempt door de vloer</span></td></tr>
+<tr><th scope="row" data-label="Locatie"><span class="td-val">Verder in huis</span></th><td data-label="RSSI"><span class="td-val"><strong>−74 dBm</strong></span></td><td data-label="LQI"><span class="td-val"><strong>30</strong></span></td><td data-label="Getoonde kwaliteit"><span class="td-val"><strong>FAIBLE</strong></span></td><td data-label="Interpretatie"><span class="td-val">Kwetsbare verbinding</span></td></tr>
+<tr><th scope="row" data-label="Locatie"><span class="td-val">Aan de rand van het bereik</span></th><td data-label="RSSI"><span class="td-val"><strong>−84 dBm</strong></span></td><td data-label="LQI"><span class="td-val"><strong>0</strong></span></td><td data-label="Getoonde kwaliteit"><span class="td-val"><strong>FAIBLE</strong></span></td><td data-label="Interpretatie"><span class="td-val">Voorzie stroomopwaarts een Zigbee-routerstekker</span></td></tr>
+</tbody>
+</table>
+</div>
 
 **Naast de Homey Pro.** Twee opeenvolgende metingen gaven −44 dBm / LQI 183 en −42 dBm / LQI 193. Kleine schommelingen op dezelfde plek zijn normaal.
 
@@ -480,8 +488,11 @@ Deze waarden zijn momentopnamen van dit huis. Muren, vloeren, de oriëntatie van
 </div>
 </section>
 
-## Verder lezen
-
-<div class="ac-grid"><a href="/nl/smart-home/esp32-projects/"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Hub ESP32-projecten</h3></a><a href="/nl/eerste-stappen-esp32-esphome-homey-pro/"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Eerste stappen ESP32 met Homey Pro</h3></a><a href="/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/"><img src="/images/blog-thumbnails/protocoles-domotique-zigbee-wifi-thread-matter.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Zigbee, Thread, Matter: welke kiezen?</h3></a></div>
-
-Sommige Amazon-links op deze pagina zijn affiliatelinks. Bij een aankoop via deze links kan Robot Éducatif een commissie ontvangen, zonder extra kosten voor u.
+<GtReadAlsoRxm
+  title="Verder lezen"
+  cards={[
+    { href: '/nl/smart-home/esp32-projects/', title: 'Hub ESP32-projecten', image: '/images/illustrations/projets-esp32-domotique.webp' },
+    { href: '/nl/eerste-stappen-esp32-esphome-homey-pro/', title: 'Eerste stappen ESP32 met Homey Pro', image: '/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp' },
+    { href: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/', title: 'Zigbee, Thread, Matter: welke kiezen?', image: '/images/blog-thumbnails/protocoles-domotique-zigbee-wifi-thread-matter.webp' },
+  ]}
+/>
