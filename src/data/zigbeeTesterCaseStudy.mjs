@@ -63,11 +63,16 @@ export function classifyLinkQuality(rssi, lqi) {
 	return 'weak';
 }
 
-/** RSSI-only colour for floor-plan badges (legend = RSSI). */
+/** RSSI tier colours for plan badges (light fill + accent border) and legend dots. */
+export function rssiBadgeTheme(rssi) {
+	if (rssi > -70) return { bg: '#dcfce7', border: '#15803d' };
+	if (rssi >= -82) return { bg: '#ffedd5', border: '#c2410c' };
+	return { bg: '#fee2e2', border: '#b91c1c' };
+}
+
+/** Legend dot colour (= badge border). */
 export function rssiColor(rssi) {
-	if (rssi > -70) return '#15803d';
-	if (rssi >= -82) return '#d97706';
-	return '#b91c1c';
+	return rssiBadgeTheme(rssi).border;
 }
 
 /** @param {FloorId} floor */

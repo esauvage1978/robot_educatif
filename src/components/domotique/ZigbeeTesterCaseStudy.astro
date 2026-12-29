@@ -36,6 +36,12 @@ function qualityLabel(id: string) {
 		<p class="zcs-table-block__floor">{L.floorGround}</p>
 		<div class="zcs-table-scroll">
 			<table class="zcs-table">
+				<colgroup>
+					<col class="zcs-col zcs-col--room" />
+					<col class="zcs-col zcs-col--rssi" />
+					<col class="zcs-col zcs-col--lqi" />
+					<col class="zcs-col zcs-col--quality" />
+				</colgroup>
 				<thead>
 					<tr>
 						<th scope="col">{L.colRoom}</th>
@@ -68,6 +74,12 @@ function qualityLabel(id: string) {
 		<p class="zcs-table-block__floor">{L.floorUpper}</p>
 		<div class="zcs-table-scroll">
 			<table class="zcs-table">
+				<colgroup>
+					<col class="zcs-col zcs-col--room" />
+					<col class="zcs-col zcs-col--rssi" />
+					<col class="zcs-col zcs-col--lqi" />
+					<col class="zcs-col zcs-col--quality" />
+				</colgroup>
 				<thead>
 					<tr>
 						<th scope="col">{L.colRoom}</th>
@@ -98,8 +110,10 @@ function qualityLabel(id: string) {
 
 	<figure class="zigbee-case-study__plans">
 		<figcaption>{L.planFigureCaption}</figcaption>
-		<ZigbeeTesterCaseStudyPlan lang={lang} floor="ground" title={L.planGroundTitle} />
-		<ZigbeeTesterCaseStudyPlan lang={lang} floor="upper" title={L.planUpperTitle} />
+		<div class="zigbee-case-study__plans-row">
+			<ZigbeeTesterCaseStudyPlan lang={lang} floor="ground" title={L.planGroundTitle} />
+			<ZigbeeTesterCaseStudyPlan lang={lang} floor="upper" title={L.planUpperTitle} />
+		</div>
 		<ul class="zigbee-case-study__legend" aria-label={L.legendTitle}>
 			<li>
 				<span class="zigbee-case-study__swatch" style={`background:${rssiColor(-50)}`} />
@@ -156,9 +170,22 @@ function qualityLabel(id: string) {
 	}
 	.zcs-table {
 		width: 100%;
+		table-layout: fixed;
 		border-collapse: collapse;
 		font-size: clamp(0.72rem, 2.8vw, 0.9rem);
 		line-height: 1.35;
+	}
+	.zcs-col--room {
+		width: 40%;
+	}
+	.zcs-col--rssi {
+		width: 22%;
+	}
+	.zcs-col--lqi {
+		width: 14%;
+	}
+	.zcs-col--quality {
+		width: 24%;
 	}
 	.zcs-table th,
 	.zcs-table td {
@@ -178,9 +205,26 @@ function qualityLabel(id: string) {
 		white-space: nowrap;
 		font-variant-numeric: tabular-nums;
 	}
+	.zcs-table tbody td:last-child {
+		white-space: nowrap;
+	}
 	.zigbee-case-study__plans {
 		margin: 1.5rem 0;
 		padding: 0;
+		width: 100% !important;
+		max-width: none !important;
+	}
+	.zigbee-case-study__plans-row {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1rem;
+		width: 100%;
+	}
+	@media (min-width: 640px) {
+		.zigbee-case-study__plans-row {
+			grid-template-columns: 1fr 1fr;
+			align-items: start;
+		}
 	}
 	.zigbee-case-study__plans > figcaption {
 		font-size: 0.95rem;
@@ -210,9 +254,17 @@ function qualityLabel(id: string) {
 		border: 1px solid rgba(0, 0, 0, 0.12);
 	}
 	.zigbee-case-study__swatch--repeater {
-		background: #eef2ff;
-		border: 1px dashed #4f46e5;
+		background: #f5f3ff;
+		border: 1.5px solid #6d28d9;
 		border-radius: 3px;
+	}
+	@media (max-width: 480px) {
+		.zcs-table-block,
+		.zcs-table-scroll,
+		.zcs-table {
+			width: 100%;
+			max-width: 100%;
+		}
 	}
 	.zigbee-case-study__repeater-notes {
 		margin: 0;
@@ -223,5 +275,12 @@ function qualityLabel(id: string) {
 	.zigbee-case-study__sub {
 		font-size: 1.05rem;
 		margin: 1.25rem 0 0.5rem;
+	}
+</style>
+
+<style is:global>
+	.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figure.zigbee-case-study__plans {
+		max-width: none !important;
+		width: 100% !important;
 	}
 </style>
