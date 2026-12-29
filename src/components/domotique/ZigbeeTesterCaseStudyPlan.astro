@@ -207,6 +207,20 @@ function room(id: string) {
 	}
 
 	@media (max-width: 480px) {
+		.zcs-floor {
+			font-size: clamp(0.65rem, 2.5vw, 0.82rem);
+		}
+		.zcs-cell {
+			padding: 0.32rem 0.42rem;
+		}
+		.zcs-cell--open {
+			padding: 0.3rem 0.5rem 0.35rem;
+		}
+		.zcs-open__spot .zcs-cell__name {
+			font-size: 0.86em;
+			padding-right: 0.35rem;
+			padding-left: 0.05rem;
+		}
 		.zcs-floor--ground {
 			grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr) minmax(0, 1fr);
 			grid-template-rows: minmax(5rem, auto) minmax(5.75rem, auto) minmax(6.25rem, auto);

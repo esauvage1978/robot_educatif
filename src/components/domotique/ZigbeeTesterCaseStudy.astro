@@ -36,18 +36,12 @@ function qualityLabel(id: string) {
 		<p class="zcs-table-block__floor">{L.floorGround}</p>
 		<div class="zcs-table-scroll">
 			<table class="zcs-table">
-				<colgroup>
-					<col class="zcs-col zcs-col--room" />
-					<col class="zcs-col zcs-col--rssi" />
-					<col class="zcs-col zcs-col--lqi" />
-					<col class="zcs-col zcs-col--quality" />
-				</colgroup>
 				<thead>
 					<tr>
 						<th scope="col">{L.colRoom}</th>
-						<th scope="col">{L.colRssi}</th>
-						<th scope="col">{L.colLqi}</th>
-						<th scope="col">{L.colQuality}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colRssi}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colLqi}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colQuality}</th>
 					</tr>
 				</thead>
 				<tbody>
@@ -58,9 +52,9 @@ function qualityLabel(id: string) {
 							return (
 								<tr>
 									<th scope="row">{L.rooms[id as keyof typeof L.rooms] ?? id}</th>
-									<td class="zcs-td-num">{pt.rssi}</td>
-									<td class="zcs-td-num">{pt.lqi}</td>
-									<td>{qualityLabel(id)}</td>
+									<td class="zcs-td-num zcs-td-nowrap">{pt.rssi}</td>
+									<td class="zcs-td-num zcs-td-nowrap">{pt.lqi}</td>
+									<td class="zcs-td-nowrap">{qualityLabel(id)}</td>
 								</tr>
 							);
 						})
@@ -74,18 +68,12 @@ function qualityLabel(id: string) {
 		<p class="zcs-table-block__floor">{L.floorUpper}</p>
 		<div class="zcs-table-scroll">
 			<table class="zcs-table">
-				<colgroup>
-					<col class="zcs-col zcs-col--room" />
-					<col class="zcs-col zcs-col--rssi" />
-					<col class="zcs-col zcs-col--lqi" />
-					<col class="zcs-col zcs-col--quality" />
-				</colgroup>
 				<thead>
 					<tr>
 						<th scope="col">{L.colRoom}</th>
-						<th scope="col">{L.colRssi}</th>
-						<th scope="col">{L.colLqi}</th>
-						<th scope="col">{L.colQuality}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colRssi}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colLqi}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colQuality}</th>
 					</tr>
 				</thead>
 				<tbody>
@@ -96,9 +84,9 @@ function qualityLabel(id: string) {
 							return (
 								<tr>
 									<th scope="row">{L.rooms[id as keyof typeof L.rooms] ?? id}</th>
-									<td class="zcs-td-num">{pt.rssi}</td>
-									<td class="zcs-td-num">{pt.lqi}</td>
-									<td>{qualityLabel(id)}</td>
+									<td class="zcs-td-num zcs-td-nowrap">{pt.rssi}</td>
+									<td class="zcs-td-num zcs-td-nowrap">{pt.lqi}</td>
+									<td class="zcs-td-nowrap">{qualityLabel(id)}</td>
 								</tr>
 							);
 						})
@@ -170,22 +158,14 @@ function qualityLabel(id: string) {
 	}
 	.zcs-table {
 		width: 100%;
-		table-layout: fixed;
+		table-layout: auto;
 		border-collapse: collapse;
 		font-size: clamp(0.72rem, 2.8vw, 0.9rem);
 		line-height: 1.35;
 	}
-	.zcs-col--room {
-		width: 40%;
-	}
-	.zcs-col--rssi {
-		width: 22%;
-	}
-	.zcs-col--lqi {
-		width: 14%;
-	}
-	.zcs-col--quality {
-		width: 24%;
+	.zcs-th-nowrap,
+	.zcs-td-nowrap {
+		white-space: nowrap;
 	}
 	.zcs-table th,
 	.zcs-table td {
@@ -202,11 +182,7 @@ function qualityLabel(id: string) {
 		font-weight: 600;
 	}
 	.zcs-td-num {
-		white-space: nowrap;
 		font-variant-numeric: tabular-nums;
-	}
-	.zcs-table tbody td:last-child {
-		white-space: nowrap;
 	}
 	.zigbee-case-study__plans {
 		margin: 1.5rem 0;

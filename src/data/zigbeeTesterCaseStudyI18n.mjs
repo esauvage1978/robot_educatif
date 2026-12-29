@@ -85,7 +85,7 @@ export const CASE_STUDY_COPY = {
 		analysis: [
 			'Only the Homey room reaches EXCELLENT, at −47 dBm with an LQI of 168. Everywhere else the LQI stays below 80 and the tester shows FAIBLE, even when RSSI looks fine. That is true in the bathroom (−65 dBm, LQI 56) and in bedroom 1 (−66 dBm, LQI 71).',
 			'Five spots show LQI 0: the hall next to the stairs, the dining room, the office, and bedrooms 2 and 3. In the living room the LQI is only 5. Signal drops as soon as you leave the Homey room, since we already recorded −85 dBm next to the stairs.',
-			'To improve coverage, first move the Homey away from metal, the internet router, and Wi-Fi devices, or place it closer to the door. We would then add a first Zigbee router plug in the kitchen next to the hall (R1), and a second on the landing (R2), or in bedroom 1 if there is no socket on the landing. After a few minutes, press the tester RESET button so it searches for the best parent. These two locations are suggestions only, because no repeaters were installed for this walkthrough.',
+			'To improve coverage, first move the Homey away from metal, the internet router, and Wi-Fi devices, or place it closer to the door. We would then add a first Zigbee router plug in the kitchen next to the hall (R1), and a second on the landing (R2), or in bedroom 1 if there is no socket on the landing. After a few minutes, press the tester’s RESET button so it looks for the best connection point. These two locations are suggestions only, because no repeaters were installed for this walkthrough.',
 		],
 		quality: { excellent: 'EXCELLENT', stable: 'STABLE', weak: 'FAIBLE' },
 		rooms: {
@@ -136,8 +136,8 @@ export const CASE_STUDY_COPY = {
 		analysisHeading: 'Was diese Messungen zeigen',
 		analysis: [
 			'Nur der Homey-Raum erreicht EXCELLENT, mit −47 dBm und einem LQI von 168. Überall sonst bleibt der LQI unter 80 und der Tester zeigt FAIBLE, selbst wenn der RSSI noch in Ordnung wirkt. Das gilt im Badezimmer (−65 dBm, LQI 56) und in Schlafzimmer 1 (−66 dBm, LQI 71).',
-			'An fünf Punkten steht LQI 0: im Flur neben der Treppe, im Esszimmer, im Büro sowie in Schlafzimmer 2 und 3. Im Wohnzimmer liegt der LQI nur bei 5. Das Signal bricht ab, sobald man den Homey-Raum verlässt, denn neben der Treppe maßen wir bereits −85 dBm.',
-			'Um die Abdeckung zu verbessern, sollte der Homey zuerst von Metall, der Internet-Box und Wi-Fi-Geräten weg oder näher an die Tür. Danach würden wir eine erste Zigbee-Router-Steckdose in der Küche zur Flurseite (R1) und eine zweite auf dem Obergeschoss-Flur (R2) platzieren, oder in Schlafzimmer 1, falls es dort keine Steckdose gibt. Nach ein paar Minuten genügt ein Druck auf RESET am Tester, damit er den besten Verbindungspunkt sucht. R1 und R2 sind nur Vorschläge, denn für diese Messung wurden keine Repeater installiert.',
+			'An fünf Punkten steht LQI 0: im Flur neben der Treppe, im Esszimmer, im Büro sowie in Schlafzimmer 2 und 3. Im Wohnzimmer liegt der LQI nur bei 5. Das Signal fällt stark ab, sobald man den Homey-Raum verlässt, denn neben der Treppe maßen wir bereits −85 dBm.',
+			'Um die Abdeckung zu verbessern, stellen Sie den Homey zuerst weiter weg von Metall, dem Internetrouter und WLAN-Geräten oder näher an die Tür. Danach würden wir eine erste Zigbee-Router-Steckdose in der Küche zur Flurseite (R1) und eine zweite auf dem Obergeschoss-Flur (R2) platzieren, oder in Schlafzimmer 1, falls es dort keine Steckdose gibt. Nach ein paar Minuten genügt ein Druck auf RESET am Tester, damit er den besten Verbindungspunkt sucht. R1 und R2 sind nur Vorschläge, denn für diese Messung wurden keine Repeater installiert.',
 		],
 		quality: { excellent: 'EXCELLENT', stable: 'STABLE', weak: 'FAIBLE' },
 		rooms: {
@@ -163,7 +163,7 @@ export const CASE_STUDY_COPY = {
 		heading: 'Caso concreto: una vivienda de dos plantas',
 		intro: [
 			'El 29 de diciembre de 2026 recorrimos una vivienda de dos plantas de unos 100 m² por nivel con el probador conectado a la red Zigbee de un Homey Pro. Cada valor corresponde a una lectura puntual.',
-			'El plano es simplificado. En la planta baja, la cocina, el comedor y el salón forman una sola estancia abierta.',
+			'Es un plano simplificado. En la planta baja, la cocina, el comedor y el salón forman una sola estancia abierta.',
 		],
 		tableCaption: 'Lecturas por estancia',
 		colRoom: 'Estancia',
@@ -214,7 +214,7 @@ export const CASE_STUDY_COPY = {
 	it: {
 		heading: 'Caso concreto: una casa su due piani',
 		intro: [
-			'Il 29 dicembre 2026 abbiamo percorso una casa su due piani di circa 100 m² per livello con il tester collegato alla rete Zigbee di un Homey Pro. Ogni valore corrisponde a una lettura puntuale.',
+			'Il 29 dicembre 2026 abbiamo fatto il giro di una casa su due piani di circa 100 m² per livello con il tester collegato alla rete Zigbee di un Homey Pro. Ogni valore corrisponde a una lettura puntuale.',
 			'La planimetria è semplificata. Al piano terra cucina, sala da pranzo e soggiorno formano un unico ambiente aperto.',
 		],
 		tableCaption: 'Letture per stanza',
@@ -224,7 +224,7 @@ export const CASE_STUDY_COPY = {
 		colQuality: 'Qualità',
 		floorGround: 'Piano terra',
 		floorUpper: 'Primo piano',
-		planFigureCaption: 'Planimetria semplificata della casa. Il colore indica solo il RSSI.',
+		planFigureCaption: 'Planimetria semplificata della casa. Il colore indica solo l’RSSI.',
 		planGroundTitle: 'Piano terra',
 		planUpperTitle: 'Primo piano',
 		legendTitle: 'Legenda RSSI',
@@ -239,9 +239,9 @@ export const CASE_STUDY_COPY = {
 		metricsLqi: 'LQI',
 		analysisHeading: 'Cosa mostrano queste misure',
 		analysis: [
-			'Solo la stanza del Homey raggiunge EXCELLENT, con −47 dBm e un LQI di 168. Altrove il LQI resta sotto 80 e il tester mostra FAIBLE, anche quando il RSSI è ancora corretto. Succede nel bagno (−65 dBm, LQI 56) e in camera 1 (−66 dBm, LQI 71).',
-			'Cinque punti mostrano LQI 0: il corridoio vicino alle scale, la sala da pranzo, lo studio e le camere 2 e 3. Nel soggiorno il LQI è solo 5. Il segnale crolla appena si esce dalla stanza del Homey, perché vicino alle scale registravamo già −85 dBm.',
-			'Per migliorare la copertura, conviene prima allontanare il Homey da metallo, dal router internet e dai dispositivi Wi-Fi, oppure avvicinarlo alla porta. Poi installeremmo una prima presa router Zigbee in cucina, lato corridoio (R1), e una seconda sul pianerottolo (R2), o in camera 1 se il pianerottolo non ha una presa. Dopo qualche minuto basta premere RESET sul tester perché cerchi il miglior punto di connessione. Queste due posizioni restano solo proposte, perché per questo rilievo non è stato installato alcun ripetitore.',
+			'Solo la stanza di Homey raggiunge EXCELLENT, con −47 dBm e un LQI di 168. Altrove l’LQI resta sotto 80 e il tester mostra FAIBLE, anche quando l’RSSI è ancora corretto. Succede nel bagno (−65 dBm, LQI 56) e in camera 1 (−66 dBm, LQI 71).',
+			'Cinque punti mostrano LQI 0: il corridoio vicino alle scale, la sala da pranzo, lo studio e le camere 2 e 3. Nel soggiorno l’LQI è solo 5. Il segnale crolla appena si esce dalla stanza di Homey, perché vicino alle scale registravamo già −85 dBm.',
+			'Per migliorare la copertura, conviene prima allontanare Homey dal metallo, dal router internet e dai dispositivi Wi-Fi, oppure avvicinarlo alla porta. Poi installeremmo una prima presa router Zigbee in cucina, lato corridoio (R1), e una seconda sul pianerottolo (R2), o in camera 1 se il pianerottolo non ha una presa. Dopo qualche minuto basta premere RESET sul tester perché cerchi il miglior punto di connessione. Queste due posizioni restano solo proposte, perché per questo rilievo non è stato installato alcun ripetitore.',
 		],
 		quality: { excellent: 'EXCELLENT', stable: 'STABLE', weak: 'FAIBLE' },
 		rooms: {
@@ -291,9 +291,9 @@ export const CASE_STUDY_COPY = {
 		metricsLqi: 'LQI',
 		analysisHeading: 'Wat deze metingen laten zien',
 		analysis: [
-			'Alleen de Homey-kamer bereikt EXCELLENT, met −47 dBm en een LQI van 168. Overal elders blijft de LQI onder 80 en de tester toont FAIBLE, ook wanneer de RSSI nog goed lijkt. Dat geldt in de badkamer (−65 dBm, LQI 56) en in slaapkamer 1 (−66 dBm, LQI 71).',
+			'Alleen de Homey-kamer bereikt EXCELLENT, met −47 dBm en een LQI van 168. Overal elders blijft de LQI onder 80 en toont de tester FAIBLE, ook wanneer de RSSI nog goed lijkt. Dat geldt in de badkamer (−65 dBm, LQI 56) en in slaapkamer 1 (−66 dBm, LQI 71).',
 			'Vijf punten tonen LQI 0: de gang naast de trap, de eetkamer, het kantoor en slaapkamers 2 en 3. In de woonkamer is de LQI slechts 5. Het signaal zakt weg zodra je de Homey-kamer verlaat, want naast de trap maten we al −85 dBm.',
-			'Om de dekking te verbeteren, verplaats je de Homey eerst van metaal, de internetbox en Wi-Fi-apparaten af, of dichter bij de deur. Daarna zouden we een eerste Zigbee-routerstekker in de keuken aan de gangzijde (R1) plaatsen en een tweede op de overloop (R2), of in slaapkamer 1 als er geen stopcontact op de overloop is. Na enkele minuten volstaat het om op RESET van de tester te drukken zodat hij het beste verbindingspunt zoekt. Deze twee plekken blijven voorstellen, want voor deze meting zijn geen repeaters geplaatst.',
+			'Om de dekking te verbeteren, zet je de Homey eerst verder weg van metaal, de internetrouter en wifiapparaten, of dichter bij de deur. Daarna zouden we een eerste Zigbee-routerstekker in de keuken aan de gangzijde (R1) plaatsen en een tweede op de overloop (R2), of in slaapkamer 1 als er geen stopcontact op de overloop is. Na enkele minuten volstaat het om op de RESET-knop van de tester te drukken zodat hij het beste verbindingspunt zoekt. Deze twee plekken blijven voorstellen, want voor deze meting zijn geen repeaters geplaatst.',
 		],
 		quality: { excellent: 'EXCELLENT', stable: 'STABLE', weak: 'FAIBLE' },
 		rooms: {
