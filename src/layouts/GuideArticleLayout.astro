@@ -211,7 +211,9 @@ const compareIntroFr =
 		class:list={['rxm', 'catalog-pilot', 'rxm-gt', 'guide-tpl-body', articleRefonte && 'article-refonte--on']}
 	>
 		<Header />
-		{domotiqueSubnavCategory && <DomotiqueSubNav currentCategory={domotiqueSubnavCategory} />}
+		{domotiqueSubnavCategory && (
+			<DomotiqueSubNav currentCategory={domotiqueSubnavCategory} lang={lang} />
+		)}
 		<main
 			class:list={['guide-tpl', guideExtraClass]}
 			data-guide-template="rxm-v1"
