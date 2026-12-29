@@ -26,4 +26,6 @@ interface Props {
 const props = Astro.props;
 ---
 
-<RobotToolLayout {...props} />
+<RobotToolLayout {...props}>
+	<slot />
+</RobotToolLayout>
