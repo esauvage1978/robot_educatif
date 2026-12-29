@@ -8,7 +8,7 @@ export const homeyProVsMiniEn: GuideTemplate = {
 	],
 	h1: 'Homey Pro 2026 vs Homey Pro mini: which Athom hub fits your home?',
 	lede:
-		'Homey Pro 2026 (B0G1ZJHG9Y) is Athom’s full multi-protocol hub; Homey Pro mini (B0G1ZKHX1W) packs Zigbee, Thread and Wi-Fi into a living-room-friendly box. This duel compares radios, price and use cases so you neither overspend nor underbuy.',
+		'Homey Pro 2026 is Athom’s full multi-protocol hub; Homey Pro mini packs Zigbee, Thread and Wi-Fi into a living-room-friendly box. This duel compares radios, price and use cases so you neither overspend nor underbuy.',
 	authorRole: 'Tests smart home gear at home with family',
 	illustration: {
 		src: '/images/models/homey-pro-2026.webp',
@@ -32,8 +32,8 @@ export const homeyProVsMiniEn: GuideTemplate = {
 		{ icon: 'shield', title: 'Ethernet', text: 'Big Pro often needs a separate <strong>Ethernet adapter</strong>; mini relies on <strong>Wi-Fi</strong> for flexible placement.' },
 		{ icon: 'family', title: 'Ecosystem choice', text: 'Unsure between HA and Homey? Read <a href="/en/smart-home/home-assistant-vs-homey-pro/">Home Assistant vs Homey Pro</a> first.' },
 	],
-	productsTitle: 'Pro and mini product cards',
-	productsIntro: 'Amazon France ASINs used on this site for both models.',
+	productsTitle: 'Homey Pro and Homey Pro mini at a glance',
+	productsIntro: 'The key points for each model: Homey Pro 2026 and Homey Pro mini.',
 	products: [
 		{
 			id: 'homey-pro-2026',

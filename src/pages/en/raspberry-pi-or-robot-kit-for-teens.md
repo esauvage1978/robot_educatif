@@ -63,14 +63,14 @@ Around **12 to 15**, two paths often meet. One is a programmable board such as t
 
 ## 2. Choose a Raspberry Pi when…
 
-- The teen wants to **host services**, dig into **networking**, a **camera**, the **shell**, or write **Python** past what a robot allows.
+- The teen wants to host services, dig into networking, a camera, the shell, or write Python past what a robot allows.
 - You accept the **system** steps (SD card, updates). Our [Raspberry Pi 3 getting started](/en/raspberry-pi-3-getting-started/) guide is still a useful base, even though the models have moved on.
 - You also want the [Pi 3 vs 4 vs 5 comparison](/en/raspberry-pi-3-vs-4-vs-5/) and [which Raspberry Pi 4 memory to buy](/en/raspberry-pi-4-which-ram/).
 
 ## 3. Choose a robot kit when…
 
-- The stated goal is to **make something roll**, then **film** it or **show** the project to the family.
-- You want **Scratch, then Python**, inside a **guided** environment: the [mBot2](/en/mbot2-makeblock-what-it-teaches/), or a **Makeblock** board, the [CyberPi](/en/makeblock-cyberpi-overview/), as a middle path. See also [mBot2 vs CyberPi](/en/mbot2-vs-cyberpi/).
+- The stated goal is to make something roll, then film it or show the project to the family.
+- You want Scratch, then Python, inside a guided environment: the [mBot2](/en/mbot2-makeblock-what-it-teaches/), or a Makeblock board, the [CyberPi](/en/makeblock-cyberpi-overview/), as a middle path. See also [mBot2 vs CyberPi](/en/mbot2-vs-cyberpi/).
 
 ## 4. The mix: a Raspberry Pi inside a chassis
 

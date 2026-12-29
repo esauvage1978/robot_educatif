@@ -489,6 +489,7 @@ const ERROR_CODE_FR_EN = {
 const ERROR_CODE_FR_NL = {
 	'LED rouge fixe / bootloop': 'Continu brandende rode LED / herstartlus',
 	'Port COM invisible': 'COM-poort niet zichtbaar',
+	'Wi-Fi 2.4GHz Offline': 'Wi-Fi 2,4 GHz niet verbonden',
 };
 
 const ERROR_CODE_FR_DE = {
@@ -954,6 +955,7 @@ function troubleEntryToCatalog(entry) {
 		fix: entry.fix,
 		caution: entry.caution,
 		savNote: entry.savNote,
+		...(entry.answer30 ? { answer30: entry.answer30 } : {}),
 	};
 }
 
