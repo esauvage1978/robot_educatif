@@ -94,10 +94,13 @@ function buyUrl(row) {
 	}
 	.phm-table-wrap {
 		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
 		margin: 1rem 0 2rem;
+		max-width: 100%;
 	}
 	.phm-table {
-		width: 100%;
+		width: max-content;
+		min-width: 640px;
 		border-collapse: collapse;
 		font-size: 0.88rem;
 	}

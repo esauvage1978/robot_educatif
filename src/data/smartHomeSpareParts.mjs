@@ -299,3 +299,139 @@ export const SPARE_PARTS_MBLOCK_HREF = {
 	fr: '/mblock-depannage-codes-erreurs-mbot-arduino/',
 	en: '/en/mblock-arduino-upload-errors/',
 };
+
+const SPARE_READ_ALSO = {
+	fr: [
+		{
+			href: '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/',
+			title: 'Matrice compatibilité',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/domotique/meilleur-dongle-zigbee-home-assistant/',
+			title: 'Meilleur dongle Zigbee',
+			image: '/images/products/home-assistant-green.webp',
+		},
+		{
+			href: '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
+			title: 'Codes erreurs HA',
+			image: '/images/products/tapo-p110.webp',
+		},
+	],
+	en: [
+		{
+			href: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/',
+			title: 'Compatibility matrix',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
+			title: 'Best Zigbee dongle',
+			image: '/images/products/home-assistant-green.webp',
+		},
+		{
+			href: '/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+			title: 'Error codes',
+			image: '/images/products/tapo-p110.webp',
+		},
+	],
+	de: [
+		{
+			href: '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/',
+			title: 'Kompatibilitätsmatrix',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/de/smart-home/bester-zigbee-stick-home-assistant/',
+			title: 'Zigbee-Stick',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/',
+			title: 'Fehlercodes',
+			image: '/images/products/tapo-p110.webp',
+		},
+	],
+	it: [
+		{
+			href: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/',
+			title: 'Matrice compatibilità',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
+			title: 'Chiavetta Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/',
+			title: 'Codici errore',
+			image: '/images/products/tapo-p110.webp',
+		},
+	],
+	es: [
+		{
+			href: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/',
+			title: 'Matriz de compatibilidad',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
+			title: 'Dongle Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/',
+			title: 'Códigos de error',
+			image: '/images/products/tapo-p110.webp',
+		},
+	],
+};
+
+/** @param {'fr'|'en'|'de'|'it'|'es'} lang */
+export function sparePartsToolShell(lang) {
+	const fr = lang === 'fr';
+	const matrix =
+		lang === 'fr'
+			? '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/'
+			: lang === 'de'
+				? '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/'
+				: lang === 'it'
+					? '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/'
+					: lang === 'es'
+						? '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/'
+						: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/';
+	return {
+		answerTitle: fr ? 'La réponse en 30 secondes' : 'The answer in 30 seconds',
+		answerHtml: fr
+			? `Pour une <strong>maison connectée économique</strong>, privilégiez pièces <strong>compatibles</strong> (dongle SONOFF, alim Pi 27 W, capteurs I2C) plutôt que références surfacturées. Croisez avec la <a href="${matrix}">matrice de compatibilité</a> avant achat.`
+			: `Use <strong>compatible</strong> Zigbee dongles, Pi 27 W PSUs and I2C sensors to save money — check the <a href="${matrix}">compatibility matrix</a> first.`,
+		answerCta: '#sp-table',
+		pointsTitle: fr ? 'Les points à vérifier avant d’acheter' : 'Points to check',
+		pointsIntro: fr ? 'Pièces détachées : trois risques fréquents.' : 'Three spare-part pitfalls.',
+		points: [
+			{
+				icon: 'ti-target',
+				title: fr ? 'Alimentation' : 'Power',
+				text: fr ? 'Pi 5 = 27 W ; dongle USB loin du Wi-Fi 2,4 GHz.' : 'Pi 5 needs 27 W; keep dongle off USB 3.0 noise.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: fr ? 'Firmware radio' : 'Radio',
+				text: fr ? 'Un dongle = un stack (ZHA ou Zigbee2MQTT).' : 'One coordinator per home (ZHA or Zigbee2MQTT).',
+			},
+			{
+				icon: 'ti-home',
+				title: fr ? 'Matrice' : 'Matrix',
+				text: `<a href="${matrix}">${fr ? 'Compatibilité HA / Homey' : 'Compatibility matrix'}</a>`,
+			},
+		],
+		conclusionTitle: fr ? 'Notre conclusion' : 'Conclusion',
+		conclusionHtml: fr
+			? 'Les pièces compatibles tiennent une installation Home Assistant si vous respectez l’alimentation, un seul dongle Zigbee et la matrice de compatibilité. Le tableau ci-dessous reprend officiel vs alternatives.'
+			: 'Compatible parts work if power, one dongle and the matrix are respected. See the table below for official vs alternatives.',
+		faqTitle: fr ? 'Questions fréquentes' : 'FAQ',
+		readAlsoTitle: fr ? 'À lire aussi' : 'Read also',
+		readAlso: SPARE_READ_ALSO[lang] || SPARE_READ_ALSO.en,
+	};
+}

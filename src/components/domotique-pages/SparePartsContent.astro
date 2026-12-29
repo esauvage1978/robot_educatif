@@ -47,40 +47,6 @@ const matrixPath = {
 const mblockPath = SPARE_PARTS_MBLOCK_HREF[lang as keyof typeof SPARE_PARTS_MBLOCK_HREF];
 ---
 
-<nav class="page-toc" aria-label={ui.tocTitle}>
-	<p><strong>{ui.tocTitle}</strong></p>
-	<ol>
-		<li><a href="#sp-table">{ui.tocTable}</a></li>
-		<li><a href="#sp-tips">{ui.tocTips}</a></li>
-		<li><a href="#sp-links">{ui.tocLinks}</a></li>
-	</ol>
-</nav>
-
-<p>{meta.intro}</p>
-
-<figure style="margin:1rem 0 1.25rem;">
-	<img
-		src={withBase('/images/products/sonoff-zbdongle-e.webp')}
-		alt={ui.altDongle}
-		width="480"
-		height="360"
-		loading="lazy"
-		decoding="async"
-		style="max-width:320px;height:auto;border-radius:10px;"
-	/>
-</figure>
-
-<figure style="margin:0 0 1.25rem;">
-	<img
-		src={withBase('/images/products/raspberry-pi-5-4gb.webp')}
-		alt={ui.altPi}
-		width="480"
-		height="360"
-		loading="lazy"
-		decoding="async"
-		style="max-width:320px;height:auto;border-radius:10px;"
-	/>
-</figure>
 
 <RepairComplianceSections lang={lang} showSupport={false} variant="smart-home" />
 <RepairIndicators

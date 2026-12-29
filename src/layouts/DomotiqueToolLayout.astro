@@ -4,6 +4,7 @@ import '../styles/dark-mobile-surfaces-fix.css';
 import '../styles/guide-template.css';
 import '../styles/article-refonte.css';
 import '../styles/rubrique-rxm-host.css';
+import '../styles/domotique-tool-host.css';
 import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import BaseHead from '../components/BaseHead.astro';
@@ -244,7 +245,9 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 				</Fragment>
 			)}
 			{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
-			<slot />
+			<div class="dom-tool-host">
+				<slot />
+			</div>
 			{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
 			<ShareBarVisuel
 				slot="engage-row"

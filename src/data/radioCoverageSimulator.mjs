@@ -302,6 +302,154 @@ export const COVERAGE_PAGE = {
 	nl: PAGE_NL,
 };
 
+const COVERAGE_READ_ALSO = {
+	fr: [
+		{
+			href: '/domotique/protocoles-domotique-zigbee-wifi-thread-matter/',
+			title: 'Protocoles Zigbee, Matter, Wi-Fi',
+			image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+		},
+		{
+			href: '/domotique/meilleur-dongle-zigbee-home-assistant/',
+			title: 'Meilleur dongle Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/',
+			title: 'Matrice compatibilité',
+			image: '/images/blog-thumbnails/domotique-hub.png',
+		},
+	],
+	en: [
+		{
+			href: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/',
+			title: 'Protocols guide',
+			image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+		},
+		{
+			href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
+			title: 'Best Zigbee dongle',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/',
+			title: 'Compatibility matrix',
+			image: '/images/blog-thumbnails/domotique-hub.png',
+		},
+	],
+	de: [
+		{
+			href: '/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/',
+			title: 'Protokolle',
+			image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+		},
+		{
+			href: '/de/smart-home/bester-zigbee-stick-home-assistant/',
+			title: 'Zigbee-Stick',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/',
+			title: 'Kompatibilitätsmatrix',
+			image: '/images/blog-thumbnails/domotique-hub.png',
+		},
+	],
+	it: [
+		{
+			href: '/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/',
+			title: 'Protocolli',
+			image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+		},
+		{
+			href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
+			title: 'Chiavetta Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/',
+			title: 'Matrice compatibilità',
+			image: '/images/blog-thumbnails/domotique-hub.png',
+		},
+	],
+	es: [
+		{
+			href: '/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/',
+			title: 'Protocolos',
+			image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+		},
+		{
+			href: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
+			title: 'Dongle Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/',
+			title: 'Matriz de compatibilidad',
+			image: '/images/blog-thumbnails/domotique-hub.png',
+		},
+	],
+	nl: [
+		{
+			href: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/',
+			title: 'Protocollen',
+			image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+		},
+		{
+			href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
+			title: 'Zigbee-stick',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/',
+			title: 'Compatibiliteitsmatrix',
+			image: '/images/blog-thumbnails/domotique-hub.png',
+		},
+	],
+};
+
+/** @param {keyof typeof COVERAGE_PAGE} lang */
+export function coverageToolShell(lang) {
+	const key = lang === 'uk' || lang === 'ca' ? 'en' : lang;
+	const page = COVERAGE_PAGE[lang] || COVERAGE_PAGE.fr;
+	const fr = key === 'fr';
+	return {
+		answerTitle: fr ? 'La réponse en 30 secondes' : key === 'de' ? 'Die Antwort in 30 Sekunden' : key === 'it' ? 'La risposta in 30 secondi' : key === 'es' ? 'La respuesta en 30 segundos' : key === 'nl' ? 'Het antwoord in 30 seconden' : 'The answer in 30 seconds',
+		answerHtml: fr
+			? 'Tracez un <strong>plan</strong>, placez coordinateur et routeurs : ce simulateur estime la couverture <strong>Zigbee, Thread, Wi-Fi et Z-Wave</strong> (dBm, LQI) avec murs et suggestions de répéteur — valeurs indicatives.'
+			: 'Draw a <strong>floor plan</strong>, place coordinator and routers: estimate <strong>Zigbee, Thread, Wi-Fi and Z-Wave</strong> coverage (dBm, LQI) with walls and repeater hints — indicative only.',
+		answerCta: '#rcsp-simulator',
+		pointsTitle: fr ? 'Les points à vérifier' : key === 'de' ? 'Checkliste' : 'Checklist',
+		points: [
+			{
+				icon: 'ti-target',
+				title: fr ? 'Protocole' : 'Protocol',
+				text: fr ? 'Zigbee/Thread ≠ Wi-Fi : un routeur sur secteur par zone.' : 'Zigbee/Thread ≠ Wi-Fi: mains-powered router per zone.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: fr
+					? 'Rallonge USB pour le dongle, loin des ports bleus.'
+					: 'USB extension for the coordinator, away from USB 3.0 ports.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Mesure',
+				text: fr
+					? 'Validez avec la carte ZHA/Z2M ou un ping Wi-Fi réel.'
+					: 'Validate with ZHA/Z2M map or a real Wi-Fi ping.',
+			},
+		],
+		conclusionTitle: fr ? 'Notre conclusion' : 'Conclusion',
+		conclusionHtml: fr
+			? 'Le simulateur accélère le câblage mental ; seule une mesure sur site évite les capteurs hors ligne.'
+			: 'The simulator speeds planning; only on-site measurement avoids offline sensors.',
+		readAlsoTitle: fr ? 'À lire aussi' : key === 'de' ? 'Weiterlesen' : key === 'nl' ? 'Lees ook' : 'Read also',
+		readAlso: COVERAGE_READ_ALSO[key] || COVERAGE_READ_ALSO.en,
+		productCardImage: '/images/products/sonoff-zbdongle-e.webp',
+	};
+}
+
 /** Chaînes UI du composant interactif (injectées en JSON). */
 export const COVERAGE_UI = {
 	fr: {

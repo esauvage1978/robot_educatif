@@ -1,0 +1,31 @@
+/**
+ * Zone outils interactifs (configurateur, matrices, simulateur) :
+ * le gabarit guide ne doit pas imposer typographie « titre de section » au contenu interne.
+ */
+.article-refonte--on .gt-prose .dom-tool-host :where(h2, h3) {
+	font-family: inherit;
+	font-weight: inherit;
+	color: inherit;
+	letter-spacing: normal;
+}
+
+.article-refonte--on .gt-prose .dom-tool-host .shpc-card-title,
+.article-refonte--on .gt-prose .dom-tool-host .shpc-card-title a {
+	font-family: var(--f-head, 'Baloo 2', system-ui), sans-serif;
+	font-weight: 600;
+	font-size: 1.05rem;
+	line-height: 1.3;
+	color: var(--ink, #101c32);
+}
+
+.article-refonte--on .gt-prose .dom-tool-host .shpc-beginner h2,
+.article-refonte--on .gt-prose .dom-tool-host .shpc-hero h1 {
+	font-family: var(--f-head, 'Baloo 2', system-ui), sans-serif;
+	font-weight: 700;
+	color: var(--ink, #101c32);
+}
+
+.article-refonte--on .gt-prose .dom-tool-host .shpc-grid {
+	width: 100%;
+	max-width: none;
+}

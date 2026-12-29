@@ -44,12 +44,14 @@ const FALLBACK = '/images/mascotte/b0t-idee.webp';
 			)}
 			<div class="ac-grid">
 				{cards.map((card) => {
-					const img = card.image ? withBase(card.image) : withBase(FALLBACK);
+					const img = card.image ? withBase(card.image) : null;
 					return (
-						<a class="ac" href={withBase(card.href)}>
-							<div class="ac-cover">
-								<img src={img} alt={readAlsoCoverAlt(card.title)} width="1200" height="630" loading="lazy" decoding="async" data-nozoom />
-							</div>
+						<a class:list={['ac', !img && 'ac--text-only']} href={withBase(card.href)}>
+							{img && (
+								<div class="ac-cover">
+									<img src={img} alt={readAlsoCoverAlt(card.title)} width="1200" height="630" loading="lazy" decoding="async" data-nozoom />
+								</div>
+							)}
 							<div class="ac-body">
 								<h3>{card.title}</h3>
 								{card.text && <p>{card.text}</p>}
@@ -61,3 +63,12 @@ const FALLBACK = '/images/mascotte/b0t-idee.webp';
 		</section>
 	)
 }
+
+<style>
+	.gt-readalso .ac--text-only {
+		grid-template-rows: auto;
+	}
+	.gt-readalso .ac--text-only .ac-body {
+		padding: 1rem 1.1rem;
+	}
+</style>

@@ -73,6 +73,8 @@ export const COMPAT_ROWS = [
 export const COMPAT_UI = {
 	fr: {
 		title: 'Matrice compatibilité domotique',
+		tableScrollLabel: 'Tableau de compatibilité (défilement horizontal)',
+		mobileCardsLabel: 'Équipements et compatibilité par box',
 		filterHub: 'Filtrer par box',
 		filterProto: 'Protocole',
 		all: 'Toutes',
@@ -140,7 +142,7 @@ export const COMPAT_UI = {
 
 export const COMPAT_PAGE_META = {
 	fr: {
-		title: 'Matrice compat domotique : HA, Homey, Zigbee, Matter',
+		title: 'Matrice compatibilité domotique : HA, Homey, Zigbee, Matter',
 		description:
 			'Grille interactive Protocole × Box × Module : Shelly, Sonoff, Aqara, Tuya. Statuts natif, plugin ou non supporté, avec consommation indicative.',
 		intro:

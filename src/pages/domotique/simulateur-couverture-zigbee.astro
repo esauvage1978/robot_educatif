@@ -1,6 +1,6 @@
 ---
 import DomotiqueToolLayout from '../../layouts/DomotiqueToolLayout.astro';
-import RadioCoverageSimulatorContent from '../../components/domotique-pages/RadioCoverageSimulatorContent.astro';
+import RadioCoverageToolShell from '../../components/domotique-pages/RadioCoverageToolShell.astro';
 import { COVERAGE_PAGE, COVERAGE_PAGE_PATHS } from '../../data/radioCoverageSimulator.mjs';
 
 const lang = 'fr';
@@ -16,6 +16,7 @@ const pubDate = new Date('2026-12-19T00:00:00Z');
 	articlePath={COVERAGE_PAGE_PATHS[lang]}
 	hubLabel={meta.hubLabel}
 	image="/images/seo/protocoles-domotique-maillage.svg"
+	guideTemplateStyle={true}
 >
-	<RadioCoverageSimulatorContent lang={lang} />
+	<RadioCoverageToolShell lang={lang} />
 </DomotiqueToolLayout>
