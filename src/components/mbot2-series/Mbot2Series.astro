@@ -11,6 +11,8 @@ import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
 import ProductBox from '../ProductBox.astro';
 import ProductBoxGrid from '../ProductBoxGrid.astro';
 import { withBase } from '../../lib/siteUrl';
+import { marketFromPathname } from '../../lib/amazonMarket.mjs';
+import { resolveProductOffers } from '../../lib/productOffersResolver.mjs';
 import { mbot2ProductCardProps } from '../../lib/mbot2SeriesExtras.mjs';
 import assets from '../../data/mbot2SeriesAssets.json';
 import {
@@ -52,6 +54,16 @@ const fill = (s: string, v: string) => s.replace('%s', v);
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const isHub = page.index < 0;
 const productProps = mbot2ProductCardProps(lang);
+const affiliateMarket = marketFromPathname(Astro.url.pathname);
+const mbot2Offers = resolveProductOffers({ productId: 'mbot2', market: affiliateMarket });
+const seriesPartner = mbot2Offers.partners[0];
+const seriesPartnerProps = seriesPartner
+	? {
+			partnerUrl: seriesPartner.href,
+			partnerLabel: seriesPartner.label,
+			partnerSponsored: seriesPartner.sponsored ?? true,
+		}
+	: {};
 
 if (['shot', 'extension', 'files'].includes(part) && !program) throw new Error(`Mbot2Series : "${part}" réservé aux tutoriels`);
 if (part === 'answer' && !text) throw new Error('Mbot2Series : texte du bloc réponse manquant');
@@ -117,7 +129,13 @@ const shotSubject = part === 'extension' ? (program?.extension?.name ?? '') : (p
 		<section class="gt-products mbot2-series" aria-labelledby="gt-products-title">
 			<RxmSectionTitle id="gt-products-title" title={ui.product} icon="ti-robot" />
 			<ProductBoxGrid lang={lang} count={1} skipBuySeparately>
-				<ProductBox layout="pick" preferLocalImage productId="mbot2" {...productProps} />
+				<ProductBox
+					layout="pick"
+					preferLocalImage
+					productId="mbot2"
+					{...productProps}
+					{...seriesPartnerProps}
+				/>
 			</ProductBoxGrid>
 		</section>
 		{program && (

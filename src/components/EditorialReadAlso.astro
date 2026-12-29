@@ -2,7 +2,8 @@
 import { getCollection } from 'astro:content';
 import GtReadAlsoRxm from './guide-rxm/GtReadAlsoRxm.astro';
 import { READ_ALSO_HEADING, detectContentLang, MAILLAGE_EXCLUDE_PATHS, isPartnerHubPath } from '../lib/maillageLocales.mjs';
-import { mbot2SeriesReadAlsoLinks } from '../lib/mbot2SeriesExtras.mjs';
+import { findMbot2SeriesPage } from '../data/mbot2Series.mjs';
+import { mbot2SeriesReadAlsoCardImage, mbot2SeriesReadAlsoLinks } from '../lib/mbot2SeriesExtras.mjs';
 import { isInvalidAnchorTitle, humanizeUrlPath, normalizeMaillageHref } from '../lib/maillagePageTitles.mjs';
 import { resolveRelatedThumbs } from '../lib/sidebarRelatedThumb';
 import { withBase } from '../lib/siteUrl';
@@ -42,9 +43,10 @@ function pushLink(link: Link) {
 
 if (mbot2Only) {
 	for (const link of mbot2Only) pushLink(link);
+} else {
+	for (const link of supplementalLinks) pushLink(link);
+	for (const link of rawPlan) pushLink(link);
 }
-for (const link of supplementalLinks) pushLink(link);
-for (const link of rawPlan) pushLink(link);
 
 if (!merged.length) {
 	return null;
@@ -71,11 +73,21 @@ if (merged.length < MIN_CARDS) {
 	return null;
 }
 
-const cards = resolveRelatedThumbs(merged.slice(0, MAX_CARDS), path, allPosts, domotiquePosts).map((link) => ({
-	href: link.href,
-	title: link.title,
-	image: safeThumb(link.imgSrc || ''),
-}));
+const mbot2Page = mbot2Only ? findMbot2SeriesPage(path) : null;
+const cards = mbot2Only
+	? merged.slice(0, MAX_CARDS).map((link) => {
+			const thumbLang = mbot2Page?.lang ?? lang;
+			return {
+				href: link.href,
+				title: link.title,
+				image: safeThumb(mbot2SeriesReadAlsoCardImage(link.href, thumbLang)),
+			};
+		})
+	: resolveRelatedThumbs(merged.slice(0, MAX_CARDS), path, allPosts, domotiquePosts).map((link) => ({
+			href: link.href,
+			title: link.title,
+			image: safeThumb(link.imgSrc || ''),
+		}));
 ---
 
 <GtReadAlsoRxm title={heading} cards={cards} />

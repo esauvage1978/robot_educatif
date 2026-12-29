@@ -9,6 +9,7 @@ import {
 	isGenericPythonBookQuery,
 	resolveSearchQuery,
 } from './lib/amazon-search-resolve.mjs';
+import { PRODUCT_GO_BY_MARKET } from '../src/data/productGoByMarket.mjs';
 
 const dist = process.argv[2] || 'dist';
 const SEARCH_INDEX = buildSearchAsinIndex();
@@ -206,6 +207,13 @@ function patchHtml(html, publicFrPath) {
 	});
 
 	out = retargetAmazonAttrs(out);
+	for (const markets of Object.values(PRODUCT_GO_BY_MARKET)) {
+		const frGo = markets.fr;
+		const caGo = markets.ca;
+		if (frGo && caGo && frGo !== caGo) out = out.replaceAll(frGo, caGo);
+	}
+	// Partenaires Cultura / Awin FR : hors marché Québec.
+	out = out.replace(/<a class="cta" href="\/go\/aw-113876[^"]*"[^>]*>[\s\S]*?<\/a>\s*/gi, '');
 	out = out
 		.replace(/Amazon\.fr(?![.\w-])/g, 'Amazon.ca')
 		.replace(/https:\/\/www\.amazon\.fr\//gi, `https://${MARKET.host}/`)

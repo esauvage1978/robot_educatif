@@ -23,6 +23,18 @@ function copyLocale(lang) {
 	return lang === 'fr' ? 'fr' : lang;
 }
 
+/** Vignette sans texte FR : capture mBlock de la langue ou photo produit. */
+export function mbot2SeriesReadAlsoCardImage(href, lang) {
+	const page = findMbot2SeriesPage(href);
+	if (!page) return '/images/products/cutouts/mbot2.webp';
+	const loc = lang in MBOT2_SERIES_UI ? lang : 'en';
+	if (page.index < 0) {
+		return `/images/blog/mbot2-series/hello-${loc}.webp`;
+	}
+	const program = MBOT2_SERIES_PROGRAMS[page.index];
+	return `/images/blog/mbot2-series/${program.id}-${loc}.webp`;
+}
+
 /** Liens « À lire aussi » : hub + autres tutoriels de la série, même marché uniquement. */
 export function mbot2SeriesReadAlsoLinks(pathname) {
 	const page = findMbot2SeriesPage(pathname);
