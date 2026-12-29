@@ -27,7 +27,7 @@ export function buildCauseParagraphsForLang(lang, ctx) {
 			`Wenn bei ${device} die Meldung „${code}“ erscheint, passt die Umgebung meist nicht mehr zur ursprünglichen Installation: Netzwerk, Stromversorgung oder Einstellungen in der App. Häufig beobachten Anwender dabei Folgendes: ${symFirst}`,
 			`Notieren Sie vor einem Werksreset alle jüngeren Änderungen, etwa einen Routerwechsel, VLAN-Regeln, einen anderen Zigbee-Kanal oder den Umstieg zwischen Zigbee2MQTT und ZHA. Genau solche Schritte stehen auch in den Support-Foren von ${brandName} im Mittelpunkt.`,
 			mains
-				? `Unterputzmodule am 230-V-Netz versagen oft wegen zu geringer LED-Last, fehlendem Neutralleiter oder lockeren Klemmen. Schalten Sie die zuständige Sicherung im Verteiler aus und prüfen Sie die Spannungsfreiheit, bevor Sie den Einsatz öffnen. Arbeiten Sie niemals unter Spannung.`
+				? `Unterputzmodule am 230-V-Netz versagen oft wegen zu geringer LED-Last, fehlendem Neutralleiter oder lockeren Klemmen. Schalten Sie die zuständige Sicherung im Verteiler aus und prüfen Sie die Spannungsfreiheit, bevor Sie die Unterputzdose öffnen. Arbeiten Sie niemals unter Spannung.`
 				: robot
 					? `Im Unterricht oder zu Hause liegen die Ursachen bei Lernrobotern meist im Detail: ein falscher COM-Port, ein reines Ladekabel ohne Datenleitung, ein geöffnetes Terminal während des Flashens oder vertauschte Motorpolarität in mBlock.`
 					: `Bei Funkverbindungen (${stacks || 'Zigbee oder WLAN'}) prüfen Sie die Reichweite (niedriger LQI), einen überlasteten Koordinator, veraltete Firmware oder Konverter sowie Geistergeräte, die in der Oberfläche noch geführt werden.`,
@@ -36,7 +36,7 @@ export function buildCauseParagraphsForLang(lang, ctx) {
 			`Im Fehlercode-Index dieser Website finden Sie verwandte Meldungen: Treten ähnliche Texte bei Sonoff, Shelly, Homey oder Arduino/mBot auf, liegt oft dasselbe Störungsmuster in Netz oder Stromversorgung vor.`,
 		],
 		es: [
-			`Cuando en ${device} aparece el mensaje «${code}», suele indicar que la red, la alimentación o la aplicación ya no coinciden con la instalación original. Este es el aspecto más habitual: ${symFirst}`,
+			`Cuando en ${device} aparece el mensaje «${code}», suele indicar que la red, la alimentación o la aplicación ya no coinciden con la instalación original. El síntoma más habitual es el siguiente: ${symFirst}`,
 			`Antes de un restablecimiento de fábrica, anote los cambios recientes: sustitución del router, reglas VLAN, canal Zigbee o migración entre Zigbee2MQTT y ZHA. Ese tipo de reconfiguración aparece a menudo en las consultas de soporte de ${brandName}.`,
 			mains
 				? `Los micromódulos a 230 V fallan con frecuencia por carga LED insuficiente, ausencia de neutro o bornes flojos. Baje el magnetotérmico del circuito y compruebe que no hay tensión antes de abrir la caja empotrada. No trabaje nunca bajo tensión.`
@@ -44,14 +44,14 @@ export function buildCauseParagraphsForLang(lang, ctx) {
 					? `En el aula o en casa, los robots educativos suelen fallar por motivos sencillos: puerto COM incorrecto, cable USB solo de carga, monitor serie abierto durante la carga del firmware o polaridad del motor invertida en mBlock.`
 					: `En instalaciones inalámbricas (${stacks || 'Zigbee o Wi-Fi'}), revise el alcance (LQI bajo), un coordinador saturado, firmware o convertidores desactualizados y dispositivos fantasma que siguen emparejados en la interfaz.`,
 			`Relacione la hora del registro con lo que estaba haciendo (emparejar, ejecutar una automatización o el despertar de un sensor a pilas). Así distinguirá los tiempos de espera Zigbee de una caída Wi-Fi o del servicio en la nube.`,
-			`Si el fallo vuelve tras un corte de corriente, revise la alimentación y los repetidores radio antes de restablecer ${device}; un reset puede borrar calibraciones que conviene conservar.`,
+			`Si el fallo vuelve tras un corte de corriente, revise la alimentación y los repetidores inalámbricos antes de restablecer ${device}; un reset puede borrar calibraciones que conviene conservar.`,
 			`Consulte el índice de códigos del sitio: mensajes parecidos en Sonoff, Shelly, Homey o Arduino/mBot suelen apuntar al mismo tipo de problema de red o de alimentación.`,
 		],
 		it: [
-			`Quando su ${device} mostra il messaggio «${code}», di solito rete, alimentazione o impostazioni dell’app non corrispondono più all’installazione originale. Il quadro tipico è il seguente: ${symFirst}`,
+			`Quando ${device} mostra il messaggio «${code}», di solito rete, alimentazione o impostazioni dell’app non corrispondono più all’installazione originale. Il quadro tipico è il seguente: ${symFirst}`,
 			`Prima di un reset di fabbrica, annotate le modifiche recenti: cambio router, regole VLAN, canale Zigbee o passaggio tra Zigbee2MQTT e ZHA. Migrazioni di questo tipo compaiono spesso nelle richieste di assistenza ${brandName}.`,
 			mains
-				? `I micromoduli a 230 V falliscono spesso per carico LED troppo basso, neutro assente o morsetti allentati. Staccate l’interruttore magnetotermico del quadro e verificate l’assenza di tensione prima di aprire la scatola. Non lavorate mai sotto tensione.`
+				? `I micromoduli a 230 V spesso non funzionano a causa di carico LED troppo basso, neutro assente o morsetti allentati. Staccate l’interruttore magnetotermico del quadro e verificate l’assenza di tensione prima di aprire la scatola. Non lavorate mai sotto tensione.`
 				: robot
 					? `A scuola o a casa i robot didattici smettono di funzionare per motivi banali: porta COM sbagliata, cavo USB solo per la ricarica, monitor seriale aperto durante il flash o polarità del motore invertita in mBlock.`
 					: `Sul wireless (${stacks || 'Zigbee o Wi-Fi'}), controllate la portata (LQI basso), un coordinatore sovraccarico, firmware o converter obsoleti e dispositivi fantasma ancora accoppiati nell’interfaccia.`,
@@ -61,12 +61,12 @@ export function buildCauseParagraphsForLang(lang, ctx) {
 		],
 		nl: [
 			`Als op ${device} de melding ‘${code}’ verschijnt, sluiten netwerk, voeding of app-instellingen meestal niet meer aan op de oorspronkelijke installatie. Dit beeld zien we vaak: ${symFirst}`,
-			`Noteer vóór een fabrieksreset recente wijzigingen: andere router, VLAN-regels, Zigbee-kanaal of de overstap tussen Zigbee2MQTT en ZHA. Zulke migraties komen geregeld terug in de supportforum van ${brandName}.`,
+			`Noteer vóór een fabrieksreset recente wijzigingen: andere router, VLAN-regels, Zigbee-kanaal of de overstap tussen Zigbee2MQTT en ZHA. Zulke migraties komen geregeld terug op het supportforum van ${brandName}.`,
 			mains
 				? `Inbouwmodules op 230 V vallen vaak uit door te lage LED-last, een ontbrekende nul of losse klemmen. Zet de groepsschakelaar uit en controleer of de groep spanningsvrij is voordat u de inbouwdoos opent. Werk nooit onder spanning.`
 				: robot
 					? `Op school of thuis liggen problemen met leerrobots meestal aan een verkeerde COM-poort, een oplaadkabel zonder dataverbinding, een open seriële monitor tijdens het flashen of omgekeerde motorpolariteit in mBlock.`
-					: `Bij draadloze installaties (${stacks || 'Zigbee of Wi-Fi'}) kijk naar bereik (lage LQI), een overbelaste coordinator, verouderde firmware of converters en spookapparaten die nog in de interface staan.`,
+					: `Bij draadloze installaties (${stacks || 'Zigbee of Wi-Fi'}) let u op het bereik (lage LQI), een overbelaste coördinator, verouderde firmware of converters en spookapparaten die nog in de interface staan.`,
 			`Leg logtijden naast het moment van de storing: koppelen, een automatisering of het ontwaken van een batterijsensor. Zo onderscheidt u Zigbee-time-outs van Wi-Fi- of cloudstoringen.`,
 			`Komt de storing terug na stroomuitval, controleer dan eerst voeding en Zigbee-routers op netstroom voordat u ${device} reset. Een reset wist soms nuttige kalibraties.`,
 			`Vergelijk met de foutcode-index op de site: vergelijkbare meldingen bij Sonoff, Shelly, Homey of Arduino/mBot wijzen vaak op hetzelfde soort netwerk- of voedingsprobleem.`,
@@ -94,7 +94,7 @@ export function buildPreventionParagraphsForLang(lang, ctx) {
 		es: [
 			`Cuando el equipo vuelva a funcionar, anote versiones de firmware, canal Zigbee, VLAN y la ubicación de los enchufes Zigbee que hacen de repetidor. Las capturas de la aplicación o de Home Assistant ahorran tiempo en el siguiente incidente.`,
 			`Cada trimestre conviene revisar pilas de sensores, espacio en disco del servidor Home Assistant, copias de seguridad y dispositivos retirados que aún figuren en la interfaz. Así «${code}» reaparece menos en ${device}.`,
-			`Guarde el enlace a esta ficha y al índice de códigos. Si el cableado a 230 V o la garantía no están claros, deténgase y use el servicio técnico oficial en lugar de suposiciones arriesgadas.`,
+			`Guarde el enlace a esta ficha y al índice de códigos. Si el cableado a 230 V o la garantía no están claros, deténgase y use el servicio técnico oficial en lugar de hacer pruebas arriesgadas.`,
 			`En Home Assistant autoalojado, controle el espacio del Recorder y la carga de la CPU durante las actualizaciones: una base SQLite llena puede provocar tiempos de espera similares a fallos Zigbee o Wi-Fi.`,
 		],
 		it: [
@@ -106,7 +106,7 @@ export function buildPreventionParagraphsForLang(lang, ctx) {
 		nl: [
 			`Noteer na een geslaagde reparatie firmwareversies, Zigbee-kanaal, VLAN en waar uw Zigbee-stekkers op netstroom als router hangen. Screenshots uit de app of Home Assistant helpen bij het volgende incident.`,
 			`Elk kwartaal: sensorbatterijen, schijfruimte op de Home Assistant-host, back-ups en verwijderde apparaten uit de interface halen. Dan komt ‘${code}’ minder snel terug op ${device}.`,
-			`Bewaar de link naar dit artikel en het foutcode-overzicht. Bij onduidelijke 230 V-bekabeling of garantie: stoppen en de officiële supportlijn gebruiken in plaats van giswerk.`,
+			`Bewaar de link naar dit artikel en het foutcode-overzicht. Twijfelt u over de 230 V-bedrading of de garantie, stop dan en neem contact op met de klantenservice in plaats van te gokken.`,
 			`Op self-hosted Home Assistant: houd schijfgebruik van de Recorder en CPU-belasting tijdens updates in de gaten. Een volle SQLite-database kan time-outs geven die op Zigbee- of Wi-Fi-storingen lijken.`,
 		],
 	};
@@ -160,7 +160,7 @@ export function buildDefaultFaqForLang(lang, helpers, ctx) {
 			supportAnswer: (c, s, b) =>
 				s ||
 				(c
-					? `${c} Liegt das Gerät in der Garantie, wenden Sie sich vor dem Öffnen des Gehäuses an den offiziellen Support.`
+					? `${c} Besteht noch Garantie, wenden Sie sich vor dem Öffnen des Gehäuses an den offiziellen Support.`
 					: `Wenn die Schritte oben zweimal nicht helfen, kontaktieren Sie den Support von ${b} mit Fotos und der Firmware-Version.`),
 			durationAnswer: `Planen Sie etwa ${time} für eine geordnete Prüfung (Schwierigkeit ${entry.difficulty}/5).`,
 		},
@@ -178,26 +178,26 @@ export function buildDefaultFaqForLang(lang, helpers, ctx) {
 		},
 		it: {
 			meaning: `Cosa significa «${code}» su ${device}?`,
-			first: `Cosa provare per primo?`,
+			first: `Qual è la prima cosa da provare?`,
 			support: `Devo contattare l’assistenza del produttore?`,
 			duration: `Quanto tempo serve in genere?`,
 			supportAnswer: (c, s, b) =>
 				s ||
 				(c
-					? `${c} Se il dispositivo è in garanzia, rivolgetevi all’assistenza ufficiale prima di aprire il case.`
-					: `Se i passi sopra falliscono due volte, contattate l’assistenza ${b} con foto e versione firmware.`),
+					? `${c} Se il dispositivo è in garanzia, rivolgetevi all’assistenza ufficiale prima di aprirlo.`
+					: `Se i passaggi precedenti non funzionano per due volte, contattate l’assistenza ${b} con foto e versione firmware.`),
 			durationAnswer: `Prevedete circa ${time} per una verifica metodica (difficoltà ${entry.difficulty}/5).`,
 		},
 		nl: {
 			meaning: `Wat betekent ‘${code}’ op ${device}?`,
 			first: `Wat moet ik als eerste proberen?`,
-			support: `Moet ik de fabrikant-inservice bellen?`,
+			support: `Moet ik contact opnemen met de klantenservice?`,
 			duration: `Hoelang duurt het oplossen meestal?`,
 			supportAnswer: (c, s, b) =>
 				s ||
 				(c
-					? `${c} Bij garantie: eerst officiële support, open het apparaat niet zomaar.`
-					: `Als bovenstaande stappen twee keer niet helpen, neem contact op met de support van ${b} met foto’s en firmwareversie.`),
+					? `${c} Valt het apparaat nog onder de garantie, neem dan contact op met de klantenservice voordat u het opent.`
+					: `Als bovenstaande stappen twee keer niet helpen, neem dan contact op met de klantenservice van ${b} met foto’s en firmwareversie.`),
 			durationAnswer: `Reken op ongeveer ${time} voor een gestructureerde controle (moeilijkheid ${entry.difficulty}/5).`,
 		},
 	};

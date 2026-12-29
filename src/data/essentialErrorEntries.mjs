@@ -1,18 +1,15 @@
 /** Codes d'erreur terrain manquants du hub (Zigbee, HA, ESPHome, Matter, marques FR). */
 
 import { errorEntryText as t } from './errorEntryText.mjs';
-
-function tools(label) {
-	return { fr: label, en: label, de: label, it: label, es: label, nl: label };
-}
+import { catalogTools } from './errorCatalogToolLocales.mjs';
 
 const secteur230 = t(
 	'230 V / fil pilote : coupez le disjoncteur au tableau et vérifiez l’absence de tension avant de toucher les conducteurs. Chaudière : respectez la notice constructeur.',
 	'230 V / pilot wire: switch off the circuit breaker and prove dead before touching conductors. Boiler: follow manufacturer instructions.',
-	'230 V / Steuerleitung: Schalten Sie den Leitungsschutzschalter im Verteiler ab und prüfen Sie die Spannungsfreiheit, bevor Sie Leiter berühren. Heizkessel: beachten Sie die Herstelleranleitung.',
+	'230 V / Steuerleitung: Schalten Sie den Leitungsschutzschalter im Verteiler ab und prüfen Sie die Spannungsfreiheit, bevor Sie Leiter berühren. Heizkessel: Beachten Sie die Herstelleranleitung.',
 	'230 V / filo pilota: staccate l’interruttore magnetotermico del quadro elettrico e verificate l’assenza di tensione prima di toccare i conduttori. Caldaia: rispettate il manuale del costruttore.',
 	'230 V / hilo piloto: baje el magnetotérmico del cuadro de distribución y compruebe que no hay tensión antes de tocar los conductores. Caldera: respete las instrucciones del fabricante.',
-	'230 V / stuurlijn: schakel de groepsschakelaar uit en controleer of de installatie spanningsvrij is voordat u geleiders aanraakt. Verwarmingketel: volg de handleiding van de fabrikant.',
+	'230 V / stuurdraad: schakel de groepsschakelaar uit en controleer of de installatie spanningsvrij is voordat u geleiders aanraakt. Cv-ketel: volg de handleiding van de fabrikant.',
 );
 
 /** @type {import('./unifiedErrorCatalog.mjs').CatalogErrorEntry[]} */
@@ -27,7 +24,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '15–30 min',
 		cost: '0 €',
-		tools: tools('Zigbee2MQTT logs'),
+		tools: catalogTools('Zigbee2MQTT logs'),
 		ecosystem: ['zigbee2mqtt'],
 		title: t(
 			'Zigbee2MQTT — MAC_NO_ACK (code 233 / 0xE9)',
@@ -64,7 +61,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 4,
 		time: '30–60 min',
 		cost: '0 €',
-		tools: tools('Zigbee2MQTT + backup'),
+		tools: catalogTools('Zigbee2MQTT + backup'),
 		ecosystem: ['zigbee2mqtt'],
 		title: t(
 			'Zigbee2MQTT — NWK_TABLE_FULL (table réseau saturée)',
@@ -101,7 +98,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '20 min',
 		cost: '0 €',
-		tools: tools('Carte réseau Z2M'),
+		tools: catalogTools('Carte réseau Z2M'),
 		ecosystem: ['zigbee2mqtt'],
 		title: t(
 			'Zigbee2MQTT — APS_NO_ACK (couche APS sans accusé)',
@@ -138,7 +135,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 2,
 		time: '15 min',
 		cost: '0 €',
-		tools: tools('Zigbee2MQTT'),
+		tools: catalogTools('Zigbee2MQTT'),
 		ecosystem: ['zigbee2mqtt'],
 		title: t(
 			'Zigbee2MQTT — Data request failed (code 207)',
@@ -175,7 +172,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '25 min',
 		cost: '0 €',
-		tools: tools('Analyseur Wi-Fi / box'),
+		tools: catalogTools('Analyseur Wi-Fi / box'),
 		ecosystem: ['zigbee2mqtt', 'zha'],
 		title: t(
 			'Interférences Wi-Fi 2,4 GHz ↔ Zigbee (canaux 11 / 15 / 20 / 25)',
@@ -212,7 +209,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '20–40 min',
 		cost: '0 €',
-		tools: tools('Home Assistant logs'),
+		tools: catalogTools('Home Assistant logs'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'Home Assistant — Setup failed for integration',
@@ -249,7 +246,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 4,
 		time: '45–90 min',
 		cost: '0–25 €',
-		tools: tools('SSH / sauvegarde HA'),
+		tools: catalogTools('SSH / sauvegarde HA'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'Home Assistant Recorder — « database disk image is malformed »',
@@ -286,7 +283,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 2,
 		time: '15 min',
 		cost: '0 €',
-		tools: tools('Broker MQTT / Mosquitto'),
+		tools: catalogTools('Broker MQTT / Mosquitto'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'Home Assistant — entités MQTT « unavailable » (LWT)',
@@ -323,7 +320,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 4,
 		time: '30–60 min',
 		cost: '0 €',
-		tools: tools('HA OS / console'),
+		tools: catalogTools('HA OS / console'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'Home Assistant OS — 502 Bad Gateway / Supervisor unhealthy',
@@ -360,7 +357,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 2,
 		time: '15 min',
 		cost: '0–15 €',
-		tools: tools('Alimentation USB 5 V'),
+		tools: catalogTools('Alimentation USB 5 V'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'ESPHome / ESP32 — Brownout detector was triggered',
@@ -397,7 +394,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '20 min',
 		cost: '0 €',
-		tools: tools('USB + ESPHome CLI'),
+		tools: catalogTools('USB + ESPHome CLI'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'ESPHome — OTA failed / invalid magic byte',
@@ -434,7 +431,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 2,
 		time: '10 min',
 		cost: '0 €',
-		tools: tools('ESPHome + HA'),
+		tools: catalogTools('ESPHome + HA'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'ESPHome — API noise handshake failed',
@@ -471,7 +468,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '20 min',
 		cost: '0–8 €',
-		tools: tools('Multimètre / Dupont'),
+		tools: catalogTools('Multimètre / Dupont'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'ESPHome — I2C bus NACK (capteur absent)',
@@ -508,7 +505,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 4,
 		time: '30 min',
 		cost: '0 €',
-		tools: tools('Routeur / IPv6'),
+		tools: catalogTools('Routeur / IPv6'),
 		ecosystem: ['matter', 'home-assistant'],
 		title: t(
 			'Matter / Thread — échec IPv6 / mDNS / Border Router',
@@ -545,7 +542,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 2,
 		time: '10 min',
 		cost: '0 €',
-		tools: tools('App Matter'),
+		tools: catalogTools('App Matter'),
 		ecosystem: ['matter', 'homey'],
 		title: t(
 			'Matter — code de commissioning expiré',
@@ -582,7 +579,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 2,
 		time: '10 min',
 		cost: '0 €',
-		tools: tools('App Shelly / LAN'),
+		tools: catalogTools('App Shelly / LAN'),
 		ecosystem: ['shelly', 'wifi'],
 		title: t(
 			'Shelly — Cloud disconnected (contrôle local OK)',
@@ -620,7 +617,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 4,
 		time: '30 min',
 		cost: '0 €',
-		tools: tools('Tuya Local / HA'),
+		tools: catalogTools('Tuya Local / HA'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'Tuya / Smart Life — 1106 permission deny / LocalKey',
@@ -657,7 +654,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '25 min',
 		cost: '0 €',
-		tools: tools('Multimètre / Heatzy app'),
+		tools: catalogTools('Multimètre / Heatzy app'),
 		ecosystem: ['wifi', 'homey'],
 		title: t(
 			'Heatzy Pilote — Wi-Fi 2,4 GHz et fil pilote (Confort/Éco)',
@@ -703,7 +700,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 4,
 		time: '40 min',
 		cost: '0–40 €',
-		tools: tools('Module TIC homologué'),
+		tools: catalogTools('Module TIC homologué'),
 		ecosystem: ['home-assistant'],
 		title: t(
 			'Linky — TIC Mode Historique (1200 bauds) vs Standard (9600)',
@@ -748,7 +745,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '15 min',
 		cost: '0 €',
-		tools: tools('Chiffon microfibre'),
+		tools: catalogTools('Chiffon microfibre'),
 		ecosystem: ['wifi'],
 		title: t(
 			'Roborock / Dreame — Error 1 (LDS / lidar bloqué)',
@@ -785,7 +782,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 1,
 		time: '5 min',
 		cost: '0 €',
-		tools: tools('Bac à poussière'),
+		tools: catalogTools('Bac à poussière'),
 		ecosystem: ['wifi'],
 		title: t(
 			'Roborock / Dreame — Error 4 (bac poussière / filtre)',
@@ -822,7 +819,7 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		difficulty: 2,
 		time: '15 min',
 		cost: '0 €',
-		tools: tools('Chiffon + eau tiède'),
+		tools: catalogTools('Chiffon + eau tiède'),
 		ecosystem: ['wifi'],
 		title: t(
 			'Roborock / Dreame — Error 13 (charge / contacts station)',

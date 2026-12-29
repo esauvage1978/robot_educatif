@@ -566,7 +566,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBlock / Arduino — stk500_getsync(): not in sync',
 			it: 'mBlock / Arduino — stk500_getsync(): not in sync',
 			es: 'mBlock / Arduino — stk500_getsync(): not in sync',
-			nl: 'mBlock / Arduino — stk500_getsync(): not in sync',
+			nl: 'mBlock / Arduino — stk500_getsync(): niet gesynchroniseerd',
 		},
 		symptoms: {
 			fr: 'À la fin du téléversement : avrdude stk500_getsync() ou « programmer not responding ».',
@@ -574,7 +574,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Upload endet mit stk500_getsync() oder « programmer not responding ».',
 			it: 'Upload con stk500_getsync() o « programmer not responding ».',
 			es: 'Carga termina con stk500_getsync() o « programmer not responding ».',
-			nl: 'Upload eindigt met avrdude stk500_getsync() of « programmer not responding ».',
+			nl: 'Het uploaden eindigt met avrdude stk500_getsync() of de melding dat de programmeur niet reageert.',
 		},
 		fix: {
 			fr: 'Branchez en USB direct, choisissez le bon port COM dans mBlock, fermez le moniteur série, redémarrez le mBot. Testez un autre câble données (pas charge seule).',
@@ -582,7 +582,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Direktes USB, richtigen COM-Port wählen, Serial Monitor schließen, mBot neu starten, Datenkabel testen.',
 			it: 'USB diretto, porta COM corretta, chiudere monitor seriale, riavviare mBot, cavo dati.',
 			es: 'USB directo, puerto COM correcto, cerrar monitor serie, reiniciar mBot, cable de datos.',
-			nl: 'USB direct, juiste COM-poort in mBlock, sluit seriële monitor, herstart mBot. Probeer een data-USB-kabel.',
+			nl: 'Sluit rechtstreeks via USB aan, kies in mBlock de juiste COM-poort, sluit de seriële monitor en start de mBot opnieuw op. Gebruik een USB-kabel die ook data doorgeeft, geen lader.',
 		},
 		caution: {
 			fr: "Carte mCore endommagée sous garantie : SAV Makeblock — n'ouvrez pas le châssis.",

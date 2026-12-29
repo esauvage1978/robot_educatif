@@ -1,6 +1,7 @@
 /** Fiches codes erreurs / forums communautaires (complément doc officielle) */
 
 import { errorEntryText as t } from './errorEntryText.mjs';
+import { catalogTools } from './errorCatalogToolLocales.mjs';
 
 function tools(label, de, it, es, nl) {
 	return { fr: label, en: label, uk: label, ca: label, de: de ?? label, it: it ?? label, es: es ?? label, nl: nl ?? label };
@@ -28,7 +29,7 @@ export const FORUM_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '15–30 min',
 		cost: '0 €',
-		tools: tools('App Homey'),
+		tools: catalogTools('App Homey'),
 		ecosystem: ['homey', 'matter'],
 		title: t(
 			'Homey Mini — ERR_THREAD_BR_UNAVAILABLE (Thread / Matter indisponible)',
@@ -87,7 +88,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'Homey Mini — feste rote LED, Bootloop (USB-C-Stromversorgung)',
 			'Homey Mini — LED rossa fissa, bootloop (alimentazione USB-C)',
 			'Homey Mini — LED rojo fijo, bucle de arranque (alimentación USB-C)',
-			'Homey Mini — vaste rode LED, bootloop (USB-C-voeding)',
+			'Homey Mini — vaste rode LED, opstartlus (USB-C-voeding)',
 		),
 		symptoms: t(
 			'LED rouge permanente, redémarrage en boucle ; forum Homey : alimentation USB-C < 5 V 2 A ou câble charge seule.',
@@ -103,7 +104,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'Zertifiziertes **5 V ≥ 2 A**-Netzteil und **Daten**-USB-C-Kabel. Keine unversorgten USB-Hubs. USB Recovery Tool von Athom, wenn Bootloop nach 10 Min. offline bleibt.',
 			'Adattatore certificato **5 V ≥ 2 A** e cavo USB-C **dati**. Evitate hub USB non alimentati. USB Recovery Tool Athom se il bootloop persiste dopo 10 min offline.',
 			'Adaptador certificado **5 V ≥ 2 A** y cable USB-C de **datos**. Evite hubs USB sin alimentación. Herramienta USB Recovery Athom si el bucle persiste tras 10 min sin conexión.',
-			'Gecertificeerde adapter **5 V ≥ 2 A** en **data**-USB-C-kabel. Geen ongevoede USB-hubs. Athom USB Recovery Tool bij aanhoudende bootloop na 10 min offline.',
+			'Gebruik een gecertificeerde adapter **5 V ≥ 2 A** en een **data**-USB-C-kabel. Gebruik geen ongevoede USB-hubs. Probeer de USB-hersteltool van Athom als de opstartlus langer dan tien minuten aanhoudt terwijl het apparaat offline staat.',
 		),
 		savNote: t(
 			'Brick après recovery : SAV Athom via support.homey.app.',
@@ -111,7 +112,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'Brick nach Recovery: Athom-Support über support.homey.app.',
 			'Brick dopo recovery: assistenza Athom via support.homey.app.',
 			'Bloqueo tras recovery: soporte Athom en support.homey.app.',
-			'Brick na recovery: Athom-support via support.homey.app.',
+			'Blijft het apparaat na herstel onbruikbaar, neem dan contact op met Athom via support.homey.app.',
 		),
 	},
 	{
@@ -567,7 +568,7 @@ export const FORUM_ERROR_ENTRIES = [
 		difficulty: 3,
 		time: '20 min',
 		cost: '0 €',
-		tools: tools('PC + Z2M'),
+		tools: catalogTools('PC + Z2M'),
 		ecosystem: ['zigbee2mqtt'],
 		title: t(
 			'Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)',
