@@ -4,12 +4,12 @@ title: "Test Homey Pro mini: unboxing e instalación (parte 1)"
 description: "Homey Pro mini en casa: contenido de la caja, conectividad, Ethernet e instalación paso a paso en la app Homey. Listo en unos quince minutos, sin dongle extra."
 updated: "17 de noviembre de 2026"
 faqSchema:
-  - question: "Does the USB Ethernet dongle work on the mini?"
-    answer: "No — the mini has RJ45 and a flat cable in the box."
-  - question: "Ethernet or Wi‑Fi?"
-    answer: "Both; we kept the cable for stability."
-  - question: "When to pair devices?"
-    answer: "After the “All set” screen — the series continues with Matter/Zigbee pairing."
+  - question: "¿Sirve el adaptador Ethernet USB del Homey Pro grande en el mini?"
+    answer: "No: el mini ya trae RJ45 y un cable plano en la caja."
+  - question: "¿Ethernet o Wi‑Fi?"
+    answer: "Ambos; nosotros dejamos el cable para mayor estabilidad."
+  - question: "¿Cuándo emparejar dispositivos?"
+    answer: "Después de la pantalla «Todo listo»; la serie continúa con el emparejamiento Matter/Zigbee."
 ---
 
 <div class="article-toc" role="navigation" aria-label="Índice">
@@ -33,9 +33,9 @@ faqSchema:
 <h2 id="gt-points-title" class="gt-h2">Qué comprobar antes de comprar</h2>
 <p class="gt-section-intro">Antes de comprar o instalar, conviene pasar estos tres controles.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">The mini already has Ethernet — skip the large Pro USB‑C adapter.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Placement</h3><p class="gt-point__text">Allow space near your router or switch.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Protocols</h3><p class="gt-point__text">Check target kit is Zigbee/Matter/Thread friendly.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">El mini ya trae Ethernet: no hace falta el adaptador USB‑C del Homey Pro grande.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Ubicación</h3><p class="gt-point__text">Dejad sitio cerca del router o del switch.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Protocolos</h3><p class="gt-point__text">Comprobad que vuestros equipos previstos hablan Zigbee, Matter o Thread.</p></div>
 </div>
 </section>
 
@@ -46,7 +46,7 @@ faqSchema:
 <div><h3 class="pname">Homey Pro mini</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-27c47b19db/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/homey/homey-pro-mini-boite-v2.webp" alt="Homey Pro mini" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Compact</li><li>Câble Ethernet inclus</li><li>Mêmes radios que la gamme Pro</li></ul><p><strong>−</strong></p><ul><li>Moins de marge CPU</li><li>Pas pour les très grosses maisons</li></ul><p><strong>Principal inconveniente: </strong> Less headroom than the large Pro in very big installs.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Formato compacto</li><li>Cable Ethernet incluido</li><li>Mismas radios que la gama Pro</li></ul><p><strong>−</strong></p><ul><li>Menos margen de CPU</li><li>No para viviendas muy grandes</li></ul><p><strong>Principal inconveniente:</strong> menos margen que el Homey Pro grande en instalaciones muy amplias.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Consultado el 7 de noviembre de 2026</span><a class="cta v" href="/go/az-es-27c47b19db/" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a> </div>
 </article></div></div>

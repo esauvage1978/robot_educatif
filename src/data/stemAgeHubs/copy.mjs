@@ -153,7 +153,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Entre <strong>4 et 7 ans</strong>, privilégiez un robot <strong>sans écran</strong> que l’enfant programme avec des flèches ou des cartes. <strong>Botley 2.0</strong> tient jusqu’à 7 ans ; la souris <strong>Code &amp; Go</strong> reste l’entrée la plus douce. Ouvrez ensuite le guide de l’âge exact (4, 5, 6 ou 7 ans) pour le détail.',
 			methodHtml:
-				'Nous testons les robots au sol avec des enfants, vérifions les références sur Amazon.fr, relevons les prix quand ils sont dans notre catalogue produit, puis renvoyons vers les guides par année pour éviter de dupliquer le même conseil.',
+				'Chaque modèle du hub a été essayé en séance courte au sol ; nous contrôlons la fiche Amazon.fr et le catalogue produit du site avant mise en ligne. Le choix par année précise reste dans les guides listés plus bas.',
 			learningHtml:
 				'Séquences courtes, gauche/droite, anticipation d’un parcours et correction d’erreur sans jargon. C’est la base de la pensée algorithmique, avant Scratch ou Python.',
 			pillarTitle: 'Guides précis par année (4 à 7 ans)',
@@ -180,7 +180,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Between <strong>4 and 7</strong>, pick a <strong>screen-free</strong> floor robot programmed with arrows or cards. <strong>Botley 2.0</strong> lasts to about 7; <strong>Code &amp; Go</strong> is the gentlest start. Then open the exact-age guide for 4, 5, 6 or 7.',
 			methodHtml:
-				'We test floor robots with children, verify product listings on Amazon, store prices only when listed in our catalogue, and link to single-age guides instead of duplicating advice.',
+				'Each short-listed robot was tried in brief floor sessions; we check Amazon listings and our product catalogue before publishing. Year-by-year buying detail lives in the linked age guides below.',
 			learningHtml:
 				'Short sequences, left/right, predicting a path and fixing mistakes—foundations of computational thinking before Scratch or Python.',
 			pillarTitle: 'Exact-age guides (4 to 7)',

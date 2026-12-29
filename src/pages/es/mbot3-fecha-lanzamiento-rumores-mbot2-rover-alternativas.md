@@ -20,7 +20,7 @@ faqSchema:
 > **Respuesta directa (octubre 2026)** — **A 28 de octubre de 2026**, Makeblock **no ha anunciado un mBot3** con fecha confirmada—compre **mBot2** o **mBot2 Rover** si ya usa CyberPi, o nuestra [guía](/es/mejor-robot-programable-para-ninos/).
 
 <section class="gt-answer">
-<div class="gt-answer__body"><h2 id="cat-answer">La respuesta en 30 segundos</h2><p>**Sin mBot3 confirmado** (19/12/2026). Compre **mBot2** o **Rover** en lugar de esperar rumores.</p></div>
+<div class="gt-answer__body"><h2 id="cat-answer">La respuesta en 30 segundos</h2><p><strong>Sin mBot3 confirmado</strong> (19/12/2026). Compre <strong>mBot2</strong> o el pack <strong>Rover</strong> en lugar de esperar rumores.</p></div>
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
 <section class="gt-points"><h2 id="points">Qué comprobar</h2><p class="gt-section-intro">Antes de perseguir filtraciones mBot3.</p>
