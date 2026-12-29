@@ -1,0 +1,215 @@
+---
+import {
+	MEASUREMENT_POINTS,
+	TABLE_POINT_ORDER,
+	classifyLinkQuality,
+	repeatersForFloor,
+	rssiColor,
+} from '../../data/zigbeeTesterCaseStudy.mjs';
+import { caseStudyCopy } from '../../data/zigbeeTesterCaseStudyI18n.mjs';
+import ZigbeeTesterCaseStudyPlan from './ZigbeeTesterCaseStudyPlan.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+}
+
+const { lang = 'fr' } = Astro.props;
+const L = caseStudyCopy(lang);
+
+const pointById = Object.fromEntries(MEASUREMENT_POINTS.map((p) => [p.id, p]));
+
+function inlineMd(text: string) {
+	return text.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+}
+---
+
+<div class="zigbee-case-study">
+	<h3 class="zigbee-case-study__heading">{L.heading}</h3>
+	{L.intro.map((para) => <p set:html={inlineMd(para)} />)}
+
+	<p class="zigbee-case-study__table-label">{L.tableCaption}</p>
+	<div class="tableau empile">
+		<table>
+			<thead>
+				<tr>
+					<th scope="col">{L.colLocation}</th>
+					<th scope="col">{L.colFloor}</th>
+					<th scope="col">{L.colRssi}</th>
+					<th scope="col">{L.colLqi}</th>
+					<th scope="col">{L.colQuality}</th>
+				</tr>
+			</thead>
+			<tbody>
+				{TABLE_POINT_ORDER.map((id) => {
+					const pt = pointById[id];
+					if (!pt) return null;
+					const quality = classifyLinkQuality(pt.rssi, pt.lqi);
+					const floorLabel = pt.floor === 'ground' ? L.floorGround : L.floorUpper;
+					const room = L.rooms[id as keyof typeof L.rooms] ?? id;
+					return (
+						<tr>
+							<th scope="row" data-label={L.colLocation}>
+								<span class="td-val">{room}</span>
+							</th>
+							<td data-label={L.colFloor}>
+								<span class="td-val">{floorLabel}</span>
+							</td>
+							<td data-label={L.colRssi}>
+								<span class="td-val">
+									<strong>{pt.rssi} dBm</strong>
+								</span>
+							</td>
+							<td data-label={L.colLqi}>
+								<span class="td-val">
+									<strong>{pt.lqi}</strong>
+								</span>
+							</td>
+							<td data-label={L.colQuality}>
+								<span class="td-val">
+									<strong>{quality}</strong>
+								</span>
+							</td>
+						</tr>
+					);
+				})}
+			</tbody>
+		</table>
+	</div>
+
+	<figure class="zigbee-case-study__plans">
+		<figcaption>{L.planFigureCaption}</figcaption>
+		<div class="zigbee-case-study__plans-grid">
+			<ZigbeeTesterCaseStudyPlan lang={lang} floor="ground" title={L.planGroundTitle} />
+			<ZigbeeTesterCaseStudyPlan lang={lang} floor="upper" title={L.planUpperTitle} />
+		</div>
+		<ul class="zigbee-case-study__legend" aria-label={L.legendTitle}>
+			<li>
+				<span class="zigbee-case-study__swatch" style={`background:${rssiColor(-50)}`} />
+				{L.legendExcellent}
+			</li>
+			<li>
+				<span class="zigbee-case-study__swatch" style={`background:${rssiColor(-76)}`} />
+				{L.legendStable}
+			</li>
+			<li>
+				<span class="zigbee-case-study__swatch" style={`background:${rssiColor(-88)}`} />
+				{L.legendWeak}
+			</li>
+			<li>
+				<span class="zigbee-case-study__swatch zigbee-case-study__swatch--repeater" />
+				{L.legendRepeater}
+			</li>
+		</ul>
+		<ol class="zigbee-case-study__repeater-notes">
+			{repeatersForFloor('ground').map((r) => (
+				<li>{L.repeaters[r.id as keyof typeof L.repeaters]}</li>
+			))}
+			{repeatersForFloor('upper').map((r) => (
+				<li>{L.repeaters[r.id as keyof typeof L.repeaters]}</li>
+			))}
+		</ol>
+	</figure>
+
+	<h4 class="zigbee-case-study__sub">{L.analysisHeading}</h4>
+	{L.analysis.map((para) => <p set:html={inlineMd(para)} />)}
+
+	<p class="zigbee-case-study__disclaimer" set:html={inlineMd(L.disclaimer)} />
+</div>
+
+<style>
+	.zigbee-case-study {
+		margin: 1.25rem 0 1.75rem;
+	}
+	.zigbee-case-study__heading {
+		font-size: 1.15rem;
+		margin: 1.5rem 0 0.75rem;
+	}
+	.zigbee-case-study__table-label {
+		font-size: 0.95rem;
+		font-weight: 600;
+		margin: 1.25rem 0 0.5rem;
+	}
+	.zigbee-case-study__plans {
+		margin: 1.5rem 0;
+	}
+	.zigbee-case-study__plans > figcaption {
+		font-size: 0.95rem;
+		font-weight: 600;
+		margin-bottom: 0.75rem;
+		text-align: center;
+	}
+	.zigbee-case-study__plans-grid {
+		display: grid;
+		gap: 1rem;
+		grid-template-columns: 1fr;
+	}
+	@media (min-width: 640px) {
+		.zigbee-case-study__plans-grid {
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+	.zigbee-case-study :global(.zigbee-case-study__plan-cell) {
+		margin: 0;
+	}
+	.zigbee-case-study :global(.zigbee-case-study__plan-title) {
+		font-size: 0.88rem;
+		font-weight: 600;
+		text-align: center;
+		margin-bottom: 0.35rem;
+		opacity: 0.9;
+	}
+	.zigbee-case-study :global(.zigbee-case-study__svg) {
+		width: 100%;
+		height: auto;
+		display: block;
+		border-radius: 10px;
+		border: 1px solid #e3e6ea;
+	}
+	.zigbee-case-study__legend {
+		list-style: none;
+		padding: 0;
+		margin: 1rem 0 0.5rem;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1rem;
+		font-size: 0.85rem;
+		justify-content: center;
+	}
+	.zigbee-case-study__legend li {
+		display: flex;
+		align-items: center;
+		gap: 0.35rem;
+	}
+	.zigbee-case-study__swatch {
+		width: 0.85rem;
+		height: 0.85rem;
+		border-radius: 999px;
+		flex-shrink: 0;
+		border: 1px solid rgba(0, 0, 0, 0.12);
+	}
+	.zigbee-case-study__swatch--repeater {
+		background: #eef2ff;
+		border: 1px dashed #4f46e5;
+		border-radius: 3px;
+	}
+	.zigbee-case-study__repeater-notes {
+		font-size: 0.85rem;
+		opacity: 0.9;
+		margin: 0.25rem auto 0;
+		max-width: 40rem;
+		padding-left: 1.2rem;
+	}
+	.zigbee-case-study__sub {
+		font-size: 1.05rem;
+		margin: 1.25rem 0 0.5rem;
+	}
+	.zigbee-case-study__disclaimer {
+		font-size: 0.9rem;
+		opacity: 0.88;
+		margin-top: 1rem;
+		padding: 0.75rem 1rem;
+		background: #f8fafc;
+		border-radius: 8px;
+		border: 1px solid #e2e8f0;
+	}
+</style>

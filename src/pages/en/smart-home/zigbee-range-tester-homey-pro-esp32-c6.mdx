@@ -2,7 +2,7 @@
 layout: ../../../layouts/EnPost.astro
 title: "Zigbee 3.0 range tester for Homey Pro with the ESP32-C6 (Waveshare 1.47 LCD)"
 description: "Full tutorial: Arduino Zigbee ED firmware on the Waveshare ESP32-C6-LCD-1.47, Homey Pro pairing, field RSSI/LQI measurements, and a downloadable source archive."
-updated: "28 December 2026"
+updated: "29 December 2026"
 heroImage: "/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
 faqSchema:
   - question: "Homey shows “unknown Zigbee device”: is that a blocker?"
@@ -15,6 +15,7 @@ faqSchema:
 
 import GtReadAlsoRxm from '../../../components/guide-rxm/GtReadAlsoRxm.astro';
 import ZigbeeTesterHardware from '../../../components/domotique/ZigbeeTesterHardware.astro';
+import ZigbeeTesterCaseStudy from '../../../components/domotique/ZigbeeTesterCaseStudy.astro';
 
 export const IMG = '/images/domotique/zigbee-tester-homey/';
 export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
@@ -426,6 +427,8 @@ The walk was done with the tester powered by a RAVPower power bank. On every mea
 <Photo src="/images/domotique/zigbee-tester-homey/08-signal-limite-portee.webp" alt="Edge of range: −84 dBm, LQI 0, FAIBLE" caption="Edge of range: −84 dBm, LQI 0, FAIBLE" landscape />
 
 These values are one-off readings from this house. Walls, floors, board orientation, and interference change the results: walk your own home before choosing the final location of a sensor or a router.
+
+<ZigbeeTesterCaseStudy lang="en" />
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
