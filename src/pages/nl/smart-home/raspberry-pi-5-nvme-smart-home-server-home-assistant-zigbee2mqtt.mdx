@@ -18,10 +18,9 @@ faqSchema:
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
+import ProductBoxGrid from '../../../components/ProductBoxGrid.astro';
 import GtReadAlsoCardGrid from '../../../components/GtReadAlsoCardGrid.astro';
 import { nvmeReadAlso } from '../../../data/nvmePi5ReadAlso.mjs';
-
-<GtReadAlsoCardGrid title={nvmeReadAlso('nl').title} items={nvmeReadAlso('nl').items} />
 
 *Eerste artikel in de serie «Raspberry Pi 5 + NVMe SSD». Alle bronnen (scripts, Compose, configuraties) vindt u aan het einde als [download](/downloads/domotique/rpi5_nvme_domotique_src.zip).*
 
@@ -45,11 +44,11 @@ import { nvmeReadAlso } from '../../../data/nvmePi5ReadAlso.mjs';
 <section class="gt-products" aria-labelledby="gt-products-title">
 <h2 id="gt-products-title" class="gt-h2">Hardware voor deze opstelling</h2>
 <p class="gt-section-intro">Geteste modellen in dit artikel; de Amazon-knoppen gebruiken partnerlinks, prijzen zoals genoteerd bij controle.</p>
-<div class="gt-products__list">
-<ProductBox productId="raspberry-pi-5-8gb" badge="Pi 5 8 GB (getest)" lang="nl" position={1} layout="stack" />
-<ProductBox productId="sonoff-zbdongle-e" badge="Zigbee Ember-dongle" lang="nl" position={2} layout="stack" />
-<ProductBox productId="samsung-990-evo-plus-1to" badge="NVMe M.2 2280 (catalogus)" lang="nl" position={3} layout="stack" />
-</div>
+<ProductBoxGrid lang="nl" count={3}>
+<ProductBox layout="pick" preferLocalImage productId="raspberry-pi-5-8gb" badge="Pi 5 8 GB (getest)" lang="nl" />
+<ProductBox layout="pick" preferLocalImage productId="sonoff-zbdongle-e" badge="Zigbee Ember-dongle" lang="nl" />
+<ProductBox layout="pick" preferLocalImage productId="samsung-990-evo-plus-1to" badge="NVMe M.2 2280 (catalogus)" lang="nl" />
+</ProductBoxGrid>
 <p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">Gevalideerd met SSD <strong>Lexar NM610 PRO 500 GB</strong> en HAT <strong>Suptronics X1001</strong> (niet in onze productcatalogus). De Samsung-kaart hierboven is een M.2-2280-catalogusalternatief. Officiële M.2-HAT: <a href="/go/az-nl-aa1091e9fa/" rel="sponsored nofollow noopener">bekijk op Amazon</a>. Officiële 27 W-voeding: <a href="/go/az-nl-1eeaad3a88/" rel="sponsored nofollow noopener">bekijk op Amazon</a>.</p>
 </section>
 
@@ -97,15 +96,15 @@ In dit artikel bouwen we de hardware, stellen NVMe boot en PCIe Gen 3 in en inst
 Verwijder de SSD van de randen – raak de gouden contacten en chips niet aan.
 
 #### Stap 2 — Uitlijning van de PCIe-cup
-![Zwei 30-mm-A/A-FFC-PCIe-Nappen neben dem HAT](/images/domotique/raspberry-pi-5-nvme-serveur/02-nappes-pcie-30mm.jpg)
+![Twee 30 mm A/A FFC PCIe-nappen naast de HAT](/images/domotique/raspberry-pi-5-nvme-serveur/02-nappes-pcie-30mm.jpg)
 *De twee meegeleverde 30 mm A/A FFC PCIe-noppen.Elke kant is gelabeld: `RPi5` aan de ene kant, `PIP` aan de andere kant (“5V” herinnert ons eraan dat de Nappe ook de HAT-voeding draagt).*
-De nappe is **A/A** (contacten aan dezelfde kant aan beide uiteinden), maar **über die Beschriftung gerichtet**: **`RPi5`** op de Raspberry Pi 5, **`PIP`** op de Suptronics HAT.
+De nappe is **A/A** (contacten aan dezelfde kant aan beide uiteinden), maar **directioneel volgens de labels**: **`RPi5`** op de Raspberry Pi 5, **`PIP`** op de Suptronics HAT.
 
 #### Stap 3 — Monteer HAT op afstandhouders
 Bevestig de messing afstandshouder op de Raspberry Pi 5, plaats de HAT erop en schroef hem in elkaar.De afstandhouders behouden de afstand en voorkomen contact tussen componenten.
 
 #### Stap 4 — Sluit de PCIe-kap aan
-![Angeschlossene PCIe-Nappe: PIP am HAT, RPi5 am Pi 5](/images/domotique/raspberry-pi-5-nvme-serveur/03-branchement-nappe-pcie.jpg)
+![Aangesloten PCIe-nappe: PIP aan de HAT, RPi5 aan de Pi 5](/images/domotique/raspberry-pi-5-nvme-serveur/03-branchement-nappe-pcie.jpg)
 *Close-up: `PIP` boven (HAT-zijde), `RPi5` onder (Pi-5-zijde).Rechts de SSD-bevestigingsschroef op de afstandshouder `2280`.*
 1. Til de PCIe-vergrendeling op de Raspberry Pi 5 voorzichtig omhoog.
 2. Steek het uiteinde **`RPi5`** recht en volledig in.
@@ -114,24 +113,24 @@ Bevestig de messing afstandshouder op de Raspberry Pi 5, plaats de HAT erop en s
 Een losse of kromme hub is de meest voorkomende reden waarom de SSD niet wordt herkend - controleer de uitlijning.
 
 #### Stap 5 — Installeer SSD
-![Seitenansicht: USB-C, micro-HDMI, UART, Ethernet und Lexar-SSD](/images/domotique/raspberry-pi-5-nvme-serveur/04-montage-profil-hdmi-usb.jpg)
+![Zijaanzicht: USB-C, micro-HDMI, UART, Ethernet en Lexar-SSD](/images/domotique/raspberry-pi-5-nvme-serveur/04-montage-profil-hdmi-usb.jpg)
 *Zijaanzicht: Lexar SSD op de HAT boven de Raspberry Pi 5. USB-C, UART, dual micro-HDMI en Ethernet zichtbaar.*
 1. Plaats de SSD onder een hoek (ca. 30°) in de M.2-sleuf van de HAT.
 2. Laat hem voorzichtig op het afstandsstuk **`2280`** (onze vormfactor) zakken.
 3. Bevestig met de M.2-schroef (niet te vast aandraaien).
-![Draufsicht: GPIO, RP1, 8 GB RAM und HAT-5V-IN](/images/domotique/raspberry-pi-5-nvme-serveur/05-montage-vue-dessus-gpio.jpg)
+![Bovenaanzicht: GPIO, RP1, 8 GB RAM en HAT 5V IN](/images/domotique/raspberry-pi-5-nvme-serveur/05-montage-vue-dessus-gpio.jpg)
 *Bovenaanzicht: 40-pins GPIO, RP1 I/O-chip, 8 GB RAM en de witte HAT-connector **`5V IN`** aan de rechterkant.*
 **Waarvoor is `5V IN`?** De X1001-HAT wordt normaal gesproken geleverd met 5 V en wordt omgezet naar 3,3 V voor de SSD.De witte `5V IN` is een **optionele extra 5 V-ingang** voor prestatie-hongerige SSD's of als de schijf defect raakt.Met Lexar NM610 PRO en officiële 27W-voeding bleef hij ongebruikt.
-![Rückansicht: M.2 über Ethernet- und USB-Ports](/images/domotique/raspberry-pi-5-nvme-serveur/06-connecteur-m2-ports-usb.jpg)
+![Achteraanzicht: M.2 boven Ethernet- en USB-poorten](/images/domotique/raspberry-pi-5-nvme-serveur/06-connecteur-m2-ports-usb.jpg)
 *Achteraanzicht: SSD-uiteinde en M.2-connector via Ethernet en USB 3.0 (blauw) / USB 2.0 (zwart).*
 
 #### Stap 6 — Sluit de Zigbee-dongle aan
 Dongle naar een **USB-2.0**-poort (zwart), ideaal via verlengkabel om USB 3.0/SSD-interferentie die het Zigbee-bereik beïnvloedt te verminderen.
 
 #### Stap 7 — Eerste start: Let op de USB-C-voeding
-![Raspberry Pi 5 mit NVMe-HAT und Lexar-SSD eingeschaltet](/images/domotique/raspberry-pi-5-nvme-serveur/07-rpi5-allume-hat-nvme.jpg)
+![Raspberry Pi 5 ingeschakeld met NVMe-HAT en Lexar-SSD](/images/domotique/raspberry-pi-5-nvme-serveur/07-rpi5-allume-hat-nvme.jpg)
 *Eerste keer opstarten met NVMe HAT en Lexar NM610 PRO: groene Pi-LED, blauwe HAT `ACT` LED, Ethernet aangesloten.*
-**Praxis zur Spannungsversorgung**: Bij de eerste poging liep de Pi 5 over een **PC-USB-Port**.De groene LED brandde permanent, maar het opstarten werd niet voltooid: de RJ45-LED's bleven uit, de Pi verscheen niet op het netwerk.PC-poort of mobiele telefoonoplader levert niet genoeg stroom voor Pi 5 met NVMe SSD.
+**Terreinnotitie over voeding**: Bij de eerste poging liep de Pi 5 over een **pc-USB-poort**.De groene LED brandde permanent, maar het opstarten werd niet voltooid: de RJ45-LED's bleven uit, de Pi verscheen niet op het netwerk.PC-poort of mobiele telefoonoplader levert niet genoeg stroom voor Pi 5 met NVMe SSD.
 Het systeem startte op met een **echte voeding 5 V / 3 A**, Ethernet lichtte op.Plan minimaal **5 V / 3 A**;de officiële 27W (5V/5A) voedingsadapter is het veiligst met extra USB.Nadat de boot `vcgencmd get_throttled` `throttled=0x0`: geen onderspanning.
 
 > Als de Pi heel vroeg blijft hangen: Controleer **PCIe-Nappe** – koppel hem los, start hem alleen vanaf microSD, sluit de nappe opnieuw aan met uitgeschakelde spanning.
@@ -563,7 +562,7 @@ Bluetooth-fouten (`hci0 ... Failed to force stop scanner`) kunnen in Home Assist
 4. Geef een duidelijke naam, b.v.B. `capteur_temperature_salon`.
 5. Deactiveer vervolgens **Permit join** zodat onbekende apparaten niet meedoen.
 
-Bij MQTT-detectie verschijnt het apparaat in Home Assistant onder **Einstellungen → Geräte & Dienste → MQTT**.
+Bij MQTT-detectie verschijnt het apparaat in Home Assistant onder **Instellingen → Apparaten & diensten → MQTT**.
 
 ## 8. Onderhoud en operationele veiligheid
 
@@ -576,7 +575,7 @@ Bij MQTT-detectie verschijnt het apparaat in Home Assistant onder **Einstellunge
 - `mosquitto/config/` en `mosquitto/data/`;
 - `.env` en `docker-compose.yml`.
 
-Voor een consistente Home Assistant SQLite DB stopt de stapel kort tijdens het archiveren en start vervolgens opnieuw op;a `trap` start het programma, zelfs als er een back-upfout is.Archieven met modus `600` vanwege de geheimen die ze bevatten.Ouder dan `BACKUP_RETENTION_DAYS` (standaard 14 dagen) wordt verwijderd.
+Voor een consistente Home Assistant SQLite-database stopt de stack kort tijdens het archiveren en start daarna opnieuw; een `trap` zorgt dat dit ook bij een back-upfout gebeurt. Archieven krijgen modus `600` vanwege de geheimen die ze bevatten. Bestanden ouder dan `BACKUP_RETENTION_DAYS` (standaard 14 dagen) worden verwijderd.
 
 Dagelijks om 03.00 uur:
 
@@ -685,8 +684,7 @@ De scripts zijn becommentarieerd, idempotent en zonder hardgecodeerde geheimen.D
 <p>Pi 5 + NVMe + Docker is een solide basis voor Home Assistant zonder microSD. Gebruik een USB-2.0-verlengkabel voor de Zigbee-dongle, plan back-ups en stel MQTT en de HA-interface niet bloot op internet zonder VPN.</p>
 </section>
 
----
-
+<GtReadAlsoCardGrid title={nvmeReadAlso('nl').title} items={nvmeReadAlso('nl').items} />
 
 ---
 

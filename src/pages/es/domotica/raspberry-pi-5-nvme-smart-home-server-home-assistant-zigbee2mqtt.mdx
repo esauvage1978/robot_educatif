@@ -55,7 +55,7 @@ import { nvmeReadAlso } from '../../../data/nvmePi5ReadAlso.mjs';
 
 Un servidor de casa inteligente funciona 24/7 y escribe constantemente: Home Assistant almacena historia de sensores en una base de datos SQLite (**Recorder**), Zigbee2MQTT registra el tráfico de radio, Mosquitto persiste mensajes retenidos de MQTT. En ** el **microSD**, repetidas pequeñas escrituras desgastan el flash, y un corte de energía en el momento equivocado puede corromper el sistema de archivos — una de las fallas más comunes en los centros de Raspberry Pi.
 
-Moviéndose a un **NVMe SSD** en el puerto Rasspberry Pi 5 **PCIe** cambia el juego:
+Pasar a un **SSD NVMe** en el puerto **PCIe** del Raspberry Pi 5 cambia el panorama:
 
 - **Reliability**: un controlador SSD NVMe tolera mucho más escritos que microSD, con nivelación de desgaste y, en algunos modelos, protección de pérdida de energía.
 - **Responsiveness**: bota más rápida, snappier Home Assistant UI, consultas de historia más rápidas. Pi 5 **PCIe Gen 3** ofrece un rendimiento mucho mayor que el autobús SD.
