@@ -224,38 +224,38 @@ function rubricsFor(lang) {
 			{
 				href: '/it/domotica/come-iniziare/',
 				label: 'Principianti',
-				desc: 'Protocollo, budget e un piano concreto per la prima stanza.',
+				desc: 'Scoprite come scegliere un protocollo, definire un budget e pianificare il primo weekend in una stanza.',
 			},
 			{
 				href: '/it/domotica/installare-home-assistant-raspberry-pi-5/',
 				label: 'Installare Home Assistant',
-				desc: 'Guida sul Raspberry Pi 5 con coordinatore Zigbee.',
+				desc: 'Installate Home Assistant sul Raspberry Pi 5 e collegate un coordinatore Zigbee seguendo la guida passo passo.',
 			},
-			{ href: rubPath, label: 'Tutti i temi', desc: 'Tutte le rubriche domotica del sito.' },
-			{ href: espPath, label: 'Progetti ESP32', desc: 'Progetti ESPHome collegati a Home Assistant.' },
+			{ href: rubPath, label: 'Tutti i temi', desc: 'Sfogliate tutte le rubriche domotica del sito da un unico indice.' },
+			{ href: espPath, label: 'Progetti ESP32', desc: 'Realizzate progetti ESPHome e collegateli a Home Assistant.' },
 			{
 				href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
 				label: 'Chiavetta Zigbee',
-				desc: 'Confronto tra stick USB per ZHA e Zigbee2MQTT.',
+				desc: 'Confrontate gli stick USB Zigbee per ZHA e Zigbee2MQTT prima di ordinare.',
 			},
 		],
 		es: [
 			{
 				href: '/es/domotica/como-empezar/',
 				label: 'Principiantes',
-				desc: 'Protocolos, presupuesto y un plan de fin de semana realista.',
+				desc: 'Aprenda a elegir un protocolo, fijar un presupuesto y planificar un fin de semana realista en una habitación.',
 			},
 			{
 				href: '/es/domotica/instalar-home-assistant-raspberry-pi-5/',
 				label: 'Instalar Home Assistant',
-				desc: 'Instalación en Raspberry Pi 5 y dongle Zigbee.',
+				desc: 'Instale Home Assistant en el Raspberry Pi 5 y conecte un dongle Zigbee con la guía paso a paso.',
 			},
-			{ href: rubPath, label: 'Todos los temas', desc: 'Todas las rúbricas de domótica del sitio.' },
-			{ href: espPath, label: 'Proyectos ESP32', desc: 'Sensores ESPHome integrados en Home Assistant.' },
+			{ href: rubPath, label: 'Todos los temas', desc: 'Explore todas las rúbricas de domótica del sitio desde un solo índice.' },
+			{ href: espPath, label: 'Proyectos ESP32', desc: 'Construya sensores ESPHome e intégrelo en Home Assistant.' },
 			{
 				href: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
 				label: 'Dongle Zigbee',
-				desc: 'Comparativa de coordinadores USB.',
+				desc: 'Compare coordinadores USB Zigbee para ZHA y Zigbee2MQTT antes de comprar.',
 			},
 		],
 		nl: [
