@@ -1,20 +1,14 @@
 ---
 import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
-import CompatMatrixContent from '../../../components/domotique-pages/CompatMatrixContent.astro';
-import { COMPAT_PAGE_META, COMPAT_FAQ } from '../../../data/smartHomeCompat.mjs';
+import CompatMatrixToolShell from '../../../components/domotique-pages/CompatMatrixToolShell.astro';
+import { COMPAT_FAQ, COMPAT_PAGE_META, COMPAT_TOOL_SHELL } from '../../../data/smartHomeCompat.mjs';
 import { withBase } from '../../../lib/siteUrl';
-import FollowBlock from '../../../components/FollowBlock.astro';
 
 const lang = 'es';
 const meta = COMPAT_PAGE_META[lang];
 const pubDate = new Date('2026-10-24T00:00:00Z');
-const updatedDate = new Date('2026-11-17T12:00:00+01:00');
-const faqThird = {
-	question: '¿Un módulo Shelly Wi-Fi usa Zigbee?',
-	answer:
-		'No: los Shelly Gen3/Plus van por Wi-Fi local; Zigbee aplica a Sonoff, Aqara y sensores en ZHA o Zigbee2MQTT.',
-};
-const faqSchema = [...COMPAT_FAQ[lang], faqThird];
+const shell = COMPAT_TOOL_SHELL[lang];
+const faqSchema = [...COMPAT_FAQ[lang], shell.faqExtra];
 ---
 
 <DomotiqueToolLayout
@@ -22,61 +16,11 @@ const faqSchema = [...COMPAT_FAQ[lang], faqThird];
 	description={meta.description}
 	lang={lang}
 	pubDate={pubDate}
-	updatedDate={updatedDate}
 	articlePath="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/"
 	hubLabel="Domótica"
 	guideTemplateStyle={true}
 	image={withBase('/images/products/homey-pro-mini.webp')}
 	faqSchema={faqSchema}
 >
-	<figure style="margin:0 0 1.25rem;">
-		<img
-			src={withBase('/images/products/homey-pro-mini.webp')}
-			alt="Homey Pro Mini"
-			width="1200"
-			height="900"
-			loading="eager"
-			decoding="async"
-			style="max-width:100%;height:auto;border-radius:12px;"
-		/>
-	</figure>
-	<section class="gt-answer">
-		<div class="gt-answer__body">
-			<h2 id="cat-answer">La respuesta en 30 segundos</h2>
-			<p>
-				Esta <strong>matriz interactiva</strong> cruza <strong>protocolo</strong> (Zigbee, Wi-Fi, Matter) y <strong>central</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) para Shelly, Sonoff, Aqara y Tuya.
-			</p>
-		</div>
-		<figure class="gt-answer__media">
-			<img
-				src={withBase('/images/products/homey-pro-mini.webp')}
-				alt="Homey Pro Mini"
-				width="1200"
-				height="900"
-				loading="eager"
-				decoding="async"
-			/>
-		</figure>
-	</section>
-	<p>{meta.intro}</p>
-	<CompatMatrixContent lang={lang} />
-	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-		<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
-		<p>
-			Filtre por su central y compruebe la ficha del fabricante; un Shelly Wi-Fi no es un dispositivo Zigbee.
-		</p>
-	</section>
-	<section class="gt-faq">
-		<h2 id="gt-faq-title">FAQ</h2>
-		{faqSchema.map((item) => (
-			<details class="gt-fold gt-fold--faq">
-				<summary>{item.question}</summary>
-				<p>{item.answer}</p>
-			</details>
-		))}
-	</section>
-	<section class="gt-readalso rx rx-ra3" aria-labelledby="gt-readalso-title" data-pagefind-ignore="all"><h2 class="st" id="gt-readalso-title"><span class="st-bubble"><svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true"><use width="24" height="24" href="#rxc-ti-robot" /></svg></span><span class="st-band">Leer también</span><svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg></h2><div class="ac-grid"><a class="ac" href="/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/"><div class="ac-cover"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Códigos error Zigbee" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Códigos error Zigbee</h3></div></a><a class="ac" href="/es/domotica/mejor-dongle-zigbee-home-assistant/"><div class="ac-cover"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Mejor dongle Zigbee" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Mejor dongle Zigbee</h3></div></a><a class="ac" href="/es/domotica/como-empezar/"><div class="ac-cover"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Cómo empezar" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Cómo empezar</h3></div></a></div></section>
-	<aside class="rx-follow">
-		<FollowBlock lang="es" />
-	</aside>
+	<CompatMatrixToolShell lang={lang} />
 </DomotiqueToolLayout>

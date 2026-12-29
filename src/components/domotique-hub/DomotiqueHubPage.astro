@@ -32,22 +32,21 @@ const guideCards = hubGuideCardsForLang(posts, lang, occupied);
 const linked = new Set([...occupied, ...guideCards.map((c) => normHref(c.href))]);
 let readAlso = page.guide.readAlso.filter((r) => !linked.has(normHref(r.href)));
 
-if (lang !== 'fr') {
-	const readLinked = new Set(readAlso.map((r) => normHref(r.href)));
-	for (const g of guideCards) {
-		if (readAlso.length >= 3) break;
-		const gh = normHref(g.href);
-		if (readLinked.has(gh)) continue;
-		readAlso.push({
-			title: g.label,
-			text: g.desc ?? '',
-			href: g.href,
-			image: g.image ?? '/images/products/home-assistant-green.webp',
-		});
-		readLinked.add(gh);
-	}
-	if (readAlso.length < 3) readAlso = [];
+const poolLinked = new Set([...linked, ...readAlso.map((r) => normHref(r.href))]);
+for (const g of hubGuideCardsForLang(posts, lang, poolLinked, 12)) {
+	if (readAlso.length >= 3) break;
+	const gh = normHref(g.href);
+	if (poolLinked.has(gh)) continue;
+	readAlso.push({
+		title: g.label,
+		text: g.desc ?? '',
+		href: g.href,
+		image: g.image ?? '/images/products/home-assistant-green.webp',
+	});
+	poolLinked.add(gh);
 }
+
+if (lang !== 'fr' && readAlso.length < 3) readAlso = [];
 
 const extras = { ...page.extras, guideCards };
 const guide = { ...page.guide, readAlso };

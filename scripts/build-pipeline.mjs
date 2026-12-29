@@ -39,6 +39,8 @@ const STEPS = [
 			run("astro build", process.execPath, [astroCli, "build"], { ASTRO_BASE: "" });
 		},
 	},
+	{ label: "verify-domotique-shell-i18n", fn: () => node("verify-domotique-shell-i18n.mjs") },
+	{ label: "verify-domotique-tool-layout-static", fn: () => node("verify-domotique-tool-layout-static.mjs") },
 	{ label: "check-product-jsonld", fn: () => node("check-product-jsonld.mjs", dist) },
 	{ label: "rewrite-relative-assets", fn: () => node("rewrite-relative-assets.mjs") },
 	{ label: "ensure-inline-css-live-parity", fn: () => node("ensure-inline-css-live-parity.mjs", dist) },
@@ -99,6 +101,7 @@ const STEPS = [
 	},
 	{ label: "check-html-integrity", fn: () => node("check-html-integrity.mjs", dist) },
 	{ label: "verify-rxm-dist", fn: () => node("massxf/verify-rxm-dist.mjs", dist) },
+	{ label: "verify-no-legacy-rxm-layout", fn: () => node("verify-no-legacy-rxm-layout-dist.mjs", dist) },
 	{ label: "gen-llms-full", fn: () => node("gen-llms-full.mjs") },
 	{
 		label: "verify-hreflang-sitemap.test",
