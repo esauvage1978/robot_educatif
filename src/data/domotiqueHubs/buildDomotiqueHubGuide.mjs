@@ -258,6 +258,7 @@ function defaultGuidesFor(lang) {
 					{ href: '/domotique/quelle-carte-esp32-choisir-domotique/', label: 'Quelle carte ESP32' },
 					{ href: '/domotique/esp32-esphome-capteur-temperature/', label: 'Capteur température ESPHome' },
 					{ href: '/domotique/projets-esp32-domotique/', label: 'Idées de projets ESP32' },
+					{ href: '/domotique/testeur-portee-zigbee-homey-pro-esp32-c6/', label: 'Testeur portée Zigbee (ESP32-C6)' },
 				],
 			},
 			{
@@ -293,6 +294,7 @@ function defaultGuidesFor(lang) {
 				sections: [
 					{ href: '/en/smart-home/which-esp32-board-for-smart-home/', label: 'Which ESP32 board' },
 					{ href: '/en/smart-home/esp32-smart-home-project-ideas/', label: 'ESP32 project ideas' },
+					{ href: '/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/', label: 'Zigbee range tester (ESP32-C6)' },
 					{ href: '/en/smart-home/robot-vacuum-under-200/', label: 'Vacuums under $200 / £200' },
 				],
 			},
@@ -321,6 +323,7 @@ function defaultGuidesFor(lang) {
 				sections: [
 					{ href: '/de/smart-home/welche-esp32-platine-smart-home/', label: 'ESP32-Platine' },
 					{ href: '/de/smart-home/esp32-smart-home-projektideen/', label: 'ESP32-Ideen' },
+					{ href: '/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/', label: 'Zigbee-Reichweiten-Tester (ESP32-C6)' },
 					{ href: '/de/smart-home/saugroboter-unter-200-euro/', label: 'Saugroboter unter 200 €' },
 				],
 			},
@@ -349,6 +352,7 @@ function defaultGuidesFor(lang) {
 				sections: [
 					{ href: '/it/domotica/quale-scheda-esp32-domotica/', label: 'Scheda ESP32' },
 					{ href: '/it/domotica/progetti-esp32-domotica/', label: 'Progetti ESP32' },
+					{ href: '/it/domotica/tester-portata-zigbee-homey-pro-esp32-c6/', label: 'Tester portata Zigbee (ESP32-C6)' },
 					{ href: '/it/domotica/robot-aspirapolvere-sotto-200-euro/', label: 'Sotto 200 €' },
 				],
 			},
@@ -377,6 +381,7 @@ function defaultGuidesFor(lang) {
 				sections: [
 					{ href: '/es/domotica/que-placa-esp32-domotica/', label: 'Placa ESP32' },
 					{ href: '/es/domotica/proyectos-esp32-domotica/', label: 'Proyectos ESP32' },
+					{ href: '/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/', label: 'Probador cobertura Zigbee (ESP32-C6)' },
 					{ href: '/es/domotica/robot-aspirador-menos-200-euros/', label: 'Menos de 200 €' },
 				],
 			},
@@ -388,6 +393,7 @@ function defaultGuidesFor(lang) {
 					{ href: '/en/smart-home/getting-started/', label: 'Getting started' },
 					{ href: '/en/smart-home/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
 					{ href: '/en/smart-home/best-zigbee-dongle-home-assistant/', label: 'Zigbee dongle' },
+					{ href: '/nl/zigbee-bereik-tester-homey-pro-esp32-c6/', label: 'Zigbee-bereiktester (ESP32-C6)' },
 				],
 			},
 		],

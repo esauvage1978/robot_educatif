@@ -91,7 +91,7 @@ Porta con ESP32-CAM, irrigazione con umidità suolo, allarme PIR + sirena 12 V, 
 
 Risorse: [esphome.io](https://esphome.io), [community.home-assistant.io](https://community.home-assistant.io).
 
-Altri progetti: [porta garage ESP32](/it/domotica/porta-garage-smartphone-esp32-esphome/), [installare Home Assistant](/it/domotica/installare-home-assistant-raspberry-pi-5/), [come iniziare](/it/domotica/come-iniziare/).
+Altri progetti: [porta garage ESP32](/it/domotica/porta-garage-smartphone-esp32-esphome/), [tester portata Zigbee per Homey Pro](/it/domotica/tester-portata-zigbee-homey-pro-esp32-c6/), [installare Home Assistant](/it/domotica/installare-home-assistant-raspberry-pi-5/), [come iniziare](/it/domotica/come-iniziare/).
 
 [Tutte le guide](/it/domotica/)
 

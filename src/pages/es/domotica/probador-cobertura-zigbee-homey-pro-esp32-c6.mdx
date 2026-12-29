@@ -1,0 +1,486 @@
+---
+layout: ../../../layouts/EsPost.astro
+title: "Probador de cobertura Zigbee 3.0 para Homey Pro con el ESP32-C6 (Waveshare LCD 1,47)"
+description: "Tutorial completo: firmware Arduino Zigbee ED en Waveshare ESP32-C6-LCD-1.47, emparejamiento con Homey Pro, medidas RSSI/LQI sobre el terreno y archivo fuente descargable."
+updated: "28 de diciembre de 2026"
+heroImage: "/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
+faqSchema:
+  - question: "Homey muestra « dispositivo Zigbee desconocido »: ¿es un bloqueo?"
+    answer: "No para este probador: el emparejamiento a la red y las medidas RSSI/LQI en la pantalla del probador funcionan sin una aplicación Homey dedicada."
+  - question: "¿Hace falta un enchufe inteligente Zigbee además del probador?"
+    answer: "No para medir, pero se recomienda si una habitación se queda en FAIBLE o HORS PORTÉE: instala un router entre la zona cubierta y la zona muerta."
+  - question: "¿El firmware borra el emparejamiento en cada flasheo?"
+    answer: "El binario fusionado borra los datos Zigbee; usa flash.ps1 -KeepPairing para una actualización sin volver a emparejar."
+---
+
+import ProductBox from '../../../components/ProductBox.astro';
+
+export const IMG = '/images/domotique/zigbee-tester-homey/';
+export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
+
+export const Photo = ({src, alt, caption, portrait, landscape, max}) => (
+  <figure style={{margin: '1.5rem auto', maxWidth: max || (portrait ? '420px' : '760px')}}>
+    <img src={src} alt={alt} loading="lazy" decoding="async" width={portrait ? 900 : 1200} height={portrait ? 1200 : 900} style={{width: '100%', height: 'auto', borderRadius: '10px', border: '1px solid #e3e6ea'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
+  </figure>
+);
+
+*También en [francés](/domotique/testeur-portee-zigbee-homey-pro-esp32-c6/).*
+
+> **Respuesta directa (diciembre de 2026)** — Placa **Waveshare ESP32-C6-LCD-1.47** como **dispositivo final Zigbee** en **Homey Pro**: peticiones activas hacia el padre, **RSSI** y **LQI** en pantalla, recorrido de la casa con batería externa. Protocolo **Zigbee 3.0**; coordinador **Homey Pro**. Presupuesto placa + batería externa (a menudo ~40–80 € sin contar el Homey). **Veredicto**: herramienta de campo para colocar sensores y routers.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>La placa <strong>Waveshare ESP32-C6-LCD-1.47</strong> se une a la red <strong>Zigbee</strong> del <strong>Homey Pro</strong> como terminal: cada dos segundos, una petición <strong>Node Descriptor</strong> hacia el padre muestra <strong>RSSI</strong> y <strong>LQI</strong> en la pantalla ST7789. Se acabó el espectro bruto que confunde silencio y fuera de alcance: pruebas el enlace <em>real</em> con tu malla. [Código fuente (ZIP)](/downloads/esp32c6_homey_zigbee_tester_src.zip) con Arduino 3.3.12 incluido.</p>
+</div><div class="ans-i"><img src="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp" alt="Probador Zigbee cerca del Homey Pro, señal EXCELLENT" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos clave para recordar</h2>
+<p class="gt-section-intro">Tres referencias antes de flashear o de recorrer la casa.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Enlace real con el padre</h3><p class="gt-point__text">RSSI + LQI en el enlace con el coordinador o un router, no el ruido de 2,4 GHz.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Peticiones activas</h3><p class="gt-point__text">Sin un ping periódico, la tabla de vecinos puede mostrar valores antiguos.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Portátil</h3><p class="gt-point__text">Batería externa USB-C: misma altura y misma duración de parada que para tus futuros sensores.</p></div>
+</div>
+</section>
+
+¿Dónde instalar un sensor Zigbee al fondo del garaje? ¿Hay que añadir un [enchufe inteligente Zigbee](/es/domotica/enchufes-inteligentes/) para retransmitir la señal hacia la planta de arriba? Este tutorial convierte una placa **Waveshare ESP32-C6-LCD-1.47** en un probador portátil, alimentado por una batería externa USB-C. La placa se une a la red Zigbee de tu **[Homey Pro](/es/domotica/test-homey-pro-unboxing-instalacion/)** y muestra en directo la calidad de su enlace, sin cableado adicional. Si empiezas con el ESP32 y Homey por Wi-Fi, consulta también [primeros pasos ESP32 + ESPHome + Homey Pro](/es/primeros-pasos-esp32-esphome-homey-pro/).
+
+> El firmware descrito aquí se compiló sin errores ni advertencias con Arduino-ESP32 3.3.12, luego se flasheó en la placa y se probó con un Homey Pro. Los resultados reales aparecen en la sección 7.
+
+**Código fuente:** [descargar el archivo del proyecto (ZIP)](/downloads/esp32c6_homey_zigbee_tester_src.zip). Contiene todos los archivos Arduino, el script de flasheo y un README. La interfaz en pantalla está en francés (`APPAIRAGE...`, `CONNECTÉ`, `FAIBLE`, `HORS PORTÉE`); más abajo se indica qué significa cada etiqueta.
+
+## 1. Por qué el espectro bruto no basta para probar la cobertura
+
+Un primer firmware (no publicado en el sitio) hacía una **detección de energía** (*Energy Detection*) en los canales Zigbee 11 a 26. Esa medida indica la cantidad de energía de radio presente en cada canal. Sirve para localizar interferencias, en especial las del Wi-Fi de 2,4 GHz, y para elegir un canal poco saturado.
+
+Sin embargo, no dice **quién** emite. Un canal tranquilo puede significar que tu red Zigbee no está emitiendo en ese instante, o que estás demasiado lejos para recibirla. Al contrario, un canal cargado puede deberse a un router Wi-Fi o a la red Zigbee de un vecino.
+
+| Criterio | Detección de energía | Probador emparejado con Homey Pro |
+| --- | --- | --- |
+| Qué se mide | La energía de radio total de cada canal | Los intercambios con el padre Zigbee de tu red |
+| Identificación de la red | Ninguna | Canal, PAN ID y dirección del padre |
+| Medidas | Nivel de energía en dBm | RSSI en dBm y LQI de 0 a 255 |
+| Detección de pérdida de enlace | Imposible de distinguir de un canal silencioso | Ausencia de respuesta a las peticiones periódicas |
+| Uso | Elegir un canal, localizar interferencias | Comprobar la cobertura habitación por habitación |
+
+El nuevo firmware se une a la red como un **dispositivo final Zigbee 3.0** (*End Device*). Este dispositivo se comunica con un solo **padre**: o bien directamente el Homey Pro, que es el coordinador, o bien un router Zigbee, por ejemplo un enchufe inteligente alimentado a la red eléctrica.
+
+Cada dos segundos, el probador envía a su padre una petición ZDO estándar, **Node Descriptor Request**. Cuando el padre responde, el firmware lee en la tabla de vecinos de la pila Zigbee:
+
+- el **RSSI** (*Received Signal Strength Indicator*), en dBm: la potencia de la señal recibida. Un valor de −60 dBm es mejor que −85 dBm;
+- el **LQI** (*Link Quality Indicator*), de 0 a 255: una estimación de la calidad de recepción. Cuanto más alto, mejor. Su cálculo varía según los fabricantes.
+
+La petición activa es indispensable: la tabla de vecinos conserva los últimos valores conocidos incluso cuando el padre ya no responde. Sin comprobación activa, la pantalla podría mostrar una señal antigua como si siguiera siendo válida.
+
+**Para recordar:** la medida se refiere al enlace directo con el padre actual, y no necesariamente a toda la cadena hasta el Homey Pro.
+
+
+## 2. Material utilizado
+
+| Material | Función |
+| --- | --- |
+| Waveshare ESP32-C6-LCD-1.47 | Microcontrolador ESP32-C6 con radio IEEE 802.15.4, pantalla ST7789 172 × 320, LED RGB y botón BOOT |
+| Cable USB-C de datos | Programación y lectura de los registros serie |
+| Batería externa USB-C | Alimentación autónoma durante el recorrido de la casa |
+| Homey Pro | Coordinador de la red Zigbee 3.0 |
+| Enchufe inteligente Zigbee (opcional) | Router a añadir en una zona mal cubierta |
+
+Todos los componentes están integrados en la placa. Este pinout ya se había comprobado visualmente con el firmware anterior:
+
+| Función | Señal | Pin ESP32-C6 |
+| --- | --- | --- |
+| Pantalla ST7789 (SPI 40 MHz) | MOSI | GPIO 6 |
+| Pantalla ST7789 | SCLK | GPIO 7 |
+| Pantalla ST7789 | CS | GPIO 14 |
+| Pantalla ST7789 | DC | GPIO 15 |
+| Pantalla ST7789 | RST | GPIO 21 |
+| Pantalla ST7789 | Retroiluminación | GPIO 22 |
+| LED RGB WS2812 | Datos | GPIO 8 |
+| Botón BOOT | Entrada con pull-up interno | GPIO 9 |
+
+La pantalla se inicializa con `init(172, 320)`, y luego `setRotation(1)` la pasa a horizontal, es decir **320 × 172 píxeles**. Este firmware no usa el Wi-Fi ni el lector microSD.
+
+### Material recomendado (afiliado)
+
+<ProductBox
+  lang="es"
+  productId="esp32-c6-devkitc"
+  asin="B0F18J6G4C"
+  name="Waveshare ESP32-C6-LCD-1.47"
+  searchQuery="Waveshare ESP32-C6-LCD-1.47"
+  image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
+  description="Placa del tutorial: ESP32-C6, pantalla ST7789 de 1,47″, LED RGB y USB-C. El enlace de Amazon apunta a este modelo (ASIN B0F18J6G4C), no al DevKitC sin pantalla."
+  pros={['Pantalla y LED RGB integrados', 'Dispositivo final Zigbee con Arduino 3.3.12', 'Portátil con batería externa']}
+  cons={['Alternativa: ESP32-C6-DevKitC-1 (ASIN B0C8HL2X9K) sin pantalla — otro firmware', 'Hace falta Arduino, no ESPHome']}
+  badge="Placa del proyecto"
+  position={1}
+/>
+
+<ProductBox
+  lang="es"
+  productId="homey-pro-2026-agent"
+  name="Homey Pro (2026)"
+  asin="B0G1ZJHG9Y"
+  image="/images/models/homey-pro-2026.webp"
+  description="Coordinador Zigbee 3.0 usado para las medidas de campo de este artículo."
+  pros={['Zigbee, Matter y Thread integrados', 'Herramientas de desarrollador Zigbee', 'Flows locales']}
+  cons={['Presupuesto del hub aparte', 'Sin toma RJ45 sin adaptador']}
+  officialUrl="https://homey.app/es-es/homey-pro/"
+  position={2}
+/>
+
+<ProductBox
+  lang="es"
+  productId="nous-a1z"
+  name="NOUS A1Z (enchufe router Zigbee)"
+  searchQuery="NOUS A1Z Zigbee"
+  image="/images/products/nous-a1z.webp"
+  description="Ejemplo de enchufe Zigbee siempre encendido para ampliar la malla si una habitación se queda en FAIBLE."
+  pros={['Función de router Zigbee', 'Medición W/kWh', 'Compacto']}
+  cons={['Formato Schuko a comprobar', 'No probado en este recorrido concreto']}
+  position={3}
+/>
+
+## 3. Arquitectura de software modular
+
+El proyecto está en una carpeta llamada `esp32c6_homey_zigbee_tester`, que debe conservar ese nombre porque el IDE de Arduino exige que la carpeta se llame igual que el archivo `.ino`.
+
+```text
+esp32c6_homey_zigbee_tester/
+├── esp32c6_homey_zigbee_tester.ino   Ensamblaje de los módulos y bucle principal
+├── config.h                          Pines, umbrales, colores y temporizaciones
+├── link_data.h / link_data.cpp       Datos compartidos, historial y clasificación
+├── zigbee_link.h / zigbee_link.cpp   Emparejamiento, peticiones activas y estado del enlace
+├── display_ui.h / display_ui.cpp     Dos pantallas y confirmación de reinicio
+├── status_led.h / status_led.cpp     Color del LED RGB
+├── boot_button.h / boot_button.cpp   Antirrebote, pulsación corta y pulsación larga
+├── logger.h / logger.cpp             Registros serie estructurados
+├── flash.ps1                         Flasheo en Windows
+├── build.ps1                         Compilación en Windows
+├── firmware/                         Binarios compilados
+├── images/                           Fotos y capturas del ensayo real
+└── esp32c6_homey_zigbee_tester_src.zip  Código fuente descargable
+```
+
+### Función de cada módulo
+
+- **`config.h`** centraliza las constantes de hardware, los umbrales de calidad, la paleta y las temporizaciones. Cambiar un umbral solo pide modificar un valor.
+- **`link_data.h/.cpp`** define los datos mostrados y un búfer circular de las **20 últimas medidas**. Calcula el mínimo, el máximo y la media de las medidas válidas. Las pérdidas se conservan en el historial, pero se excluyen de esas estadísticas. Este módulo no depende de la pila Zigbee.
+- **`zigbee_link.h/.cpp`** arranca Zigbee, envía las peticiones, lee las medidas y gestiona la máquina de estados. Las llamadas a la pila están protegidas por `esp_zb_lock_acquire()`. Las respuestas llegan en la tarea Zigbee y se transmiten al bucle principal mediante una pequeña zona protegida por una sección crítica.
+- **`display_ui.h/.cpp`** dibuja la interfaz. Un búfer de imagen completo (unos 110 KB) evita el parpadeo; si su asignación falla, el dibujo se hace directamente en la pantalla.
+- **`status_led.h/.cpp`** controla el WS2812 a baja luminosidad y solo lo actualiza cuando cambia el color.
+- **`boot_button.h/.cpp`** filtra los rebotes durante 40 ms. Una pulsación inferior a 0,8 s cambia de pantalla. Entre 0,8 y 3 s, la pantalla muestra un progreso de reinicio: soltar el botón cancela la operación. A partir de 3 s, el reinicio queda confirmado.
+- **`logger.h/.cpp`** escribe líneas `t=… level=… module=…` a 115 200 baudios.
+- **`.ino`** enlaza los módulos. No contiene lógica de radio.
+
+### ¿Por qué `ZigbeeMode=ed`?
+
+`ZigbeeMode=ed` compila la pila **Zigbee End Device**. El probador se une a una red existente y no retransmite el tráfico de los demás dispositivos. Es el comportamiento adecuado para un instrumento que se desplaza: al pasearlo, no perturba la malla de la casa. El modo `zczr` serviría para crear un coordinador o un router.
+
+El receptor permanece activo en reposo (`setRxOnWhenIdle(true)`), porque la placa se alimenta por USB y debe responder con rapidez durante el emparejamiento.
+
+### ¿Por qué `PartitionScheme=zigbee`?
+
+La partición **Zigbee 4MB with spiffs** contiene las zonas `zb_storage` y `zb_fct`, en las que la pila conserva la información de la red. Tras un corte de corriente, el probador recupera así la red Homey sin un nuevo emparejamiento. Este esquema de 4 MB funciona en las versiones de 4 MB y de 8 MB de la placa.
+
+### ¿Qué tipo de dispositivo ve Homey?
+
+El firmware expone un punto de extremo estándar **On/Off Light** (punto de extremo 10, identificador `0x0100`), bajo el fabricante `SAUVTEK` y el modelo `C6-Zigbee-Tester`. Esa lámpara es virtual: el LED RGB queda reservado a la indicación de la señal. En nuestro ensayo, Homey añadió la placa como **dispositivo Zigbee desconocido**, a falta de una aplicación Homey compatible. Eso no impidió que el probador se comunicara con su padre y mostrara las medidas.
+
+### Arranque autónomo y máquina de estados
+
+`setup()` nunca espera al monitor serie. `Zigbee.begin()` puede esperar el arranque de la pila; por eso se ejecuta en una tarea FreeRTOS aparte, mientras la pantalla y el botón siguen utilizables.
+
+| Estado | Significado | Transición |
+| --- | --- | --- |
+| `PAIRING` | Ninguna red memorizada, o red encontrada y primera comprobación en curso | Pasa a `CONNECTED` tras una respuesta válida |
+| `CONNECTED` | El padre responde a las peticiones | Pasa a `OUT_OF_RANGE` tras 3 fallos consecutivos o 6 s sin respuesta válida |
+| `OUT_OF_RANGE` | El padre ya no responde | Vuelve a `CONNECTED` en cuanto una nueva petición tiene éxito |
+| `ERROR` | La pila Zigbee no ha podido arrancar | Reiniciar la placa |
+
+Cada petición dispone de 1,8 s para obtener una respuesta. Tras 10 segundos fuera de alcance, el firmware pide a la pila una **reconexión segura** a la red memorizada, y luego reintenta cada 30 segundos si hace falta. Esa reconexión usa `zb_zdo_rejoin_backoff_start()`, proporcionada por la pila ZBOSS subyacente, y no borra el emparejamiento.
+
+Las funciones SDK utilizadas son:
+
+| Información | Función |
+| --- | --- |
+| Canal | `esp_zb_get_current_channel()` |
+| PAN ID | `esp_zb_get_pan_id()` |
+| Dirección corta del probador | `esp_zb_get_short_address()` |
+| Padre, RSSI y LQI | `esp_zb_nwk_get_next_neighbor()`, reteniendo la entrada `ESP_ZB_NWK_RELATIONSHIP_PARENT` |
+| Comprobación activa | `esp_zb_zdo_node_desc_req()` hacia la dirección del padre |
+| Reinicio | `Zigbee.factoryReset()` |
+
+## 4. Instalación, compilación y flasheo paso a paso
+
+### Descargar el código fuente
+
+[**Descargar esp32c6_homey_zigbee_tester_src.zip**](/downloads/esp32c6_homey_zigbee_tester_src.zip), y luego descomprime el archivo. Crea una carpeta `esp32c6_homey_zigbee_tester` que contiene el archivo principal `.ino`, todos los módulos `.h` y `.cpp`, `flash.ps1` y `README.md`. Conserva todos esos archivos juntos. El archivo no incluye un firmware precompilado: compila el proyecto antes de usar `flash.ps1`, o cárgalo directamente desde el IDE de Arduino.
+
+### Con el IDE de Arduino
+
+1. Instala **Arduino IDE 2**.
+2. En **Archivo → Preferencias**, añade esta URL a las URL adicionales del gestor de placas:
+   `https://espressif.github.io/arduino-esp32/package_esp32_index.json`
+3. Abre **Herramientas → Placa → Gestor de placas**, e instala **esp32 by Espressif Systems**, versión **3.3.12**.
+4. En el gestor de bibliotecas, instala **Adafruit GFX Library** y **Adafruit ST7735 and ST7789 Library**, aceptando sus dependencias, entre ellas **Adafruit BusIO**. Las versiones usadas para la compilación son, respectivamente, 2.0.1, 1.12.0 y 1.17.4.
+5. Abre `esp32c6_homey_zigbee_tester\esp32c6_homey_zigbee_tester.ino`.
+6. En el menú **Herramientas**, aplica estos ajustes:
+
+| Menú del IDE de Arduino | Ajuste |
+| --- | --- |
+| Placa | ESP32C6 Dev Module |
+| Zigbee mode | Zigbee ED (end device) |
+| Partition Scheme | Zigbee 4MB with spiffs |
+| USB CDC On Boot | Enabled |
+| Flash Size | 4MB (32Mb), u 8MB si tu placa tiene 8 |
+| Erase All Flash Before Sketch Upload | Enabled para la primera instalación procedente de otro firmware; Disabled después |
+| Puerto | El puerto COM de la placa, por ejemplo COM7 |
+
+7. Haz clic en **Verificar** para compilar, y luego en **Subir**.
+8. Abre el monitor serie a **115 200 baudios**.
+
+### Con arduino-cli
+
+Instala el núcleo y las bibliotecas:
+
+```powershell
+arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+arduino-cli core install esp32:esp32@3.3.12 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+arduino-cli lib install "Adafruit GFX Library" "Adafruit ST7735 and ST7789 Library" "Adafruit BusIO"
+```
+
+Colócate en la carpeta del proyecto y compila:
+
+```powershell
+cd C:\projets\esp32c6_homey_zigbee_tester
+arduino-cli compile --warnings more --fqbn "esp32:esp32:esp32c6:CDCOnBoot=cdc,ZigbeeMode=ed,PartitionScheme=zigbee" --output-dir firmware .
+```
+
+El script `build.ps1` ejecuta la misma compilación. Para subir directamente con arduino-cli:
+
+```powershell
+arduino-cli board list
+arduino-cli upload -p COM7 --fqbn "esp32:esp32:esp32c6:CDCOnBoot=cdc,ZigbeeMode=ed,PartitionScheme=zigbee" --input-dir firmware .
+```
+
+Resultado de la compilación de referencia: **672 632 bytes** de programa (51 % de 1 310 720 bytes) y **35 304 bytes** de memoria estática (10 % de 327 680 bytes). El búfer de pantalla se asigna de forma dinámica además de esa memoria estática.
+
+### Con el binario proporcionado y esptool
+
+Instala esptool si hace falta:
+
+```powershell
+python -m pip install esptool
+```
+
+Cierra el monitor serie, conecta la placa y lanza:
+
+```powershell
+cd C:\projets\esp32c6_homey_zigbee_tester
+powershell -ExecutionPolicy Bypass -File .\flash.ps1 -Port COM7
+```
+
+El script comprueba que el puerto existe y es compatible con esptool 4 y 5. El comando equivalente con esptool 5 es:
+
+```powershell
+python -m esptool --chip esp32c6 --port COM7 --baud 460800 write-flash 0x0 firmware\esp32c6_homey_zigbee_tester.ino.merged.bin
+```
+
+Con esptool 4, sustituye `write-flash` por `write_flash`.
+
+El binario fusionado contiene el bootloader, la tabla de particiones y la aplicación. **Su escritura borra el emparejamiento Zigbee**, porque las zonas de almacenamiento que contiene están vacías. Para instalar después una actualización de este mismo firmware conservando el emparejamiento, usa:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\flash.ps1 -Port COM7 -KeepPairing
+```
+
+Esta opción escribe únicamente la aplicación en la dirección `0x10000`. No la uses al pasar desde otro firmware cuya tabla de particiones sea distinta.
+
+### Si la placa no se detecta
+
+1. Usa un cable USB de datos, conectado directamente al PC.
+2. Mantén **BOOT**, pulsa brevemente **RESET** y suelta **BOOT** para entrar en modo descarga.
+3. Comprueba el nuevo número de puerto con `arduino-cli board list` o en el Administrador de dispositivos de Windows.
+4. Relanza el flasheo con ese puerto. Si la transferencia falla, reduce la velocidad a `115200` en el comando de esptool.
+5. Tras el flasheo, pulsa **RESET** si la placa no se reinicia sola.
+
+## 5. Emparejamiento paso a paso en Homey Pro
+
+1. Coloca el probador a uno o dos metros del Homey Pro y comprueba que el Homey está encendido.
+2. En la aplicación Homey, abre **Añadir un dispositivo → Homey → Zigbee**. Los textos pueden variar ligeramente según la versión de la aplicación.
+3. Alimenta el probador. En el primer arranque, la pantalla muestra **APPAIRAGE...** (emparejamiento) sobre fondo azul y el LED está azul. El probador se une a la red Zigbee abierta durante el procedimiento de alta: lanza ese procedimiento solo en tu propio Homey.
+4. Espera a que Homey termine la detección y la identificación del dispositivo. La pantalla del probador muestra **CONNEXION...** (conexión) y luego **CONNECTÉ** (conectado).
+5. Si Homey indica **Dispositivo Zigbee desconocido añadido**, cierra ese mensaje: en nuestro ensayo, el probador funcionaba a pesar de esa mención. Si Homey lo propone, da al dispositivo un nombre explícito, por ejemplo « Probador Zigbee », y elige una habitación.
+6. Comprueba la información en las [herramientas Zigbee de Homey](https://tools.developer.homey.app/tools/zigbee). Selecciona tu Homey si hace falta y localiza el nodo cuyo fabricante es `SAUVTEK` y el modelo `C6-Zigbee-Tester`.
+
+| Información en Homey Developer Tools | Correspondencia en el probador |
+| --- | --- |
+| Type | `EndDevice` |
+| Network Address | `ESP 0x…` en la parte inferior de la pantalla directa |
+| Manufacturer / Model ID | `SAUVTEK` / `C6-Zigbee-Tester` |
+| Route | Último camino conocido hacia el probador |
+| Channel | `CH` mostrado en pantalla |
+| Pan ID | `PAN ID` mostrado en pantalla |
+
+El botón **Interview** permite consultar los puntos de extremo del dispositivo. No cambies el canal desde esa página: un cambio de canal puede obligar a volver a emparejar algunos dispositivos. Tampoco publiques una captura que muestre la clave de red (*Network Key*).
+
+### Reiniciar el emparejamiento
+
+1. Si el dispositivo antiguo sigue apareciendo en Homey, elimínalo de la aplicación.
+2. Con el probador encendido, mantén **BOOT**. Una barra naranja avanza en la pantalla.
+3. Tras **3 segundos**, la pantalla confirma el reinicio. Suelta entonces el botón.
+4. La placa borra sus datos Zigbee y se reinicia en modo **APPAIRAGE...**.
+5. Vuelve a lanzar el alta del dispositivo en Homey.
+
+El reinicio solo se ejecuta después de soltar el botón, para que GPIO 9 no quede mantenido en estado bajo durante el rearranque.
+
+### Solución de problemas del emparejamiento
+
+| Síntoma | Comprobación |
+| --- | --- |
+| La pantalla se queda en **APPAIRAGE...** | Acerca el probador, relanza el alta en Homey y reinicia el probador si hace falta |
+| Homey no termina el alta aunque el probador esté conectado | Espera unos segundos, consulta las herramientas de desarrollador, luego elimina el dispositivo y vuelve a empezar |
+| **HORS PORTÉE** justo después de un reinicio | El probador ha memorizado una red pero no recibe respuesta; acércalo al Homey o reinícialo |
+| Ningún registro serie | Comprueba que `CDCOnBoot=cdc` estaba activado y que el monitor está a 115 200 baudios |
+| Error de compilación relativo a Zigbee | Comprueba `ZigbeeMode=ed` y `PartitionScheme=zigbee` |
+
+Ejemplo de formato de los registros (valores ficticios):
+
+```text
+t=12500 level=INFO module=zigbee event=sample state=CONNECTED channel=15 pan=0x1A2B short=0x3C4D parent=0x0000 rssi=-62 lqi=180 quality=EXCELLENT
+```
+
+## 6. Recorrer la casa e interpretar los valores
+
+### Preparar el recorrido
+
+1. Desconecta el probador del PC y conéctalo a la batería externa. Arranca solo y se une a la red memorizada.
+2. Empieza cerca del Homey Pro. Comprueba que el padre mostrado es `0x0000 (Homey)` o un router, y anota los valores de referencia.
+3. Avanza despacio. En cada habitación, quédate **10 a 20 segundos** en el lugar y a la altura donde piensas instalar el futuro sensor. Cierra las puertas como suelen estar.
+4. Lee la pantalla **DIRECT**. Una pulsación corta en **BOOT** abre la pantalla **HISTO** (historial), que presenta los 20 últimos ciclos, es decir unos 40 segundos: RSSI arriba, LQI abajo, con mínimo, máximo y media. Las pequeñas marcas rojas en la parte inferior de los gráficos señalan las peticiones sin respuesta.
+5. Anota los resultados habitación por habitación, así como la dirección del padre. Un cambio de dirección significa que el probador ha pasado por otro router.
+
+El historial se conserva solo en memoria RAM: vuelve a cero en cada reinicio.
+
+### RSSI y LQI: dos indicadores complementarios
+
+El **RSSI** (*Received Signal Strength Indicator*) mide la **potencia bruta de la señal recibida**, en dBm. Cuanto más cerca de cero está el valor, más potente es la señal: −42 dBm es por tanto claramente mejor que −84 dBm.
+
+El **LQI** (*Link Quality Indicator*, indicador de calidad de enlace) es una nota de **0 a 255** estimada por la radio sobre los paquetes recibidos. Refleja la **calidad real de la recepción**, que depende en especial del ruido y de las interferencias. Cuanto más alto, más fiable es el enlace. No es un porcentaje, y su cálculo varía según los fabricantes.
+
+| Indicador | Pregunta a la que responde | Unidad | Lectura |
+| --- | --- | --- | --- |
+| **RSSI** | ¿Con qué potencia llega la señal? | dBm | Más cerca de 0 = señal más potente |
+| **LQI** | ¿Con qué calidad se recibe el paquete? | 0 a 255 | Más alto = mejor recepción |
+
+Imagina una conversación: el RSSI corresponde al volumen de la voz, y el LQI a la facilidad con la que se entienden las palabras. Dos señales de la misma potencia pueden tener LQI distintos si el entorno de radio no es el mismo.
+
+En nuestro ensayo, cerca del Homey Pro, el probador mostraba **−42 dBm y un LQI de 193**. En el límite de cobertura, seguía recibiendo una señal a **−84 dBm**, pero el **LQI había caído a 0**: la señal llegaba demasiado débil respecto al ruido para decodificarse de forma fiable. El banner seguía mostrando **CONNECTÉ**, porque se había recibido una respuesta, pero ese enlace era muy frágil. Un LQI de 0 no significa por tanto automáticamente **HORS PORTÉE**: ese estado solo aparece cuando cesan las respuestas.
+
+### Umbrales usados por el firmware
+
+| Calidad mostrada | RSSI | LQI | LED | Interpretación |
+| --- | --- | --- | --- | --- |
+| **EXCELLENT** | superior a −70 dBm | superior a 150 | Verde | Enlace fuerte, emplazamiento adecuado |
+| **STABLE** | −70 a −82 dBm | 80 a 150 | Naranja | Enlace utilizable; vigila las variaciones |
+| **FAIBLE** | −83 dBm o menos | 79 o menos | Rojo | Enlace aún activo pero frágil; prevé un router |
+| **HORS PORTÉE** | -- | -- | Rojo | Ninguna respuesta válida reciente del padre |
+
+El firmware retiene **el peor de los dos criterios**. Por ejemplo, −65 dBm con un LQI de 120 da **STABLE**. Los dos criterios deben ser excelentes para obtener **EXCELLENT**. Las zonas intermedias de −83 y −84 dBm, así como los LQI de 60 a 79, se clasifican **FAIBLE** por prudencia.
+
+Una señal débil no es lo mismo que una pérdida de enlace: mientras el padre responde, el banner sigue en **CONNECTÉ**. El banner rojo **HORS PORTÉE** aparece solo cuando fallan los intercambios, y los valores actuales se sustituyen entonces por guiones.
+
+Estos umbrales son referencias prácticas, no límites absolutos del protocolo Zigbee.
+
+### ¿Cuándo añadir un enchufe inteligente que haga de router?
+
+Añade un enchufe inteligente Zigbee alimentado a la red eléctrica si una habitación se queda en **FAIBLE**, si la pantalla pasa a **HORS PORTÉE**, o si el historial muestra varias pérdidas repetidas. Coloca el enchufe **entre** el último lugar bien cubierto y la zona problemática, no en el centro de la zona donde la señal ya se ha perdido. Comprueba que el enchufe elegido funciona bien como router Zigbee.
+
+Deja a la red unos minutos para reorganizarse, y luego vuelve a hacer el recorrido. El probador puede conservar su padre actual mientras este responda; para comprobar rápido el nuevo camino, pulsa **RESET** cerca de la zona afectada. Un simple reinicio conserva el emparejamiento.
+
+### Consejos para la batería externa
+
+- Algunas baterías externas cortan su salida cuando el consumo es bajo. Si el probador se apaga solo, activa el modo de baja corriente de la batería, a menudo llamado modo « trickle » o « low current ».
+- Usa un cable corto y fiable, y aleja la placa todo lo posible de los objetos metálicos.
+- Sujeta el probador de la misma manera durante todo el recorrido: la mano y el cuerpo atenúan las ondas de 2,4 GHz.
+- Si las medidas varían mucho, repítelas en otro momento. El Wi-Fi, los hornos microondas y los demás aparatos de 2,4 GHz pueden perturbar el enlace de forma puntual.
+
+## 7. Experiencia real (Homey Pro, canal 20)
+
+### Emparejamiento
+
+En el primer arranque, el probador mostraba **APPAIRAGE...** y recordaba el camino a seguir en la aplicación Homey.
+
+<Photo src="/images/domotique/zigbee-tester-homey/01-ecran-appairage.webp" alt="Pantalla del probador en espera de emparejamiento" caption="Pantalla del probador en espera de emparejamiento" landscape />
+
+En Homey, el alta se lanzó desde **Añadir un dispositivo → Homey → Zigbee**. La aplicación indicó primero que el dispositivo se estaba añadiendo.
+
+<Photo src="/images/domotique/zigbee-tester-homey/02-homey-ajout-en-cours.webp" alt="Aplicación Homey durante el alta del dispositivo Zigbee" caption="Aplicación Homey durante el alta del dispositivo Zigbee" portrait />
+
+Homey mostró después **Dispositivo Zigbee desconocido añadido**, porque no existe una aplicación Homey compatible para este probador. Basta con cerrar ese mensaje: el probador se unió a la red desde el primer intento y sus medidas se muestran directamente en su pantalla.
+
+<Photo src="/images/domotique/zigbee-tester-homey/03-homey-appareil-ajoute.webp" alt="Confirmación de Homey: dispositivo Zigbee desconocido añadido" caption="Confirmación de Homey: dispositivo Zigbee desconocido añadido" portrait />
+
+### Medidas en la casa
+
+El recorrido se hizo con el probador alimentado por una batería externa RAVPower. En todas las fotos de medida, el probador estaba en el canal **CH 20**, red **PAN ID 0x63B9**, y se comunicaba directamente con el coordinador: **Parent 0x0000 (Homey)**.
+
+| Ubicación | RSSI | LQI | Calidad mostrada | Interpretación |
+| --- | --- | --- | --- | --- |
+| Junto al Homey Pro, con batería externa RAVPower | **−42 a −44 dBm** | **183–193** | **EXCELLENT** | Enlace fuerte, medida de referencia |
+| En la primera planta, en la vertical del Homey Pro | **−60 dBm** | **102** | **STABLE** | Enlace utilizable, atenuado por el forjado |
+| Más lejos en la casa | **−74 dBm** | **30** | **FAIBLE** | Enlace frágil |
+| En el límite de cobertura | **−84 dBm** | **0** | **FAIBLE** | Prever un enchufe inteligente router Zigbee aguas arriba |
+
+**Junto al Homey Pro.** Dos lecturas sucesivas dieron −44 dBm / LQI 183 y −42 dBm / LQI 193. Pequeñas variaciones en el mismo sitio son normales.
+
+<Photo src="/images/domotique/zigbee-tester-homey/04-signal-excellent-homey-setup.webp" alt="Probador alimentado por una batería externa RAVPower junto al Homey Pro: −44 dBm, LQI 183" caption="Probador alimentado por una batería externa RAVPower junto al Homey Pro: −44 dBm, LQI 183" landscape />
+
+<Photo src="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp" alt="Primer plano cerca del Homey Pro: −42 dBm, LQI 193, EXCELLENT" caption="Primer plano cerca del Homey Pro: −42 dBm, LQI 193, EXCELLENT" landscape />
+
+**En la primera planta, en la vertical del Homey Pro.** El RSSI bajó a −60 dBm y el LQI a 102. El RSSI solo habría correspondido a una señal fuerte, pero el firmware retiene el peor de los dos criterios: el enlace se muestra por tanto **STABLE**.
+
+<Photo src="/images/domotique/zigbee-tester-homey/06-signal-stable-1er-etage.webp" alt="Primera planta en la vertical del Homey Pro: −60 dBm, LQI 102, STABLE" caption="Primera planta en la vertical del Homey Pro: −60 dBm, LQI 102, STABLE" landscape />
+
+**Más lejos en la casa.** A −74 dBm, el LQI ya solo era de 30. El probador seguía conectado, pero el enlace se clasificaba **FAIBLE**.
+
+<Photo src="/images/domotique/zigbee-tester-homey/07-signal-faible-loin.webp" alt="Más lejos en la casa: −74 dBm, LQI 30, FAIBLE" caption="Más lejos en la casa: −74 dBm, LQI 30, FAIBLE" landscape />
+
+**En el límite de cobertura.** El probador mostraba −84 dBm y un LQI de 0, y seguía **CONNECTÉ**. Esta zona es ideal para reforzar la red con un **enchufe inteligente Zigbee que haga de router**. Instálalo entre esta zona y el Homey Pro, en un lugar donde la señal siga siendo buena, y luego vuelve a medir. Esta adición no se probó durante este recorrido.
+
+<Photo src="/images/domotique/zigbee-tester-homey/08-signal-limite-portee.webp" alt="Límite de cobertura: −84 dBm, LQI 0, FAIBLE" caption="Límite de cobertura: −84 dBm, LQI 0, FAIBLE" landscape />
+
+Estos valores son lecturas puntuales propias de esta casa. Los muros, los forjados, la orientación de la placa y las interferencias modifican los resultados: vuelve a hacer el recorrido en tu casa antes de elegir el emplazamiento definitivo de un sensor o de un router.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>El probador emparejado</strong> responde a la pregunta correcta: ¿aguanta <em>mi</em> red Zigbee aquí, con este padre, a esta altura? Guarda la detección de energía para elegir un canal; usa este firmware para colocar sensores y [routers Zigbee](/es/domotica/enchufes-inteligentes/).</p></div></article></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Homey muestra « dispositivo Zigbee desconocido »: ¿es un bloqueo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No para este probador: el emparejamiento a la red y las medidas RSSI/LQI en la pantalla funcionan sin una aplicación Homey compatible.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Hace falta un enchufe inteligente Zigbee además?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No para medir; sí si una zona se queda en FAIBLE o HORS PORTÉE: instala un router entre la última zona sana y la zona muerta.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿El flasheo borra el emparejamiento?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>El binario fusionado sí; para una actualización del mismo firmware, usa <code>flash.ps1 -KeepPairing</code>.</p></div>
+</details>
+</div>
+</section>
+
+## Para ir más lejos
+
+<div class="ac-grid"><a href="/es/domotica/proyectos-esp32-domotica/"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Hub de proyectos ESP32 + ESPHome</h3></a><a href="/es/primeros-pasos-esp32-esphome-homey-pro/"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Primeros pasos ESP32 con Homey Pro</h3></a><a href="/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/"><img src="/images/blog-thumbnails/protocoles-domotique-zigbee-wifi-thread-matter.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Zigbee, Thread, Matter: ¿cuál elegir?</h3></a></div>
+
+Los enlaces de Amazon de esta página pasan por nuestras URL de afiliado <a href="/go/">/go/</a>.

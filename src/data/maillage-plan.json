@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1301,
+  "pageCount": 1306,
   "outbound": {
     "/about/": [
       {
@@ -1014,16 +1014,16 @@
     ],
     "/de/joy-pi-note-2-raspberry-pi-5-auspacken/": [
       {
+        "href": "/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee-3.0-Reichweiten-Tester für Homey Pro mit dem ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
         "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
       },
       {
         "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
         "title": "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
-      },
-      {
-        "href": "/de/mblock-bluetooth-probleme/",
-        "title": "mBlock: mBot verbindet sich nicht per Bluetooth? So gehen Sie vor"
       }
     ],
     "/de/kaufberater/": [
@@ -1162,8 +1162,8 @@
         "title": "Bildungsroboter 4 7 Jahre"
       },
       {
-        "href": "/de/bildungsroboter-10-14-jahre/",
-        "title": "Bildungsroboter 10 14 Jahre"
+        "href": "/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee-3.0-Reichweiten-Tester für Homey Pro mit dem ESP32-C6 (Waveshare LCD 1,47)"
       }
     ],
     "/de/lernroboter-8-jahre/": [
@@ -2400,16 +2400,16 @@
     ],
     "/de/smart-home/home-assistant-vs-homey-pro/": [
       {
+        "href": "/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee-3.0-Reichweiten-Tester für Homey Pro mit dem ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
         "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Smart Home"
       },
       {
         "href": "/de/smart-home/raspberry-pi-tuersensor-benachrichtigung/",
         "title": "Türsensor am Raspberry Pi: Reed-Kontakt und Push-Benachrichtigung"
-      },
-      {
-        "href": "/de/smart-home/welche-smart-home-zentrale-fuer-einsteiger/",
-        "title": "Welche Smart-Home-Zentrale für Einsteiger?"
       }
     ],
     "/de/smart-home/homey-pro-auspacken-einrichtung/": [
@@ -2684,12 +2684,12 @@
         "title": "Vernetztes Garagentor: NodOn-Relais und Homey Pro"
       },
       {
-        "href": "/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/",
-        "title": "Ein KI-Agent erstellt meine Homey Advanced Flows per API-Schlüssel"
+        "href": "/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee-3.0-Reichweiten-Tester für Homey Pro mit dem ESP32-C6 (Waveshare LCD 1,47)"
       },
       {
-        "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
-        "title": "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
+        "href": "/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/",
+        "title": "Ein KI-Agent erstellt meine Homey Advanced Flows per API-Schlüssel"
       }
     ],
     "/de/smart-home/smart-home-glossar/": [
@@ -2830,6 +2830,20 @@
       {
         "href": "/de/smart-home/home-assistant-2026-10-matter-reolink-tuya-batterien/",
         "title": "Home Assistant 2026.10 (7. Okt. 2026): Matter, Reolink, Tuya lokal, Batterien"
+      }
+    ],
+    "/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/": [
+      {
+        "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
+      },
+      {
+        "href": "/de/smart-home/raspberry-pi-tuersensor-benachrichtigung/",
+        "title": "Türsensor am Raspberry Pi: Reed-Kontakt und Push-Benachrichtigung"
+      },
+      {
+        "href": "/de/smart-home/projekte/elektrisches-tor-vom-telefon/",
+        "title": "Ein elektrisches Tor vom Telefon aus bedienen"
       }
     ],
     "/de/smart-home/zigbee-temperatursensor/": [
@@ -6044,8 +6058,8 @@
         "title": "Heatzy Pilote — Wi-Fi 2,4 GHz et fil pilote (Confort/Éco)"
       },
       {
-        "href": "/en/smart-home/error/z2m-no-route/",
-        "title": "Zigbee2MQTT — « No network route » / appareil injoignable"
+        "href": "/en/smart-home/error/aqara-p2-matter-pase-timeout/",
+        "title": "Aqara P2 — échec Matter (timeout PASE / Thread)"
       }
     ],
     "/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/": [
@@ -6234,8 +6248,8 @@
         "title": "ESPHome OTA updates without a cable"
       },
       {
-        "href": "/en/smart-home/error/shelly-offline/",
-        "title": "Shelly — « Device offline » / injoignable"
+        "href": "/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0 range tester for Homey Pro with the ESP32-C6 (Waveshare 1.47 LCD)"
       }
     ],
     "/en/smart-home/first-smart-home-devices-to-buy/": [
@@ -6486,8 +6500,8 @@
         "title": "mBlock — port COM invisible (Windows / macOS)"
       },
       {
-        "href": "/en/smart-home/smart-plugs-uk-us/",
-        "title": "Smart plugs for Home Assistant in the UK and US (2026 guide)"
+        "href": "/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0 range tester for Homey Pro with the ESP32-C6 (Waveshare 1.47 LCD)"
       }
     ],
     "/en/smart-home/": [
@@ -6524,12 +6538,12 @@
         "title": "mBot3 release date rumors and alternatives (mBot2 Rover, 2026)"
       },
       {
-        "href": "/en/smart-home/error/z2m-no-route/",
-        "title": "Zigbee2MQTT — « No network route » / appareil injoignable"
+        "href": "/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0 range tester for Homey Pro with the ESP32-C6 (Waveshare 1.47 LCD)"
       },
       {
-        "href": "/en/smart-home/error/aqara-p2-matter-pase-timeout/",
-        "title": "Aqara P2 — échec Matter (timeout PASE / Thread)"
+        "href": "/en/smart-home/error/z2m-no-route/",
+        "title": "Zigbee2MQTT — « No network route » / appareil injoignable"
       }
     ],
     "/en/smart-home/install-home-assistant-raspberry-pi-5/": [
@@ -6790,12 +6804,12 @@
         "title": "Roborock / Dreame — Error 13 (charge / contacts station)"
       },
       {
-        "href": "/en/smart-home/raspberry-pi-door-sensor-notification/",
-        "title": "Door reed sensor on Raspberry Pi with phone notifications"
+        "href": "/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0 range tester for Homey Pro with the ESP32-C6 (Waveshare 1.47 LCD)"
       },
       {
-        "href": "/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
-        "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
+        "href": "/en/smart-home/raspberry-pi-door-sensor-notification/",
+        "title": "Door reed sensor on Raspberry Pi with phone notifications"
       }
     ],
     "/en/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/": [
@@ -6908,6 +6922,20 @@
       {
         "href": "/en/smart-home/error/zigbee-wifi-channel-conflict/",
         "title": "Interférences Wi-Fi 2,4 GHz ↔ Zigbee (canaux 11 / 15 / 20 / 25)"
+      }
+    ],
+    "/en/smart-home/zigbee-range-tester-homey-pro-esp32-c6/": [
+      {
+        "href": "/en/smart-home/topics/",
+        "title": "Topics"
+      },
+      {
+        "href": "/en/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "WS2812 LED lighting on ESP32 with ESPHome"
+      },
+      {
+        "href": "/en/smart-home/error/arduino-uno-r4-bossac-dfu/",
+        "title": "Arduino Uno R4 WiFi — erreur bossac / mode DFU"
       }
     ],
     "/en/smart-home/zigbee-temperature-sensor/": [
@@ -7158,16 +7186,16 @@
     ],
     "/es/actividad-mbot-medir-distancias/": [
       {
+        "href": "/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/",
+        "title": "Probador de cobertura Zigbee 3.0 para Homey Pro con el ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/es/domotica/unboxing-kit-electrohobby-esp32/",
         "title": "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini y sensores (producto cedido)"
       },
       {
         "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
         "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
-      },
-      {
-        "href": "/es/domotica/temas/",
-        "title": "Temas"
       }
     ],
     "/es/actividad-scratch-el-cuadrado/": [
@@ -7572,8 +7600,8 @@
         "title": "Abrir un portón eléctrico desde el teléfono"
       },
       {
-        "href": "/es/domotica/home-assistant-vs-homey-pro/",
-        "title": "Home Assistant Green vs Homey Pro 2026: comparativa"
+        "href": "/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/",
+        "title": "Probador de cobertura Zigbee 3.0 para Homey Pro con el ESP32-C6 (Waveshare LCD 1,47)"
       }
     ],
     "/es/domotica/flashear-esp32-esphome/": [
@@ -7868,6 +7896,20 @@
       {
         "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
         "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026 (tutorial)"
+      }
+    ],
+    "/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/": [
+      {
+        "href": "/es/domotica/raspberry-pi-sensor-movimiento-luces/",
+        "title": "PIR en Raspberry Pi: luces con Home Assistant"
+      },
+      {
+        "href": "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/",
+        "title": "Tendencias domótica 2027: CES, mmWave, IA local y energía sin suscripción"
+      },
+      {
+        "href": "/es/domotica/errores-principiante-domotica-faq/",
+        "title": "Errores de principiante en domótica (FAQ)"
       }
     ],
     "/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/": [
@@ -8810,16 +8852,16 @@
     ],
     "/es/python-mini-juego-terminal/": [
       {
+        "href": "/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/",
+        "title": "Probador de cobertura Zigbee 3.0 para Homey Pro con el ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/es/mblock-bluetooth-solucion/",
         "title": "mBlock Bluetooth: el mBot no se conecta (solución)"
       },
       {
         "href": "/es/robot-programable-10-anos/",
         "title": "Robot programable para niños de 10 años: mejores opciones (2026)"
-      },
-      {
-        "href": "/es/robots-educativos-8-12-anos/",
-        "title": "Robots Educativos 8 12 Anos"
       }
     ],
     "/es/python-packaging-pyproject/": [
@@ -8908,16 +8950,16 @@
     ],
     "/es/raspberry-pi-5-que-ram/": [
       {
+        "href": "/es/marca-raspberry-pi/",
+        "title": "Raspberry Pi: nuestra opinión sobre la marca (Pi 3, 4, 5)"
+      },
+      {
         "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
         "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
       },
       {
         "href": "/es/domotica/que-box-domotica-elegir-principiante/",
         "title": "Qué box domótica elegir: guía para principiantes"
-      },
-      {
-        "href": "/es/mblock-bluetooth-solucion/",
-        "title": "mBlock Bluetooth: el mBot no se conecta (solución)"
       }
     ],
     "/es/regalo-navidad-robot-educativo-2026/": [
@@ -9034,16 +9076,16 @@
     ],
     "/es/robot-programable-6-anos/": [
       {
+        "href": "/es/marca-raspberry-pi/",
+        "title": "Raspberry Pi: nuestra opinión sobre la marca (Pi 3, 4, 5)"
+      },
+      {
         "href": "/es/domotica/robot-aspirador-home-assistant/",
         "title": "Robot aspirador compatible con Home Assistant: marcas e integración"
       },
       {
         "href": "/es/conecta-4-python-5-tablas/",
         "title": "Conecta 4 en Python, capítulo 5: tablas"
-      },
-      {
-        "href": "/es/robot-programable-4-anos/",
-        "title": "Robot programable para 4 años: guía 2026"
       }
     ],
     "/es/robot-programable-7-anos/": [
@@ -9346,12 +9388,12 @@
         "title": "Actividad mBot: detector de intrusión"
       },
       {
-        "href": "/es/thymio-vs-mbot/",
-        "title": "Thymio vs mBot: comparativa"
+        "href": "/es/marca-raspberry-pi/",
+        "title": "Raspberry Pi: nuestra opinión sobre la marca (Pi 3, 4, 5)"
       },
       {
-        "href": "/es/domotica/puerta-garaje-smartphone-esp32-esphome/",
-        "title": "Puerta de garaje con ESP32, ESPHome y Home Assistant"
+        "href": "/es/thymio-vs-mbot/",
+        "title": "Thymio vs mBot: comparativa"
       }
     ],
     "/generateur-fiche-seance-robotique-pdf/": [
@@ -9764,8 +9806,8 @@
         "title": "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
       },
       {
-        "href": "/it/domotica/homey-pro-vs-homey-pro-mini/",
-        "title": "Homey Pro 2026 vs Homey Pro mini"
+        "href": "/it/domotica/tester-portata-zigbee-homey-pro-esp32-c6/",
+        "title": "Tester di portata Zigbee 3.0 per Homey Pro con l'ESP32-C6 (Waveshare LCD 1,47)"
       }
     ],
     "/it/domotica/glossario-domotica/": [
@@ -10078,16 +10120,16 @@
     ],
     "/it/domotica/progetti/": [
       {
+        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
+        "title": "Aprire un cancello elettrico dal telefono"
+      },
+      {
         "href": "/it/domotica/homey-pro-vs-homey-pro-mini/",
         "title": "Homey Pro 2026 vs Homey Pro mini"
       },
       {
         "href": "/it/domotica/aggiornamenti-ota-esphome/",
         "title": "Aggiornamenti OTA ESPHome senza cavo"
-      },
-      {
-        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
-        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
       }
     ],
     "/it/domotica/progetti-esp32-domotica/": [
@@ -10204,16 +10246,16 @@
     ],
     "/it/domotica/ricambi-sensori-compatibili-economici/": [
       {
-        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
-        "title": "Aprire un cancello elettrico dal telefono"
-      },
-      {
         "href": "/it/domotica/temi/",
         "title": "Temi"
       },
       {
         "href": "/it/domotica/progetti/",
         "title": "Progetti"
+      },
+      {
+        "href": "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/",
+        "title": "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
       }
     ],
     "/it/domotica/robot-aspirapolvere-home-assistant/": [
@@ -10366,8 +10408,8 @@
         "title": "Backup elettrico per Home Assistant: UPS o power station"
       },
       {
-        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
-        "title": "Aprire un cancello elettrico dal telefono"
+        "href": "/it/domotica/robot-aspirapolvere-home-assistant/",
+        "title": "Robot aspirapolvere compatibile con Home Assistant: marche e integrazione"
       }
     ],
     "/it/domotica/test-homey-pro-mini-unboxing-installazione/": [
@@ -10396,6 +10438,20 @@
       {
         "href": "/it/domotica/robot-lavapavimenti-stazione-autopulente/",
         "title": "Robot lavapavimenti: mop e stazioni autopulenti"
+      }
+    ],
+    "/it/domotica/tester-portata-zigbee-homey-pro-esp32-c6/": [
+      {
+        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
+        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
+      },
+      {
+        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
+        "title": "Aprire un cancello elettrico dal telefono"
+      },
+      {
+        "href": "/it/domotica/robot-aspirapolvere-sotto-200-euro/",
+        "title": "Robot aspirapolvere sotto 200 euro: la nostra selezione 2026"
       }
     ],
     "/it/domotica/unboxing-kit-electrohobby-esp32/": [
@@ -10694,16 +10750,16 @@
     ],
     "/it/marchio-matatalab/": [
       {
-        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
-        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
+        "href": "/it/robot-educativo-sotto-100-euro/",
+        "title": "Robot educativo sotto 100 €: guida 2026"
       },
       {
         "href": "/it/domotica/matter-1-6-novita-nfc-smart-home/",
         "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e smart home"
       },
       {
-        "href": "/it/robot-educativo-sotto-100-euro/",
-        "title": "Robot educativo sotto 100 €: guida 2026"
+        "href": "/it/domotica/test-homey-pro-unboxing-installazione/",
+        "title": "Prova Homey Pro: unboxing e installazione (parte 1)"
       }
     ],
     "/it/marchio-raspberry-pi/": [
@@ -10726,12 +10782,12 @@
         "title": "Makeblock: il nostro parere sul marchio (mBot, mBot2)"
       },
       {
-        "href": "/it/forza-quattro-python-2-visualizzazione/",
-        "title": "Forza Quattro in Python, capitolo 2: visualizzazione e gravità"
+        "href": "/it/mbot-recensione-vale-la-pena/",
+        "title": "Recensione mBot 2026: conviene comprarlo per un bambino?"
       },
       {
-        "href": "/it/robot-programmabile-5-anni/",
-        "title": "Robot programmabile a 5 anni: guida 2026"
+        "href": "/it/forza-quattro-python-2-visualizzazione/",
+        "title": "Forza Quattro in Python, capitolo 2: visualizzazione e gravità"
       }
     ],
     "/it/mblock-bluetooth-problemi/": [
@@ -10856,8 +10912,8 @@
         "title": "Errori dei principianti in domotica (FAQ)"
       },
       {
-        "href": "/it/mbot-il-mio-primo-robot-educativo/",
-        "title": "Robot mBot Makeblock: il mio primo robot educativo"
+        "href": "/it/forza-quattro-python-1-griglia/",
+        "title": "Forza Quattro in Python, capitolo 1: la griglia 6×7"
       }
     ],
     "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/": [
@@ -10870,8 +10926,8 @@
         "title": "Scaricare mBlock 5 gratis: link ufficiale e IDE online"
       },
       {
-        "href": "/it/marchio-matatalab/",
-        "title": "Matatalab: il nostro parere sul marchio (Tale-Bot Pro testato)"
+        "href": "/it/domotica/tester-portata-zigbee-homey-pro-esp32-c6/",
+        "title": "Tester di portata Zigbee 3.0 per Homey Pro con l'ESP32-C6 (Waveshare LCD 1,47)"
       }
     ],
     "/it/miglior-robot-educativo-2026/": [
@@ -11234,8 +11290,8 @@
         "title": "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
       },
       {
-        "href": "/it/attivita-mbot-far-scorrere-testo/",
-        "title": "Attività mBot: far scorrere un testo sulla matrice LED"
+        "href": "/it/mbot-il-mio-primo-robot-educativo/",
+        "title": "Robot mBot Makeblock: il mio primo robot educativo"
       }
     ],
     "/it/ribassi-prezzo/": [
@@ -11254,16 +11310,16 @@
     ],
     "/it/robot-educativi-10-14-anni/": [
       {
+        "href": "/it/domotica/tester-portata-zigbee-homey-pro-esp32-c6/",
+        "title": "Tester di portata Zigbee 3.0 per Homey Pro con l'ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/it/installare-blocchi-mbot/",
         "title": "Installare i blocchi mBot in mBlock 5 (screenshot reali) (tutorial)"
       },
       {
         "href": "/it/domotica/flashare-esp32-esphome/",
         "title": "Flashare un ESP32 con ESPHome (USB)"
-      },
-      {
-        "href": "/it/domotica/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: quale modulo filo pilota scegliere?"
       }
     ],
     "/it/robot-educativi-2026-2027-calendario-guida-acquisto/": [
@@ -11290,8 +11346,8 @@
         "title": "mBot2 vs Sphero BOLT+: confronto 2026"
       },
       {
-        "href": "/it/domotica/zigbee2mqtt-o-zha-home-assistant/",
-        "title": "Zigbee2MQTT o ZHA: quale stack per Home Assistant?"
+        "href": "/it/mbot-il-mio-primo-robot-educativo/",
+        "title": "Robot mBot Makeblock: il mio primo robot educativo"
       }
     ],
     "/it/robot-educativi-6-9-anni/": [
@@ -12244,16 +12300,16 @@
     ],
     "/nl/mblock-software-welke-kiezen/": [
       {
+        "href": "/nl/zigbee-bereik-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
         "href": "/nl/domotica/zigbee-bereik-simulator/",
         "title": "Zigbee Bereik Simulator"
-      },
-      {
-        "href": "/nl/prijsdalingen/",
-        "title": "Prijsdalingen bij partners"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12694,6 +12750,28 @@
       {
         "href": "/nl/smart-home/esp32-projects/",
         "title": "Esp32 Projects"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/zigbee-bereik-tester-homey-pro-esp32-c6/": [
+      {
+        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
+      },
+      {
+        "href": "/nl/thymio-vs-mbot/",
+        "title": "Thymio vs mBot: vergelijking"
+      },
+      {
+        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
+        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -24662,8 +24740,8 @@
         "title": "Heatzy Wifi Pilot Wire"
       },
       {
-        "href": "/uk/smart-home/error/z2m-no-route/",
-        "title": "Z2M NO Route"
+        "href": "/uk/smart-home/error/aqara-p2-matter-pase-timeout/",
+        "title": "Aqara P2 Matter Pase Timeout"
       }
     ],
     "/ca/smart-home/buying-guides/": [
@@ -24676,8 +24754,8 @@
         "title": "Heatzy Wifi Pilot Wire"
       },
       {
-        "href": "/ca/smart-home/error/z2m-no-route/",
-        "title": "Z2M NO Route"
+        "href": "/ca/smart-home/error/aqara-p2-matter-pase-timeout/",
+        "title": "Aqara P2 Matter Pase Timeout"
       }
     ],
     "/uk/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/": [
@@ -24942,8 +25020,8 @@
         "title": "Esphome OTA Updates"
       },
       {
-        "href": "/uk/smart-home/error/shelly-offline/",
-        "title": "Shelly Offline"
+        "href": "/uk/smart-home/zigbee-range-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee Range Tester Homey PRO Esp32 C6"
       }
     ],
     "/ca/smart-home/first-smart-home-automations/": [
@@ -24956,8 +25034,8 @@
         "title": "Esphome OTA Updates"
       },
       {
-        "href": "/ca/smart-home/error/shelly-offline/",
-        "title": "Shelly Offline"
+        "href": "/ca/smart-home/zigbee-range-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee Range Tester Homey PRO Esp32 C6"
       }
     ],
     "/uk/smart-home/first-smart-home-devices-to-buy/": [
@@ -25876,12 +25954,12 @@
         "title": "Roborock Error 13 Charge"
       },
       {
-        "href": "/uk/smart-home/raspberry-pi-door-sensor-notification/",
-        "title": "Raspberry PI Door Sensor Notification"
+        "href": "/uk/smart-home/zigbee-range-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee Range Tester Homey PRO Esp32 C6"
       },
       {
-        "href": "/uk/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
-        "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
+        "href": "/uk/smart-home/raspberry-pi-door-sensor-notification/",
+        "title": "Raspberry PI Door Sensor Notification"
       }
     ],
     "/ca/smart-home/smart-home-renters-no-drilling/": [
@@ -25890,12 +25968,12 @@
         "title": "Roborock Error 13 Charge"
       },
       {
-        "href": "/ca/smart-home/raspberry-pi-door-sensor-notification/",
-        "title": "Raspberry PI Door Sensor Notification"
+        "href": "/ca/smart-home/zigbee-range-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee Range Tester Homey PRO Esp32 C6"
       },
       {
-        "href": "/ca/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
-        "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
+        "href": "/ca/smart-home/raspberry-pi-door-sensor-notification/",
+        "title": "Raspberry PI Door Sensor Notification"
       }
     ],
     "/uk/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/": [
@@ -26092,6 +26170,34 @@
       {
         "href": "/ca/smart-home/projects/electric-gate-from-phone/",
         "title": "Electric Gate From Phone"
+      }
+    ],
+    "/uk/smart-home/zigbee-range-tester-homey-pro-esp32-c6/": [
+      {
+        "href": "/uk/smart-home/topics/",
+        "title": "Topics"
+      },
+      {
+        "href": "/uk/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "Ws2812 LED Lighting"
+      },
+      {
+        "href": "/uk/smart-home/error/arduino-uno-r4-bossac-dfu/",
+        "title": "Arduino UNO R4 Bossac DFU"
+      }
+    ],
+    "/ca/smart-home/zigbee-range-tester-homey-pro-esp32-c6/": [
+      {
+        "href": "/ca/smart-home/topics/",
+        "title": "Topics"
+      },
+      {
+        "href": "/ca/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "Ws2812 LED Lighting"
+      },
+      {
+        "href": "/ca/smart-home/error/arduino-uno-r4-bossac-dfu/",
+        "title": "Arduino UNO R4 Bossac DFU"
       }
     ],
     "/uk/smart-home/zigbee-temperature-sensor/": [
@@ -29444,7 +29550,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1908,
+    "pagesWithSupplement": 1915,
     "b09InKnown": 72
   }
 }

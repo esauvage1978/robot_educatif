@@ -99,7 +99,7 @@ Linky/Teleinfo oder Hall-Sensor — Verbrauch in HA.
 
 ## Bonus-Ideen
 
-Garagentor ([Tutorial](/de/smart-home/garagentor-smartphone-esp32-esphome/)), Bewässerung, DIY-Alarm, ESP32-CAM-Türklinge, BME680 + Feinstaub.
+Garagentor ([Tutorial](/de/smart-home/garagentor-smartphone-esp32-esphome/)), [Zigbee-Reichweiten-Tester für Homey Pro](/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/), Bewässerung, DIY-Alarm, ESP32-CAM-Türklinge, BME680 + Feinstaub.
 
 ## ESP32 vs. Zigbee
 
