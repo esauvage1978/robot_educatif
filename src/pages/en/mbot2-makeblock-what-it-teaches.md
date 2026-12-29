@@ -6,13 +6,13 @@ updated: "19 December 2026"
 heroImage: "/images/products/mbot2.webp"
 faqSchema:
   - question: "What did the Amazon.com listing say the mBot2 cost on 10 November 2026?"
-    answer: "around $140 at 06:14, ASIN B0919F9CKS. In that same reading, the lowest price over the previous 30 days was around $148. We do not invent a dollar or pound price."
+    answer: "Around $140 at 06:14. In that same reading, the lowest price over the previous 30 days was around $148. We do not invent a dollar or pound price."
   - question: "What does the listing say a child does with the mBot2?"
     answer: "The 10 November 2026 Amazon.com listing describes it as compatible with Scratch and Python, with Wi-Fi, for ages 10 and up. The software is mBlock: blocks first, then Python, on the same robot."
   - question: "mBot or mBot2 for age 10?"
     answer: "mBot if blocks alone are enough; mBot2 when Python and the CyberPi screen are part of the plan."
   - question: "Do mBot accessories fit mBot2?"
-    answer: "Not always — check the mBot vs mBot2 comparison before buying add-ons."
+    answer: "Not always. Check the mBot vs mBot2 comparison before buying add-ons."
 ---
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · <a href="/en/makeblock-brand/">Makeblock</a> · mBot2</nav>
 
@@ -26,7 +26,7 @@ faqSchema:
 <section class="gt-points">
 <h2 id="zu-pruefen">Things to check</h2>
 <ul>
-<li>~$140 reading Nov 2026 — verify today</li>
+<li>~$140 reading Nov 2026 (verify today)</li>
 <li>Python path vs mBot blocks</li>
 <li>Accessory compatibility</li>
 </ul>
@@ -43,7 +43,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 <table>
 <thead><tr><th scope="col">Field</th><th scope="col">Value</th><th scope="col">Note</th></tr></thead>
 <tbody>
-<tr><td>Model</td><td>Makeblock mBot2</td><td>ASIN B0919F9CKS</td></tr>
+<tr><td>Model</td><td>Makeblock mBot2</td><td>CyberPi screen and Wi-Fi</td></tr>
 <tr><td>Price</td><td>around $140</td><td>10 November 2026, 06:14</td></tr>
 <tr><td>30-day low</td><td>around $148</td><td>same reading</td></tr>
 <tr><td>Software</td><td>mBlock</td><td>blocks → Python</td></tr>
@@ -62,7 +62,7 @@ That figure is the Amazon.com listing on that date. We do not invent a dollar or
 | Text code | Python on CyberPi in mBlock (after a blocks phase) |
 | Networking | Wi-Fi projects when the class is ready |
 
-Plan **30–60 minutes** for first USB pairing and device setup in mBlock — same order of pain as classic mBot, but firmware lives on **CyberPi**, not mCore. Accessories are **mBuild-only**; RJ25 packs from mBot v1 do not plug in — see [mBot vs mBot2](/en/mbot-vs-mbot2/) before ordering sensors.
+Plan **30–60 minutes** for first USB pairing and device setup in mBlock: same order of pain as classic mBot, but firmware lives on **CyberPi**, not mCore. Accessories are **mBuild-only**; RJ25 packs from mBot v1 do not plug in (see [mBot vs mBot2](/en/mbot-vs-mbot2/) before ordering sensors).
 
 <p><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">mBot2 on Amazon.com</a> — check today's price.</p>
 
@@ -70,7 +70,7 @@ Plan **30–60 minutes** for first USB pairing and device setup in mBlock — sa
 
 ### Price on 10 November 2026?
 
-around $140 on Amazon.com — verify on the product page today.
+around $140 on Amazon.com (verify on the product page today).
 
 ### Scratch or Python?
 

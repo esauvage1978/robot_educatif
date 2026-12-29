@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "mBot3: Erscheinungstermin, Gerüchte und Alternativen (mBot2 Rover, 2026)"
-description: "mBot3 2026? Makeblock nennt keinen Termin. Gerüchte, mBot2-Rover-Erweiterung und sinnvolle Käufe jetzt: mBot2, Ranger, Thymio 3 — Ratgeber Schule."
+description: "mBot3 2026? Makeblock nennt keinen Termin. Gerüchte, mBot2-Rover-Erweiterung und sinnvolle Käufe jetzt: mBot2, Ranger, Thymio 3. Ratgeber Schule."
 
 heroImage: "/images/products/mbot2.webp"
 schemaUpdated: "2026-12-19"
@@ -12,21 +12,21 @@ faqSchema:
   - question: "Ersetzt Rover mBot3?"
     answer: "Es erweitert mBot2 für Gelände."
   - question: "mBot Ranger?"
-    answer: "Ältere 3-in-1-Linie — nicht mBot2/CyberPi."
+    answer: "Ältere 3-in-1-Linie, nicht mBot2/CyberPi."
 ---
 
-*Hinweis: Amazon-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Preise ändern sich häufig—bitte vor dem Kauf prüfen.*
+*Hinweis: Amazon-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Preise ändern sich häufig: bitte vor dem Kauf prüfen.*
 
-> **Kurzantwort (Oktober 2026)** — **Stand 28. Oktober 2026** hat Makeblock **keinen mBot3** mit bestätigtem Termin angekündigt—kaufen Sie **mBot2** oder **mBot2 Rover** bei CyberPi, sonst unseren [Roboter-Ratgeber](/de/bester-programmierbarer-roboter-fuer-kinder/).
+> **Kurzantwort (Oktober 2026)**: **Stand 28. Oktober 2026** hat Makeblock **keinen mBot3** mit bestätigtem Termin angekündigt. Kaufen Sie **mBot2** oder **mBot2 Rover** bei CyberPi, sonst lesen Sie unseren [Roboter-Ratgeber](/de/bester-programmierbarer-roboter-fuer-kinder/).
 
 <section class="gt-answer">
-<div class="gt-answer__body"><h2 id="cat-answer">Die Antwort in 30 Sekunden</h2><p>**Kein bestätigtes mBot3** von Makeblock (Stand 19.12.2026). Kaufen Sie **mBot2** oder **Rover** statt auf Gerüchte zu warten.</p></div>
+<div class="gt-answer__body"><h2 id="cat-answer">Die Antwort in 30 Sekunden</h2><p><strong>Kein bestätigtes mBot3</strong> von Makeblock (Stand 19.12.2026). Kaufen Sie <strong>mBot2</strong> oder den <strong>Rover</strong>-Zusatz statt auf Gerüchte zu warten.</p></div>
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
 <section class="gt-points"><h2 id="points">Vor dem Kauf</h2><p class="gt-section-intro">Bevor Sie mBot3-Gerüchten nachjagen.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Offizielle Quelle</h3><p class="gt-point__text">Nur Makeblock-Produktseiten zählen.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">CyberPi-Bestand</h3><p class="gt-point__text">Rover erweitert mBot2 — kein Kompletttausch.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">CyberPi-Bestand</h3><p class="gt-point__text">Rover erweitert mBot2: kein Kompletttausch.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Budget jetzt</h3><p class="gt-point__text">mBot2 + mBuild schlägt ein hypothetisches mBot3.</p></div>
 </div></section>
 <section class="gt-products" aria-labelledby="gt-products-title">
@@ -102,15 +102,15 @@ Foren und Händler erwähnen einen « mBot3 » für **2027**, ohne Makeblock-Pro
 
 ## Alternativen 2026
 
-1. **mBot2** — Python, WLAN, [mBot vs mBot2](/de/mbot-vs-mbot2/).
-2. **mBot Ranger** — drei Formen.
-3. **Thymio 3** (237 €) — VPL, viele Sensoren.
+1. **mBot2**: Python, WLAN, [mBot vs mBot2](/de/mbot-vs-mbot2/).
+2. **mBot Ranger**: drei Formen.
+3. **Thymio 3** (237 €): VPL, viele Sensoren.
 
 [Ratgeber Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/) nach Alter.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><p>Nicht auf mBot3-Gerüchte warten — **mBot2** ist die aktuelle Plattform.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><p>Nicht auf mBot3-Gerüchte warten: **mBot2** ist die aktuelle Plattform.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Gibt es ein mBot3-Datum?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein, offiziell nicht (Dezember 2026).</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ersetzt Rover mBot3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Es erweitert mBot2 für Gelände.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot Ranger?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ältere 3-in-1-Linie — nicht mBot2/CyberPi.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot Ranger?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ältere 3-in-1-Linie, nicht mBot2/CyberPi.</p></div></details>
 </div></section>

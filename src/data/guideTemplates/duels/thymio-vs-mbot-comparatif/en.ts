@@ -28,12 +28,12 @@ export const thymioVsMbotEn: GuideTemplate = {
 	pointsIntro: 'Before ordering from Mobsya or Amazon, check these four points.',
 	points: [
 		{ icon: 'learn', title: 'Age band', text: 'Thymio targets <strong>primary</strong> and early secondary; mBot fits from <strong>8–10</strong> with assembly and mBlock.' },
-		{ icon: 'puzzle', title: 'Where to buy', text: 'Thymio: <strong>thymio.org shop</strong> (no ASIN on this site). mBot: <strong>Amazon</strong> — see product card ASIN B07XR98YYQ.' },
+		{ icon: 'puzzle', title: 'Where to buy', text: 'Thymio: the official <strong>thymio.org shop</strong> (Mobsya). mBot: <strong>Amazon</strong>, through our affiliate link.' },
 		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, blocks, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/en/mblock-software-which-to-choose/">which software to choose</a>.' },
 		{ icon: 'family', title: 'Teaching style', text: 'Thymio shines on <strong>sensors and behaviours</strong>. mBot on <strong>modular mobile robots</strong> and a path toward mBot2/CyberPi.' },
 	],
 	productsTitle: 'Thymio and mBot side by side',
-	productsIntro: 'mBot Amazon price checked 04 Nov 2026; Thymio 237 TTC (Thymio 3 article, Oct 2026).',
+	productsIntro: 'mBot Amazon price checked 04 Nov 2026; Thymio 237 EUR (Thymio 3 article, Oct 2026).',
 	products: [
 		{
 			id: 'thymio',
@@ -45,8 +45,8 @@ export const thymioVsMbotEn: GuideTemplate = {
 			imageHeight: 400,
 			forWho: 'Primary classes and families who want rich sensors without buying on Amazon.',
 			strengths: 'Proximity, ground, light, mic, tactile VPL, Thymio suites and MicroPython.',
-			toKnow: 'Higher entry price than mBot; not sold on Amazon in our catalogue — official shop lead times.',
-			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '237 TTC', date: '28/10/2026' },
+			toKnow: 'Higher entry price than the mBot. Sold through the official shop, so check its delivery times.',
+			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '237 EUR', date: '28/10/2026' },
 		},
 		{
 			id: 'mbot',
@@ -63,7 +63,7 @@ export const thymioVsMbotEn: GuideTemplate = {
 	],
 	faqTitle: 'FAQ — Thymio or mBot?',
 	faq: [
-		{ question: 'Is Thymio on Amazon?', answerHtml: 'Not in our picks: we link the <strong>official shop</strong> thymio.org at 237 TTC.' },
+		{ question: 'Is Thymio on Amazon?', answerHtml: 'We don’t offer it through Amazon here. Instead, we link to the <strong>official shop</strong> at thymio.org, where it costs 237 EUR.' },
 		{ question: 'Is mBot outdated vs mBot2?', answerHtml: 'Not for a <strong>first budget</strong>: see <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> for Python and CyberPi.' },
 		{ question: 'Which for a Year 5 class?', answerHtml: '<strong>Thymio</strong> if budget allows and staff know the suite. <strong>mBot</strong> for cheaper build + mBlock path.' },
 		{ question: 'Can you code in Python?', answerHtml: 'Thymio: <strong>MicroPython</strong>. Classic mBot: mainly blocks; Python with <strong>mBot2</strong>.' },
