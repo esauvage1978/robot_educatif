@@ -38,9 +38,12 @@ const productLinks = page.productLinks(lang);
 	title={shell.answerTitle}
 	html={shell.answerHtml}
 	illustration={{
-		src: '/images/seo/protocoles-domotique-maillage.svg',
+		src:
+			lang === 'fr'
+				? '/images/seo/protocoles-domotique-maillage.svg'
+				: '/images/products/sonoff-zbdongle-e.webp',
 		width: 1200,
-		height: 800,
+		height: lang === 'fr' ? 800 : 900,
 		alt: page.title,
 	}}
 	ctaLabel={shell.answerCta}

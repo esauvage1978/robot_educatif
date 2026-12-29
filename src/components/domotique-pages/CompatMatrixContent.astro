@@ -1,7 +1,7 @@
 ---
 import SmartHomeCompatMatrix from '../SmartHomeCompatMatrix.astro';
 import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
-import { COMPAT_AFFILIATE } from '../../data/smartHomeCompat.mjs';
+import { compatMarketAffiliate } from '../../data/smartHomeCompat.mjs';
 import { withBase } from '../../lib/siteUrl';
 
 interface Props {
@@ -10,7 +10,7 @@ interface Props {
 }
 
 const { lang, intro } = Astro.props;
-const affLink = COMPAT_AFFILIATE[lang];
+const affLink = compatMarketAffiliate(lang);
 const matTitle =
 	lang === 'fr' ? 'Tableau interactif' : lang === 'de' ? 'Interaktive Tabelle' : lang === 'it' ? 'Tabella interattiva' : lang === 'es' ? 'Tabla interactiva' : 'Interactive table';
 const faqTitle = lang === 'fr' ? 'FAQ' : lang === 'de' ? 'FAQ' : lang === 'it' ? 'FAQ' : lang === 'es' ? 'Preguntas frecuentes' : 'FAQ';

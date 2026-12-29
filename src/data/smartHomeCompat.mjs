@@ -1,4 +1,5 @@
 import { requireShellLocales } from '../lib/domotiqueShellI18n.mjs';
+import { productGoPath } from '../lib/productGoUrl.mjs';
 
 export const HUBS = [
 	{ id: 'zha', label: { fr: 'Home Assistant ZHA', en: 'Home Assistant ZHA', de: 'Home Assistant ZHA', it: 'Home Assistant ZHA', es: 'Home Assistant ZHA' } },
@@ -239,40 +240,27 @@ export const COMPAT_FAQ = {
 	],
 };
 
-/** Liens partenaires ZBDongle-E (ASIN B0B6P22YJC) — pas de repli vers un autre marché. */
-export const COMPAT_AFFILIATE = {
-	fr: { go: '/go/az-fr-06647672a3/', label: 'SONOFF ZBDongle-E sur Amazon.fr' },
-	en: { go: '/go/az-us-bc91ba396f/', label: 'SONOFF ZBDongle-E on Amazon.com' },
-	uk: { go: '/go/az-gb-0c0a7400a2/', label: 'SONOFF ZBDongle-E on Amazon.co.uk' },
-	ca: { go: '/go/az-ca-1f4136447c/', label: 'SONOFF ZBDongle-E on Amazon.ca' },
-	de: { go: '/go/az-de-cb0f773ca9/', label: 'SONOFF ZBDongle-E bei Amazon.de' },
-	it: { go: '/go/az-it-93c0ac1f3b/', label: 'SONOFF ZBDongle-E su Amazon.it' },
-	es: { go: '/go/az-es-a772e10f6e/', label: 'SONOFF ZBDongle-E en Amazon.es' },
-	nl: { go: '/go/az-nl-7843b72a21/', label: 'SONOFF ZBDongle-E op Amazon.nl' },
+const ZBDONGLE_PRODUCT_ID = 'sonoff-zbdongle-e';
+
+const ZBDONGLE_AFFILIATE_LABEL = {
+	fr: 'SONOFF ZBDongle-E sur Amazon.fr',
+	en: 'SONOFF ZBDongle-E on Amazon.com',
+	uk: 'SONOFF ZBDongle-E on Amazon.co.uk',
+	ca: 'SONOFF ZBDongle-E on Amazon.ca',
+	de: 'SONOFF ZBDongle-E bei Amazon.de',
+	it: 'SONOFF ZBDongle-E su Amazon.it',
+	es: 'SONOFF ZBDongle-E en Amazon.es',
+	nl: 'SONOFF ZBDongle-E op Amazon.nl',
 };
 
+/** Liens /go/ ZBDongle-E via `productGoByMarket` (tags canoniques robot_educatif en table). */
 /** @param {string} lang */
 export function compatMarketAffiliate(lang) {
-	const key =
-		lang === 'uk'
-			? 'uk'
-			: lang === 'ca'
-				? 'ca'
-				: lang === 'fr'
-					? 'fr'
-					: lang === 'de'
-						? 'de'
-						: lang === 'it'
-							? 'it'
-							: lang === 'es'
-								? 'es'
-								: lang === 'nl'
-									? 'nl'
-									: lang === 'en'
-										? 'en'
-										: null;
-	if (!key || !COMPAT_AFFILIATE[key]) return null;
-	return COMPAT_AFFILIATE[key];
+	const market = lang === 'en' ? 'us' : lang;
+	const label = ZBDONGLE_AFFILIATE_LABEL[lang];
+	const go = productGoPath(ZBDONGLE_PRODUCT_ID, market);
+	if (!go || !label) return null;
+	return { go, label };
 }
 
 export const COMPAT_TOOL_SHELL = {
