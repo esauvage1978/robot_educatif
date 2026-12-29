@@ -1,4 +1,5 @@
 import { amazonSearchUrl, shellyUrl } from '../lib/amazonAffiliate.mjs';
+import { requireShellLocales } from '../lib/domotiqueShellI18n.mjs';
 
 /** @param {'fr'|'en'|'de'|'it'|'es'} lang */
 export function sparePartsRows(lang) {
@@ -388,50 +389,173 @@ const SPARE_READ_ALSO = {
 	],
 };
 
-/** @param {'fr'|'en'|'de'|'it'|'es'} lang */
-export function sparePartsToolShell(lang) {
-	const fr = lang === 'fr';
-	const matrix =
-		lang === 'fr'
-			? '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/'
-			: lang === 'de'
-				? '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/'
-				: lang === 'it'
-					? '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/'
-					: lang === 'es'
-						? '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/'
-						: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/';
-	return {
-		answerTitle: fr ? 'La réponse en 30 secondes' : 'The answer in 30 seconds',
-		answerHtml: fr
-			? `Pour une <strong>maison connectée économique</strong>, privilégiez pièces <strong>compatibles</strong> (dongle SONOFF, alim Pi 27 W, capteurs I2C) plutôt que références surfacturées. Croisez avec la <a href="${matrix}">matrice de compatibilité</a> avant achat.`
-			: `Use <strong>compatible</strong> Zigbee dongles, Pi 27 W PSUs and I2C sensors to save money — check the <a href="${matrix}">compatibility matrix</a> first.`,
+const SPARE_MATRIX = {
+	fr: '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/',
+	en: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/',
+	de: '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/',
+	it: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/',
+	es: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/',
+};
+
+export const SPARE_PARTS_TOOL_SHELL = {
+	fr: {
+		answerTitle: 'La réponse en 30 secondes',
+		answerHtml: `Pour une maison connectée sans surpayer, choisissez des pièces <strong>compatibles</strong> (dongle SONOFF, alimentation Pi 27 W, capteurs I2C). Croisez avec la <a href="${SPARE_MATRIX.fr}">matrice de compatibilité</a> avant d’acheter.`,
 		answerCta: '#sp-table',
-		pointsTitle: fr ? 'Les points à vérifier avant d’acheter' : 'Points to check',
-		pointsIntro: fr ? 'Pièces détachées : trois risques fréquents.' : 'Three spare-part pitfalls.',
+		pointsTitle: 'Les points à vérifier avant d’acheter',
+		pointsIntro: 'Trois erreurs fréquentes sur les pièces détachées domotique.',
 		points: [
 			{
 				icon: 'ti-target',
-				title: fr ? 'Alimentation' : 'Power',
-				text: fr ? 'Pi 5 = 27 W ; dongle USB loin du Wi-Fi 2,4 GHz.' : 'Pi 5 needs 27 W; keep dongle off USB 3.0 noise.',
+				title: 'Alimentation',
+				text: 'Raspberry Pi 5 : alimentation 27 W officielle ; évitez les blocs génériques sous-dimensionnés.',
 			},
 			{
 				icon: 'ti-zigbee',
-				title: fr ? 'Firmware radio' : 'Radio',
-				text: fr ? 'Un dongle = un stack (ZHA ou Zigbee2MQTT).' : 'One coordinator per home (ZHA or Zigbee2MQTT).',
+				title: 'Réseau Zigbee',
+				text: 'Un seul coordinateur par installation (ZHA ou Zigbee2MQTT), dongle sur rallonge USB.',
 			},
 			{
 				icon: 'ti-home',
-				title: fr ? 'Matrice' : 'Matrix',
-				text: `<a href="${matrix}">${fr ? 'Compatibilité HA / Homey' : 'Compatibility matrix'}</a>`,
+				title: 'Matrice',
+				text: `<a href="${SPARE_MATRIX.fr}">Compatibilité protocole × box</a>`,
 			},
 		],
-		conclusionTitle: fr ? 'Notre conclusion' : 'Conclusion',
-		conclusionHtml: fr
-			? 'Les pièces compatibles tiennent une installation Home Assistant si vous respectez l’alimentation, un seul dongle Zigbee et la matrice de compatibilité. Le tableau ci-dessous reprend officiel vs alternatives.'
-			: 'Compatible parts work if power, one dongle and the matrix are respected. See the table below for official vs alternatives.',
-		faqTitle: fr ? 'Questions fréquentes' : 'FAQ',
-		readAlsoTitle: fr ? 'À lire aussi' : 'Read also',
-		readAlso: SPARE_READ_ALSO[lang] || SPARE_READ_ALSO.en,
-	};
+		conclusionTitle: 'Notre conclusion',
+		conclusionHtml:
+			'Les références compatibles suffisent pour Home Assistant si l’alimentation, un dongle unique et la matrice sont respectés. Le tableau ci-dessous compare officiel et alternatives.',
+		faqTitle: 'Questions fréquentes',
+		readAlsoTitle: 'À lire aussi',
+		readAlso: SPARE_READ_ALSO.fr,
+	},
+	en: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml: `For an affordable setup, pick <strong>compatible</strong> parts (SONOFF dongle, 27 W Pi PSU, I2C sensors). Check the <a href="${SPARE_MATRIX.en}">compatibility matrix</a> before you buy.`,
+		answerCta: '#sp-table',
+		pointsTitle: 'Points to check',
+		pointsIntro: 'Three common spare-part mistakes in smart home builds.',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Power',
+				text: 'Raspberry Pi 5 needs a proper 27 W supply; underrated bricks cause brownouts.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Zigbee',
+				text: 'One coordinator per home (ZHA or Zigbee2MQTT); use a USB extension for the stick.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'Matrix',
+				text: `<a href="${SPARE_MATRIX.en}">Protocol × hub matrix</a>`,
+			},
+		],
+		conclusionTitle: 'Our conclusion',
+		conclusionHtml:
+			'Compatible parts are enough for Home Assistant when power, a single dongle and the matrix are respected. The table below lists official vs alternative references.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Read also',
+		readAlso: SPARE_READ_ALSO.en,
+	},
+	de: {
+		answerTitle: 'Die Antwort in 30 Sekunden',
+		answerHtml: `Für ein günstiges Setup: <strong>kompatible</strong> Teile (SONOFF-Stick, 27-W-Netzteil für den Pi, I2C-Sensoren). Vor dem Kauf die <a href="${SPARE_MATRIX.de}">Kompatibilitätsmatrix</a> prüfen.`,
+		answerCta: '#sp-table',
+		pointsTitle: 'Vor dem Kauf prüfen',
+		pointsIntro: 'Drei typische Fehler bei Ersatzteilen.',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Stromversorgung',
+				text: 'Raspberry Pi 5 braucht 27 W; zu schwache Netzteile fallen aus.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Zigbee',
+				text: 'Ein Koordinator pro Haus (ZHA oder Zigbee2MQTT); Stick per USB-Verlängerung.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'Matrix',
+				text: `<a href="${SPARE_MATRIX.de}">Protokoll × Zentrale</a>`,
+			},
+		],
+		conclusionTitle: 'Unser Fazit',
+		conclusionHtml:
+			'Kompatible Teile reichen für Home Assistant bei passender Stromversorgung, einem Stick und der Matrix. Die Tabelle vergleicht Original und Alternativen.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Weiterlesen',
+		readAlso: SPARE_READ_ALSO.de,
+	},
+	it: {
+		answerTitle: 'La risposta in 30 secondi',
+		answerHtml: `Per un impianto economico, scegliete parti <strong>compatibili</strong> (dongle SONOFF, alimentatore Pi 27 W, sensori I2C). Consultate la <a href="${SPARE_MATRIX.it}">matrice di compatibilità</a> prima dell’acquisto.`,
+		answerCta: '#sp-table',
+		pointsTitle: 'Da controllare',
+		pointsIntro: 'Tre errori frequenti sui ricambi.',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Alimentazione',
+				text: 'Raspberry Pi 5: alimentatore 27 W adeguato.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Zigbee',
+				text: 'Un coordinatore per casa (ZHA o Zigbee2MQTT); prolunga USB per la chiavetta.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'Matrice',
+				text: `<a href="${SPARE_MATRIX.it}">Protocollo × hub</a>`,
+			},
+		],
+		conclusionTitle: 'La nostra conclusione',
+		conclusionHtml:
+			'I ricambi compatibili bastano per Home Assistant con alimentazione corretta, un dongle e la matrice. La tabella confronta ufficiale e alternative.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Da leggere anche',
+		readAlso: SPARE_READ_ALSO.it,
+	},
+	es: {
+		answerTitle: 'La respuesta en 30 segundos',
+		answerHtml: `Para un montaje asequible, elija piezas <strong>compatibles</strong> (dongle SONOFF, fuente Pi 27 W, sensores I2C). Consulte la <a href="${SPARE_MATRIX.es}">matriz de compatibilidad</a> antes de comprar.`,
+		answerCta: '#sp-table',
+		pointsTitle: 'Qué comprobar',
+		pointsIntro: 'Tres errores habituales en recambios.',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Alimentación',
+				text: 'Raspberry Pi 5: fuente de 27 W fiable.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Zigbee',
+				text: 'Un coordinador por vivienda (ZHA o Zigbee2MQTT); extensión USB para el dongle.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'Matriz',
+				text: `<a href="${SPARE_MATRIX.es}">Protocolo × central</a>`,
+			},
+		],
+		conclusionTitle: 'Nuestra conclusión',
+		conclusionHtml:
+			'Las piezas compatibles bastan para Home Assistant con buena alimentación, un dongle y la matriz. La tabla compara oficial y alternativas.',
+		faqTitle: 'Preguntas frecuentes',
+		readAlsoTitle: 'Leer también',
+		readAlso: SPARE_READ_ALSO.es,
+	},
+};
+
+requireShellLocales('SPARE_PARTS_TOOL_SHELL', SPARE_PARTS_TOOL_SHELL, ['fr', 'en', 'de', 'it', 'es']);
+
+/** @param {keyof typeof SPARE_PARTS_TOOL_SHELL} lang */
+export function sparePartsToolShell(lang) {
+	if (!SPARE_PARTS_TOOL_SHELL[lang]) {
+		throw new Error(`sparePartsToolShell: langue inconnue « ${lang} »`);
+	}
+	return SPARE_PARTS_TOOL_SHELL[lang];
 }

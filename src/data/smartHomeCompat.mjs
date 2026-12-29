@@ -1,3 +1,5 @@
+import { requireShellLocales } from '../lib/domotiqueShellI18n.mjs';
+
 export const HUBS = [
 	{ id: 'zha', label: { fr: 'Home Assistant ZHA', en: 'Home Assistant ZHA', de: 'Home Assistant ZHA', it: 'Home Assistant ZHA', es: 'Home Assistant ZHA' } },
 	{ id: 'z2m', label: { fr: 'Zigbee2MQTT', en: 'Zigbee2MQTT', de: 'Zigbee2MQTT', it: 'Zigbee2MQTT', es: 'Zigbee2MQTT' } },
@@ -243,6 +245,7 @@ export const COMPAT_AFFILIATE = {
 	de: { go: '/go/az-de-cb0f773ca9/', label: 'SONOFF ZBDongle-E bei Amazon.de' },
 	it: { go: '/go/az-it-93c0ac1f3b/', label: 'SONOFF ZBDongle-E su Amazon.it' },
 	es: { go: '/go/az-es-a772e10f6e/', label: 'SONOFF ZBDongle-E en Amazon.es' },
+	nl: { go: '/go/az-nl-052b84f2a7/', label: 'SONOFF ZBDongle-E op Amazon.nl' },
 };
 
 export const COMPAT_TOOL_SHELL = {
@@ -414,4 +417,101 @@ export const COMPAT_TOOL_SHELL = {
 			},
 		],
 	},
+	uk: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml:
+			'This <strong>interactive matrix</strong> matches <strong>protocol</strong> (Zigbee, Wi-Fi, Matter) and <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) for Shelly, Sonoff, Aqara and Tuya — native, plugin or unsupported.',
+		answerCta: 'Open the table',
+		answerCtaHash: '#cmx-matrice',
+		conclusionTitle: 'Our conclusion',
+		conclusionHtml:
+			'Filter by the hub you already run and confirm on the vendor page; a Wi-Fi Shelly module is not a Zigbee device.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Read also',
+		faqExtra: {
+			question: 'Does a Wi-Fi Shelly module use Zigbee?',
+			answer:
+				'No — Shelly Gen3/Plus run on local Wi-Fi; Zigbee applies to Sonoff, Aqara and sensors on ZHA or Zigbee2MQTT.',
+		},
+		readAlso: [
+			{
+				href: '/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+				title: 'Zigbee error codes',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/uk/smart-home/esp32-smart-home-project-ideas/',
+				title: 'ESP32 project ideas',
+			},
+			{
+				href: '/uk/smart-home/zigbee-coverage-simulator/',
+				title: 'Zigbee coverage simulator',
+			},
+		],
+	},
+	ca: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml:
+			'This <strong>interactive matrix</strong> matches <strong>protocol</strong> (Zigbee, Wi-Fi, Matter) and <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) for Shelly, Sonoff, Aqara and Tuya — native, plugin or unsupported.',
+		answerCta: 'Open the table',
+		answerCtaHash: '#cmx-matrice',
+		conclusionTitle: 'Our conclusion',
+		conclusionHtml:
+			'Filter by the hub you already run and confirm on the vendor page; a Wi-Fi Shelly module is not a Zigbee device.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Read also',
+		faqExtra: {
+			question: 'Does a Wi-Fi Shelly module use Zigbee?',
+			answer:
+				'No — Shelly Gen3/Plus run on local Wi-Fi; Zigbee applies to Sonoff, Aqara and sensors on ZHA or Zigbee2MQTT.',
+		},
+		readAlso: [
+			{
+				href: '/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+				title: 'Zigbee error codes',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/ca/smart-home/home-assistant-vs-homey-pro/',
+				title: 'Home Assistant vs Homey Pro',
+			},
+			{
+				href: '/ca/smart-home/zigbee-coverage-simulator/',
+				title: 'Zigbee coverage simulator',
+			},
+		],
+	},
+	nl: {
+		answerTitle: 'Het antwoord in 30 seconden',
+		answerHtml:
+			'Deze <strong>interactieve matrix</strong> kruist <strong>protocol</strong> (Zigbee, Wi-Fi, Matter) en <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) voor Shelly, Sonoff, Aqara en Tuya.',
+		answerCta: 'Open de tabel',
+		answerCtaHash: '#cmx-matrice',
+		conclusionTitle: 'Onze conclusie',
+		conclusionHtml:
+			'Filter op uw hub en controleer de fabrikantpagina; een Shelly Wi-Fi-module is geen Zigbee-apparaat.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Lees ook',
+		faqExtra: {
+			question: 'Gebruikt een Wi-Fi Shelly-module Zigbee?',
+			answer: 'Nee — Shelly Gen3/Plus draaien op lokaal Wi-Fi; Zigbee gaat over Sonoff, Aqara en ZHA-/Z2M-sensoren.',
+		},
+		readAlso: [
+			{
+				href: '/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/',
+				title: 'Zigbee-foutcodes',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/',
+				title: 'Zigbee-bereik testen',
+			},
+			{
+				href: '/nl/smart-home/',
+				title: 'Smart home overzicht',
+			},
+		],
+	},
 };
+
+requireShellLocales('COMPAT_TOOL_SHELL', COMPAT_TOOL_SHELL, ['fr', 'en', 'uk', 'ca', 'de', 'it', 'es', 'nl']);

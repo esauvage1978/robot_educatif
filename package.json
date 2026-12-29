@@ -22,7 +22,6 @@
     "dev:wamp": "cross-env ASTRO_BASE=/site_vitrine/robot_educatif/ astro dev --port 4321",
     "prebuild": "node scripts/sync-rxm-public.mjs && node scripts/generate-blog-thumbnails.mjs && node scripts/ensure-public-build-images.mjs && node scripts/generate-maillage-plan.mjs --check && node --test scripts/verify-promos-geo-currency.test.mjs && node --test scripts/verify-hreflang-sitemap.test.mjs && node --test scripts/verify-rxm-points-no-duplicate.test.mjs && node scripts/verify-gsc-publication.mjs src-only",
     "predev": "node scripts/sync-rxm-public.mjs",
-    "verify:domotique-tools": "node scripts/verify-domotique-tool-layout-pages.mjs",
     "build": "cross-env NODE_OPTIONS=--max-old-space-size=10240 node scripts/build-pipeline.mjs",
     "build:all": "npm run build",
     "audit:bing-onpage": "node scripts/audit-bing-onpage-seo.mjs dist",

@@ -4,7 +4,6 @@ import '../styles/dark-mobile-surfaces-fix.css';
 import '../styles/guide-template.css';
 import '../styles/article-refonte.css';
 import '../styles/rubrique-rxm-host.css';
-import '../styles/domotique-tool-host.css';
 import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import BaseHead from '../components/BaseHead.astro';
@@ -15,13 +14,16 @@ import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
 import ToolResolutionBanner from '../components/ToolResolutionBanner.astro';
 import { URL_CODES_ERREURS_CANON } from '../lib/siteToolUrls.mjs';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import { ARTICLE_AUTHOR } from '../consts';
 import { withBase } from '../lib/siteUrl';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
+import FollowBlock from '../components/FollowBlock.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import { resolveDomotiqueToolOgImage } from '../lib/toolPageOgImage.mjs';
+import PageRatingWidget from '../components/PageRatingWidget.astro';
 
 type ToolLang = 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
 
@@ -33,19 +35,13 @@ interface Props {
 	updatedDate?: Date;
 	articlePath: string;
 	hubLabel: string;
-	/** Styles gabarit guide (gt-fold, gt-readalso) + rx-share / rx-follow */
 	guideTemplateStyle?: boolean;
 	faqSchema?: { question: string; answer: string }[];
 	webApplicationJsonLd?: Record<string, unknown>;
-	/** Chemin public /images/... — og:image + twitter:image + JSON-LD (photo produit réelle) */
 	image?: string;
-	/** Pages codes erreurs / pièces détachées (conformité SAV) */
 	repairGuide?: boolean;
-	/** Remplace le fil d’Ariane par défaut (JSON-LD) */
 	breadcrumbItems?: { name: string; url: string }[];
-	/** Le contenu du slot fournit déjà le h1 visible (projets / catalogue). */
 	contentProvidesH1?: boolean;
-	/** Fil d’Ariane HTML déjà présent dans le contenu (ex. fiche code erreur). */
 	skipDefaultBreadcrumb?: boolean;
 }
 
@@ -79,9 +75,9 @@ const hubPath =
 		: lang === 'en'
 			? '/en/smart-home/'
 			: lang === 'uk'
-				? '/en/smart-home/'
+				? '/uk/smart-home/'
 				: lang === 'ca'
-					? '/en/smart-home/'
+					? '/ca/smart-home/'
 					: lang === 'de'
 						? '/de/smart-home/'
 						: lang === 'it'
@@ -172,6 +168,9 @@ const crossLinkVariant =
 					articlePath.includes('/code-erreur/'))
 			? 'to-configurator'
 			: null;
+
+/** Catalogue / configurateur : rendu identique à master (sans article-refonte--on). */
+const rxmGuideShell = contentProvidesH1;
 const shellLang: 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl' =
 	lang === 'uk' ? 'uk' : lang === 'ca' ? 'ca' : formLang;
 const aboutHref =
@@ -185,7 +184,11 @@ const aboutHref =
 					? '/es/about/'
 					: lang === 'nl'
 						? '/nl/about/'
-						: '/en/about/';
+						: lang === 'uk'
+							? '/uk/about/'
+							: lang === 'ca'
+								? '/ca/about/'
+								: '/en/about/';
 const authorRole =
 	lang === 'fr'
 		? 'rédacteur domotique'
@@ -199,7 +202,6 @@ const authorRole =
 						? 'smart home redactie'
 						: 'smart home editor';
 const shownDate = updatedDate;
-import PageRatingWidget from '../components/PageRatingWidget.astro';
 ---
 
 <html lang={htmlLang}>
@@ -218,22 +220,72 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 			heroImage={toolOgImage}
 		/>
 		<StructuredDataBreadcrumb items={breadcrumbJsonLd} />
+		{rxmGuideShell && (
+			<style>
+				main {
+					width: 100%;
+					padding-top: 0;
+				}
+				.article-content.repair-guide-page :global(.repair-compliance--disclaimer) {
+					margin-top: 0;
+				}
+			</style>
+		)}
 	</head>
-	<body class="rxm catalog-pilot rxm-gt guide-tpl-body article-refonte--on">
+	<body
+		class:list={[
+			'rxm',
+			'catalog-pilot',
+			rxmGuideShell ? 'rxm-gt guide-tpl-body' : 'rxm-gt guide-tpl-body article-refonte--on',
+		]}
+	>
 		<Header />
 		{lang === 'fr' && <DomotiqueSubNav currentCategory="home-assistant" />}
-		<ArticleTemplateShell
-			lang={shellLang}
-			title={title}
-			description={description}
-			crumbs={skipDefaultBreadcrumb ? [] : navCrumbs}
-			hidePhHead={contentProvidesH1}
-			skipAtoc={true}
-			showFollow={guideTemplateStyle}
-			extraProseClass={repairGuide ? 'repair-guide-page article-content' : 'article-content'}
-		>
-			{!contentProvidesH1 && <span slot="kicker" class="category-badge">{hubLabel}</span>}
-			{!contentProvidesH1 && (
+		{rxmGuideShell ? (
+			<main class="guide-tpl" data-guide-template="rxm-v1">
+				<div class="gt-wrap rxm-wrap">
+					{!skipDefaultBreadcrumb && <Breadcrumb ariaLabel={crumbAria} items={navCrumbs} />}
+					<div
+						class:list={[
+							'gt-prose',
+							'prose',
+							'rx-prose',
+							'gt-prose--rxm-host',
+							'article-content',
+							'wide',
+							{ 'repair-guide-page': repairGuide },
+						]}
+					>
+						{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
+						<slot />
+						{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
+					</div>
+					<div class="article-content wide">
+						<div class:list={['rx-share', 'rx']}>
+							<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
+						</div>
+						{guideTemplateStyle && (
+							<div class="rx-follow rx">
+								<FollowBlock lang={followLang} />
+							</div>
+						)}
+						<PageRatingWidget lang={formLang} />
+						<ArticleQuestionForm lang={formLang} pageTitle={title} />
+					</div>
+				</div>
+			</main>
+		) : (
+			<ArticleTemplateShell
+				lang={shellLang}
+				title={title}
+				description={description}
+				crumbs={skipDefaultBreadcrumb ? [] : navCrumbs}
+				hidePhHead={false}
+				skipAtoc={true}
+				showFollow={guideTemplateStyle}
+				extraProseClass={repairGuide ? 'repair-guide-page article-content' : 'article-content'}
+			>
+				<span slot="kicker" class="category-badge">{hubLabel}</span>
 				<Fragment slot="byline">
 					<a href={withBase(aboutHref)}>{ARTICLE_AUTHOR}</a>
 					<span class="rxm-role">, {authorRole}</span>
@@ -243,24 +295,22 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 						<FormattedDate date={shownDate} locale={dateLocale} />
 					</time>
 				</Fragment>
-			)}
-			{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
-			<div class="dom-tool-host">
+				{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
 				<slot />
-			</div>
-			{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
-			<ShareBarVisuel
-				slot="engage-row"
-				url={withBase(articlePath)}
-				title={title}
-				description={description}
-				lang={formLang}
-			/>
-			<Fragment slot="engage">
-				<PageRatingWidget lang={formLang} />
-				<ArticleQuestionForm lang={formLang} pageTitle={title} />
-			</Fragment>
-		</ArticleTemplateShell>
+				{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
+				<ShareBarVisuel
+					slot="engage-row"
+					url={withBase(articlePath)}
+					title={title}
+					description={description}
+					lang={formLang}
+				/>
+				<Fragment slot="engage">
+					<PageRatingWidget lang={formLang} />
+					<ArticleQuestionForm lang={formLang} pageTitle={title} />
+				</Fragment>
+			</ArticleTemplateShell>
+		)}
 		<Footer />
 	</body>
 </html>

@@ -8,12 +8,13 @@ import { COMPAT_FAQ, COMPAT_PAGE_META, COMPAT_TOOL_SHELL } from '../../data/smar
 import { withBase } from '../../lib/siteUrl';
 
 interface Props {
-	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
+	lang: 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
 }
 
 const { lang } = Astro.props;
 const meta = COMPAT_PAGE_META[lang];
 const shell = COMPAT_TOOL_SHELL[lang];
+if (!shell) throw new Error(`CompatMatrixToolShell: shell manquant pour « ${lang} »`);
 const faqSchema = [...(COMPAT_FAQ[lang] || COMPAT_FAQ.fr), shell.faqExtra];
 ---
 

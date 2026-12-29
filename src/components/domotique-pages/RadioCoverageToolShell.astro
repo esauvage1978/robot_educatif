@@ -15,7 +15,8 @@ interface Props {
 }
 
 const { lang } = Astro.props;
-const page = COVERAGE_PAGE[lang] || COVERAGE_PAGE.fr;
+const page = COVERAGE_PAGE[lang];
+if (!page) throw new Error(`RadioCoverageToolShell: page inconnue pour « ${lang} »`);
 const shell = coverageToolShell(lang);
 const articlePath = COVERAGE_PAGE_PATHS[lang];
 const localeDate =
@@ -30,11 +31,7 @@ const localeDate =
 					: lang === 'nl'
 						? 'nl-NL'
 						: 'en-GB';
-const productCards = page.productLinks(lang === 'uk' || lang === 'ca' ? 'en' : lang).map((l) => ({
-	href: l.external ? l.href : withBase(l.href),
-	title: l.label,
-	image: shell.productCardImage,
-}));
+const productLinks = page.productLinks(lang);
 ---
 
 <GuideRxmAnswer
@@ -70,7 +67,18 @@ const productCards = page.productLinks(lang === 'uk' || lang === 'ca' ? 'en' : l
 <section id="rcsp-products" aria-labelledby="rcsp-products-title">
 	<RxmSectionTitle id="rcsp-products-title" title={page.productsTitle} icon="ti-cart" variant="v" />
 	<p class="rcsp-products-intro">{page.productsIntro}</p>
-	<GtReadAlsoRxm title="" cards={productCards} id="rcsp-product-cards" hideTitle />
+	<ul class="rcsp-product-links">
+		{productLinks.map((link) => (
+			<li>
+				<a
+					href={link.external ? link.href : withBase(link.href)}
+					{...(link.external ? { rel: 'sponsored nofollow noopener', target: '_blank' } : {})}
+				>
+					{link.label}
+				</a>
+			</li>
+		))}
+	</ul>
 </section>
 
 <section class="gsc-intent-conclusion rx" aria-labelledby="gsc-intent-conclusion-title">
@@ -121,5 +129,13 @@ const productCards = page.productLinks(lang === 'uk' || lang === 'ca' ? 'en' : l
 	.rcsp-products-intro {
 		margin: 0 0 0.75rem;
 		max-width: 42rem;
+	}
+	.rcsp-product-links {
+		margin: 0;
+		padding-left: 1.25rem;
+		max-width: 42rem;
+	}
+	.rcsp-product-links li {
+		margin: 0.35rem 0;
 	}
 </style>

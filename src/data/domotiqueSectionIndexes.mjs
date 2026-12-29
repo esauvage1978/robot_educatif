@@ -2,6 +2,108 @@ import { getAllCatalogEntries } from './unifiedErrorCatalog.mjs';
 import { listProjects, projectPath, ESP32_HUB_PATHS } from './esp32Projects/index.mjs';
 import { UI } from './esp32Projects/ui.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
+import { requireShellLocales } from '../lib/domotiqueShellI18n.mjs';
+
+const SECTION_INDEX_LANGS = ['fr', 'en', 'de', 'it', 'es', 'nl'];
+
+const SECTION_INDEX_CHROME = {
+	fr: {
+		answerTitle: 'La réponse en 30 secondes',
+		pointsTitle: 'Les points à vérifier',
+		conclusionTitle: 'Conclusion',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'À lire aussi',
+		listTitle: 'Articles listés',
+		answerCta: 'Voir la liste',
+		pointUse: 'Usage',
+		pointHub: 'Hub',
+		pointMatrix: 'Matrice',
+		matrixLabel: 'Compatibilité',
+		conclusionLead: (hubLabel, hub) =>
+			`Ouvrez le <a href="${hub}">${hubLabel}</a> pour filtrer avant de parcourir chaque fiche.`,
+		readAlsoMatrix: 'Matrice compatibilité',
+	},
+	en: {
+		answerTitle: 'The answer in 30 seconds',
+		pointsTitle: 'Checklist',
+		conclusionTitle: 'Conclusion',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Read also',
+		listTitle: 'Listed pages',
+		answerCta: 'Open the list',
+		pointUse: 'Use',
+		pointHub: 'Hub',
+		pointMatrix: 'Matrix',
+		matrixLabel: 'Compatibility',
+		conclusionLead: (hubLabel, hub) =>
+			`Use the <a href="${hub}">${hubLabel}</a> hub to filter, then open each article below.`,
+		readAlsoMatrix: 'Compatibility matrix',
+	},
+	de: {
+		answerTitle: 'Die Antwort in 30 Sekunden',
+		pointsTitle: 'Checkliste',
+		conclusionTitle: 'Fazit',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Weiterlesen',
+		listTitle: 'Artikelübersicht',
+		answerCta: 'Liste öffnen',
+		pointUse: 'Einsatz',
+		pointHub: 'Zentrale',
+		pointMatrix: 'Matrix',
+		matrixLabel: 'Kompatibilität',
+		conclusionLead: (hubLabel, hub) =>
+			`Öffnen Sie <a href="${hub}">${hubLabel}</a>, filtern Sie, und wählen Sie dann einen Artikel aus der Liste.`,
+		readAlsoMatrix: 'Kompatibilitätsmatrix',
+	},
+	it: {
+		answerTitle: 'La risposta in 30 secondi',
+		pointsTitle: 'Punti da controllare',
+		conclusionTitle: 'Conclusione',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Da leggere anche',
+		listTitle: 'Pagine elencate',
+		answerCta: 'Apri l’elenco',
+		pointUse: 'Uso',
+		pointHub: 'Hub',
+		pointMatrix: 'Matrice',
+		matrixLabel: 'Compatibilità',
+		conclusionLead: (hubLabel, hub) =>
+			`Aprite <a href="${hub}">${hubLabel}</a> per filtrare, poi scegliete una scheda dall’elenco sotto.`,
+		readAlsoMatrix: 'Matrice di compatibilità',
+	},
+	es: {
+		answerTitle: 'La respuesta en 30 segundos',
+		pointsTitle: 'Qué comprobar',
+		conclusionTitle: 'Conclusión',
+		faqTitle: 'Preguntas frecuentes',
+		readAlsoTitle: 'Leer también',
+		listTitle: 'Páginas listadas',
+		answerCta: 'Abrir la lista',
+		pointUse: 'Uso',
+		pointHub: 'Central',
+		pointMatrix: 'Matriz',
+		matrixLabel: 'Compatibilidad',
+		conclusionLead: (hubLabel, hub) =>
+			`Use <a href="${hub}">${hubLabel}</a> para orientarse y abra cada ficha de la lista.`,
+		readAlsoMatrix: 'Matriz de compatibilidad',
+	},
+	nl: {
+		answerTitle: 'Het antwoord in 30 seconden',
+		pointsTitle: 'Controlelijst',
+		conclusionTitle: 'Conclusie',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Lees ook',
+		listTitle: 'Geliste pagina’s',
+		answerCta: 'Lijst openen',
+		pointUse: 'Doel',
+		pointHub: 'Hub',
+		pointMatrix: 'Compatibiliteit',
+		matrixLabel: 'Smart home',
+		conclusionLead: (hubLabel, hub) =>
+			`Open <a href="${hub}">${hubLabel}</a> om te filteren en kies daarna een pagina uit de lijst.`,
+		readAlsoMatrix: 'Zigbee-foutcodes',
+	},
+};
 
 /** Chemins des index « dossier » (403 DirectoryIndex) — hreflang réciproques. */
 export const SECTION_INDEX_PATHS = {
@@ -355,6 +457,7 @@ function compatMatrixPath(lang) {
 	if (lang === 'de') return '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/';
 	if (lang === 'it') return '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/';
 	if (lang === 'es') return '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/';
+	if (lang === 'nl') return '/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/';
 	return '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/';
 }
 
@@ -487,7 +590,7 @@ const RUBRIQUE_UI = {
 			{
 				icon: 'ti-zigbee',
 				title: 'Protocollen',
-				text: `Zie de <a href="${compatMatrixPath('en')}">compatibiliteitsmatrix</a> (EN).`,
+				text: `Controleer compatibiliteit via de <a href="/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/">foutcodegids</a> en onze andere NL smart-home-pagina’s.`,
 			},
 		],
 		listTitle: 'Rubrieken op de site',
@@ -506,109 +609,267 @@ const RUBRIQUE_UI = {
 			},
 			{
 				question: 'Protocolmatrix?',
-				answer: `Interactief hulpmiddel: <a href="${compatMatrixPath('en')}">compatibiliteitsmatrix</a>.`,
+				answer:
+					'Gebruik de Nederlandse smart-home-rubriek en de foutcodegids vóór u sensoren koopt; er is geen aparte NL-compatibiliteitsmatrix op dit moment.',
 			},
 		],
 		readAlsoTitle: 'Lees ook',
 		readAlso: [
+			{ href: '/nl/smart-home/', title: 'Smart home overzicht' },
 			{
-				href: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/',
-				title: 'Protocollen',
-				image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+				href: '/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/',
+				title: 'Zigbee-foutcodes',
 			},
 			{
-				href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
-				title: 'Zigbee-stick',
-				image: '/images/products/sonoff-zbdongle-e.webp',
-			},
-			{
-				href: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/',
-				title: 'Hubmatrix',
-				image: '/images/blog-thumbnails/domotique-hub.png',
+				href: '/nl/domotica/zigbee-bereik-simulator/',
+				title: 'Zigbee-bereiksimulator',
 			},
 		],
-		heroImage: '/images/blog-thumbnails/domotique-hub.png',
+		heroImage: '/images/products/homey-pro-mini.webp',
 		heroAlt: 'Smart-home-rubrieken',
 		listImage: '/images/blog-thumbnails/domotique-hub.png',
 	},
+	de: {
+		answerTitle: 'Die Antwort in 30 Sekunden',
+		answerHtml:
+			'Fünf <strong>Rubriken</strong> ordnen unsere Smart-Home-Inhalte: Einstieg, Home Assistant, ESP32, Kaufberatung und Saugroboter. Wählen Sie den passenden Bereich.',
+		answerCta: 'Rubriken anzeigen',
+		answerCtaHash: '#section-index-cards',
+		pointsTitle: 'Checkliste',
+		points: [
+			{ icon: 'ti-target', title: 'Ziel', text: 'Sicherheit, Komfort oder Energie sparen.' },
+			{ icon: 'ti-home', title: 'Zentrale', text: 'Lokales Home Assistant statt Hersteller-Cloud.' },
+			{
+				icon: 'ti-zigbee',
+				title: 'Protokolle',
+				text: `Vor dem Kauf die <a href="${compatMatrixPath('de')}">Kompatibilitätsmatrix</a> prüfen.`,
+			},
+		],
+		listTitle: 'Rubriken auf der Website',
+		conclusionTitle: 'Fazit',
+		conclusionHtml:
+			'Starten Sie mit <strong>Einstieg</strong>, wenn Sie noch keine Zentrale haben; sonst <strong>Home Assistant</strong> oder <strong>Kaufberatung</strong>.',
+		faqTitle: 'FAQ',
+		faqSchema: [
+			{
+				question: 'Wozu dient dieser Index?',
+				answer: 'Er listet fünf redaktionelle Smart-Home-Rubriken mit Links zu den ausführlichen Hubs.',
+			},
+			{
+				question: 'Wo anfangen?',
+				answer: 'Rubrik Einstieg, danach bei Home Assistant einen Zigbee-Stick einplanen.',
+			},
+			{
+				question: 'Protokoll-Matrix?',
+				answer: `Interaktives Tool unter <a href="${compatMatrixPath('de')}">Kompatibilitätsmatrix</a>.`,
+			},
+		],
+		readAlsoTitle: 'Weiterlesen',
+		readAlso: [
+			{ href: '/de/smart-home/einstieg/', title: 'Smart Home Einstieg' },
+			{
+				href: '/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/',
+				title: 'Protokolle im Überblick',
+			},
+			{
+				href: '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/',
+				title: 'Kompatibilitätsmatrix',
+				image: '/images/products/homey-pro-mini.webp',
+			},
+		],
+		heroImage: '/images/products/homey-pro-mini.webp',
+		heroAlt: 'Smart-Home-Rubriken',
+		listImage: '/images/products/homey-pro-mini.webp',
+	},
+	it: {
+		answerTitle: 'La risposta in 30 secondi',
+		answerHtml:
+			'Cinque <strong>sezioni</strong> organizzano le guide domotiche: iniziare, Home Assistant, ESP32, guide acquisto e robot aspirapolvere. Scegliete il passo giusto.',
+		answerCta: 'Sfoglia le sezioni',
+		answerCtaHash: '#section-index-cards',
+		pointsTitle: 'Punti da controllare',
+		points: [
+			{ icon: 'ti-target', title: 'Obiettivo', text: 'Sicurezza, comfort o risparmio energetico.' },
+			{ icon: 'ti-home', title: 'Hub', text: 'Home Assistant locale rispetto al cloud del vendor.' },
+			{
+				icon: 'ti-zigbee',
+				title: 'Protocolli',
+				text: `Consultate la <a href="${compatMatrixPath('it')}">matrice di compatibilità</a> prima di acquistare sensori.`,
+			},
+		],
+		listTitle: 'Sezioni del sito',
+		conclusionTitle: 'Conclusione',
+		conclusionHtml:
+			'Partite da <strong>Come iniziare</strong> se non avete ancora un hub; altrimenti <strong>Home Assistant</strong> o <strong>Guide acquisto</strong>.',
+		faqTitle: 'FAQ',
+		faqSchema: [
+			{
+				question: 'A cosa serve questo indice?',
+				answer: 'Elenca cinque sezioni editoriali con link agli hub dettagliati.',
+			},
+			{
+				question: 'Da dove cominciare?',
+				answer: 'Sezione iniziare, poi una chiavetta Zigbee se usate Home Assistant.',
+			},
+			{
+				question: 'Matrice protocolli?',
+				answer: `Strumento interattivo: <a href="${compatMatrixPath('it')}">matrice compatibilità</a>.`,
+			},
+		],
+		readAlsoTitle: 'Da leggere anche',
+		readAlso: [
+			{ href: '/it/domotica/come-iniziare/', title: 'Come iniziare' },
+			{
+				href: '/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/',
+				title: 'Protocolli domotici',
+			},
+			{
+				href: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/',
+				title: 'Matrice di compatibilità',
+				image: '/images/products/homey-pro-mini.webp',
+			},
+		],
+		heroImage: '/images/products/homey-pro-mini.webp',
+		heroAlt: 'Sezioni domotica',
+		listImage: '/images/products/homey-pro-mini.webp',
+	},
+	es: {
+		answerTitle: 'La respuesta en 30 segundos',
+		answerHtml:
+			'Cinco <strong>secciones</strong> organizan nuestras guías domóticas: empezar, Home Assistant, ESP32, guías de compra y robots aspiradores. Elija la etapa que le corresponda.',
+		answerCta: 'Ver secciones',
+		answerCtaHash: '#section-index-cards',
+		pointsTitle: 'Qué comprobar',
+		points: [
+			{ icon: 'ti-target', title: 'Objetivo', text: 'Seguridad, confort o ahorro de energía.' },
+			{ icon: 'ti-home', title: 'Central', text: 'Home Assistant local frente a la nube del fabricante.' },
+			{
+				icon: 'ti-zigbee',
+				title: 'Protocolos',
+				text: `Consulte la <a href="${compatMatrixPath('es')}">matriz de compatibilidad</a> antes de comprar sensores.`,
+			},
+		],
+		listTitle: 'Secciones del sitio',
+		conclusionTitle: 'Conclusión',
+		conclusionHtml:
+			'Empiece por <strong>Empezar</strong> si aún no tiene central; si no, <strong>Home Assistant</strong> o <strong>Guías de compra</strong>.',
+		faqTitle: 'Preguntas frecuentes',
+		faqSchema: [
+			{
+				question: '¿Para qué sirve este índice?',
+				answer: 'Lista cinco secciones editoriales con enlaces a los hubs detallados.',
+			},
+			{
+				question: '¿Por dónde empezar?',
+				answer: 'Sección empezar, luego un dongle Zigbee si usa Home Assistant.',
+			},
+			{
+				question: '¿Matriz de protocolos?',
+				answer: `Herramienta interactiva en la <a href="${compatMatrixPath('es')}">matriz de compatibilidad</a>.`,
+			},
+		],
+		readAlsoTitle: 'Leer también',
+		readAlso: [
+			{ href: '/es/domotica/como-empezar/', title: 'Cómo empezar en domótica' },
+			{
+				href: '/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/',
+				title: 'Protocolos domóticos',
+			},
+			{
+				href: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/',
+				title: 'Matriz de compatibilidad',
+				image: '/images/products/homey-pro-mini.webp',
+			},
+		],
+		heroImage: '/images/products/homey-pro-mini.webp',
+		heroAlt: 'Secciones domótica',
+		listImage: '/images/products/homey-pro-mini.webp',
+	},
 };
+
+requireShellLocales('SECTION_INDEX_CHROME', SECTION_INDEX_CHROME, SECTION_INDEX_LANGS);
+requireShellLocales('RUBRIQUE_UI', RUBRIQUE_UI, SECTION_INDEX_LANGS);
+requireShellLocales('COPY', COPY, SECTION_INDEX_LANGS);
 
 /** @param {'fr'|'en'|'de'|'it'|'es'|'nl'} lang @param {'code-error'|'esp32-projects'|'rubrique'} section */
 export function sectionIndexUi(lang, section) {
 	if (section === 'rubrique') {
-		return RUBRIQUE_UI[lang] || RUBRIQUE_UI.en;
+		if (!RUBRIQUE_UI[lang]) {
+			throw new Error(`sectionIndexUi: RUBRIQUE_UI manquant pour « ${lang} »`);
+		}
+		return RUBRIQUE_UI[lang];
 	}
-	const L = COPY[lang] || COPY.en;
+	const chrome = SECTION_INDEX_CHROME[lang];
+	if (!chrome) {
+		throw new Error(`sectionIndexUi: chrome manquant pour « ${lang} »`);
+	}
+	const L = COPY[lang];
+	if (!L) {
+		throw new Error(`sectionIndexUi: COPY manquant pour « ${lang} »`);
+	}
 	const hub = hubPathForSection(lang, section);
-	const matrix = compatMatrixPath(lang === 'nl' ? 'en' : lang);
+	const matrix = compatMatrixPath(lang);
 	const sectionKey = section === 'code-error' ? 'codeError' : 'esp32';
 	const copy = L[sectionKey];
-	const fallbackEn = section === 'code-error' ? COPY.en.codeError : COPY.en.esp32;
-	const titleBlock =
-		lang === 'fr'
-			? {
-					answerTitle: 'La réponse en 30 secondes',
-					pointsTitle: 'Les points à vérifier',
-					conclusionTitle: 'Conclusion',
-					faqTitle: 'FAQ',
-					readAlsoTitle: 'À lire aussi',
-					listTitle: 'Articles listés',
-					answerCta: 'Voir la liste',
-				}
-			: {
-					answerTitle: 'The answer in 30 seconds',
-					pointsTitle: 'Checklist',
-					conclusionTitle: 'Conclusion',
-					faqTitle: 'FAQ',
-					readAlsoTitle: 'Read also',
-					listTitle: 'Listed pages',
-					answerCta: 'Open the list',
-				};
+	const hubLabel = copy.hubLabel;
 	return {
-		...titleBlock,
-		answerHtml: copy.lead || fallbackEn.lead,
+		answerTitle: chrome.answerTitle,
+		pointsTitle: chrome.pointsTitle,
+		conclusionTitle: chrome.conclusionTitle,
+		faqTitle: chrome.faqTitle,
+		readAlsoTitle: chrome.readAlsoTitle,
+		listTitle: chrome.listTitle,
+		answerCta: chrome.answerCta,
+		answerHtml: copy.lead,
 		answerCtaHash: '#section-index-cards',
 		points: [
 			{
 				icon: 'ti-target',
-				title: lang === 'fr' ? 'Usage' : 'Use',
-				text: copy.hubLabel || fallbackEn.hubLabel,
+				title: chrome.pointUse,
+				text: hubLabel,
 			},
 			{
 				icon: 'ti-home',
-				title: 'Hub',
-				text: `<a href="${hub}">${copy.hubLabel || fallbackEn.hubLabel}</a>`,
+				title: chrome.pointHub,
+				text: `<a href="${hub}">${hubLabel}</a>`,
 			},
 			{
 				icon: 'ti-zigbee',
-				title: lang === 'fr' ? 'Matrice' : 'Matrix',
-				text: `<a href="${matrix}">${lang === 'fr' ? 'Compatibilité' : 'Compatibility'}</a>`,
+				title: chrome.pointMatrix,
+				text: `<a href="${matrix}">${chrome.matrixLabel}</a>`,
 			},
 		],
-		conclusionHtml:
-			lang === 'fr'
-				? `Ouvrez le <a href="${hub}">${copy.hubLabel}</a> pour filtrer avant de parcourir chaque fiche.`
-				: `Use the <a href="${hub}">${copy.hubLabel}</a> hub to filter, then open each article below.`,
+		conclusionHtml: chrome.conclusionLead(hubLabel, hub),
 		faqSchema: [
 			{
 				question: copy.title,
 				answer: copy.description,
 			},
 		],
-		readAlso: [
-			{
-				href: hub,
-				title: copy.hubLabel,
-				image: '/images/blog-thumbnails/domotique-hub.png',
-			},
-			{
-				href: matrix,
-				title: lang === 'fr' ? 'Matrice compatibilité' : 'Compatibility matrix',
-				image: '/images/products/homey-pro-mini.webp',
-			},
-		],
-		heroImage: '/images/blog-thumbnails/domotique-hub.png',
+		readAlso:
+			lang === 'fr'
+				? [
+						{
+							href: hub,
+							title: hubLabel,
+							image: '/images/blog-thumbnails/domotique-hub.png',
+						},
+						{
+							href: matrix,
+							title: chrome.readAlsoMatrix,
+							image: '/images/products/homey-pro-mini.webp',
+						},
+					]
+				: [
+						{ href: hub, title: hubLabel },
+						{
+							href: matrix,
+							title: chrome.readAlsoMatrix,
+							image: lang === 'nl' ? undefined : '/images/products/homey-pro-mini.webp',
+						},
+					],
+		heroImage: lang === 'fr' ? '/images/blog-thumbnails/domotique-hub.png' : '/images/products/homey-pro-mini.webp',
 		heroAlt: copy.title,
-		listImage: '/images/blog-thumbnails/domotique-hub.png',
+		listImage: lang === 'fr' ? '/images/blog-thumbnails/domotique-hub.png' : '/images/products/homey-pro-mini.webp',
 	};
 }

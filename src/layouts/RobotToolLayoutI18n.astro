@@ -1,11 +1,4 @@
 ---
-import '../styles/global.css';
-import '../styles/dark-mobile-surfaces-fix.css';
-import '../styles/guide-template.css';
-import '../styles/article-refonte.css';
-import '../styles/rubrique-rxm-host.css';
-import '../styles/domotique-tool-host.css';
-import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
@@ -35,7 +28,6 @@ interface Props {
 	hubPath?: string;
 	faqSchema?: { question: string; answer: string }[];
 	heroImage?: string;
-	contentProvidesH1?: boolean;
 }
 
 const {
@@ -49,7 +41,6 @@ const {
 	hubPath: hubPathProp,
 	faqSchema = [],
 	heroImage,
-	contentProvidesH1 = false,
 } = Astro.props;
 
 const hubPath = hubPathProp ?? finderHubPath(lang);
@@ -57,7 +48,6 @@ const toolOgImage = heroImage ?? resolveToolOrHubPathOg(articlePath);
 const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
 const formLang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl' =
 	lang === 'uk' || lang === 'ca' ? 'en' : lang === 'fr' ? 'fr' : lang;
-const shellLang: 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl' = lang;
 const htmlLang =
 	lang === 'fr' ? 'fr' : lang === 'uk' ? 'en-GB' : lang === 'ca' ? 'en-CA' : lang === 'nl' ? 'nl' : lang;
 const homeCrumb =
@@ -92,15 +82,11 @@ const dateLocale =
 								? 'en-CA'
 								: 'en-US';
 
-const navCrumbs = [
-	{ label: homeCrumb, href: withBase(homeHref) },
-	{ label: hubLabel, href: withBase(hubPath) },
-	{ label: title, href: withBase(articlePath) },
+const breadcrumbJsonLd = [
+	{ name: homeCrumb, url: withBase(homeHref) },
+	{ name: hubLabel, url: withBase(hubPath) },
+	{ name: title, url: withBase(articlePath) },
 ];
-const breadcrumbJsonLd = navCrumbs.map((c) => ({
-	name: c.label,
-	url: c.href ?? withBase(articlePath),
-}));
 ---
 
 <html lang={htmlLang}>
@@ -116,42 +102,72 @@ const breadcrumbJsonLd = navCrumbs.map((c) => ({
 			heroImage={toolOgImage}
 		/>
 		<StructuredDataBreadcrumb items={breadcrumbJsonLd} />
+		<style>
+			main {
+				width: 100%;
+				padding-top: 0;
+			}
+			.article-header {
+				max-width: none;
+				width: 100%;
+				margin: 0;
+				padding: 0 0 1rem;
+				box-sizing: border-box;
+			}
+			.article-header h1 {
+				font-size: clamp(1.65rem, 4vw, 2.35rem);
+				line-height: 1.2;
+				margin-bottom: 0.75rem;
+			}
+			.article-content {
+				max-width: none;
+				width: 100%;
+				margin: 0;
+				padding: 0 0 3rem;
+				box-sizing: border-box;
+				min-width: 0;
+			}
+			.category-badge {
+				display: inline-block;
+				padding: 0.25rem 0.75rem;
+				background: var(--accent);
+				color: white;
+				border-radius: 999px;
+				font-size: 0.8rem;
+				font-weight: 600;
+				text-transform: uppercase;
+				margin-bottom: 0.75rem;
+			}
+		</style>
 	</head>
-	<body class="rxm catalog-pilot rxm-gt guide-tpl-body article-refonte--on">
+	<body class="rxm catalog-pilot rxm-layout">
 		<Header />
-		<ArticleTemplateShell
-			lang={shellLang}
-			title={title}
-			description={description}
-			crumbs={navCrumbs}
-			hidePhHead={contentProvidesH1}
-			skipAtoc={true}
-			showFollow={true}
-			extraProseClass="article-content"
-		>
-			{!contentProvidesH1 && <span slot="kicker" class="category-badge">{hubLabel}</span>}
-			{!contentProvidesH1 && (
-				<Fragment slot="byline">
-					{updatedLabel}{' '}
-					<FormattedDate date={updatedDate} locale={dateLocale} /> · {ARTICLE_AUTHOR}
-				</Fragment>
-			)}
-			<div class="dom-tool-host">
-				<slot />
+		<main>
+			<div class="page-layout">
+				<article>
+					<header class="article-header">
+						<span class="category-badge">{hubLabel}</span>
+						<h1>{title}</h1>
+						<p style="font-size: 1.05rem; color: rgb(var(--gray-dark));">{description}</p>
+						<p style="font-size: 0.9rem; color: rgb(var(--gray-dark)); margin-top: 0.75rem;">
+							{updatedLabel}{' '}
+							<FormattedDate date={updatedDate} locale={dateLocale} /> · {ARTICLE_AUTHOR}
+						</p>
+					</header>
+					<div class="article-content prose">
+						<slot />
+						<EditorialReadAlso pathname={articlePath} />
+					</div>
+					<div class="article-content">
+						<div class="rx-share">
+							<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
+						</div>
+						<PageRatingWidget lang={formLang} />
+						<ArticleQuestionForm lang={formLang} pageTitle={title} />
+					</div>
+				</article>
 			</div>
-			<EditorialReadAlso pathname={articlePath} slot="readalso" />
-			<ShareBarVisuel
-				slot="engage-row"
-				url={withBase(articlePath)}
-				title={title}
-				description={description}
-				lang={formLang}
-			/>
-			<Fragment slot="engage">
-				<PageRatingWidget lang={formLang} />
-				<ArticleQuestionForm lang={formLang} pageTitle={title} />
-			</Fragment>
-		</ArticleTemplateShell>
+		</main>
 		<Footer />
 	</body>
 </html>
