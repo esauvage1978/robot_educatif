@@ -349,3 +349,266 @@ export function buildSectionIndexItems(section, lang) {
 export function articlePathForSection(section, lang) {
 	return SECTION_INDEX_PATHS[section][lang];
 }
+
+function compatMatrixPath(lang) {
+	if (lang === 'fr') return '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/';
+	if (lang === 'de') return '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/';
+	if (lang === 'it') return '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/';
+	if (lang === 'es') return '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/';
+	return '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/';
+}
+
+const RUBRIQUE_UI = {
+	fr: {
+		answerTitle: 'La réponse en 30 secondes',
+		answerHtml:
+			'Cinq <strong>rubriques</strong> pour parcourir la domotique du site : débuter, Home Assistant, ESP32, guides d’achat et robots aspirateurs. Ouvrez la section qui correspond à votre étape.',
+		answerCta: 'Voir les rubriques',
+		answerCtaHash: '#section-index-cards',
+		pointsTitle: 'Les points à vérifier',
+		points: [
+			{ icon: 'ti-target', title: 'Objectif', text: 'Sécurité, confort, énergie : la rubrique change.' },
+			{ icon: 'ti-home', title: 'Box', text: 'Home Assistant local vs cloud fabricant.' },
+			{
+				icon: 'ti-zigbee',
+				title: 'Protocole',
+				text: `Zigbee pour capteurs — voir la <a href="${compatMatrixPath('fr')}">matrice compatibilité</a>.`,
+			},
+		],
+		listTitle: 'Rubriques du site',
+		conclusionTitle: 'Conclusion',
+		conclusionHtml:
+			'Commencez par <strong>Débuter</strong> si vous n’avez pas encore de serveur ; sinon ouvrez <strong>Home Assistant</strong> ou <strong>Guides d’achat</strong> selon votre liste de courses.',
+		faqTitle: 'FAQ',
+		faqSchema: [
+			{
+				question: 'À quoi sert cet index rubriques ?',
+				answer:
+					'Il liste les cinq rubriques domotique (débuter, Home Assistant, ESP32, guides d’achat, robots aspirateurs) avec liens vers les hubs détaillés.',
+			},
+			{
+				question: 'Par où commencer en domotique ?',
+				answer: 'Rubrique Débuter, puis une clé Zigbee si vous choisissez Home Assistant.',
+			},
+			{
+				question: 'Où comparer les protocoles et hubs ?',
+				answer: `Matrice interactive <a href="${compatMatrixPath('fr')}">Protocole × box</a>.`,
+			},
+		],
+		readAlsoTitle: 'À lire aussi',
+		readAlso: [
+			{
+				href: '/domotique/debuter-domotique-par-ou-commencer/',
+				title: 'Débuter en domotique',
+				image: '/images/blog-thumbnails/domotique-hub.png',
+			},
+			{
+				href: '/domotique/protocoles-domotique-zigbee-wifi-thread-matter/',
+				title: 'Protocoles Zigbee, Matter, Wi-Fi',
+				image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+			},
+			{
+				href: '/domotique/meilleur-dongle-zigbee-home-assistant/',
+				title: 'Meilleur dongle Zigbee',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+		],
+		heroImage: '/images/blog-thumbnails/domotique-hub.png',
+		heroAlt: 'Rubriques domotique sur Robot Éducatif',
+		listImage: '/images/blog-thumbnails/domotique-hub.png',
+	},
+	en: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml:
+			'Five <strong>sections</strong> organise our smart-home guides. Pick the stage that fits: getting started, Home Assistant, ESP32, buying guides, or robot vacuums.',
+		answerCta: 'Browse sections',
+		answerCtaHash: '#section-index-cards',
+		pointsTitle: 'Checklist',
+		points: [
+			{ icon: 'ti-target', title: 'Goal', text: 'Security, comfort, or energy savings.' },
+			{ icon: 'ti-home', title: 'Hub', text: 'Local Home Assistant vs vendor cloud.' },
+			{
+				icon: 'ti-zigbee',
+				title: 'Protocols',
+				text: `See the <a href="${compatMatrixPath('en')}">compatibility matrix</a> before buying sensors.`,
+			},
+		],
+		listTitle: 'Site sections',
+		conclusionTitle: 'Conclusion',
+		conclusionHtml:
+			'Start with <strong>Getting started</strong> if you have no hub yet; otherwise open <strong>Home Assistant</strong> or <strong>Buying guides</strong> for your shopping list.',
+		faqTitle: 'FAQ',
+		faqSchema: [
+			{
+				question: 'What is this index?',
+				answer: 'It lists five editorial smart-home sections with links to detailed hubs.',
+			},
+			{
+				question: 'Where to start?',
+				answer: 'Getting started section, then a Zigbee dongle if you use Home Assistant.',
+			},
+			{
+				question: 'Protocol matrix?',
+				answer: `Interactive tool at <a href="${compatMatrixPath('en')}">compatibility matrix</a>.`,
+			},
+		],
+		readAlsoTitle: 'Read also',
+		readAlso: [
+			{
+				href: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/',
+				title: 'Protocols',
+				image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+			},
+			{
+				href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
+				title: 'Zigbee stick',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/',
+				title: 'Hub matrix',
+				image: '/images/blog-thumbnails/domotique-hub.png',
+			},
+		],
+		heroImage: '/images/blog-thumbnails/domotique-hub.png',
+		heroAlt: 'Smart home topic sections',
+		listImage: '/images/blog-thumbnails/domotique-hub.png',
+	},
+	nl: {
+		answerTitle: 'Het antwoord in 30 seconden',
+		answerHtml:
+			'Vijf <strong>rubrieken</strong> ordenen onze smart-home-gidsen: starten, Home Assistant, ESP32, koopgidsen en robotstofzuigers. Kies wat bij uw stap past.',
+		answerCta: 'Rubrieken bekijken',
+		answerCtaHash: '#section-index-cards',
+		pointsTitle: 'Checklist',
+		points: [
+			{ icon: 'ti-target', title: 'Doel', text: 'Veiligheid, comfort of energie.' },
+			{ icon: 'ti-home', title: 'Hub', text: 'Lokale Home Assistant vs cloud.' },
+			{
+				icon: 'ti-zigbee',
+				title: 'Protocollen',
+				text: `Zie de <a href="${compatMatrixPath('en')}">compatibiliteitsmatrix</a> (EN).`,
+			},
+		],
+		listTitle: 'Rubrieken op de site',
+		conclusionTitle: 'Conclusie',
+		conclusionHtml:
+			'Begin bij <strong>Starten</strong> als u nog geen hub heeft; anders open <strong>Home Assistant</strong> of <strong>Koopgidsen</strong>.',
+		faqTitle: 'FAQ',
+		faqSchema: [
+			{
+				question: 'Waarvoor dient deze index?',
+				answer: 'Vijf redactionele rubrieken met links naar de uitgewerkte hubs.',
+			},
+			{
+				question: 'Waar beginnen?',
+				answer: 'Rubriek Starten, daarna een Zigbee-stick als u Home Assistant gebruikt.',
+			},
+			{
+				question: 'Protocolmatrix?',
+				answer: `Interactief hulpmiddel: <a href="${compatMatrixPath('en')}">compatibiliteitsmatrix</a>.`,
+			},
+		],
+		readAlsoTitle: 'Lees ook',
+		readAlso: [
+			{
+				href: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/',
+				title: 'Protocollen',
+				image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+			},
+			{
+				href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
+				title: 'Zigbee-stick',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/',
+				title: 'Hubmatrix',
+				image: '/images/blog-thumbnails/domotique-hub.png',
+			},
+		],
+		heroImage: '/images/blog-thumbnails/domotique-hub.png',
+		heroAlt: 'Smart-home-rubrieken',
+		listImage: '/images/blog-thumbnails/domotique-hub.png',
+	},
+};
+
+/** @param {'fr'|'en'|'de'|'it'|'es'|'nl'} lang @param {'code-error'|'esp32-projects'|'rubrique'} section */
+export function sectionIndexUi(lang, section) {
+	if (section === 'rubrique') {
+		return RUBRIQUE_UI[lang] || RUBRIQUE_UI.en;
+	}
+	const L = COPY[lang] || COPY.en;
+	const hub = hubPathForSection(lang, section);
+	const matrix = compatMatrixPath(lang === 'nl' ? 'en' : lang);
+	const sectionKey = section === 'code-error' ? 'codeError' : 'esp32';
+	const copy = L[sectionKey];
+	const fallbackEn = section === 'code-error' ? COPY.en.codeError : COPY.en.esp32;
+	const titleBlock =
+		lang === 'fr'
+			? {
+					answerTitle: 'La réponse en 30 secondes',
+					pointsTitle: 'Les points à vérifier',
+					conclusionTitle: 'Conclusion',
+					faqTitle: 'FAQ',
+					readAlsoTitle: 'À lire aussi',
+					listTitle: 'Articles listés',
+					answerCta: 'Voir la liste',
+				}
+			: {
+					answerTitle: 'The answer in 30 seconds',
+					pointsTitle: 'Checklist',
+					conclusionTitle: 'Conclusion',
+					faqTitle: 'FAQ',
+					readAlsoTitle: 'Read also',
+					listTitle: 'Listed pages',
+					answerCta: 'Open the list',
+				};
+	return {
+		...titleBlock,
+		answerHtml: copy.lead || fallbackEn.lead,
+		answerCtaHash: '#section-index-cards',
+		points: [
+			{
+				icon: 'ti-target',
+				title: lang === 'fr' ? 'Usage' : 'Use',
+				text: copy.hubLabel || fallbackEn.hubLabel,
+			},
+			{
+				icon: 'ti-home',
+				title: 'Hub',
+				text: `<a href="${hub}">${copy.hubLabel || fallbackEn.hubLabel}</a>`,
+			},
+			{
+				icon: 'ti-zigbee',
+				title: lang === 'fr' ? 'Matrice' : 'Matrix',
+				text: `<a href="${matrix}">${lang === 'fr' ? 'Compatibilité' : 'Compatibility'}</a>`,
+			},
+		],
+		conclusionHtml:
+			lang === 'fr'
+				? `Ouvrez le <a href="${hub}">${copy.hubLabel}</a> pour filtrer avant de parcourir chaque fiche.`
+				: `Use the <a href="${hub}">${copy.hubLabel}</a> hub to filter, then open each article below.`,
+		faqSchema: [
+			{
+				question: copy.title,
+				answer: copy.description,
+			},
+		],
+		readAlso: [
+			{
+				href: hub,
+				title: copy.hubLabel,
+				image: '/images/blog-thumbnails/domotique-hub.png',
+			},
+			{
+				href: matrix,
+				title: lang === 'fr' ? 'Matrice compatibilité' : 'Compatibility matrix',
+				image: '/images/products/homey-pro-mini.webp',
+			},
+		],
+		heroImage: '/images/blog-thumbnails/domotique-hub.png',
+		heroAlt: copy.title,
+		listImage: '/images/blog-thumbnails/domotique-hub.png',
+	};
+}

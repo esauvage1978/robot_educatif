@@ -30,9 +30,7 @@ const faqSchema = [...(COMPAT_FAQ[lang] || COMPAT_FAQ.fr), shell.faqExtra];
 	ctaHref={shell.answerCtaHash}
 />
 
-<p>{meta.intro}</p>
-
-<CompatMatrixContent lang={lang} />
+<CompatMatrixContent lang={lang} intro={meta.intro} />
 
 <section class="gsc-intent-conclusion rx" aria-labelledby="gsc-intent-conclusion-title">
 	<RxmSectionTitle id="gsc-intent-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />

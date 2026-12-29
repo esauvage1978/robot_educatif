@@ -13,16 +13,23 @@ interface Props {
 	title: string;
 	cards: GtReadAlsoCard[];
 	id?: string;
+	/** Grille de cartes sans bandeau de titre (index de section). */
+	hideTitle?: boolean;
 }
 
-const { title, cards, id = 'gt-readalso-title' } = Astro.props;
+const { title, cards, id = 'gt-readalso-title', hideTitle = false } = Astro.props;
 const raClass = cards.length >= 5 ? 'rx-ra5' : 'rx-ra3';
 const FALLBACK = '/images/mascotte/b0t-idee.webp';
 ---
 
 {
 	cards.length > 0 && (
-		<section class:list={['gt-readalso', 'rx', raClass]} aria-labelledby={id} data-pagefind-ignore="all">
+		<section
+			class:list={['gt-readalso', 'rx', raClass]}
+			aria-labelledby={hideTitle ? undefined : id}
+			data-pagefind-ignore="all"
+		>
+			{!hideTitle && (
 			<h2 class="st" id={id}>
 				<span class="st-bubble">
 					<svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true">
@@ -34,6 +41,7 @@ const FALLBACK = '/images/mascotte/b0t-idee.webp';
 					<use href="#rxc-ti-sparks" />
 				</svg>
 			</h2>
+			)}
 			<div class="ac-grid">
 				{cards.map((card) => {
 					const img = card.image ? withBase(card.image) : withBase(FALLBACK);

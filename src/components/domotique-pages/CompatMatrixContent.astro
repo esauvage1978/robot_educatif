@@ -5,9 +5,11 @@ import { withBase } from '../../lib/siteUrl';
 
 interface Props {
 	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
+	/** Affiché une seule fois sous le bloc réponse (shell). */
+	intro?: string;
 }
 
-const { lang } = Astro.props;
+const { lang, intro } = Astro.props;
 const meta = COMPAT_PAGE_META[lang];
 const affLink = COMPAT_AFFILIATE[lang];
 const tocTitle =
@@ -24,23 +26,7 @@ const faqTitle = lang === 'fr' ? 'FAQ' : lang === 'de' ? 'FAQ' : lang === 'it' ?
 	</ul>
 </nav>
 
-<p>{meta.intro}</p>
-
-<figure>
-	<img
-		src={withBase('/images/products/sonoff-zbdongle-e.webp')}
-		alt={
-			lang === 'es'
-				? 'SONOFF ZBDongle-E, coordinador Zigbee USB citado en la matriz Home Assistant'
-				: lang === 'fr'
-					? 'SONOFF ZBDongle-E, dongle Zigbee USB pour coordinateur Home Assistant'
-					: 'SONOFF ZBDongle-E Zigbee USB coordinator for Home Assistant'
-		}
-		width="640"
-		height="480"
-		loading="lazy"
-	/>
-</figure>
+{intro ? <p class="cmx-intro">{intro}</p> : null}
 
 {affLink && (
 	<p>
