@@ -31,7 +31,6 @@ import DomotiqueHubCardGrid from '../components/domotique-hub/DomotiqueHubCardGr
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import type { DomotiqueHubExtras } from '../data/domotiqueHubs/types';
 import { domotiqueHubProductOverrides, domotiqueHubPriceMarket } from '../data/domotiqueHubs/productCopy.mjs';
-import { hubCatalogPrice } from '../data/domotiqueHubs/productPrices.mjs';
 import { withBase } from '../lib/siteUrl';
 
 interface Props {
@@ -190,7 +189,6 @@ const priceLookupMarket = domotiqueHubPriceMarket(lang, market);
 								<div class="cmp rx-cmp5">
 									{extras.productCardIds.map((pid) => {
 										const copy = domotiqueHubProductOverrides(pid, lang);
-										const priced = hubCatalogPrice(pid, priceLookupMarket);
 										return (
 											<ProductBox
 												id={pid}
@@ -206,8 +204,6 @@ const priceLookupMarket = domotiqueHubPriceMarket(lang, market);
 												badge={copy.badge}
 												affiliateMarket={market}
 												priceLookupMarket={priceLookupMarket}
-												priceRange={priced?.label}
-												prixReleveLe={priced?.releveAffichage}
 											/>
 										);
 									})}

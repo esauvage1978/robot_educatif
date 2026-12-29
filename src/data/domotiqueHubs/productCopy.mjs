@@ -1,6 +1,6 @@
 /**
  * Textes fiches produits du hub domotique (par langue).
- * Les prix affichés viennent de products.json + relevés amazon-latest*.
+ * Les prix sont gérés par ProductBox (amazonOffer + catalogue products.json).
  */
 
 /** @typedef {'fr'|'en'|'de'|'it'|'es'|'nl'} HubLang */

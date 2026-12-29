@@ -274,7 +274,9 @@ const placeholderPrice = (value: string) =>
 
 const explicitPrice = !placeholderPrice(propPriceRange || '') ? propPriceRange : '';
 const catalogPrice =
-	!explicitPrice && !placeholderPrice(product.priceRange || '') ? product.priceRange : '';
+	affiliateMarket === 'fr' && !explicitPrice && !placeholderPrice(product.priceRange || '')
+		? product.priceRange
+		: '';
 
 let priceMode: 'amount' | 'unavailable' | 'phrase' = 'phrase';
 let priceValue = ui.seePrice;
