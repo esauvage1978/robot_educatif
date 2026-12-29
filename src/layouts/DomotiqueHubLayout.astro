@@ -95,7 +95,7 @@ const isFr = lang === 'fr';
 const aboutHref = isFr ? '/about/' : lang === 'de' ? '/de/ueber-uns/' : lang === 'it' ? '/it/chi-siamo/' : lang === 'es' ? '/es/quienes-somos/' : lang === 'nl' ? '/nl/over-ons/' : '/en/about/';
 /** Cartes hub → grille d’articles partagée */
 function hubCardsToPosts(cards: DomotiqueHubExtras['toolCards']) {
-	return cards.map((c) => ({ href: c.href, title: c.label, blurb: c.desc }));
+	return cards.map((c) => ({ href: c.href, title: c.label, blurb: c.desc, image: c.image }));
 }
 ---
 
@@ -156,7 +156,7 @@ function hubCardsToPosts(cards: DomotiqueHubExtras['toolCards']) {
 						/>
 
 						<section class="gt-method dom-hub-method" aria-labelledby="gt-method-title">
-							<h2 id="gt-method-title" class="gt-h2">{extras.methodologyTitle}</h2>
+							<RxmSectionTitle id="gt-method-title" title={extras.methodologyTitle} icon="ti-info-circle" variant="y" />
 							<div class="gt-method__box" set:html={extras.methodologyHtml} />
 						</section>
 
@@ -191,7 +191,7 @@ function hubCardsToPosts(cards: DomotiqueHubExtras['toolCards']) {
 
 						<section id="fiches-produits" class="dom-hub-cards rxm-products" aria-labelledby="gt-cards-title">
 							<RxmSectionTitle id="gt-cards-title" title={extras.productCardsTitle} icon="ti-cart" variant="v" />
-							<ProductBoxGrid lang={lang} count={extras.productCardIds.length}>
+							<ProductBoxGrid lang={lang} count={extras.productCardIds.length} skipBuySeparately={true}>
 								{extras.productCardIds.map((pid) => {
 									const copy = domotiqueHubProductOverrides(pid, lang);
 									const hideStemMeta = pid === 'raspberry-pi-5-4gb';
@@ -236,15 +236,17 @@ function hubCardsToPosts(cards: DomotiqueHubExtras['toolCards']) {
 							</div>
 						</section>
 
-						<GtReadAlsoRxm
-							title={guide.readAlsoTitle}
-							cards={guide.readAlso.map((r) => ({
-								href: r.href,
-								title: r.title,
-								image: r.image,
-								text: r.text,
-							}))}
-						/>
+						{(lang === 'fr' ? guide.readAlso.length > 0 : guide.readAlso.length >= 3) && (
+							<GtReadAlsoRxm
+								title={guide.readAlsoTitle}
+								cards={guide.readAlso.map((r) => ({
+									href: r.href,
+									title: r.title,
+									image: r.image,
+									text: r.text,
+								}))}
+							/>
+						)}
 
 						<section class="gt-engage" aria-label={UI.engage}>
 							<div class="gt-engage__row">

@@ -136,7 +136,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Commencez par <strong>une pièce</strong>, installez <strong>une centrale locale</strong> (Home Assistant Green ou Raspberry Pi 5) et choisissez <strong>un protocole radio</strong> — souvent Zigbee — avant d’équiper tout le logement. Vous trouverez ici nos outils interactifs et l’ensemble de nos guides domotique.',
 		methodHtml:
-			'Nous essayons le matériel chez nous, indiquons les prix Amazon quand notre suivi les a mis à jour, et les liens d’achat sont tracés de façon transparente. Tout ce qui touche au tableau électrique doit être fait par un professionnel qualifié.',
+			'Nous essayons le matériel à la maison avant d’en parler. Certains liens d’achat sont affiliés : si vous achetez par leur intermédiaire, nous touchons une petite commission, sans surcoût pour vous. Confiez toute intervention sur le tableau électrique à un électricien.',
 		points: [
 			{
 				icon: 'age',
@@ -191,7 +191,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Pick <strong>one room</strong>, set up <strong>one local hub</strong> (Home Assistant Green or Raspberry Pi 5) and <strong>one radio stack</strong> (often Zigbee) before filling the house with gadgets. Here you will find our interactive tools and every smart-home guide we publish.',
 		methodHtml:
-			'We try gear at home, show Amazon prices when our price feed has a fresh figure, and label affiliate purchase links clearly. Anything on your mains wiring belongs to a qualified electrician.',
+			'We try hardware at home before we write about it. Some purchase links are affiliate links: if you buy through them, we earn a small commission at no extra cost to you. Leave any work on your electrical panel to a licensed electrician.',
 		points: [
 			{
 				icon: 'age',
@@ -246,7 +246,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Ein Raum</strong>, <strong>eine lokale Zentrale</strong> (Home Assistant Green oder Raspberry Pi 5) und <strong>ein Funkprotokoll</strong> (oft Zigbee) reichen zum Start. Hier finden Sie Tools und alle Ratgeber.',
 		methodHtml:
-			'Wir testen Geräte selbst zu Hause, zeigen Amazon-Preise wenn unsere Aktualisierung einen frischen Wert liefert, und kennzeichnen Kauflinks als Affiliate. Arbeiten an der festen Elektroinstallation gehören in Meisterhand.',
+			'Wir testen Geräte zuhause, bevor wir darüber schreiben. Einige Kauf-Links sind Affiliate-Links: Wenn Sie darüber kaufen, erhalten wir eine kleine Provision ohne Mehrkosten für Sie. Arbeiten am Sicherungskasten überlässt man einem Elektriker.',
 		points: [
 			{
 				icon: 'age',
@@ -301,7 +301,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Una stanza</strong>, <strong>una centralina locale</strong> (Home Assistant Green o Raspberry Pi 5) e <strong>un protocollo radio</strong> (spesso Zigbee) bastano all’inizio. Qui trovate strumenti e tutte le guide.',
 		methodHtml:
-			'Proviamo il materiale a casa, mostriamo i prezzi Amazon quando l’aggiornamento è recente e segnaliamo chiaramente i link di acquisto affiliati. L’impianto fisso spetta a un elettricista abilitato.',
+			'Proviamo il materiale a casa prima di parlarne. Alcuni link d’acquisto sono affiliati: se acquistate tramite di essi, riceviamo una piccola commissione senza costi aggiuntivi per voi. Affidate ogni intervento sul quadro elettrico a un elettricista qualificato.',
 		points: [
 			{
 				icon: 'age',
@@ -356,7 +356,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Una habitación</strong>, <strong>una central local</strong> (Home Assistant Green o Raspberry Pi 5) y <strong>un protocolo</strong> (a menudo Zigbee) bastan al principio. Aquí están las herramientas y todas las guías.',
 		methodHtml:
-			'Probamos el material en casa, mostramos precios de Amazon cuando la actualización es reciente y marcamos los enlaces de compra afiliados. La instalación fija la debe hacer un electricista autorizado.',
+			'Probamos el material en casa antes de hablar de él. Algunos enlaces de compra son de afiliación: si compráis a través de ellos, recibimos una pequeña comisión sin coste extra para vosotros. Confiad cualquier intervención en el cuadro eléctrico a un electricista cualificado.',
 		points: [
 			{
 				icon: 'age',
@@ -411,7 +411,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Begin met <strong>één kamer</strong>, <strong>één lokale hub</strong> (Home Assistant Green of Raspberry Pi 5) en <strong>één protocol</strong> (vaak Zigbee). Deze hub bundelt tools en gidsen.',
 		methodHtml:
-			'We testen apparatuur thuis, tonen Amazon-prijzen wanneer onze prijsfeed recent is, en labelen affiliatielinks duidelijk. Vaste elektrische installatie hoort bij een erkende installateur.',
+			'We testen het materiaal thuis voordat we erover schrijven. Sommige kooplinks zijn affiliate-links: als u daarmee koopt, ontvangen wij een kleine commissie zonder meerkosten voor u. Laat elke klus aan de meterkast over aan een erkend elektricien.',
 		points: [
 			{
 				icon: 'age',

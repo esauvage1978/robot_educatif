@@ -12,6 +12,8 @@ interface PostRow {
 	title: string;
 	pubDate?: Date;
 	blurb?: string;
+	/** Couverture déclarée (chemin absolu depuis la racine du site). */
+	image?: string;
 }
 
 interface Props {
@@ -30,6 +32,10 @@ function pathFor(p: PostRow) {
 }
 
 function coverFor(p: PostRow) {
+	if (p.image) {
+		const bare = p.image.split('?')[0];
+		return bare.startsWith('http') ? bare : withImageVersion(withBase(bare));
+	}
 	const pathname = pathFor(p);
 	const slug = pathname.replace(/^\/|\/$/g, '');
 	const img = resolveArticleOgImage({ articleSlug: slug, pathname });

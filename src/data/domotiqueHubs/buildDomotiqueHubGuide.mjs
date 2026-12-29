@@ -35,7 +35,10 @@ function dedupeLinks(items) {
 function toolsFor(lang) {
 	const pick = (key, labels) => {
 		const href = toolPath(lang, key);
-		return href ? { href, label: labels[lang] || labels.en, desc: labels.desc?.[lang] || labels.desc?.en } : null;
+		const label = labels[lang];
+		const desc = labels.desc?.[lang];
+		if (!href || !label || !desc) return null;
+		return { href, label, desc };
 	};
 	const items = [
 		pick('troubleshooting', {
@@ -46,12 +49,12 @@ function toolsFor(lang) {
 			es: 'Códigos de error y solución',
 			nl: 'Foutcodes & troubleshooting',
 			desc: {
-				fr: 'Fiches pratiques pour diagnostiquer Zigbee2MQTT, ZHA, Shelly, Sonoff ou Homey, avec filtres par symptôme.',
-				en: 'Step-by-step sheets for Zigbee2MQTT, ZHA, Shelly, Sonoff and Homey, filterable by symptom.',
-				de: 'Schritt-für-Schritt-Hilfen zu Zigbee2MQTT, ZHA, Shelly, Sonoff und Homey — nach Symptom filtern.',
-				it: 'Schede passo passo per Zigbee2MQTT, ZHA, Shelly, Sonoff e Homey, filtrabili per sintomo.',
-				es: 'Fichas paso a paso para Zigbee2MQTT, ZHA, Shelly, Sonoff y Homey, con filtros por síntoma.',
-				nl: 'Stap-voor-stap-hulp bij Zigbee2MQTT, ZHA, Shelly, Sonoff en Homey — filter op symptoom.',
+				fr: 'Consultez des fiches pas à pas pour diagnostiquer Zigbee2MQTT, ZHA, Shelly, Sonoff ou Homey et filtrez les solutions par symptôme.',
+				en: 'Browse step-by-step sheets to troubleshoot Zigbee2MQTT, ZHA, Shelly, Sonoff or Homey and filter fixes by symptom.',
+				de: 'Nutzen Sie Schritt-für-Schritt-Hilfen, um Zigbee2MQTT, ZHA, Shelly, Sonoff oder Homey zu reparieren, und filtern Sie nach Symptom.',
+				it: 'Consultate schede passo passo per risolvere problemi su Zigbee2MQTT, ZHA, Shelly, Sonoff o Homey e filtrate per sintomo.',
+				es: 'Consulte fichas paso a paso para diagnosticar Zigbee2MQTT, ZHA, Shelly, Sonoff o Homey y filtre las soluciones por síntoma.',
+				nl: 'Bekijk stap-voor-stap-fiches om Zigbee2MQTT, ZHA, Shelly, Sonoff of Homey te troubleshooten en filter op symptoom.',
 			},
 		}),
 		pick('compatMatrix', {
@@ -62,12 +65,12 @@ function toolsFor(lang) {
 			es: 'Matriz de compatibilidad',
 			nl: 'Compatibiliteitsmatrix',
 			desc: {
-				fr: 'Voyez d’un coup d’œil ce qui marche nativement, avec un module complémentaire ou pas du tout sur votre box.',
-				en: 'See at a glance what works out of the box, needs an add-on, or is not supported on your hub.',
-				de: 'Auf einen Blick: native Unterstützung, Nur mit Zusatzmodul oder kein Support — je nach Zentrale.',
-				it: 'In un colpo d’occhio: supporto nativo, solo con modulo aggiuntivo o non compatibile sulla centralina.',
-				es: 'De un vistazo: compatible de serie, con módulo extra o sin soporte según tu central.',
-				nl: 'In één oogopslag: native ondersteuning, alleen met module of geen support op jouw hub.',
+				fr: 'Vérifiez si un appareil fonctionne nativement, avec un module complémentaire ou pas du tout sur votre box domotique.',
+				en: 'Check whether a device works out of the box, needs an add-on, or is unsupported on your smart-home hub.',
+				de: 'Prüfen Sie, ob ein Gerät auf Ihrer Zentrale nativ läuft, ein Zusatzmodul braucht oder nicht unterstützt wird.',
+				it: 'Verificate se un dispositivo è supportato in modo nativo, richiede un modulo aggiuntivo o non è compatibile con la vostra centralina.',
+				es: 'Compruebe si un dispositivo funciona de serie, necesita un módulo extra o no es compatible con su central domótica.',
+				nl: 'Controleer of een apparaat native werkt, een module nodig heeft of niet wordt ondersteund op uw hub.',
 			},
 		}),
 		pick('protocolHub', {
@@ -78,12 +81,12 @@ function toolsFor(lang) {
 			es: 'Protocolos y hubs',
 			nl: 'Protocollen & hubs',
 			desc: {
-				fr: 'Zigbee, Thread, Matter, Wi‑Fi et budget réaliste.',
-				en: 'Zigbee, Thread, Matter, Wi‑Fi and realistic budgets.',
-				de: 'Zigbee, Thread, Matter, WLAN und Budget.',
-				it: 'Zigbee, Thread, Matter, Wi‑Fi e budget.',
-				es: 'Zigbee, Thread, Matter, Wi‑Fi y presupuesto.',
-				nl: 'Zigbee, Thread, Matter, Wi‑Fi.',
+				fr: 'Comparez Zigbee, Thread, Matter, Wi‑Fi et les budgets réalistes avant d’acheter vos premiers équipements.',
+				en: 'Compare Zigbee, Thread, Matter, Wi‑Fi and realistic budgets before you buy your first gear.',
+				de: 'Vergleichen Sie Zigbee, Thread, Matter, WLAN und realistische Budgets, bevor Sie die erste Hardware kaufen.',
+				it: 'Confrontate Zigbee, Thread, Matter, Wi‑Fi e budget realistici prima di acquistare i primi dispositivi.',
+				es: 'Compare Zigbee, Thread, Matter, Wi‑Fi y presupuestos realistas antes de comprar el primer material.',
+				nl: 'Vergelijk Zigbee, Thread, Matter, Wi‑Fi en realistische budgetten voordat u de eerste hardware koopt.',
 			},
 		}),
 		pick('spareParts', {
@@ -94,12 +97,12 @@ function toolsFor(lang) {
 			es: 'Repuestos y sensores',
 			nl: 'Onderdelen & sensoren',
 			desc: {
-				fr: 'Officiel vs compatible : alim Pi, dongles, sondes.',
-				en: 'Official vs budget: Pi PSU, dongles, probes.',
-				de: 'Original vs günstig: Netzteil, Sticks, Sonden.',
-				it: 'Originale vs compatibile.',
-				es: 'Oficial vs compatible.',
-				nl: 'Origineel vs budget.',
+				fr: 'Comparez les alimentations officielles et compatibles pour Raspberry Pi, les dongles USB et les sondes domotiques.',
+				en: 'Compare official and budget power supplies for Raspberry Pi, USB dongles and smart-home probes.',
+				de: 'Vergleichen Sie offizielle und günstige Netzteile für den Raspberry Pi, USB-Sticks und Sensoren.',
+				it: 'Confrontate alimentatori ufficiali e compatibili per Raspberry Pi, dongle USB e sonde domotiche.',
+				es: 'Compare fuentes oficiales y compatibles para Raspberry Pi, dongles USB y sondas domóticas.',
+				nl: 'Vergelijk officiële en budgetvoedingen voor Raspberry Pi, USB-dongles en smart-home-sensoren.',
 			},
 		}),
 		pick('coverageSimulator', {
@@ -110,12 +113,12 @@ function toolsFor(lang) {
 			es: 'Simulador cobertura Zigbee',
 			nl: 'Zigbee-dekking (EN tool)',
 			desc: {
-				fr: 'Estimez les relais selon la surface et les murs.',
-				en: 'Estimate repeaters from floor plan and walls.',
-				de: 'Repeater nach Fläche und Wänden schätzen.',
-				it: 'Stima ripetitori da pianta e muri.',
-				es: 'Estima repetidores según planta y muros.',
-				nl: 'Schat repeaters (Engels).',
+				fr: 'Estimez le nombre de relais Zigbee nécessaires selon la surface de votre logement et l’épaisseur des murs.',
+				en: 'Estimate how many Zigbee repeaters you need from your floor area and wall types.',
+				de: 'Schätzen Sie die nötige Anzahl an Zigbee-Repeatern anhand der Wohnfläche und der Wände.',
+				it: 'Stimate quanti ripetitori Zigbee servono in base alla superficie dell’abitazione e ai muri.',
+				es: 'Estime cuántos repetidores Zigbee necesita según la superficie de la vivienda y los muros.',
+				nl: 'Schat hoeveel Zigbee-repeaters u nodig hebt op basis van de woonoppervlakte en de muren.',
 			},
 		}),
 		pick('esp32BomGenerator', {
@@ -126,12 +129,12 @@ function toolsFor(lang) {
 			es: 'Generador BOM ESP32',
 			nl: 'ESP32 BOM (EN)',
 			desc: {
-				fr: 'Liste de courses pour un projet ESPHome.',
-				en: 'Shopping list for an ESPHome build.',
-				de: 'Einkaufsliste für ESPHome.',
-				it: 'Lista componenti ESPHome.',
-				es: 'Lista de compra ESPHome.',
-				nl: 'Boodschappenlijst ESPHome.',
+				fr: 'Générez une liste d’achats complète pour monter un capteur ou un actionneur ESPHome.',
+				en: 'Generate a full shopping list to build an ESPHome sensor or actuator.',
+				de: 'Erstellen Sie eine vollständige Einkaufsliste für einen ESPHome-Sensor oder -Aktor.',
+				it: 'Generate una lista della spesa completa per costruire un sensore o attuatore ESPHome.',
+				es: 'Genere una lista de la compra completa para montar un sensor o actuador ESPHome.',
+				nl: 'Genereer een volledige boodschappenlijst om een ESPHome-sensor of -actuator te bouwen.',
 			},
 		}),
 	].filter(Boolean);
@@ -141,17 +144,17 @@ function toolsFor(lang) {
 			{
 				href: '/domotique/configurateur-projet-domotique/',
 				label: 'Catalogue de 100 projets',
-				desc: 'Garage, volets, éclairage, chauffage : fiches avec schémas, budget et tutoriel.',
+				desc: 'Parcourez des fiches de projets avec schémas, budget indicatif et tutoriel pas à pas pour garage, volets, éclairage ou chauffage.',
 			},
 			{
 				href: '/domotique/diagnostic-par-symptome/',
 				label: 'Diagnostic par symptôme',
-				desc: 'Déconnexions, latence, appairage : arbre interactif par marque.',
+				desc: 'Identifiez la cause d’une déconnexion, d’une latence ou d’un échec d’appairage grâce à un arbre de questions par marque.',
 			},
 			{
 				href: '/domotique/tableau-raspberry-hat/',
 				label: 'Raspberry Pi et HAT',
-				desc: 'Pi 3, 4, 5, Zero 2 W : GPIO, dongles, alimentation.',
+				desc: 'Comparez les Raspberry Pi 3, 4, 5 et Zero 2 W pour la domotique, avec GPIO, dongles USB et alimentation adaptée.',
 			},
 		);
 	}
@@ -161,60 +164,60 @@ function toolsFor(lang) {
 
 /** @param {string} lang */
 function rubricsFor(lang) {
-	const rubPath = SECTION_INDEX_PATHS.rubrique[lang] || SECTION_INDEX_PATHS.rubrique.en;
-	const espPath = SECTION_INDEX_PATHS['esp32-projects'][lang] || SECTION_INDEX_PATHS['esp32-projects'].en;
+	const rubPath = SECTION_INDEX_PATHS.rubrique[lang];
+	const espPath = SECTION_INDEX_PATHS['esp32-projects'][lang];
 	const rubrics = {
 		fr: [
 			{
 				href: '/domotique/rubrique/debuter/',
 				label: 'Débuter',
-				desc: 'Protocoles, budget et les premiers achats expliqués sans jargon.',
+				desc: 'Découvrez comment choisir un protocole, fixer un budget et acheter vos premiers équipements sans jargon technique.',
 			},
 			{
 				href: '/domotique/rubrique/home-assistant/',
 				label: 'Home Assistant',
-				desc: 'Installation, Zigbee et automatisations pour faire tourner votre box chez vous.',
+				desc: 'Suivez nos guides pour installer Home Assistant, ajouter Zigbee et créer des automatisations qui restent chez vous.',
 			},
-			{ href: rubPath, label: 'Toutes les rubriques', desc: 'ESP32, guides d’achat et robots aspirateurs en un seul endroit.' },
-			{ href: espPath, label: 'Projets ESP32', desc: 'Tutoriels ESPHome et branchement dans Home Assistant.' },
+			{ href: rubPath, label: 'Toutes les rubriques', desc: 'Parcourez ESP32, guides d’achat et robots aspirateurs depuis un seul index.' },
+			{ href: espPath, label: 'Projets ESP32', desc: 'Réalisez des tutoriels ESPHome et reliez-les à Home Assistant.' },
 			{
 				href: '/domotique/rubrique/robots-aspirateurs/',
 				label: 'Robots aspirateurs',
-				desc: 'Comparatifs par budget et compatibilité avec Home Assistant.',
+				desc: 'Comparez les aspirateurs par budget et vérifiez leur compatibilité avec Home Assistant.',
 			},
 		],
 		en: [
 			{
 				href: '/en/smart-home/getting-started/',
 				label: 'Getting started',
-				desc: 'Pick a protocol, plan a weekend install and avoid duplicate apps.',
+				desc: 'Learn how to pick a protocol, plan a weekend install and avoid juggling duplicate apps.',
 			},
 			{
 				href: '/en/smart-home/home-assistant/',
 				label: 'Home Assistant',
-				desc: 'Hub setup, Zigbee coordinators and automations that stay on your LAN.',
+				desc: 'Follow our guides to set up Home Assistant, add Zigbee coordinators and build automations on your LAN.',
 			},
-			{ href: rubPath, label: 'All topics', desc: 'Browse every smart-home topic we publish.' },
-			{ href: espPath, label: 'ESP32 projects', desc: 'ESPHome builds wired into Home Assistant.' },
-			{ href: '/en/smart-home/buying-guides/', label: 'Buying guides', desc: 'Dongles, smart plugs and hubs compared.' },
+			{ href: rubPath, label: 'All topics', desc: 'Browse every smart-home topic we publish from a single index.' },
+			{ href: espPath, label: 'ESP32 projects', desc: 'Build ESPHome devices and wire them into Home Assistant.' },
+			{ href: '/en/smart-home/buying-guides/', label: 'Buying guides', desc: 'Compare dongles, smart plugs and hubs before you order.' },
 		],
 		de: [
 			{
 				href: '/de/smart-home/einstieg/',
 				label: 'Einstieg',
-				desc: 'Protokolle wählen und einen realistischen Wochenend-Plan fahren.',
+				desc: 'Wählen Sie ein Funkprotokoll und planen Sie einen realistischen Smart-Home-Einstieg fürs Wochenende.',
 			},
 			{
 				href: '/de/smart-home/home-assistant-raspberry-pi-5-installation/',
 				label: 'Home Assistant installieren',
-				desc: 'Schritt-für-Schritt auf dem Raspberry Pi 5 mit Zigbee.',
+				desc: 'Installieren Sie Home Assistant Schritt für Schritt auf dem Raspberry Pi 5 und schließen Sie Zigbee an.',
 			},
-			{ href: rubPath, label: 'Alle Themen', desc: 'Alle Smart-Home-Rubriken auf einen Blick.' },
-			{ href: espPath, label: 'ESP32-Projekte', desc: 'ESPHome-Sensoren und Aktoren einbinden.' },
+			{ href: rubPath, label: 'Alle Themen', desc: 'Stöbern Sie in allen Smart-Home-Themen des Portals über einen Index.' },
+			{ href: espPath, label: 'ESP32-Projekte', desc: 'Bauen Sie ESPHome-Geräte und binden Sie sie in Home Assistant ein.' },
 			{
 				href: '/de/smart-home/bester-zigbee-stick-home-assistant/',
 				label: 'Zigbee-Stick',
-				desc: 'Vergleich der USB-Koordinatoren für ZHA und Zigbee2MQTT.',
+				desc: 'Vergleichen Sie USB-Zigbee-Koordinatoren für ZHA und Zigbee2MQTT, bevor Sie bestellen.',
 			},
 		],
 		it: [
@@ -256,20 +259,22 @@ function rubricsFor(lang) {
 			},
 		],
 		nl: [
-			{ href: rubPath, label: 'Thema’s', desc: 'Alle smart-home-onderwerpen op de site.' },
-			{ href: espPath, label: 'ESP32-projecten', desc: 'ESPHome-tutorials (Engels) met HA-koppeling.' },
+			{ href: rubPath, label: 'Thema’s', desc: 'Blader door alle smart-home-onderwerpen op de site via één overzichtspagina.' },
+			{ href: espPath, label: 'ESP32-projecten', desc: 'Volg ESP32-projecten en koppel ze aan Home Assistant.' },
 			{
 				href: '/nl/smart-home/topics/',
 				label: 'Onderwerpen smart home',
-				desc: 'Themagidsen en vergelijkingen voor Nederland en België.',
+				desc: 'Vind themagidsen en vergelijkingen die passen bij Nederland en België.',
 			},
 		],
 	};
 
-	return dedupeLinks(rubrics[lang] || rubrics.en);
+	const list = rubrics[lang];
+	if (!list?.length) return [];
+	return dedupeLinks(list.filter((r) => r?.href));
 }
 
-const PROTOCOL_COVER_NEUTRAL = '/images/blog-thumbnails/protocoles-domotique-zigbee-wifi-thread-matter.webp';
+const READ_ALSO_PROTOCOL_COVER = '/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp';
 
 /** @deprecated Guides fournis par hubGuides.mjs dans DomotiqueHubPage. */
 function staticGuideCardsFor(lang) {
@@ -476,7 +481,7 @@ function readAlsoFor(lang) {
 			{
 				title: 'Protocoles 2027',
 				href: '/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/',
-				image: PROTOCOL_COVER_NEUTRAL,
+				image: READ_ALSO_PROTOCOL_COVER,
 				text: 'Zigbee, Matter, Thread et Wi‑Fi : lequel choisir maintenant.',
 			},
 		],
@@ -496,7 +501,7 @@ function readAlsoFor(lang) {
 			{
 				title: 'Protocols in 2027',
 				href: '/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/',
-				image: PROTOCOL_COVER_NEUTRAL,
+				image: READ_ALSO_PROTOCOL_COVER,
 				text: 'Compare Zigbee, Matter, Thread and Wi‑Fi before you buy in bulk.',
 			},
 		],
@@ -516,7 +521,7 @@ function readAlsoFor(lang) {
 			{
 				title: 'Protokolle 2027',
 				href: '/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/',
-				image: PROTOCOL_COVER_NEUTRAL,
+				image: READ_ALSO_PROTOCOL_COVER,
 				text: 'Zigbee, Matter, Thread und WLAN vor dem Einkauf vergleichen.',
 			},
 		],
@@ -536,7 +541,7 @@ function readAlsoFor(lang) {
 			{
 				title: 'Protocolli nel 2027',
 				href: '/it/domotica/matter-thread-zigbee-wifi-quale-protocollo-2027/',
-				image: PROTOCOL_COVER_NEUTRAL,
+				image: READ_ALSO_PROTOCOL_COVER,
 				text: 'Confronta Zigbee, Matter, Thread e Wi‑Fi prima di acquistare.',
 			},
 		],
@@ -556,32 +561,32 @@ function readAlsoFor(lang) {
 			{
 				title: 'Protocolos en 2027',
 				href: '/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/',
-				image: PROTOCOL_COVER_NEUTRAL,
+				image: READ_ALSO_PROTOCOL_COVER,
 				text: 'Compara Zigbee, Matter, Thread y Wi‑Fi antes de comprar.',
 			},
 		],
 		nl: [
 			{
-				title: 'Startgids smart home (Engels)',
-				href: '/en/smart-home/getting-started/',
-				image: '/images/products/home-assistant-green.webp',
-				text: 'Uitgebreid stappenplan voor je eerste kamer — Engelse gids, type F-stekkers.',
+				title: 'Zigbee-bereik testen met Homey Pro',
+				href: '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/',
+				image: READ_ALSO_PROTOCOL_COVER,
+				text: 'Meet het Zigbee-signaal in huis met de ESP32-C6 en Homey Pro Mini.',
 			},
 			{
-				title: 'Home Assistant op Pi 5 (Engels)',
-				href: '/en/smart-home/install-home-assistant-raspberry-pi-5/',
-				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
-				text: 'Korte installatiegids in het Engels.',
+				title: 'Heatzy Pilote op stuurdraad aansluiten',
+				href: '/nl/smart-home/heatzy-pilote-installeren-stuurdraad-radiator/',
+				image: '/images/domotique/heatzy-pilote/heatzy-pilote-og.webp',
+				text: 'Sluit een slimme thermostaatknop aan op de bestaande radiator zonder de verwarming te vervangen.',
 			},
 			{
-				title: 'Protocollen 2027 (Engels)',
-				href: '/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/',
-				image: PROTOCOL_COVER_NEUTRAL,
-				text: 'Vergelijk Zigbee, Matter, Thread en Wi‑Fi voordat je in bulk koopt.',
+				title: 'Heatzy Pilote versus Pilote Pro',
+				href: '/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
+				image: '/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp',
+				text: 'Vergelijk beide modellen voordat u een slimme radiatorregeling bestelt.',
 			},
 		],
 	};
-	return map[lang] || map.en;
+	return map[lang] || [];
 }
 
 /** Évite les doublons entre outils, rubriques et guides. */

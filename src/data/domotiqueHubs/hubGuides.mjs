@@ -1,11 +1,11 @@
 /**
- * Cartes « guides publiés » du hub : paires i18n + collection domotique FR.
- * Titres/descriptions lus sur la page dans la langue cible (fichier source).
+ * Cartes « guides publiés » du hub : paires i18n + domotiqueI18n, métadonnées et couvertures par langue.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
+import { existsSync } from 'node:fs';
 import { DOMOTIQUE_SLUGS, domotiquePath, frDomotiquePath } from '../../lib/domotiqueI18n.mjs';
 import { LANG_PAIRS, expandLangPair } from '../../lib/i18n.mjs';
 import { titleFromSource } from '../../lib/maillagePageTitles.mjs';
@@ -55,7 +55,7 @@ function isPublishedFrGuide(pathFr) {
 	if (!p.startsWith('/domotique/')) return false;
 	if (REDIRECT_FROM.has(p)) return false;
 	for (const blocked of FR_BLOCKLIST) {
-		if (p === blocked || p.startsWith(blocked) && blocked !== '/domotique/') return false;
+		if (p === blocked || (p.startsWith(blocked) && blocked !== '/domotique/')) return false;
 	}
 	if (p === '/domotique/') return false;
 	return true;
@@ -64,8 +64,7 @@ function isPublishedFrGuide(pathFr) {
 /** @param {Record<string, string>} pair @param {string} lang */
 function hrefForLang(pair, lang) {
 	const ex = expandLangPair(pair);
-	if (lang === 'fr') return ex.fr;
-	if (lang === 'nl') return ex.nl || ex.en || ex.de || null;
+	if (lang === 'fr') return ex.fr || null;
 	return ex[lang] || null;
 }
 
@@ -87,11 +86,79 @@ function resolveSourceFile(href) {
 	return null;
 }
 
+/** Vignettes avec texte incrusté (titres générés) — on évite sur le hub. */
+function isIncrustedTextCover(pathStr) {
+	if (!pathStr || typeof pathStr !== 'string') return true;
+	const bare = pathStr.split('?')[0];
+	if (!bare.startsWith('/images/')) return true;
+	if (bare.includes('/images/blog-thumbnails/')) return true;
+	if (bare.includes('domotique-hub.png')) return true;
+	return false;
+}
+
+function publicImageOk(pathStr) {
+	if (!pathStr || typeof pathStr !== 'string') return false;
+	const bare = pathStr.split('?')[0];
+	if (!bare.startsWith('/')) return false;
+	return existsSync(path.join(ROOT, 'public', bare.replace(/^\//, '')));
+}
+
+/** @param {string | undefined} rawPath */
+function normalizeCoverPath(rawPath) {
+	if (!rawPath || typeof rawPath !== 'string') return null;
+	const trimmed = rawPath.trim();
+	if (!trimmed.startsWith('/')) return null;
+	const bare = trimmed.split('?')[0];
+	if (isIncrustedTextCover(bare)) return null;
+	if (!publicImageOk(bare)) return null;
+	return bare;
+}
+
+/** @param {string | null | undefined} filePath */
+function heroFromFile(filePath) {
+	if (!filePath) return null;
+	const raw = fs.readFileSync(filePath, 'utf8');
+	if (filePath.endsWith('.mdx') || filePath.endsWith('.md')) {
+		try {
+			const fm = matter(raw);
+			for (const key of ['heroImage', 'image', 'ogImage', 'thumbnail', 'cover']) {
+				const cover = normalizeCoverPath(fm.data?.[key]);
+				if (cover) return cover;
+			}
+		} catch {
+			/* ignore */
+		}
+	}
+	return null;
+}
+
+/**
+ * @param {string} href
+ * @param {string} frHref
+ * @param {import('astro:content').CollectionEntry<'domotique'>['data'] | undefined} frCol
+ */
+export function hubGuideCoverFor(href, frHref, frCol) {
+	const local = heroFromFile(resolveSourceFile(href));
+	if (local) return local;
+	const frFile = heroFromFile(resolveSourceFile(frHref));
+	if (frFile) return frFile;
+	if (frCol?.heroImage) {
+		const fromCol = normalizeCoverPath(String(frCol.heroImage));
+		if (fromCol) return fromCol;
+	}
+	if (frCol?.image) {
+		const fromCol = normalizeCoverPath(String(frCol.image));
+		if (fromCol) return fromCol;
+	}
+	return null;
+}
+
 /**
  * @param {string} href
  * @param {import('astro:content').CollectionEntry<'domotique'>['data'] | undefined} frCol
+ * @param {boolean} isFrDomotiqueContent
  */
-function metaForPage(href, frCol) {
+function metaForPage(href, frCol, isFrDomotiqueContent) {
 	const file = resolveSourceFile(href);
 	let title = '';
 	let desc = '';
@@ -107,20 +174,22 @@ function metaForPage(href, frCol) {
 				else if (fm.data?.updatedDate) pubDate = new Date(fm.data.updatedDate);
 				else if (fm.data?.updated) pubDate = new Date(fm.data.updated);
 			} catch {
-				/* frontmatter optionnel sur certains brouillons */
+				/* frontmatter optionnel */
 			}
 		}
 	}
-	if (href.startsWith('/domotique/') && frCol) {
+	if (isFrDomotiqueContent && frCol) {
 		title = frCol.title;
 		desc = frCol.description || desc;
 		pubDate = frCol.pubDate;
 	}
-	return { title: title.trim(), desc, pubDate };
+	return { title: title.trim(), desc: desc.trim(), pubDate };
 }
 
-/** @param {import('astro:content').CollectionEntry<'domotique'>[]} collectionPosts @param {string} lang @param {Set<string>} excludeHrefs @param {number} limit */
-export function hubGuideCardsForLang(collectionPosts, lang, excludeHrefs, limit = 12) {
+const MAX_GUIDES = 9;
+
+/** @param {import('astro:content').CollectionEntry<'domotique'>[]} collectionPosts @param {string} lang @param {Set<string>} excludeHrefs @param {number} [limit] */
+export function hubGuideCardsForLang(collectionPosts, lang, excludeHrefs, limit = MAX_GUIDES) {
 	/** @type {Map<string, import('astro:content').CollectionEntry<'domotique'>['data']>} */
 	const byFrSlug = new Map();
 	for (const post of collectionPosts) {
@@ -128,53 +197,56 @@ export function hubGuideCardsForLang(collectionPosts, lang, excludeHrefs, limit 
 	}
 
 	const seenFr = new Set();
-	/** @type {Array<{href: string, label: string, desc?: string, pubDate: Date}>} */
+	/** @type {Array<{href: string, label: string, desc: string, pubDate: Date, image: string | null}>} */
 	const rows = [];
+
+	const pushRow = (frHref, href) => {
+		const h = normHref(href);
+		const fr = normHref(frHref);
+		if (excludeHrefs.has(h)) return;
+		const frSlug = fr.replace(/^\/domotique\/|\/$/g, '');
+		const frCol = byFrSlug.get(frSlug);
+		const isFrContent = h.startsWith('/domotique/');
+		const meta = metaForPage(h, frCol, isFrContent);
+		if (!meta.title || !meta.desc) return;
+		const image = hubGuideCoverFor(h, fr, frCol);
+		if (!image) return;
+		const pubDate = frCol?.pubDate ? safePubDate(frCol.pubDate) : safePubDate(meta.pubDate);
+		rows.push({ href: h, label: meta.title, desc: meta.desc, pubDate, image });
+	};
 
 	for (const pair of LANG_PAIRS) {
 		if (!pair?.fr || !isPublishedFrGuide(pair.fr)) continue;
 		const fr = normHref(pair.fr);
 		if (seenFr.has(fr)) continue;
 		seenFr.add(fr);
-
 		const href = hrefForLang(pair, lang);
 		if (!href) continue;
-		const h = normHref(href);
-		if (excludeHrefs.has(h)) continue;
-
-		const frSlug = fr.replace(/^\/domotique\/|\/$/g, '');
-		const frCol = byFrSlug.get(frSlug);
-		const meta = metaForPage(h, frCol);
-		if (!meta.title) continue;
-		const pubDate = frCol?.pubDate ? safePubDate(frCol.pubDate) : safePubDate(meta.pubDate);
-		rows.push({ href: h, label: meta.title, desc: meta.desc || undefined, pubDate });
+		pushRow(fr, href);
 	}
 
 	for (const frSlug of Object.keys(DOMOTIQUE_SLUGS)) {
 		const fr = frDomotiquePath(frSlug);
 		if (seenFr.has(fr) || !isPublishedFrGuide(fr)) continue;
-		const href =
-			lang === 'fr' ? fr : domotiquePath(lang, frSlug) || domotiquePath('en', frSlug) || null;
+		const href = lang === 'fr' ? fr : domotiquePath(lang, frSlug);
 		if (!href) continue;
 		seenFr.add(fr);
-		const h = normHref(href);
-		if (excludeHrefs.has(h)) continue;
-		const frCol = byFrSlug.get(frSlug);
-		const meta = metaForPage(h, frCol);
-		if (!meta.title) continue;
-		const pubDate = frCol?.pubDate ? safePubDate(frCol.pubDate) : safePubDate(meta.pubDate);
-		rows.push({ href: h, label: meta.title, desc: meta.desc || undefined, pubDate });
+		pushRow(fr, href);
 	}
 
 	if (lang === 'fr') {
 		for (const [slug, data] of byFrSlug) {
 			const h = `/domotique/${slug}/`;
 			if (seenFr.has(h) || excludeHrefs.has(h) || !isPublishedFrGuide(h)) continue;
+			if (!data.title || !data.description) continue;
+			const image = hubGuideCoverFor(h, h, data);
+			if (!image) continue;
 			rows.push({
 				href: h,
 				label: data.title,
-				desc: data.description,
+				desc: String(data.description).trim(),
 				pubDate: safePubDate(data.pubDate),
+				image,
 			});
 		}
 	}
@@ -184,43 +256,17 @@ export function hubGuideCardsForLang(collectionPosts, lang, excludeHrefs, limit 
 			b.pubDate.getTime() - a.pubDate.getTime() ||
 			a.label.localeCompare(b.label, lang === 'fr' ? 'fr' : 'en'),
 	);
-	const out = rows.slice(0, limit);
-	return out.map(({ href, label, desc }) => ({ href, label, desc }));
-}
 
-/** Secours si aucune paire ne matche (ne doit pas arriver en prod). */
-export function fallbackHubGuideCards(lang) {
-	const fallbacks = {
-		fr: [
-			{ href: '/domotique/debuter-domotique-par-ou-commencer/', label: 'Par où commencer en domotique' },
-			{ href: '/domotique/meilleur-dongle-zigbee-home-assistant/', label: 'Meilleur dongle Zigbee' },
-			{ href: '/domotique/home-assistant-green-vs-raspberry-pi-5/', label: 'Home Assistant Green vs Raspberry Pi 5' },
-		],
-		en: [
-			{ href: '/en/smart-home/getting-started/', label: 'Smart home for beginners' },
-			{ href: '/en/smart-home/best-zigbee-dongle-home-assistant/', label: 'Best Zigbee dongle' },
-			{ href: '/en/smart-home/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Raspberry Pi 5' },
-		],
-		de: [
-			{ href: '/de/smart-home/einstieg/', label: 'Smart Home für Einsteiger' },
-			{ href: '/de/smart-home/bester-zigbee-stick-home-assistant/', label: 'Zigbee-Stick Vergleich' },
-			{ href: '/de/smart-home/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
-		],
-		it: [
-			{ href: '/it/domotica/come-iniziare/', label: 'Domotica per principianti' },
-			{ href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/', label: 'Chiavetta Zigbee' },
-			{ href: '/it/domotica/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
-		],
-		es: [
-			{ href: '/es/domotica/como-empezar/', label: 'Domótica para principiantes' },
-			{ href: '/es/domotica/mejor-dongle-zigbee-home-assistant/', label: 'Dongle Zigbee' },
-			{ href: '/es/domotica/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
-		],
-		nl: [
-			{ href: '/nl/smart-home/topics/', label: 'Smart-home onderwerpen' },
-			{ href: '/en/smart-home/getting-started/', label: 'Startgids smart home', desc: 'Uitgebreide gids in het Engels (type F-stekkers).' },
-			{ href: '/en/smart-home/best-zigbee-dongle-home-assistant/', label: 'Zigbee-dongle vergelijken', desc: 'Vergelijking in het Engels.' },
-		],
-	};
-	return fallbacks[lang] || fallbacks.en;
+	const seenCovers = new Set();
+	/** @type {typeof rows} */
+	const unique = [];
+	for (const row of rows) {
+		const key = row.image;
+		if (seenCovers.has(key)) continue;
+		seenCovers.add(key);
+		unique.push(row);
+		if (unique.length >= Math.min(limit, MAX_GUIDES)) break;
+	}
+
+	return unique.map(({ href, label, desc, image }) => ({ href, label, desc, image }));
 }

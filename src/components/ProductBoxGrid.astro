@@ -5,15 +5,25 @@ interface Props {
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 	count?: number;
 	title?: string;
+	/** Ne pas afficher le titre « À acheter à part » autour de la grille. */
+	skipBuySeparately?: boolean;
 }
 
-const { lang = 'fr', count = 3, title } = Astro.props;
+const { lang = 'fr', count = 3, title, skipBuySeparately = false } = Astro.props;
 const n = Math.min(Math.max(count, 1), 7);
 ---
-<BuySeparately lang={lang} title={title}>
+{skipBuySeparately ? (
 	<div class="rx rxm-prods">
 		<div class:list={['cmp', 'rx-picks', `rxm-n${n}`]}>
 			<slot />
 		</div>
 	</div>
-</BuySeparately>
+) : (
+	<BuySeparately lang={lang} title={title}>
+		<div class="rx rxm-prods">
+			<div class:list={['cmp', 'rx-picks', `rxm-n${n}`]}>
+				<slot />
+			</div>
+		</div>
+	</BuySeparately>
+)}
