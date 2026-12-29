@@ -96,6 +96,13 @@ export const DOMOTIQUE_SLUGS = {
 		it: 'sensore-temperatura-zigbee',
 		es: 'sensor-temperatura-zigbee',
 	},
+	'raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt': {
+		en: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
+		de: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
+		it: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
+		es: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
+		nl: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
+	},
 	'home-assistant-raspberry-pi-5-installation': {
 		en: 'install-home-assistant-raspberry-pi-5',
 		de: 'home-assistant-raspberry-pi-5-installation',

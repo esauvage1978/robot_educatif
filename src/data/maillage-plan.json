@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1306,
+  "pageCount": 1307,
   "outbound": {
     "/about/": [
       {
@@ -13828,16 +13828,16 @@
     ],
     "/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/": [
       {
-        "href": "/quel-robot-acheter-enfant-6-ans-guide-achat/",
-        "title": "Quel robot acheter pour un enfant de 6 ans ? Guide cadeaux Noël 2026"
-      },
-      {
         "href": "/kit-raspberry-pi-5-complet/",
         "title": "Kit Raspberry Pi 5 complet : quel kit choisir en 2026 ?"
       },
       {
         "href": "/domotique/bases-cablage-esp32-gpio/",
         "title": "Câblage ESP32 : GPIO, 3,3 V et pull-up"
+      },
+      {
+        "href": "/programmation/carnet-todo/",
+        "title": "Carnet Todo"
       }
     ],
     "/equipement-robotique-locataire/": [
@@ -14760,8 +14760,8 @@
         "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
-        "href": "/python-environnement-developpement/",
-        "title": "Python : environnement de développement (Win, Mac, Linux)"
+        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
       }
     ],
     "/python-boucles-for-while/": [
@@ -15292,8 +15292,8 @@
         "title": "Homey — Cloud Bridge disconnected / ETIMEDOUT"
       },
       {
-        "href": "/about/",
-        "title": "About"
+        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
       }
     ],
     "/quel-robot-acheter-enfant-7-ans-guide-achat/": [
@@ -15456,12 +15456,12 @@
         "title": "Configurateur Projet Domotique"
       },
       {
-        "href": "/domotique/rubrique/robots-aspirateurs/",
-        "title": "Robots Aspirateurs"
+        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
       },
       {
-        "href": "/domotique/code-erreur/shelly-pro-3em-negative-power/",
-        "title": "Shelly Pro 3EM — puissance négative (CT)"
+        "href": "/domotique/rubrique/robots-aspirateurs/",
+        "title": "Robots Aspirateurs"
       }
     ],
     "/robot-educatif-codey-rocky-makeblock/": [
@@ -15960,12 +15960,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/projets-esp32-domotique/",
-        "title": "Projets ESP32 pour la domotique avec ESPHome (2026)"
+        "href": "/domotique/code-erreur/sonoff-zbmini-l2-led-blink/",
+        "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
       },
       {
-        "href": "/domotique/code-erreur/aqara-thermostat-calibration/",
-        "title": "Aqara T1 — écart de température / vanne qui claque"
+        "href": "/domotique/projets-esp32-domotique/",
+        "title": "Projets ESP32 pour la domotique avec ESPHome (2026)"
       }
     ],
     "/domotique/esp32-esphome-capteur-temperature/": [
@@ -16184,12 +16184,12 @@
         "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
       },
       {
-        "href": "/domotique/code-erreur/roborock-error-4-dust/",
-        "title": "Roborock / Dreame — Error 4 (bac poussière / filtre)"
+        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
       },
       {
-        "href": "/domotique/code-erreur/shelly-wifi-24/",
-        "title": "Shelly — ne se connecte pas au Wi-Fi (5 GHz / mot de passe)"
+        "href": "/domotique/code-erreur/roborock-error-4-dust/",
+        "title": "Roborock / Dreame — Error 4 (bac poussière / filtre)"
       }
     ],
     "/domotique/meilleur-dongle-zigbee-home-assistant/": [
@@ -16282,12 +16282,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/code-erreur/shelly-plus-2pm-cover-calibration/",
-        "title": "Shelly Plus 2PM — erreur calibration volet (fins de course)"
+        "href": "/domotique/code-erreur/sonoff-zbmini-l2-led-blink/",
+        "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
       },
       {
-        "href": "/domotique/code-erreur/mbot-motor-reverse/",
-        "title": "mBot — moteur qui tourne à l’envers"
+        "href": "/domotique/code-erreur/shelly-plus-2pm-cover-calibration/",
+        "title": "Shelly Plus 2PM — erreur calibration volet (fins de course)"
       }
     ],
     "/domotique/prise-connectee-zigbee-home-assistant/": [
@@ -16358,6 +16358,20 @@
       {
         "href": "/domotique/home-assistant-zigbee2mqtt-ou-zha/",
         "title": "Zigbee2MQTT ou ZHA : lequel choisir pour Home Assistant ?"
+      }
+    ],
+    "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/quel-robot-acheter-enfant-6-ans-guide-achat/",
+        "title": "Quel robot acheter pour un enfant de 6 ans ? Guide cadeaux Noël 2026"
+      },
+      {
+        "href": "/domotique/code-erreur/mbot-com-port-missing/",
+        "title": "mBlock — port COM invisible (Windows / macOS)"
+      },
+      {
+        "href": "/domotique/secours-electrique-home-assistant-onduleur-station/",
+        "title": "Secours électrique Home Assistant : onduleur, station, autonomie et arrêt propre"
       }
     ],
     "/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/": [
@@ -29550,7 +29564,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1915,
+    "pagesWithSupplement": 1916,
     "b09InKnown": 72
   }
 }

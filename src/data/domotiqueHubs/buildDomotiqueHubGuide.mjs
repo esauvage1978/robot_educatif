@@ -295,6 +295,10 @@ function staticGuideCardsFor(lang) {
 				sections: [
 					{ href: '/domotique/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Raspberry Pi 5' },
 					{ href: '/domotique/home-assistant-raspberry-pi-5-installation/', label: 'Installer Home Assistant sur Pi 5' },
+					{
+						href: '/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/',
+						label: 'Pi 5 + NVMe : Docker HA & Zigbee2MQTT',
+					},
 					{ href: '/domotique/meilleur-dongle-zigbee-home-assistant/', label: 'Meilleur dongle Zigbee' },
 					{ href: '/domotique/home-assistant-zigbee2mqtt-ou-zha/', label: 'Zigbee2MQTT ou ZHA' },
 					{ href: '/domotique/test-homey-pro-mini-deballage-installation/', label: 'Test Homey Pro mini' },
@@ -333,6 +337,10 @@ function staticGuideCardsFor(lang) {
 				sections: [
 					{ href: '/en/smart-home/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
 					{ href: '/en/smart-home/install-home-assistant-raspberry-pi-5/', label: 'Install HA on Pi 5' },
+					{
+						href: '/en/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
+						label: 'Pi 5 + NVMe: Docker HA & Zigbee2MQTT',
+					},
 					{ href: '/en/smart-home/best-zigbee-dongle-home-assistant/', label: 'Best Zigbee dongle' },
 					{ href: '/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/', label: 'Zigbee2MQTT or ZHA' },
 				],
@@ -362,6 +370,10 @@ function staticGuideCardsFor(lang) {
 				sections: [
 					{ href: '/de/smart-home/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
 					{ href: '/de/smart-home/home-assistant-raspberry-pi-5-installation/', label: 'HA auf Pi 5' },
+					{
+						href: '/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
+						label: 'Pi 5 + NVMe: Docker HA & Zigbee2MQTT',
+					},
 					{ href: '/de/smart-home/bester-zigbee-stick-home-assistant/', label: 'Zigbee-Stick' },
 					{ href: '/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/', label: 'Zigbee2MQTT oder ZHA' },
 				],
@@ -391,6 +403,10 @@ function staticGuideCardsFor(lang) {
 				sections: [
 					{ href: '/it/domotica/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
 					{ href: '/it/domotica/installare-home-assistant-raspberry-pi-5/', label: 'Installare HA su Pi 5' },
+					{
+						href: '/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
+						label: 'Pi 5 + NVMe: Docker HA & Zigbee2MQTT',
+					},
 					{ href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/', label: 'Chiavetta Zigbee' },
 					{ href: '/it/domotica/zigbee2mqtt-o-zha-home-assistant/', label: 'Zigbee2MQTT o ZHA' },
 				],
@@ -420,6 +436,10 @@ function staticGuideCardsFor(lang) {
 				sections: [
 					{ href: '/es/domotica/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
 					{ href: '/es/domotica/instalar-home-assistant-raspberry-pi-5/', label: 'Instalar HA en Pi 5' },
+					{
+						href: '/es/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
+						label: 'Pi 5 + NVMe: Docker HA & Zigbee2MQTT',
+					},
 					{ href: '/es/domotica/mejor-dongle-zigbee-home-assistant/', label: 'Dongle Zigbee' },
 					{ href: '/es/domotica/zigbee2mqtt-o-zha-home-assistant/', label: 'Zigbee2MQTT o ZHA' },
 				],
@@ -436,10 +456,14 @@ function staticGuideCardsFor(lang) {
 		],
 		nl: [
 			{
-				title: 'Verder lezen (EN)',
+				title: 'Verder lezen',
 				sections: [
 					{ href: '/en/smart-home/getting-started/', label: 'Getting started' },
 					{ href: '/en/smart-home/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
+					{
+						href: '/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
+						label: 'Pi 5 + NVMe: Docker HA & Zigbee2MQTT',
+					},
 					{ href: '/en/smart-home/best-zigbee-dongle-home-assistant/', label: 'Zigbee dongle' },
 					{ href: '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/', label: 'Zigbee-bereiktester (ESP32-C6)' },
 				],

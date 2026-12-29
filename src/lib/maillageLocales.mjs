@@ -15,6 +15,8 @@ export const READ_ALSO_HEADING = {
 export const LANG_PREFIXES = new Set(['en', 'de', 'it', 'es', 'nl', 'uk', 'ca']);
 
 /** Pages exclues du maillage automatique (technique, légal interne). */
+import { NVME_PI5_ARTICLE_PATHS } from './nvmePi5ArticlePaths.mjs';
+
 export const MAILLAGE_EXCLUDE_PATHS = new Set([
 	'/404/',
 	'/404.html',
@@ -32,6 +34,7 @@ export const MAILLAGE_EXCLUDE_PATHS = new Set([
 	'/annoncer/',
 	'/politique-de-confidentialite/',
 	'/contact/',
+	...NVME_PI5_ARTICLE_PATHS,
 ]);
 
 const PARTNER_HUB_PREFIXES = [
