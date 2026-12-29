@@ -21,7 +21,22 @@ const productBySlug = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
 
 const failures = [];
 
+const FALLBACK_LANGS = ['de', 'es', 'it', 'nl'];
+const FALLBACK_FIELDS = ['title', 'symptoms', 'fix'];
+
 for (const entry of buildCatalogErrors()) {
+	for (const field of FALLBACK_FIELDS) {
+		const v = entry[field];
+		if (typeof v !== 'object') continue;
+		if (String(v.fr || '').trim() === String(v.en || '').trim()) continue;
+		for (const lang of FALLBACK_LANGS) {
+			if (String(v[lang] || '').trim() === String(v.en || '').trim()) {
+				failures.push(
+					`${entry.slug} [${lang}] repli anglais silencieux sur ${field} (fr≠en mais ${lang}===en)`,
+				);
+			}
+		}
+	}
 	for (const lang of LOCALES) {
 		for (const field of REQUIRED_FIELDS) {
 			const v = entry[field];

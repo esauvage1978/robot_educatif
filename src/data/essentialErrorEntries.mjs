@@ -1,8 +1,6 @@
 /** Codes d'erreur terrain manquants du hub (Zigbee, HA, ESPHome, Matter, marques FR). */
 
-function t(fr, en = fr) {
-	return { fr, en, uk: en, ca: en, de: en, it: en, es: en, nl: en };
-}
+import { errorEntryText as t } from './errorEntryText.mjs';
 
 function tools(label) {
 	return { fr: label, en: label, de: label, it: label, es: label, nl: label };
@@ -11,6 +9,10 @@ function tools(label) {
 const secteur230 = t(
 	'230 V / fil pilote : coupez le disjoncteur au tableau et vérifiez l’absence de tension avant de toucher les conducteurs. Chaudière : respectez la notice constructeur.',
 	'230 V / pilot wire: switch off the circuit breaker and prove dead before touching conductors. Boiler: follow manufacturer instructions.',
+	'230 V / Steuerleitung: Schalten Sie den Leitungsschutzschalter im Verteiler ab und prüfen Sie Spannungsfreiheit, bevor Sie Leiter berühren. Kessel: beachten Sie die Herstelleranleitung.',
+	'230 V / filo pilota: interrompete l’interruttore magnetotermico del quadro e verificate assenza di tensione prima di toccare i conduttori. Caldaia: rispettate il manuale del costruttore.',
+	'230 V / hilo piloto: corte el magnetotérmico del cuadro y compruebe ausencia de tensión antes de tocar los conductores. Caldera: respete las instrucciones del fabricante.',
+	'230 V / stuurlijn: schakel de automaat in de groepenkast uit en controleer spanningsvrijheid vóór u geleiders aanraakt. Ketel: volg de handleiding van de fabrikant.',
 );
 
 /** @type {import('./unifiedErrorCatalog.mjs').CatalogErrorEntry[]} */
@@ -30,14 +32,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Zigbee2MQTT — MAC_NO_ACK (code 233 / 0xE9)',
 			'Zigbee2MQTT — MAC_NO_ACK (code 233 / 0xE9)',
+			'Zigbee2MQTT — MAC_NO_ACK (Code 233 / 0xE9)',
+			'Zigbee2MQTT — MAC_NO_ACK (codice 233 / 0xE9)',
+			'Zigbee2MQTT — MAC_NO_ACK (código 233 / 0xE9)',
+			'Zigbee2MQTT — MAC_NO_ACK (code 233 / 0xE9)',
 		),
 		symptoms: t(
 			'Journal Z2M : « MAC transaction failed / MAC_NO_ACK » (souvent 0xE9 / **233**) pendant commande ou keep-alive ; entité **unavailable**, LQI &lt; 100 sur la carte réseau.',
 			'Z2M log: « MAC transaction failed / MAC_NO_ACK » (0xE9 / **233**) on command or keep-alive; entity **unavailable**, LQI &lt; 100 on the map.',
+			'Z2M-Log: « MAC transaction failed / MAC_NO_ACK » (0xE9 / **233**) bei Befehl oder Keep-alive; Entität **unavailable**, LQI &lt; 100 auf der Netzkarte.',
+			'Log Z2M: « MAC transaction failed / MAC_NO_ACK » (0xE9 / **233**) su comando o keep-alive; entità **unavailable**, LQI &lt; 100 sulla mappa di rete.',
+			'Registro Z2M: « MAC transaction failed / MAC_NO_ACK » (0xE9 / **233**) en comando o keep-alive; entidad **unavailable**, LQI &lt; 100 en el mapa de red.',
+			'Z2M-log: « MAC transaction failed / MAC_NO_ACK » (0xE9 / **233**) bij opdracht of keep-alive; entiteit **unavailable**, LQI &lt; 100 op het netwerkkaart.',
 		),
 		fix: t(
 			'1) Notez l’IEEE et l’heure exacte du 233. 2) Rapprochez l’appareil ou ajoutez un **routeur Zigbee sur secteur** (prise Sonoff/Aqara) sur le chemin. 3) `ping` capteur à pile : si ping échoue, réveillez (mouvement/porte) puis réessayez. 4) Canal Zigbee fixe (évitez 11 si Wi-Fi 2,4 GHz sur canal 1). 5) Supprimez l’appareil dans Z2M + reset usine, réappairez à 50 cm du dongle. 6) Mettez à jour firmware coordinateur (Ember sur Dongle-E).',
 			'1) Log IEEE and timestamp of 233. 2) Move device closer or add a **mains Zigbee router**. 3) Wake battery devices before commanding. 4) Fixed Zigbee channel away from busy 2.4 GHz Wi-Fi. 5) Remove in Z2M, factory reset, re-pair at 50 cm. 6) Update coordinator firmware (Ember on Dongle-E).',
+			'1) IEEE und genauen Zeitstempel von 233 notieren. 2) Gerät näher oder **Zigbee-Router am Netz** (Sonoff/Aqara-Steckdose) auf dem Pfad. 3) Batterie-Sensor `ping`: bei Fehlschlag wecken (Bewegung/Tür) und erneut versuchen. 4) Fester Zigbee-Kanal (Kanal 11 vermeiden, wenn WLAN 2,4 GHz auf Kanal 1). 5) Gerät in Z2M entfernen + Werksreset, neu koppeln in 50 cm Abstand zum Dongle. 6) Coordinator-Firmware aktualisieren (Ember auf Dongle-E).',
+			'1) Annotate IEEE e ora esatta del 233. 2) Avvicinate il dispositivo o aggiungete un **router Zigbee su rete** (presa Sonoff/Aqara) sul percorso. 3) `ping` sensore a batteria: se fallisce, svegliate (movimento/porta) e riprovate. 4) Canale Zigbee fisso (evitate 11 se Wi-Fi 2,4 GHz sul canale 1). 5) Rimuovete il dispositivo in Z2M + reset di fabbrica, riaccoppiate a 50 cm dal dongle. 6) Aggiornate firmware coordinatore (Ember su Dongle-E).',
+			'1) Anote IEEE y hora exacta del 233. 2) Acerque el dispositivo o añada un **router Zigbee en red** (enchufe Sonoff/Aqara) en la ruta. 3) `ping` en sensor a pilas: si falla, despierte (movimiento/puerta) y reintente. 4) Canal Zigbee fijo (evite 11 si Wi-Fi 2,4 GHz en canal 1). 5) Elimine el dispositivo en Z2M + reset de fábrica, reempareje a 50 cm del dongle. 6) Actualice firmware del coordinador (Ember en Dongle-E).',
+			'1) Noteer IEEE en exact tijdstip van 233. 2) Zet apparaat dichterbij of voeg een **netgevoede Zigbee-router** toe (Sonoff/Aqara-stekker) op het pad. 3) `ping` batterijsensor: bij mislukking wekken (beweging/deur) en opnieuw proberen. 4) Vast Zigbee-kanaal (vermijd 11 als Wi-Fi 2,4 GHz op kanaal 1). 5) Verwijder apparaat in Z2M + fabrieksreset, opnieuw koppelen op 50 cm van de dongle. 6) Werk coordinatorfirmware bij (Ember op Dongle-E).',
 		),
 	},
 	{
@@ -55,14 +69,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Zigbee2MQTT — NWK_TABLE_FULL (table réseau saturée)',
 			'Zigbee2MQTT — NWK_TABLE_FULL (network table full)',
+			'Zigbee2MQTT — NWK_TABLE_FULL (Netzwerktabelle voll)',
+			'Zigbee2MQTT — NWK_TABLE_FULL (tabella di rete satura)',
+			'Zigbee2MQTT — NWK_TABLE_FULL (tabla de red saturada)',
+			'Zigbee2MQTT — NWK_TABLE_FULL (netwerktabel vol)',
 		),
 		symptoms: t(
 			'Impossible d’appairer ou « NWK_TABLE_FULL » / « nwk table full » dans les logs ; coordinateur Ember/CC2652 avec &gt; 60–80 nœuds actifs.',
 			'Cannot pair; « NWK_TABLE_FULL » in logs; Ember/CC2652 coordinator with many active nodes.',
+			'Koppeln unmöglich oder « NWK_TABLE_FULL » / « nwk table full » in den Logs; Ember/CC2652-Coordinator mit &gt; 60–80 aktiven Knoten.',
+			'Impossibile accoppiare o « NWK_TABLE_FULL » / « nwk table full » nei log; coordinatore Ember/CC2652 con &gt; 60–80 nodi attivi.',
+			'No se puede emparejar o « NWK_TABLE_FULL » / « nwk table full » en los registros; coordinador Ember/CC2652 con &gt; 60–80 nodos activos.',
+			'Koppelen mislukt of « NWK_TABLE_FULL » / « nwk table full » in de logs; Ember/CC2652-coordinator met &gt; 60–80 actieve knopen.',
 		),
 		fix: t(
 			'1) Export backup Z2M. 2) Supprimez appareils **fantômes** (retirés physiquement). 3) Évitez double appairage (HA + Z2M sur même IEEE). 4) Passez coordinateur plus puissant (Sonoff-P, Tube-ZB) si &gt; 100 devices. 5) Dernier recours : créez un nouveau réseau Zigbee (tous les devices à réappairer — planifiez une maintenance).',
 			'1) Export Z2M backup. 2) Delete **ghost** devices. 3) No duplicate pairs on two coordinators. 4) Upgrade coordinator hardware if &gt; 100 devices. 5) Last resort: new Zigbee network (full re-pair — plan maintenance).',
+			'1) Z2M-Backup exportieren. 2) **Geister**-Geräte löschen (physisch entfernt). 3) Kein Doppel-Koppeln (HA + Z2M mit gleicher IEEE). 4) Stärkeren Coordinator (Sonoff-P, Tube-ZB) bei &gt; 100 Geräten. 5) Letzter Ausweg: neues Zigbee-Netz (alle Geräte neu koppeln — Wartungsfenster planen).',
+			'1) Esportate backup Z2M. 2) Eliminate dispositivi **fantasma** (rimossi fisicamente). 3) Evitate doppio accoppiamento (HA + Z2M sulla stessa IEEE). 4) Coordinatore più potente (Sonoff-P, Tube-ZB) se &gt; 100 device. 5) Ultima risorsa: nuova rete Zigbee (riaccoppiamento completo — pianificate manutenzione).',
+			'1) Exporte copia Z2M. 2) Elimine dispositivos **fantasma** (retirados físicamente). 3) Evite doble emparejamiento (HA + Z2M con la misma IEEE). 4) Coordinador más potente (Sonoff-P, Tube-ZB) si &gt; 100 dispositivos. 5) Último recurso: red Zigbee nueva (reemparejar todo — planifique mantenimiento).',
+			'1) Exporteer Z2M-back-up. 2) Verwijder **spook**-apparaten (fysiek weg). 3) Geen dubbele koppeling (HA + Z2M op dezelfde IEEE). 4) Krachtigere coordinator (Sonoff-P, Tube-ZB) bij &gt; 100 apparaten. 5) Laatste redmiddel: nieuw Zigbee-netwerk (alles opnieuw koppelen — plan onderhoud).',
 		),
 	},
 	{
@@ -80,14 +106,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Zigbee2MQTT — APS_NO_ACK (couche APS sans accusé)',
 			'Zigbee2MQTT — APS_NO_ACK (no APS acknowledgement)',
+			'Zigbee2MQTT — APS_NO_ACK (APS-Schicht ohne Bestätigung)',
+			'Zigbee2MQTT — APS_NO_ACK (livello APS senza conferma)',
+			'Zigbee2MQTT — APS_NO_ACK (capa APS sin acuse de recibo)',
+			'Zigbee2MQTT — APS_NO_ACK (APS-laag zonder bevestiging)',
 		),
 		symptoms: t(
 			'Commande ou lecture d’attribut échoue ; log `APS_NO_ACK` ou `Delivery failed` alors que le parent LQI semble correct.',
 			'Command or attribute read fails; `APS_NO_ACK` / `Delivery failed` despite moderate LQI.',
+			'Befehl oder Attribut-Lesen schlägt fehl; Log `APS_NO_ACK` oder `Delivery failed`, obwohl Parent-LQI korrekt wirkt.',
+			'Comando o lettura attributo fallisce; log `APS_NO_ACK` o `Delivery failed` nonostante LQI del parent corretto.',
+			'Comando o lectura de atributo falla; registro `APS_NO_ACK` o `Delivery failed` aunque el LQI del padre parezca correcto.',
+			'Opdracht of attribuutlezing mislukt; log `APS_NO_ACK` of `Delivery failed` terwijl parent-LQI redelijk lijkt.',
 		),
 		fix: t(
 			'1) Vérifiez parent LQI &gt; 120 sur la carte. 2) Retirez sources 2,4 GHz proches (micro-ondes, caméra Wi-Fi). 3) Forcer une nouvelle route : débranchez le parent actuel 2 min (si routeur sur secteur). 4) Réduisez le polling agressif (`debounce` / `reporting` minimal). 5) Réappairage près d’un routeur stable.',
 			'1) Parent LQI &gt; 120 on map. 2) Reduce 2.4 GHz interference. 3) Force reroute: power-cycle parent router 2 min. 4) Lower aggressive polling. 5) Re-pair near stable router.',
+			'1) Parent-LQI &gt; 120 auf der Karte prüfen. 2) Nahe 2,4-GHz-Quellen entfernen (Mikrowelle, WLAN-Kamera). 3) Neue Route erzwingen: Parent-Router 2 min vom Netz trennen (wenn netzversorgt). 4) Aggressives Polling reduzieren (`debounce` / minimales `reporting`). 5) Neu koppeln nahe stabilem Router.',
+			'1) Verificate parent LQI &gt; 120 sulla mappa. 2) Allontanate sorgenti 2,4 GHz (microonde, videocamera Wi-Fi). 3) Forzate nuovo percorso: staccate il parent 2 min (router su rete). 4) Riducete polling aggressivo (`debounce` / `reporting` minimo). 5) Riaccoppiate vicino a router stabile.',
+			'1) Compruebe LQI del padre &gt; 120 en el mapa. 2) Aleje fuentes 2,4 GHz (microondas, cámara Wi-Fi). 3) Fuerce nueva ruta: desenchufe el padre 2 min (router en red). 4) Reduzca sondeo agresivo (`debounce` / `reporting` mínimo). 5) Reempareje cerca de router estable.',
+			'1) Controleer parent-LQI &gt; 120 op de kaart. 2) Verwijder nabije 2,4-GHz-bronnen (magnetron, Wi-Fi-camera). 3) Forceer nieuwe route: parent-router 2 min van spanning (netgevoed). 4) Verminder agressieve polling (`debounce` / minimaal `reporting`). 5) Opnieuw koppelen bij stabiele router.',
 		),
 	},
 	{
@@ -105,14 +143,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Zigbee2MQTT — Data request failed (code 207)',
 			'Zigbee2MQTT — Data request failed (code 207)',
+			'Zigbee2MQTT — Data request failed (Code 207)',
+			'Zigbee2MQTT — Data request failed (codice 207)',
+			'Zigbee2MQTT — Data request failed (código 207)',
+			'Zigbee2MQTT — Data request failed (code 207)',
 		),
 		symptoms: t(
 			'Log récurrent `Data request failed (207)` sur capteur sur pile ; attributs figés, pas de mise à jour dans HA.',
 			'Repeating `Data request failed (207)` on battery sensor; stale attributes in HA.',
+			'Wiederkehrendes `Data request failed (207)` beim Batterie-Sensor; Attribute eingefroren, keine Aktualisierung in HA.',
+			'Log ricorrente `Data request failed (207)` su sensore a batteria; attributi bloccati, nessun aggiornamento in HA.',
+			'Registro recurrente `Data request failed (207)` en sensor a pilas; atributos congelados, sin actualización en HA.',
+			'Terugkerend `Data request failed (207)` op batterijsensor; attributen bevroren, geen update in HA.',
 		),
 		fix: t(
 			'1) Remplacez pile si &lt; 2,7 V (CR2032/AAA selon modèle). 2) Dans `configuration.yaml` Z2M : activez `availability` + `reporting` adapté au fabricant. 3) Réveillez le capteur avant lecture. 4) Éloignez de métal/boîtier Faraday. 5) Firmware device via OTA Z2M si disponible.',
 			'1) Replace battery if &lt; 2.7 V. 2) Enable `availability` + proper `reporting` in Z2M. 3) Wake device before reads. 4) Avoid metal shielding. 5) OTA device firmware if offered.',
+			'1) Batterie wechseln bei &lt; 2,7 V (CR2032/AAA je Modell). 2) In Z2M-`configuration.yaml`: `availability` + herstellerangepasstes `reporting` aktivieren. 3) Sensor vor dem Lesen wecken. 4) Von Metall/Faraday-Käfig fernhalten. 5) Geräte-Firmware per OTA in Z2M falls verfügbar.',
+			'1) Sostituite pila se &lt; 2,7 V (CR2032/AAA secondo modello). 2) In `configuration.yaml` Z2M: attivate `availability` + `reporting` adatto al produttore. 3) Svegliate il sensore prima della lettura. 4) Allontanate da metallo/gabbia di Faraday. 5) Firmware dispositivo via OTA Z2M se disponibile.',
+			'1) Cambie pila si &lt; 2,7 V (CR2032/AAA según modelo). 2) En `configuration.yaml` de Z2M: active `availability` + `reporting` del fabricante. 3) Despierte el sensor antes de leer. 4) Aleje de metal/jaula de Faraday. 5) Firmware del dispositivo por OTA en Z2M si está disponible.',
+			'1) Vervang batterij bij &lt; 2,7 V (CR2032/AAA per model). 2) In Z2M-`configuration.yaml`: schakel `availability` + passend `reporting` in. 3) Wek sensor vóór uitlezen. 4) Houd uit de buurt van metaal/Faraday-kooi. 5) Apparaatfirmware via OTA in Z2M indien beschikbaar.',
 		),
 	},
 	{
@@ -130,14 +180,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Interférences Wi-Fi 2,4 GHz ↔ Zigbee (canaux 11 / 15 / 20 / 25)',
 			'2.4 GHz Wi-Fi vs Zigbee interference (channels 11 / 15 / 20 / 25)',
+			'Störung WLAN 2,4 GHz ↔ Zigbee (Kanäle 11 / 15 / 20 / 25)',
+			'Interferenze Wi-Fi 2,4 GHz ↔ Zigbee (canali 11 / 15 / 20 / 25)',
+			'Interferencias Wi-Fi 2,4 GHz ↔ Zigbee (canales 11 / 15 / 20 / 25)',
+			'Interferentie Wi-Fi 2,4 GHz ↔ Zigbee (kanalen 11 / 15 / 20 / 25)',
 		),
 		symptoms: t(
 			'Pertes aléatoires, LQI qui chute le soir, appairages impossibles ; Wi-Fi sur canal 1–6 et Zigbee sur **11**, ou Wi-Fi canal 11 et Zigbee **11**.',
 			'Random drops, evening LQI dips, pairing fails; Wi-Fi on ch 1–6 with Zigbee **11**, or both on **11**.',
+			'Zufällige Ausfälle, abends sinkender LQI, Koppeln unmöglich; WLAN Kanal 1–6 und Zigbee auf **11**, oder beides auf **11**.',
+			'Perdite casuali, LQI che cala la sera, accoppiamenti impossibili; Wi-Fi su canale 1–6 e Zigbee su **11**, o entrambi su **11**.',
+			'Pérdidas aleatorias, LQI baja por la noche, emparejamientos imposibles; Wi-Fi en canal 1–6 y Zigbee en **11**, o ambos en **11**.',
+			'Willekeurige uitval, LQI ’s avonds lager, koppelen mislukt; Wi-Fi op kanaal 1–6 en Zigbee op **11**, of beide op **11**.',
 		),
 		fix: t(
 			'1) Cartographie : Wi-Fi (ex. Wifi Analyzer) + canal Zigbee (Z2M `network_key` / `channel` ou Hue Bridge). 2) Règle : Zigbee **15, 20 ou 25** si Wi-Fi utilise 1–6 ; Zigbee **11** seulement si Wi-Fi est sur 11+ ou en 5 GHz. 3) Fixez le canal Zigbee (pas auto). 4) Éloignez dongle du routeur Wi-Fi (câble USB 1 m). 5) Mesurez LQI avant/après sur un capteur témoin.',
 			'1) Map Wi-Fi channels + Zigbee channel. 2) Prefer Zigbee **15/20/25** when Wi-Fi uses lower channels. 3) Lock Zigbee channel. 4) USB extension away from router. 5) Compare LQI on a test sensor.',
+			'1) Kartierung: WLAN (z. B. Wifi Analyzer) + Zigbee-Kanal (Z2M `network_key` / `channel` oder Hue Bridge). 2) Regel: Zigbee **15, 20 oder 25**, wenn WLAN 1–6 nutzt; Zigbee **11** nur wenn WLAN auf 11+ oder 5 GHz. 3) Zigbee-Kanal festlegen (nicht Auto). 4) Dongle vom WLAN-Router entfernen (USB-Kabel 1 m). 5) LQI vor/nach an einem Testsensor messen.',
+			'1) Mappatura: Wi-Fi (es. Wifi Analyzer) + canale Zigbee (Z2M `network_key` / `channel` o Hue Bridge). 2) Regola: Zigbee **15, 20 o 25** se Wi-Fi usa 1–6; Zigbee **11** solo se Wi-Fi è su 11+ o 5 GHz. 3) Fissate il canale Zigbee (non auto). 4) Allontanate il dongle dal router Wi-Fi (cavo USB 1 m). 5) Misurate LQI prima/dopo su un sensore di prova.',
+			'1) Mapa: Wi-Fi (p. ej. Wifi Analyzer) + canal Zigbee (Z2M `network_key` / `channel` o Hue Bridge). 2) Regla: Zigbee **15, 20 o 25** si Wi-Fi usa 1–6; Zigbee **11** solo si Wi-Fi está en 11+ o 5 GHz. 3) Fije el canal Zigbee (no auto). 4) Aleje el dongle del router Wi-Fi (cable USB 1 m). 5) Mida LQI antes/después en un sensor de prueba.',
+			'1) In kaart brengen: Wi-Fi (bijv. Wifi Analyzer) + Zigbee-kanaal (Z2M `network_key` / `channel` of Hue Bridge). 2) Regel: Zigbee **15, 20 of 25** als Wi-Fi 1–6 gebruikt; Zigbee **11** alleen als Wi-Fi op 11+ of 5 GHz staat. 3) Zigbee-kanaal vastzetten (geen auto). 4) Dongle weg van Wi-Fi-router (USB-kabel 1 m). 5) Meet LQI voor/na op een testsensor.',
 		),
 	},
 	{
@@ -155,14 +217,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Home Assistant — Setup failed for integration',
 			'Home Assistant — Setup failed for integration',
+			'Home Assistant — Setup failed for integration',
+			'Home Assistant — Setup failed for integration',
+			'Home Assistant — Setup failed for integration',
+			'Home Assistant — Setup failed for integration',
 		),
 		symptoms: t(
 			'Bannière rouge ou journal : `Setup failed for <integration>` après mise à jour HA ou changement IP ; entités grisées.',
 			'Red banner or log: `Setup failed for <integration>` after HA update or IP change; grey entities.',
+			'Rote Meldung oder Log: `Setup failed for <integration>` nach HA-Update oder IP-Wechsel; Entitäten ausgegraut.',
+			'Banner rosso o log: `Setup failed for <integration>` dopo aggiornamento HA o cambio IP; entità grigie.',
+			'Banner rojo o registro: `Setup failed for <integration>` tras actualización de HA o cambio de IP; entidades en gris.',
+			'Rode banner of log: `Setup failed for <integration>` na HA-update of IP-wijziging; entiteiten grijs.',
 		),
 		fix: t(
 			'1) Paramètres → Système → Journaux : lisez la trace complète (DNS, timeout, SSL). 2) Redémarrez l’hôte. 3) Supprimez l’intégration cassée et reconfigurez (Shelly/Tapo/MQTT : IP ou URL correcte). 4) Vérifiez NTP/heure système. 5) Si Docker : `ha core logs` pour ImportError — réinstallez l’intégration via HACS si custom.',
 			'1) Settings → System → Logs: full traceback. 2) Reboot host. 3) Remove broken integration and set up again with correct IP/URL. 4) Check NTP/time. 5) For custom components: reinstall via HACS after reading `ha core logs`.',
+			'1) Einstellungen → System → Protokolle: vollständigen Trace lesen (DNS, Timeout, SSL). 2) Host neu starten. 3) Defekte Integration entfernen und neu einrichten (Shelly/Tapo/MQTT: korrekte IP/URL). 4) NTP/Systemzeit prüfen. 5) Bei Docker: `ha core logs` bei ImportError — Custom-Integration über HACS neu installieren.',
+			'1) Impostazioni → Sistema → Registri: leggete la traccia completa (DNS, timeout, SSL). 2) Riavviate l’host. 3) Rimuovete l’integrazione rotta e riconfigurate (Shelly/Tapo/MQTT: IP o URL corretto). 4) Verificate NTP/ora di sistema. 5) Se Docker: `ha core logs` per ImportError — reinstallate via HACS se custom.',
+			'1) Ajustes → Sistema → Registros: lea la traza completa (DNS, timeout, SSL). 2) Reinicie el host. 3) Elimine la integración rota y reconfigúrela (Shelly/Tapo/MQTT: IP o URL correcta). 4) Compruebe NTP/hora del sistema. 5) Si Docker: `ha core logs` por ImportError — reinstale vía HACS si es custom.',
+			'1) Instellingen → Systeem → Logboeken: volledige traceback lezen (DNS, timeout, SSL). 2) Host herstarten. 3) Kapotte integratie verwijderen en opnieuw instellen (Shelly/Tapo/MQTT: juiste IP/URL). 4) NTP/systeemtijd controleren. 5) Bij Docker: `ha core logs` bij ImportError — custom integratie via HACS opnieuw installeren.',
 		),
 	},
 	{
@@ -180,14 +254,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Home Assistant Recorder — « database disk image is malformed »',
 			'Home Assistant Recorder — « database disk image is malformed »',
+			'Home Assistant Recorder — « database disk image is malformed »',
+			'Home Assistant Recorder — « database disk image is malformed »',
+			'Home Assistant Recorder — « database disk image is malformed »',
+			'Home Assistant Recorder — « database disk image is malformed »',
 		),
 		symptoms: t(
 			'Recorder ne démarre pas ; `database disk image is malformed` ou UI gelée ; coupure secteur pendant écriture SQLite.',
 			'Recorder won’t start; malformed SQLite after power loss; sluggish UI.',
+			'Recorder startet nicht; `database disk image is malformed` oder UI hängt; Stromausfall während SQLite-Schreibvorgang.',
+			'Il Recorder non parte; `database disk image is malformed` o UI bloccata; blackout durante scrittura SQLite.',
+			'El Recorder no arranca; `database disk image is malformed` o interfaz bloqueada; corte de luz durante escritura SQLite.',
+			'Recorder start niet; `database disk image is malformed` of UI traag; stroomuitval tijdens SQLite-schrijven.',
 		),
 		fix: t(
 			'1) **Sauvegarde** complète immédiate. 2) Arrêtez HA. 3) Copiez `home-assistant_v2.db` hors du système. 4) Test : `sqlite3 home-assistant_v2.db "PRAGMA integrity_check;"` — si FAIL, restaurez backup ou renommez le DB pour recréation vide (historique perdu). 5) Limitez `recorder` (exclude, `purge_keep_days`). 6) Migrez vers MariaDB/PostgreSQL si &gt; 2 Go.',
 			'1) Full **backup**. 2) Stop HA. 3) Copy `home-assistant_v2.db` off-system. 4) `sqlite3 … "PRAGMA integrity_check;"` — on FAIL restore backup or rename DB (history lost). 5) Tune `recorder` retention/excludes. 6) Move to MariaDB/PostgreSQL if DB &gt; 2 GB.',
+			'1) Sofort vollständige **Sicherung**. 2) HA stoppen. 3) `home-assistant_v2.db` ausserhalb des Systems kopieren. 4) Test: `sqlite3 home-assistant_v2.db "PRAGMA integrity_check;"` — bei FAIL Backup wiederherstellen oder DB umbenennen (Historie verloren). 5) `recorder` begrenzen (exclude, `purge_keep_days`). 6) Zu MariaDB/PostgreSQL migrieren wenn &gt; 2 GB.',
+			'1) **Backup** completo immediato. 2) Fermate HA. 3) Copiate `home-assistant_v2.db` fuori dal sistema. 4) Test: `sqlite3 home-assistant_v2.db "PRAGMA integrity_check;"` — se FAIL, ripristinate backup o rinominate il DB (cronologia persa). 5) Limitate `recorder` (exclude, `purge_keep_days`). 6) Migrate a MariaDB/PostgreSQL se &gt; 2 GB.',
+			'1) **Copia de seguridad** completa inmediata. 2) Pare HA. 3) Copie `home-assistant_v2.db` fuera del sistema. 4) Prueba: `sqlite3 home-assistant_v2.db "PRAGMA integrity_check;"` — si FAIL, restaure backup o renombre la BD (historial perdido). 5) Limite `recorder` (exclude, `purge_keep_days`). 6) Migre a MariaDB/PostgreSQL si &gt; 2 GB.',
+			'1) Direct volledige **back-up**. 2) Stop HA. 3) Kopieer `home-assistant_v2.db` buiten het systeem. 4) Test: `sqlite3 home-assistant_v2.db "PRAGMA integrity_check;"` — bij FAIL backup herstellen of DB hernoemen (geschiedenis verloren). 5) Beperk `recorder` (exclude, `purge_keep_days`). 6) Migreer naar MariaDB/PostgreSQL bij &gt; 2 GB.',
 		),
 	},
 	{
@@ -205,14 +291,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Home Assistant — entités MQTT « unavailable » (LWT)',
 			'Home Assistant — MQTT entities « unavailable » (LWT)',
+			'Home Assistant — MQTT-Entitäten « unavailable » (LWT)',
+			'Home Assistant — entità MQTT « unavailable » (LWT)',
+			'Home Assistant — entidades MQTT « unavailable » (LWT)',
+			'Home Assistant — MQTT-entiteiten « unavailable » (LWT)',
 		),
 		symptoms: t(
 			'Capteurs MQTT passent **unavailable** ; broker Mosquitto log `Will message` / LWT topic `…/status offline` alors que l’appareil est alimenté.',
 			'MQTT sensors go **unavailable**; broker shows LWT `offline` while device is powered.',
+			'MQTT-Sensoren werden **unavailable**; Mosquitto-Broker loggt `Will message` / LWT-Topic `…/status offline`, obwohl das Gerät unter Strom steht.',
+			'I sensori MQTT diventano **unavailable**; broker Mosquitto log `Will message` / topic LWT `…/status offline` mentre il dispositivo è alimentato.',
+			'Los sensores MQTT pasan a **unavailable**; el broker Mosquitto registra `Will message` / tema LWT `…/status offline` aunque el dispositivo está alimentado.',
+			'MQTT-sensoren worden **unavailable**; Mosquitto-broker logt `Will message` / LWT-topic `…/status offline` terwijl het apparaat onder spanning staat.',
 		),
 		fix: t(
 			'1) Vérifiez IP broker (127.0.0.1 vs IP LAN) dans ESPHome/Shelly. 2) Unique `client_id` par appareil. 3) User/mot de passe identiques HA ↔ appareil. 4) `birth` et `will` topics cohérents (`payload_online: online`, `payload_not_available: offline`). 5) Augmentez `keepalive` (60 s). 6) Pas de NAT loop si appareil utilise nom DNS du routeur.',
 			'1) Broker IP in device config. 2) Unique MQTT client_id. 3) Matching credentials. 4) Correct birth/will topics. 5) keepalive ≥ 60 s. 6) Avoid hairpin NAT issues.',
+			'1) Broker-IP in ESPHome/Shelly prüfen (127.0.0.1 vs LAN-IP). 2) Eindeutige `client_id` pro Gerät. 3) Gleicher Benutzer/Passwort HA ↔ Gerät. 4) Konsistente `birth`- und `will`-Topics (`payload_online: online`, `payload_not_available: offline`). 5) `keepalive` erhöhen (60 s). 6) Kein NAT-Loop, wenn das Gerät den DNS-Namen des Routers nutzt.',
+			'1) Verificate IP broker (127.0.0.1 vs IP LAN) in ESPHome/Shelly. 2) `client_id` univoco per dispositivo. 3) Utente/password identici HA ↔ dispositivo. 4) Topic `birth` e `will` coerenti (`payload_online: online`, `payload_not_available: offline`). 5) Aumentate `keepalive` (60 s). 6) Niente NAT loop se il dispositivo usa il DNS del router.',
+			'1) Compruebe IP del broker (127.0.0.1 vs IP LAN) en ESPHome/Shelly. 2) `client_id` único por dispositivo. 3) Usuario/contraseña idénticos HA ↔ dispositivo. 4) Temas `birth` y `will` coherentes (`payload_online: online`, `payload_not_available: offline`). 5) Aumente `keepalive` (60 s). 6) Sin bucle NAT si el dispositivo usa el DNS del router.',
+			'1) Controleer broker-IP (127.0.0.1 vs LAN-IP) in ESPHome/Shelly. 2) Unieke `client_id` per apparaat. 3) Zelfde gebruiker/wachtwoord HA ↔ apparaat. 4) Consistente `birth`- en `will`-topics (`payload_online: online`, `payload_not_available: offline`). 5) Verhoog `keepalive` (60 s). 6) Geen NAT-loop als het apparaat de DNS-naam van de router gebruikt.',
 		),
 	},
 	{
@@ -230,14 +328,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Home Assistant OS — 502 Bad Gateway / Supervisor unhealthy',
 			'Home Assistant OS — 502 Bad Gateway / Supervisor unhealthy',
+			'Home Assistant OS — 502 Bad Gateway / Supervisor unhealthy',
+			'Home Assistant OS — 502 Bad Gateway / Supervisor unhealthy',
+			'Home Assistant OS — 502 Bad Gateway / Supervisor unhealthy',
+			'Home Assistant OS — 502 Bad Gateway / Supervisor unhealthy',
 		),
 		symptoms: t(
 			'Interface `homeassistant.local:8123` OK mais **Supervisor** ou **Add-ons** en 502 ; bannière « System unhealthy » ; disque &gt; 90 %.',
 			'S Supervisor or add-ons return **502**; « System unhealthy »; disk &gt; 90 % full.',
+			'UI `homeassistant.local:8123` OK, aber **Supervisor** oder **Add-ons** mit 502; Banner « System unhealthy »; Festplatte &gt; 90 %.',
+			'Interfaccia `homeassistant.local:8123` OK ma **Supervisor** o **Add-ons** in 502; banner « System unhealthy »; disco &gt; 90 %.',
+			'Interfaz `homeassistant.local:8123` OK pero **Supervisor** o **Add-ons** en 502; banner « System unhealthy »; disco &gt; 90 %.',
+			'Interface `homeassistant.local:8123` OK maar **Supervisor** of **Add-ons** geven 502; banner « System unhealthy »; schijf &gt; 90 %.',
 		),
 		fix: t(
 			'1) Paramètres → Système → Stockage : libérez espace (snapshots anciens, DB Recorder). 2) Redémarrez Supervisor : Paramètres → Système → Redémarrer → Supervisor. 3) Console `ha supervisor reload`. 4) Vérifiez DNS (1.1.1.1 / box). 5) Si corruption : dernière sauvegarde ou réinstallation HA OS (conservez backup sur clé USB).',
 			'1) Free disk space (old backups, recorder DB). 2) Restart Supervisor from System menu. 3) `ha supervisor reload`. 4) Fix DNS. 5) Restore latest backup or reinstall HA OS if corrupted.',
+			'1) Einstellungen → System → Speicher: Platz schaffen (alte Snapshots, Recorder-DB). 2) Supervisor neu starten: Einstellungen → System → Neustart → Supervisor. 3) Konsole `ha supervisor reload`. 4) DNS prüfen (1.1.1.1 / Fritzbox). 5) Bei Korruption: letztes Backup oder HA OS neu installieren (Backup auf USB behalten).',
+			'1) Impostazioni → Sistema → Archiviazione: liberate spazio (snapshot vecchi, DB Recorder). 2) Riavviate Supervisor: Impostazioni → Sistema → Riavvia → Supervisor. 3) Console `ha supervisor reload`. 4) Verificate DNS (1.1.1.1 / router). 5) Se corrotto: ultimo backup o reinstallazione HA OS (backup su chiavetta USB).',
+			'1) Ajustes → Sistema → Almacenamiento: libere espacio (snapshots antiguos, BD Recorder). 2) Reinicie Supervisor: Ajustes → Sistema → Reiniciar → Supervisor. 3) Consola `ha supervisor reload`. 4) Compruebe DNS (1.1.1.1 / router). 5) Si hay corrupción: última copia o reinstalación HA OS (guarde backup en USB).',
+			'1) Instellingen → Systeem → Opslag: ruimte vrijmaken (oude snapshots, Recorder-DB). 2) Herstart Supervisor: Instellingen → Systeem → Herstarten → Supervisor. 3) Console `ha supervisor reload`. 4) Controleer DNS (1.1.1.1 / modem). 5) Bij corruptie: laatste back-up of herinstallatie HA OS (bewaar back-up op USB-stick).',
 		),
 	},
 	{
@@ -255,14 +365,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'ESPHome / ESP32 — Brownout detector was triggered',
 			'ESPHome / ESP32 — Brownout detector was triggered',
+			'ESPHome / ESP32 — Brownout detector was triggered',
+			'ESPHome / ESP32 — Brownout detector was triggered',
+			'ESPHome / ESP32 — Brownout detector was triggered',
+			'ESPHome / ESP32 — Brownout detector was triggered',
 		),
 		symptoms: t(
 			'Log série / ESPHome : `Brownout detector was triggered` ; reboot en boucle au démarrage Wi-Fi ou relais.',
 			'Serial/ESPHome: brownout reset loop when Wi-Fi or relay starts.',
+			'Seriell/ESPHome: `Brownout detector was triggered`; Neustart-Schleife beim WLAN- oder Relaisstart.',
+			'Log seriale/ESPHome: `Brownout detector was triggered`; riavvio in loop all’avvio Wi-Fi o relè.',
+			'Registro serie/ESPHome: `Brownout detector was triggered`; reinicio en bucle al arrancar Wi-Fi o relé.',
+			'Serieel/ESPHome: `Brownout detector was triggered`; herstartlus bij start Wi-Fi of relais.',
 		),
 		fix: t(
 			'1) Alimentation **5 V ≥ 2 A** sur USB (pas port PC faible). 2) Condensateur 100–470 µF sur 5 V/GND si module relais. 3) Séparez alimentation moteur/relais de la carte. 4) Réduisez `wifi_power_save_mode: none` temporairement pour test. 5) Câble court &lt; 1 m.',
 			'1) **5 V ≥ 2 A** supply. 2) Bulk cap on 5 V if driving relays. 3) Separate relay load power. 4) Test with `wifi_power_save_mode: none`. 5) Short USB cable.',
+			'1) **5 V ≥ 2 A** per USB (kein schwacher PC-Port). 2) Kondensator 100–470 µF an 5 V/GND bei Relaismodul. 3) Motor-/Relaisversorgung von der Platine trennen. 4) Testweise `wifi_power_save_mode: none`. 5) Kurzes Kabel &lt; 1 m.',
+			'1) Alimentazione **5 V ≥ 2 A** su USB (non porta PC debole). 2) Condensatore 100–470 µF su 5 V/GND se modulo relè. 3) Separate alimentazione motore/rele dalla scheda. 4) Per test `wifi_power_save_mode: none`. 5) Cavo corto &lt; 1 m.',
+			'1) Alimentación **5 V ≥ 2 A** por USB (no puerto PC débil). 2) Condensador 100–470 µF en 5 V/GND si módulo relé. 3) Separe alimentación motor/relé de la placa. 4) Prueba con `wifi_power_save_mode: none`. 5) Cable corto &lt; 1 m.',
+			'1) **5 V ≥ 2 A** via USB (geen zwakke PC-poort). 2) Condensator 100–470 µF op 5 V/GND bij relaismodule. 3) Scheiding voeding motor/relais van de print. 4) Test met `wifi_power_save_mode: none`. 5) Korte kabel &lt; 1 m.',
 		),
 	},
 	{
@@ -280,14 +402,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'ESPHome — OTA failed / invalid magic byte',
 			'ESPHome — OTA failed / invalid magic byte',
+			'ESPHome — OTA failed / invalid magic byte',
+			'ESPHome — OTA failed / invalid magic byte',
+			'ESPHome — OTA failed / invalid magic byte',
+			'ESPHome — OTA failed / invalid magic byte',
 		),
 		symptoms: t(
 			'Flash OTA échoue : `Invalid magic byte` ou `OTA upload failed` ; version ESPHome dashboard ≠ firmware device.',
 			'OTA fails with `Invalid magic byte`; dashboard and device firmware out of sync.',
+			'OTA-Flash schlägt fehl: `Invalid magic byte` oder `OTA upload failed`; ESPHome-Dashboard-Version ≠ Geräte-Firmware.',
+			'Flash OTA fallisce: `Invalid magic byte` o `OTA upload failed`; versione dashboard ESPHome ≠ firmware dispositivo.',
+			'Flasheo OTA falla: `Invalid magic byte` o `OTA upload failed`; versión ESPHome del panel ≠ firmware del dispositivo.',
+			'OTA-flash mislukt: `Invalid magic byte` of `OTA upload failed`; ESPHome-dashboardversie ≠ apparaatfirmware.',
 		),
 		fix: t(
 			'1) Alignez versions ESPHome (dashboard add-on et CLI). 2) Première fois : flash **USB** avec `esphome run device.yaml`. 3) Vérifiez `ota.password` identique. 4) Désactivez VPN sur PC. 5) Si partition OTA corrompue : effacement flash complet + USB reflash.',
 			'1) Match ESPHome versions. 2) Initial or broken OTA: **USB** `esphome run`. 3) Same `ota.password`. 4) No VPN. 5) Full flash erase if OTA partition corrupted.',
+			'1) ESPHome-Versionen angleichen (Dashboard-Add-on und CLI). 2) Erstes Mal oder defektes OTA: **USB** mit `esphome run device.yaml`. 3) Gleiches `ota.password`. 4) VPN am PC aus. 5) Bei kaputter OTA-Partition: kompletter Flash-Löschvorgang + USB-Reflash.',
+			'1) Allineate versioni ESPHome (add-on dashboard e CLI). 2) Prima volta: flash **USB** con `esphome run device.yaml`. 3) Stesso `ota.password`. 4) Disattivate VPN sul PC. 5) Se partizione OTA corrotta: cancellazione flash completa + reflash USB.',
+			'1) Alinee versiones ESPHome (add-on del panel y CLI). 2) Primera vez: flash **USB** con `esphome run device.yaml`. 3) Mismo `ota.password`. 4) Desactive VPN en el PC. 5) Si partición OTA corrupta: borrado completo del flash + reflash USB.',
+			'1) Lijn ESPHome-versies aan (dashboard-add-on en CLI). 2) Eerste keer: **USB**-flash met `esphome run device.yaml`. 3) Zelfde `ota.password`. 4) VPN op PC uit. 5) Bij corrupte OTA-partitie: volledige flash wissen + USB-reflash.',
 		),
 	},
 	{
@@ -305,14 +439,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'ESPHome — API noise handshake failed',
 			'ESPHome — API noise handshake failed',
+			'ESPHome — API noise handshake failed',
+			'ESPHome — API noise handshake failed',
+			'ESPHome — API noise handshake failed',
+			'ESPHome — API noise handshake failed',
 		),
 		symptoms: t(
 			'Home Assistant : `noise handshake failed` ou intégration ESPHome déconnectée après activation chiffrement API.',
 			'HA logs `noise handshake failed` after enabling API encryption.',
+			'Home Assistant: `noise handshake failed` oder ESPHome-Integration getrennt nach Aktivierung der API-Verschlüsselung.',
+			'Home Assistant: `noise handshake failed` o integrazione ESPHome disconnessa dopo attivazione crittografia API.',
+			'Home Assistant: `noise handshake failed` o integración ESPHome desconectada tras activar cifrado API.',
+			'Home Assistant: `noise handshake failed` of ESPHome-integratie verbroken na inschakelen API-versleuteling.',
 		),
 		fix: t(
 			'1) Même `encryption.key` dans YAML et HA (recharge intégration). 2) Supprimez l’entrée ESPHome dans HA et réajoutez avec clé affichée dans ESPHome. 3) Pas d’espace ou guillemets en trop dans YAML. 4) Mettez à jour ESPHome ≥ version recommandée HA.',
 			'1) Matching `encryption.key` in YAML and HA. 2) Delete and re-add ESPHome integration with shown key. 3) Clean YAML quoting. 4) Update ESPHome to HA-supported version.',
+			'1) Gleicher `encryption.key` in YAML und HA (Integration neu laden). 2) ESPHome-Eintrag in HA löschen und mit in ESPHome angezeigtem Schlüssel neu hinzufügen. 3) Keine überflüssigen Leerzeichen oder Anführungszeichen im YAML. 4) ESPHome auf von HA empfohlene Version aktualisieren.',
+			'1) Stesso `encryption.key` in YAML e HA (ricaricate integrazione). 2) Eliminate la voce ESPHome in HA e riaggiungete con chiave mostrata in ESPHome. 3) Niente spazi o virgolette di troppo nel YAML. 4) Aggiornate ESPHome alla versione consigliata da HA.',
+			'1) Mismo `encryption.key` en YAML y HA (recargue integración). 2) Elimine ESPHome en HA y vuelva a añadir con la clave mostrada en ESPHome. 3) Sin espacios o comillas de más en el YAML. 4) Actualice ESPHome a la versión recomendada por HA.',
+			'1) Zelfde `encryption.key` in YAML en HA (integratie herladen). 2) Verwijder ESPHome in HA en voeg opnieuw toe met sleutel uit ESPHome. 3) Geen extra spaties of aanhalingstekens in YAML. 4) Werk ESPHome bij naar door HA aanbevolen versie.',
 		),
 	},
 	{
@@ -330,14 +476,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'ESPHome — I2C bus NACK (capteur absent)',
 			'ESPHome — I2C bus NACK (sensor missing)',
+			'ESPHome — I2C bus NACK (Sensor fehlt)',
+			'ESPHome — I2C bus NACK (sensore assente)',
+			'ESPHome — I2C bus NACK (sensor ausente)',
+			'ESPHome — I2C bus NACK (sensor ontbreekt)',
 		),
 		symptoms: t(
 			'Log : `I2C bus NACK` / `unknown error` sur BME280, SSD1306, etc. ; `Found no devices` au scan I2C.',
 			'Log: `I2C bus NACK`; I2C scan finds nothing.',
+			'Log: `I2C bus NACK` / `unknown error` bei BME280, SSD1306 usw.; `Found no devices` beim I2C-Scan.',
+			'Log: `I2C bus NACK` / `unknown error` su BME280, SSD1306, ecc.; `Found no devices` alla scansione I2C.',
+			'Registro: `I2C bus NACK` / `unknown error` en BME280, SSD1306, etc.; `Found no devices` en escaneo I2C.',
+			'Log: `I2C bus NACK` / `unknown error` op BME280, SSD1306, enz.; `Found no devices` bij I2C-scan.',
 		),
 		fix: t(
 			'1) Vérifiez SDA/SCL (souvent GPIO21/22 sur ESP32 — pas les strap pins). 2) Pull-ups 4,7 kΩ sur SDA et SCL si modules multiples. 3) Adresse I2C correcte (`0x76` vs `0x77`). 4) Longueur câble &lt; 30 cm en 3,3 V. 5) `i2c.scan` dans ESPHome pour confirmer.',
 			'1) Correct SDA/SCL pins. 2) 4.7 kΩ pull-ups. 3) Right I2C address. 4) Short wires at 3.3 V. 5) Run `i2c.scan` in ESPHome.',
+			'1) SDA/SCL prüfen (oft GPIO21/22 am ESP32 — keine Strap-Pins). 2) Pull-ups 4,7 kΩ an SDA und SCL bei mehreren Modulen. 3) Richtige I2C-Adresse (`0x76` vs `0x77`). 4) Kabellänge &lt; 30 cm bei 3,3 V. 5) `i2c.scan` in ESPHome zur Bestätigung.',
+			'1) Verificate SDA/SCL (spesso GPIO21/22 su ESP32 — non i pin strap). 2) Pull-up 4,7 kΩ su SDA e SCL con moduli multipli. 3) Indirizzo I2C corretto (`0x76` vs `0x77`). 4) Cavo &lt; 30 cm a 3,3 V. 5) `i2c.scan` in ESPHome per conferma.',
+			'1) Compruebe SDA/SCL (a menudo GPIO21/22 en ESP32 — no pines strap). 2) Pull-ups 4,7 kΩ en SDA y SCL con varios módulos. 3) Dirección I2C correcta (`0x76` vs `0x77`). 4) Cable &lt; 30 cm a 3,3 V. 5) `i2c.scan` en ESPHome para confirmar.',
+			'1) Controleer SDA/SCL (vaak GPIO21/22 op ESP32 — geen strap-pinnen). 2) Pull-ups 4,7 kΩ op SDA en SCL bij meerdere modules. 3) Juist I2C-adres (`0x76` vs `0x77`). 4) Kabel &lt; 30 cm bij 3,3 V. 5) `i2c.scan` in ESPHome ter bevestiging.',
 		),
 	},
 	{
@@ -355,14 +513,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Matter / Thread — échec IPv6 / mDNS / Border Router',
 			'Matter / Thread — IPv6 / mDNS / Border Router failure',
+			'Matter / Thread — IPv6 / mDNS / Border-Router-Fehler',
+			'Matter / Thread — errore IPv6 / mDNS / Border Router',
+			'Matter / Thread — fallo IPv6 / mDNS / Border Router',
+			'Matter / Thread — IPv6 / mDNS / Border Router-fout',
 		),
 		symptoms: t(
 			'Commissioning Matter échoue ; `mDNS` absent pour `_matterc._udp` ; Thread sans border router ; VLAN IoT bloque multicast.',
 			'Matter commissioning fails; no `_matterc._udp` mDNS; no Thread border router; IoT VLAN blocks multicast.',
+			'Matter-Commissioning schlägt fehl; kein `mDNS` für `_matterc._udp`; Thread ohne Border Router; IoT-VLAN blockiert Multicast.',
+			'Commissioning Matter fallisce; `mDNS` assente per `_matterc._udp`; Thread senza border router; VLAN IoT blocca multicast.',
+			'El commissioning Matter falla; sin `mDNS` para `_matterc._udp`; Thread sin border router; VLAN IoT bloquea multicast.',
+			'Matter-commissioning mislukt; geen `mDNS` voor `_matterc._udp`; Thread zonder border router; IoT-VLAN blokkeert multicast.',
 		),
 		fix: t(
 			'1) Un **border router Thread** en ligne (Hub M3, Homey Pro, Apple TV). 2) Activez **mDNS reflection** / **IGMP snooping** sur switch pro (ou même VLAN pour téléphone + IoT). 3) IPv6 pas bloqué (pas de mode IPv4-only sur VLAN domotique). 4) Désactivez isolation AP sur Wi-Fi invité. 5) Rapprochez l’appareil &lt; 3 m pour premier appairage.',
 			'1) Active Thread border router. 2) mDNS multicast across VLANs. 3) Do not block IPv6. 4) Disable guest AP isolation. 5) Pair within 3 m.',
+			'1) Einen **Thread-Border-Router** online (Hub M3, Homey Pro, Apple TV). 2) **mDNS reflection** / **IGMP snooping** am Pro-Switch (oder gleiches VLAN für Telefon + IoT). 3) IPv6 nicht blockieren (kein IPv4-only am Smart-Home-VLAN). 4) AP-Isolation im Gast-WLAN aus. 5) Gerät für erstes Koppeln &lt; 3 m.',
+			'1) Un **border router Thread** attivo (Hub M3, Homey Pro, Apple TV). 2) Attivate **mDNS reflection** / **IGMP snooping** sullo switch pro (o stesso VLAN per telefono + IoT). 3) IPv6 non bloccato (niente solo IPv4 sul VLAN domotica). 4) Disattivate isolamento AP sul Wi-Fi ospiti. 5) Avvicinate il dispositivo &lt; 3 m per il primo accoppiamento.',
+			'1) Un **border router Thread** en línea (Hub M3, Homey Pro, Apple TV). 2) Active **mDNS reflection** / **IGMP snooping** en switch pro (o mismo VLAN para móvil + IoT). 3) IPv6 no bloqueado (sin solo IPv4 en VLAN domótica). 4) Desactive aislamiento AP en Wi-Fi invitados. 5) Acerque el dispositivo &lt; 3 m para el primer emparejamiento.',
+			'1) Een **Thread border router** online (Hub M3, Homey Pro, Apple TV). 2) Schakel **mDNS reflection** / **IGMP snooping** in op pro-switch (ofzelfde VLAN voor telefoon + IoT). 3) IPv6 niet blokkeren (geen IPv4-only op domotica-VLAN). 4) Zet AP-isolatie uit op gast-Wi-Fi. 5) Zet apparaat &lt; 3 m voor eerste koppeling.',
 		),
 	},
 	{
@@ -380,14 +550,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Matter — code de commissioning expiré',
 			'Matter — commissioning window expired',
+			'Matter — Commissioning-Fenster abgelaufen',
+			'Matter — finestra di commissioning scaduta',
+			'Matter — ventana de commissioning expirada',
+			'Matter — commissioningvenster verlopen',
 		),
 		symptoms: t(
 			'Message `commissioning window expired` ou QR Matter refusé après 15 min ; appareil déjà lié ailleurs.',
 			'`Commissioning window expired` or QR rejected; device bound elsewhere.',
+			'Meldung `commissioning window expired` oder Matter-QR nach 15 min abgelehnt; Gerät bereits woanders gebunden.',
+			'Messaggio `commissioning window expired` o QR Matter rifiutato dopo 15 min; dispositivo già associato altrove.',
+			'Mensaje `commissioning window expired` o QR Matter rechazado tras 15 min; dispositivo ya vinculado en otro sitio.',
+			'Melding `commissioning window expired` of Matter-QR geweigerd na 15 min; apparaat elders gekoppeld.',
 		),
 		fix: t(
 			'1) Relancez mode appairage Matter sur l’appareil (bouton ou app fabricant). 2) Scannez QR **immédiatement** (fenêtre souvent 5–15 min). 3) Supprimez l’appareil de l’écosystème concurrent (Google/Apple) ou utilisez code manuel. 4) Un seul controller Matter à la fois pour le test.',
 			'1) Re-open Matter pairing on device. 2) Scan QR immediately. 3) Remove from other ecosystem or use manual code. 4) One Matter controller for test.',
+			'1) Matter-Kopplung am Gerät neu starten (Taste oder Hersteller-App). 2) QR **sofort** scannen (Fenster oft 5–15 min). 3) Gerät aus anderem Ökosystem entfernen (Google/Apple) oder manuellen Code nutzen. 4) Nur einen Matter-Controller gleichzeitig testen.',
+			'1) Riavviate la modalità accoppiamento Matter sul dispositivo (pulsante o app produttore). 2) Scansionate il QR **subito** (finestra spesso 5–15 min). 3) Rimuovete il dispositivo dall’ecosistema concorrente (Google/Apple) o usate codice manuale. 4) Un solo controller Matter per il test.',
+			'1) Reinicie el emparejamiento Matter en el dispositivo (botón o app del fabricante). 2) Escanee el QR **de inmediato** (ventana suele ser 5–15 min). 3) Elimine el dispositivo del otro ecosistema (Google/Apple) o use código manual. 4) Un solo controlador Matter a la vez para la prueba.',
+			'1) Start Matter-koppeling op het apparaat opnieuw (knop of fabrikant-app). 2) Scan QR **direct** (venster vaak 5–15 min). 3) Verwijder apparaat uit ander ecosysteem (Google/Apple) of gebruik handmatige code. 4) Eén Matter-controller tegelijk voor de test.',
 		),
 	},
 	{
@@ -405,14 +587,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Shelly — Cloud disconnected (contrôle local OK)',
 			'Shelly — Cloud disconnected (local control OK)',
+			'Shelly — Cloud disconnected (lokale Steuerung OK)',
+			'Shelly — Cloud disconnected (controllo locale OK)',
+			'Shelly — Cloud disconnected (control local OK)',
+			'Shelly — Cloud disconnected (lokale bediening OK)',
 		),
 		symptoms: t(
 			'App Shelly « Cloud disconnected » mais `http://IP_DEVICE/status` répond ; automatisation locale HA encore active.',
 			'App shows cloud offline but local HTTP API works; HA local control OK.',
+			'Shelly-App « Cloud disconnected », aber `http://IP_DEVICE/status` antwortet; lokale HA-Automatisierung noch aktiv.',
+			'App Shelly « Cloud disconnected » ma `http://IP_DEVICE/status` risponde; automazione locale HA ancora attiva.',
+			'App Shelly « Cloud disconnected » pero `http://IP_DEVICE/status` responde; automatización local HA aún activa.',
+			'Shelly-app « Cloud disconnected » maar `http://IP_DEVICE/status` reageert; lokale HA-automatisering nog actief.',
 		),
 		fix: t(
 			'1) Pour domotique fiable : intégration **Shelly locale** dans HA (CoIoT/mDNS), pas cloud seul. 2) Vérifiez heure NTP sur Shelly. 3) DNS (pas de blocage `shelly.cloud`). 4) Réassociez compte Shelly si migration compte. 5) Ignorez cloud si LAN satisfait.',
 			'1) Prefer **local Shelly** integration in HA. 2) NTP time sync on device. 3) DNS allows shelly.cloud if needed. 4) Re-link Shelly account. 5) Ignore cloud if LAN works.',
+			'1) Für zuverlässige Automation: **lokale Shelly**-Integration in HA (CoIoT/mDNS), nicht nur Cloud. 2) NTP-Zeit auf Shelly prüfen. 3) DNS (kein Blockieren von `shelly.cloud`). 4) Shelly-Konto neu verknüpfen bei Kontomigration. 5) Cloud ignorieren, wenn LAN reicht.',
+			'1) Per domotica affidabile: integrazione **Shelly locale** in HA (CoIoT/mDNS), non solo cloud. 2) Verificate ora NTP su Shelly. 3) DNS (nessun blocco di `shelly.cloud`). 4) Ricollegate account Shelly se migrazione account. 5) Ignorate il cloud se la LAN basta.',
+			'1) Para domótica fiable: integración **Shelly local** en HA (CoIoT/mDNS), no solo nube. 2) Compruebe hora NTP en Shelly. 3) DNS (sin bloqueo de `shelly.cloud`). 4) Revincule cuenta Shelly si migró cuenta. 5) Ignore la nube si la LAN basta.',
+			'1) Voor betrouwbare domotica: **lokale Shelly**-integratie in HA (CoIoT/mDNS), niet alleen cloud. 2) Controleer NTP-tijd op Shelly. 3) DNS (geen blokkade van `shelly.cloud`). 4) Koppel Shelly-account opnieuw bij accountmigratie. 5) Negeer cloud als LAN volstaat.',
 		),
 		caution: secteur230,
 	},
@@ -431,14 +625,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Tuya / Smart Life — 1106 permission deny / LocalKey',
 			'Tuya / Smart Life — 1106 permission deny / LocalKey',
+			'Tuya / Smart Life — 1106 permission deny / LocalKey',
+			'Tuya / Smart Life — 1106 permission deny / LocalKey',
+			'Tuya / Smart Life — 1106 permission deny / LocalKey',
+			'Tuya / Smart Life — 1106 permission deny / LocalKey',
 		),
 		symptoms: t(
 			'Intégration locale HA : `Error 1106 permission deny` ou `invalid key` après reset appareil ou firmware Tuya.',
 			'Local HA integration: `1106 permission deny` / invalid LocalKey after reset or FW update.',
+			'Lokale HA-Integration: `Error 1106 permission deny` oder `invalid key` nach Geräte-Reset oder Tuya-Firmware.',
+			'Integrazione locale HA: `Error 1106 permission deny` o `invalid key` dopo reset dispositivo o firmware Tuya.',
+			'Integración local HA: `Error 1106 permission deny` o `invalid key` tras reset del dispositivo o firmware Tuya.',
+			'Lokale HA-integratie: `Error 1106 permission deny` of `invalid key` na apparaat-reset of Tuya-firmware.',
 		),
 		fix: t(
 			'1) Recréez clé locale via **Tuya IoT Platform** (projet cloud) ou outil TinyTuya (`tinytuya wizard`). 2) Même compte Smart Life lié au cloud project. 3) IP fixe sur l’appareil. 4) Désactivez puis réactivez intégration Local Tuya. 5) Évitez partage multi-compte sans droits développeur.',
 			'1) Regenerate LocalKey via **Tuya IoT Platform** or TinyTuya wizard. 2) Link Smart Life account. 3) Static IP. 4) Re-add Local Tuya integration. 5) Avoid multi-account without dev rights.',
+			'1) LocalKey neu über **Tuya IoT Platform** (Cloud-Projekt) oder TinyTuya (`tinytuya wizard`). 2) Gleicher Smart-Life-Account mit Cloud-Projekt verknüpft. 3) Feste IP am Gerät. 4) Local-Tuya-Integration deaktivieren und wieder aktivieren. 5) Kein Multi-Account-Sharing ohne Entwicklerrechte.',
+			'1) Rigenerate la chiave locale via **Tuya IoT Platform** (progetto cloud) o TinyTuya (`tinytuya wizard`). 2) Stesso account Smart Life collegato al progetto cloud. 3) IP fisso sul dispositivo. 4) Disattivate e riattivate integrazione Local Tuya. 5) Evitate condivisione multi-account senza diritti sviluppatore.',
+			'1) Regenerar clave local vía **Tuya IoT Platform** (proyecto cloud) o TinyTuya (`tinytuya wizard`). 2) Misma cuenta Smart Life vinculada al proyecto cloud. 3) IP fija en el dispositivo. 4) Desactive y reactive integración Local Tuya. 5) Evite compartir multi-cuenta sin derechos de desarrollador.',
+			'1) Genereer LocalKey opnieuw via **Tuya IoT Platform** (cloudproject) of TinyTuya (`tinytuya wizard`). 2) Zelfde Smart Life-account gekoppeld aan cloudproject. 3) Vast IP op apparaat. 4) Schakel Local Tuya-integratie uit en weer in. 5) Vermijd multi-account delen zonder ontwikkelaarsrechten.',
 		),
 	},
 	{
@@ -456,19 +662,35 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Heatzy Pilote — Wi-Fi 2,4 GHz et fil pilote (Confort/Éco)',
 			'Heatzy Pilote — 2.4 GHz Wi-Fi and pilot wire (Comfort/Eco)',
+			'Heatzy Pilote — WLAN 2,4 GHz und Steuerleitung (Komfort/Öko)',
+			'Heatzy Pilote — Wi-Fi 2,4 GHz e filo pilota (Comfort/Eco)',
+			'Heatzy Pilote — Wi-Fi 2,4 GHz e hilo piloto (Conforto/Eco)',
+			'Heatzy Pilote — Wi-Fi 2,4 GHz en stuurlijn (Comfort/Eco)',
 		),
 		symptoms: t(
 			'Heatzy ne joint pas le Wi-Fi (SSID 5 GHz) ; radiateur ne passe jamais en Éco ; LED rouge fil pilote mal câblé.',
 			'Heatzy won’t join 5 GHz Wi-Fi; heater never Eco mode; pilot wire miswired.',
+			'Heatzy verbindet nicht mit WLAN (SSID 5 GHz); Heizkörper nie im Öko-Modus; rote LED bei falsch verdrahteter Steuerleitung.',
+			'Heatzy non si collega al Wi-Fi (SSID 5 GHz); radiatore mai in Eco; LED rossa con filo pilota cablato male.',
+			'Heatzy no se une al Wi-Fi (SSID 5 GHz); radiador nunca en Eco; LED roja con hilo piloto mal cableado.',
+			'Heatzy verbindt niet met Wi-Fi (SSID 5 GHz); radiator nooit in Eco; rode LED bij verkeerd bekabelde stuurlijn.',
 		),
 		fix: t(
 			'1) **SSID 2,4 GHz** dédié (WPA2) — Heatzy refuse 5 GHz. 2) Câblage fil pilote : phase + neutre module + fil pilote sur bornier **P** (voir notice Heatzy pour votre chaudière/convertisseur). 3) Test multimètre : continuité fil pilote ↔ carte. 4) Dans l’app : programme Confort/Éco visible (sinon reset usine bouton 5 s). 5) **230 V** : coupure disjoncteur avant bornier.',
 			'1) **2.4 GHz** SSID only. 2) Wire pilot to **P** terminal per Heatzy manual. 3) Multimeter check. 4) Factory reset 5 s if no Eco/Comfort. 5) **Switch off breaker** before wiring.',
+			'1) Dediziertes **2,4-GHz-SSID** (WPA2) — Heatzy lehnt 5 GHz ab. 2) Steuerleitung: Phase + Neutral am Modul + Leitung an Klemme **P** (Heatzy-Anleitung für Kessel/Wandler). 3) Multimeter: Durchgang Steuerleitung ↔ Platine. 4) In der App: Komfort/Öko-Programm sichtbar (sonst Werksreset Taste 5 s). 5) **230 V**: Leitungsschutzschalter vor Klemmen ausschalten.',
+			'1) **SSID 2,4 GHz** dedicato (WPA2) — Heatzy rifiuta 5 GHz. 2) Cablaggio filo pilota: fase + neutro modulo + filo pilota su morsetto **P** (manuale Heatzy per caldaia/convertitore). 3) Test multimetro: continuità filo pilota ↔ scheda. 4) Nell’app: programma Comfort/Eco visibile (altrimenti reset 5 s). 5) **230 V**: interrompete magnetotermico prima dei morsetti.',
+			'1) **SSID 2,4 GHz** dedicado (WPA2) — Heatzy rechaza 5 GHz. 2) Cableado hilo piloto: fase + neutro del módulo + hilo piloto en borna **P** (manual Heatzy para caldera/convertidor). 3) Multímetro: continuidad hilo piloto ↔ placa. 4) En la app: programa Conforto/Eco visible (si no, reset 5 s). 5) **230 V**: corte magnetotérmico antes del bornier.',
+			'1) Dedicated **2,4-GHz-SSID** (WPA2) — Heatzy weigert 5 GHz. 2) Stuurlijn: fase + nul op module + stuurlijn op klem **P** (Heatzy-handleiding voor ketel/omvormer). 3) Multimeter: continuiteit stuurlijn ↔ print. 4) In app: Comfort/Eco-programma zichtbaar (anders fabrieksreset 5 s). 5) **230 V**: automaat uit vóór klemmen.',
 		),
 		caution: secteur230,
 		savNote: t(
 			'Défaut module sous garantie Heatzy : SAV fabricant — ne pas forcer le bornier fil pilote.',
 			'In-warranty module: Heatzy support — do not force pilot terminals.',
+			'Defekt unter Heatzy-Garantie: Hersteller-Support — Klemmen der Steuerleitung nicht mit Gewalt.',
+			'Guasto in garanzia Heatzy: assistenza produttore — non forzare i morsetti del filo pilota.',
+			'Fallo en garantía Heatzy: soporte del fabricante — no fuerce las bornas del hilo piloto.',
+			'Defect onder Heatzy-garantie: fabrikant-support — dwing klemmen stuurlijn niet af.',
 		),
 	},
 	{
@@ -486,18 +708,34 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Linky — TIC Mode Historique (1200 bauds) vs Standard (9600)',
 			'Linky — TIC Historique (1200 baud) vs Standard (9600)',
+			'Linky — TIC Historique (1200 Baud) vs Standard (9600)',
+			'Linky — TIC in modalità Historique (1200 baud) vs Standard (9600)',
+			'Linky — TIC Historique (1200 baudios) vs Standard (9600)',
+			'Linky — TIC-modus Historique (1200 baud) vs Standard (9600)',
 		),
 		symptoms: t(
 			'Module téléinfo : trames vides ou caractères illisibles ; mauvais débit (1200 vs **9600 bauds**) ; Linky en **Standard** alors que le firmware attend Historique.',
 			'Teleinfo garbage data; wrong baud **1200 vs 9600**; Linky mode mismatch.',
+			'Teleinfo-Modul: leere Rahmen oder unlesbare Zeichen; falsche Baudrate (1200 vs **9600 Baud**); Linky im **Standard**, Firmware erwartet Historique.',
+			'Modulo teleinfo: trame vuote o caratteri illeggibili; baud errata (1200 vs **9600 baud**); Linky in **Standard** mentre il firmware attende Historique.',
+			'Módulo teleinfo: tramas vacías o caracteres ilegibles; baud incorrecta (1200 vs **9600 baudios**); Linky en **Standard** y el firmware espera Historique.',
+			'Teleinfo-module: lege frames of onleesbare tekens; verkeerde baud (1200 vs **9600 baud**); Linky op **Standard** terwijl firmware Historique verwacht.',
 		),
 		fix: t(
 			'1) Vérifiez mode TIC Linky (Historique encore sur certains contrats ; Standard sur Linky v5+ souvent). 2) Paramétrez **9600 7E1** pour Standard, **1200 7E1** pour Historique dans ESPHome/HA. 3) Câble TIC court blindé I1/I2/A. 4) Activation TIC via espace client Enedis si signal coupé. 5) Ne jamais dériver phase sur bornier Linky (homologué obligatoire).',
 			'1) Confirm Linky TIC mode with supplier. 2) **9600 7E1** Standard vs **1200 7E1** Historique in ESPHome/HA. 3) Short shielded cable. 4) Enable TIC with DSO if disabled. 5) Use certified teleinfo module only.',
+			'1) Linky-TIC-Modus prüfen (Historique noch bei manchen Verträgen; Standard oft bei Linky v5+). 2) **9600 7E1** für Standard, **1200 7E1** für Historique in ESPHome/HA. 3) Kurzes abgeschirmtes TIC-Kabel I1/I2/A. 4) TIC über Enedis-Kundenbereich aktivieren falls aus. 5) Nie Phase am Linky-Klemmblock abgreifen (zugelassenes Modul Pflicht).',
+			'1) Verificate modalità TIC Linky (Historique ancora su alcuni contratti; Standard spesso su Linky v5+). 2) Impostate **9600 7E1** per Standard, **1200 7E1** per Historique in ESPHome/HA. 3) Cavo TIC corto schermato I1/I2/A. 4) Attivazione TIC via area clienti Enedis se segnale assente. 5) Mai derivare fase su morsetti Linky (modulo omologato obbligatorio).',
+			'1) Compruebe modo TIC Linky (Historique aún en algunos contratos; Standard a menudo en Linky v5+). 2) Configure **9600 7E1** para Standard, **1200 7E1** para Historique en ESPHome/HA. 3) Cable TIC corto blindado I1/I2/A. 4) Active TIC en área cliente Enedis si señal cortada. 5) Nunca derive fase en bornes Linky (módulo homologado obligatorio).',
+			'1) Controleer Linky TIC-modus (Historique nog bij sommige contracten; Standard vaak bij Linky v5+). 2) Stel **9600 7E1** in voor Standard, **1200 7E1** voor Historique in ESPHome/HA. 3) Korte afgeschermde TIC-kabel I1/I2/A. 4) TIC activeren via Enedis-klantenzone als signaal uit. 5) Nooit fase aftappen op Linky-klemmen (gecertificeerde module verplicht).',
 		),
 		caution: t(
 			'Bornier Linky : intervention Enedis ou électricien habilité si doute — pas de dérivation amateur sur compteur.',
 			'Linky terminal: use certified installer if unsure — no amateur taps on meter.',
+			'Linky-Klemmen: Enedis oder berechtigter Elektriker bei Unsicherheit — keine Bastelabgriffe am Zähler.',
+			'Morsetti Linky: intervento Enedis o elettricista abilitato in caso di dubbio — niente derivazioni fai-da-te sul contatore.',
+			'Bornes Linky: intervención Enedis o electricista habilitado si hay duda — sin derivaciones caseras en el contador.',
+			'Linky-klemmen: Enedis of erkende elektricien bij twijfel — geen doe-het-zelf aftakkingen op de meter.',
 		),
 	},
 	{
@@ -515,14 +753,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Roborock / Dreame — Error 1 (LDS / lidar bloqué)',
 			'Roborock / Dreame — Error 1 (LDS / lidar stuck)',
+			'Roborock / Dreame — Error 1 (LDS / Lidar blockiert)',
+			'Roborock / Dreame — Error 1 (LDS / lidar bloccato)',
+			'Roborock / Dreame — Error 1 (LDS / lidar bloqueado)',
+			'Roborock / Dreame — Error 1 (LDS / lidar vast)',
 		),
 		symptoms: t(
 			'App / voix : **Error 1** ; tourelle lidar ne tourne pas ; message nettoyer capteur laser.',
 			'**Error 1**; LDS turret not spinning; clean laser sensor message.',
+			'App / Sprache: **Error 1**; LDS-Turm dreht nicht; Meldung Lasersensor reinigen.',
+			'App / voce: **Error 1**; torretta lidar non gira; messaggio pulire sensore laser.',
+			'App / voz: **Error 1**; torreta lidar no gira; mensaje limpiar sensor láser.',
+			'App / stem: **Error 1**; LDS-toren draait niet; melding lasersensor schoonmaken.',
 		),
 		fix: t(
 			'1) Retirez débris autour de la tourelle. 2) Nettoyez vitre lidar (sec). 3) Faites tourner la tourelle à la main (moteur dégagé). 4) Redémarrez robot hors station. 5) Si moteur LDS mort : pièce SAV (critère : tourelle figée après reset usine).',
 			'1) Clear turret debris. 2) Clean laser window. 3) Manual turret spin test. 4) Reboot off dock. 5) Dead LDS motor → service part.',
+			'1) Schmutz um den Turm entfernen. 2) Lidar-Fenster trocken reinigen. 3) Turm von Hand drehen (Motor frei). 4) Roboter ohne Station neu starten. 5) Defekter LDS-Motor: Ersatzteil Support (Turm nach Werksreset blockiert).',
+			'1) Rimuovete detriti intorno alla torretta. 2) Pulite vetro lidar (a secco). 3) Fate girare la torretta a mano (motore libero). 4) Riavviate il robot fuori base. 5) Motore LDS guasto: ricambio assistenza (torretta bloccata dopo reset di fabbrica).',
+			'1) Retire restos alrededor de la torreta. 2) Limpie cristal lidar (en seco). 3) Gire la torreta a mano (motor libre). 4) Reinicie el robot fuera de la base. 5) Motor LDS muerto: pieza de servicio (torreta bloqueada tras reset de fábrica).',
+			'1) Verwijder vuil rond de toren. 2) Reinig lidar-ruit (droog). 3) Draai de toren met de hand (motor vrij). 4) Herstart robot buiten het station. 5) Dode LDS-motor: service-onderdeel (toren vast na fabrieksreset).',
 		),
 	},
 	{
@@ -540,14 +790,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Roborock / Dreame — Error 4 (bac poussière / filtre)',
 			'Roborock / Dreame — Error 4 (dust bin / filter)',
+			'Roborock / Dreame — Error 4 (Staubbehälter / Filter)',
+			'Roborock / Dreame — Error 4 (cestino polvere / filtro)',
+			'Roborock / Dreame — Error 4 (depósito de polvo / filtro)',
+			'Roborock / Dreame — Error 4 (stofbak / filter)',
 		),
 		symptoms: t(
 			'**Error 4** : bac absent, trop plein, ou filtre HEPA bouché ; aspiration quasi nulle.',
 			'**Error 4**: bin missing, full, or clogged HEPA; weak suction.',
+			'**Error 4**: Behälter fehlt, voll oder HEPA-Filter verstopft; kaum Saugkraft.',
+			'**Error 4**: cestino assente, pieno o filtro HEPA intasato; aspirazione quasi nulla.',
+			'**Error 4**: depósito ausente, lleno o filtro HEPA obstruido; aspiración casi nula.',
+			'**Error 4**: bak ontbreekt, vol of HEPA-filter verstopt; bijna geen zuigkracht.',
 		),
 		fix: t(
 			'1) Réinsérez bac jusqu’au clic. 2) Videz bac et nettoyez filtre (sec 24 h si lavable). 3) Brosses latérales libres. 4) Reset erreur dans app. 5) Remplacez filtre si déchiré (réf constructeur).',
 			'1) Reseat bin until click. 2) Empty and clean filter. 3) Clear side brushes. 4) Clear error in app. 5) Replace torn filter.',
+			'1) Behälter bis zum Klick einsetzen. 2) Behälter leeren und Filter reinigen (24 h trocken wenn waschbar). 3) Seitenbürsten frei. 4) Fehler in App zurücksetzen. 5) Filter bei Riss ersetzen (Hersteller-Ref.).',
+			'1) Reinserite il cestino fino al clic. 2) Svuotate e pulite il filtro (asciutto 24 h se lavabile). 3) Spazzole laterali libere. 4) Reset errore in app. 5) Sostituite filtro se strappato (rif. costruttore).',
+			'1) Reinserte el depósito hasta el clic. 2) Vacíe y limpie el filtro (seco 24 h si lavable). 3) Cepillos laterales libres. 4) Borre error en la app. 5) Cambie filtro si está roto (ref. fabricante).',
+			'1) Zet bak terug tot het klikt. 2) Leeg bak en reinig filter (24 u droog indien wasbaar). 3) Zijborstels vrij. 4) Wis fout in app. 5) Vervang filter bij scheur (fabrikantref.).',
 		),
 	},
 	{
@@ -565,14 +827,26 @@ export const ESSENTIAL_ERROR_ENTRIES = [
 		title: t(
 			'Roborock / Dreame — Error 13 (charge / contacts station)',
 			'Roborock / Dreame — Error 13 (charging / dock contacts)',
+			'Roborock / Dreame — Error 13 (Laden / Stationskontakte)',
+			'Roborock / Dreame — Error 13 (ricarica / contatti base)',
+			'Roborock / Dreame — Error 13 (carga / contactos base)',
+			'Roborock / Dreame — Error 13 (laden / stationcontacten)',
 		),
 		symptoms: t(
 			'**Error 13** : pas de charge sur base ; LED base clignote ; contacts oxydés ou robot mal aligné.',
 			'**Error 13**: not charging; blinking dock LED; oxidized contacts or misalignment.',
+			'**Error 13**: keine Ladung an Station; LED blinkt; Kontakte oxidiert oder Roboter falsch ausgerichtet.',
+			'**Error 13**: nessuna ricarica sulla base; LED base lampeggia; contatti ossidati o robot disallineato.',
+			'**Error 13**: sin carga en base; LED parpadea; contactos oxidados o robot mal alineado.',
+			'**Error 13**: geen laden op station; LED knippert; contacten geoxideerd of robot scheef.',
 		),
 		fix: t(
 			'1) Nettoyez contacts cuivre robot + base (chiffon légèrement humide). 2) Base sur sol dur (pas tapis épais). 3) Alimentation base 20 V branchée (LED fixe). 4) Replacez robot sur base en regardant alignement. 5) Si pas de tension sur contacts : câble base ou PCB SAV.',
 			'1) Clean charging contacts on robot and dock. 2) Dock on hard floor. 3) Dock PSU connected. 4) Re-seat robot on dock. 5) No voltage on contacts → dock cable or service.',
+			'1) Kupferkontakte an Roboter + Station reinigen (leicht feuchtes Tuch). 2) Station auf hartem Boden (kein dicker Teppich). 3) 20-V-Netzteil der Station angeschlossen (LED dauerhaft). 4) Roboter auf Station setzen und Ausrichtung prüfen. 5) Keine Spannung an Kontakten: Stationskabel oder PCB-Service.',
+			'1) Pulite contatti in rame su robot + base (panno leggermente umido). 2) Base su pavimento duro (no tappeto spesso). 3) Alimentazione base 20 V collegata (LED fisso). 4) Riposizionate il robot sulla base controllando l’allineamento. 5) Se non c’è tensione sui contatti: cavo base o PCB assistenza.',
+			'1) Limpie contactos de cobre en robot + base (paño ligeramente húmedo). 2) Base en suelo duro (no alfombra gruesa). 3) Alimentación 20 V de la base conectada (LED fijo). 4) Coloque el robot en la base comprobando alineación. 5) Sin tensión en contactos: cable de base o PCB de servicio.',
+			'1) Reinig kopercontacten robot + station (licht vochtige doek). 2) Station op harde vloer (geen dik tapijt). 3) 20 V-voeding station aangesloten (vaste LED). 4) Zet robot op station en controleer uitlijning. 5) Geen spanning op contacten: stationkabel of PCB-service.',
 		),
 	},
 ];
