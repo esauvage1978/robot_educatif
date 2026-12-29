@@ -1,0 +1,59 @@
+---
+import MbotSensorSvgLibrary from '../MbotSensorSvgLibrary.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { SVG_LIBRARY_PAGE, SVG_LIBRARY_FAQ } from '../../data/mbotSensorSvgSchemes.mjs';
+import { robotFrToolShell } from '../../data/robotToolShellsFr.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+const shell = robotFrToolShell('sensorSvg');
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/products/mbot2.webp',
+		width: 1200,
+		height: 900,
+		alt: 'Makeblock mBot2',
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref="#svg-library"
+/>
+
+<p>{SVG_LIBRARY_PAGE.intro}</p>
+
+<p>
+	Matériel de référence (liens partenaires, prix du jour sur Amazon) :
+	<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot classique</a>
+	·
+	<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>.
+</p>
+
+<section id="svg-library" aria-labelledby="svg-lib-title">
+	<RxmSectionTitle id="svg-lib-title" title={shell.libraryTitle} icon="ti-target" variant="y" />
+	<div class="svg-library-grid">
+		<MbotSensorSvgLibrary />
+	</div>
+</section>
+
+<GuideRxmFaq
+	title="FAQ"
+	items={SVG_LIBRARY_FAQ.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<section class="gsc-intent-conclusion rx" aria-labelledby="svg-conclusion-title">
+	<RxmSectionTitle id="svg-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />
+	<p>
+		{shell.conclusionHtml}{' '}
+		<a href={withBase('/tableau-reglages-capteurs-mbot2-depannage/')}>tableau de réglages mBot2</a>.
+	</p>
+</section>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />

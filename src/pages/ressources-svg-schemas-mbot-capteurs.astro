@@ -1,9 +1,8 @@
 ---
 import RobotToolLayout from '../layouts/RobotToolLayout.astro';
-import MbotSensorSvgLibrary from '../components/MbotSensorSvgLibrary.astro';
+import MbotSensorSvgToolShell from '../components/robot-pages/MbotSensorSvgToolShell.astro';
 import { SVG_LIBRARY_PAGE, SVG_LIBRARY_FAQ } from '../data/mbotSensorSvgSchemes.mjs';
 import { withBase } from '../lib/siteUrl';
-import FollowBlock from '../components/FollowBlock.astro';
 
 const pubDate = new Date('2026-10-24T00:00:00Z');
 const updatedDate = new Date('2026-11-19T03:00:00+01:00');
@@ -20,84 +19,5 @@ const updatedDate = new Date('2026-11-19T03:00:00+01:00');
 	faqSchema={SVG_LIBRARY_FAQ}
 	heroImage={withBase('/images/products/mbot2.webp')}
 >
-	<figure style="margin:0 0 1.25rem;">
-		<img
-			src={withBase('/images/products/mbot2.webp')}
-			alt="Makeblock mBot2"
-			width="1200"
-			height="900"
-			loading="eager"
-			decoding="async"
-			style="max-width:100%;height:auto;border-radius:12px;"
-		/>
-	</figure>
-	<section class="gt-answer">
-		<div class="gt-answer__body">
-			<h2 id="cat-answer">La réponse en 30 secondes</h2>
-			<p>
-				Cette bibliothèque regroupe les <strong>schémas SVG</strong> des capteurs mBot / mBot2 (ultrason, ligne, lumière) pour vos fiches de séance et affiches classe — fichiers vectoriels réutilisables.
-			</p>
-		</div>
-		<figure class="gt-answer__media">
-			<img
-				src={withBase('/images/products/mbot2.webp')}
-				alt="mBot2"
-				width="1200"
-				height="900"
-				loading="eager"
-				decoding="async"
-			/>
-		</figure>
-	</section>
-	<p>
-		<span class="sub">{SVG_LIBRARY_PAGE.description}</span>
-	</p>
-	<p>{SVG_LIBRARY_PAGE.intro}</p>
-	<div class="share-bar" aria-hidden="true"></div>
-
-	<figure>
-		<img
-			src={withBase('/images/products/mbot2.webp')}
-			alt="Makeblock mBot2, robot concerné par les schémas mBuild et capteurs de cette bibliothèque"
-			width="800"
-			height="600"
-		/>
-	</figure>
-
-	<p>
-		Matériel de référence (liens partenaires, prix du jour sur Amazon) :
-		<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot classique</a>
-		·
-		<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>.
-	</p>
-
-	<MbotSensorSvgLibrary />
-
-	<section class="gt-faq">
-		<h2 id="gt-faq-title">FAQ</h2>
-		{SVG_LIBRARY_FAQ.map((item) => (
-			<details class="gt-fold gt-fold--faq">
-				<summary>{item.question}</summary>
-				<p>{item.answer}</p>
-			</details>
-		))}
-	</section>
-
-	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-		<p>
-			Téléchargez les SVG dont vous avez besoin pour une séance, puis croisez avec le{' '}
-			<a href={withBase('/tableau-reglages-capteurs-mbot2-depannage/')}>tableau de réglages mBot2</a>.
-		</p>
-	</section>
-	<p>
-		Réglages et dépannage :{' '}
-		<a href={withBase('/tableau-reglages-capteurs-mbot2-depannage/')}>tableau capteurs mBot2</a>
-		· <a href={withBase('/compatibilite-makeblock/')}>matrice compatibilité Makeblock</a>
-		· <a href={withBase('/generateur-fiche-seance-robotique-pdf/')}>générateur de fiche de séance</a>.
-	</p>
-	<section class="gt-readalso rx rx-ra3" aria-labelledby="gt-readalso-title" data-pagefind-ignore="all"><h2 class="st" id="gt-readalso-title"><span class="st-bubble"><svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true"><use width="24" height="24" href="#rxc-ti-robot" /></svg></span><span class="st-band">À lire aussi</span><svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg></h2><div class="ac-grid"><a class="ac" href="/tableau-reglages-capteurs-mbot2-depannage/"><div class="ac-cover"><img src="/images/models/makeblock-mbot2.webp" alt="Réglages capteurs mBot2" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Réglages capteurs mBot2</h3></div></a><a class="ac" href="/mbot-mon-premier-robot-educatif/"><div class="ac-cover"><img src="/images/products/mbot2.webp" alt="Premier robot mBot" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Premier robot mBot</h3></div></a><a class="ac" href="/compatibilite-makeblock/"><div class="ac-cover"><img src="/images/mascotte/b0t-idee.webp" alt="Compatibilité Makeblock" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Compatibilité Makeblock</h3></div></a></div></section>
-	<aside class="rx-follow">
-		<FollowBlock lang="fr" />
-	</aside>
+	<MbotSensorSvgToolShell />
 </RobotToolLayout>

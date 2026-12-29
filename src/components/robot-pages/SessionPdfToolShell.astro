@@ -1,0 +1,62 @@
+---
+import SessionSheetGenerator from '../SessionSheetGenerator.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { SESSION_PAGE } from '../../data/sessionSheetRobot.mjs';
+import { robotFrToolShell } from '../../data/robotToolShellsFr.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+const shell = robotFrToolShell('sessionPdf');
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/schemas/fiche-seance.svg',
+		width: 780,
+		height: 560,
+		alt: 'Schéma des quatre blocs de la fiche de séance',
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref="#session-generator"
+/>
+
+<p>{SESSION_PAGE.intro}</p>
+
+<figure class="rxm-hero-fig">
+	<img
+		src={withBase('/images/schemas/fiche-seance.svg')}
+		alt="Les quatre blocs de la fiche : cycle et robot, compétences, déroulé minuté, grille d’évaluation"
+		width="780"
+		height="560"
+	/>
+	<figcaption>La fiche imprimable reprend ces quatre blocs, dans cet ordre, à partir du cycle, du robot et de la durée choisis.</figcaption>
+</figure>
+
+<section id="session-generator" aria-labelledby="session-gen-title">
+	<RxmSectionTitle id="session-gen-title" title="Générateur de fiche" icon="ti-target" variant="y" />
+	<div class="session-sheet-gen">
+		<SessionSheetGenerator />
+	</div>
+</section>
+
+<aside class="encart-affilie" data-integration-20261102-apolosign role="note">
+	<p>
+		<strong>Affichage numérique en classe</strong> — Pour un emploi du temps ou des consignes visibles sans projecteur,{' '}
+		<a
+			href="https://www.awin1.com/cread.php?awinmid=118701&amp;awinaffid=3126073&amp;ued=https%3A%2F%2Fwww.apolosign.com%2F"
+			rel="sponsored nofollow noopener"
+			target="_blank"
+			data-awin-link
+			data-awin-mid="118701">Apolosign</a
+		>{' '}
+		propose des écrans calendrier et signalétique (US). Vérifiez la tension et la livraison avant commande.
+	</p>
+	<p class="encart-note">
+		Lien partenaire Awin · voir <a href={withBase('/mentions-legales/#ml-affiliation')}>transparence affiliation</a>.
+	</p>
+</aside>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />

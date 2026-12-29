@@ -1,0 +1,110 @@
+---
+import RobotEducationalFinder from '../RobotEducationalFinder.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GuideRxmPoints from '../guide-rxm/GuideRxmPoints.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { FINDER_PAGE, FINDER_PAGE_PATHS, finderToolShell } from '../../data/robotFinder.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+type Lang = keyof typeof FINDER_PAGE;
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+const page = FINDER_PAGE[lang];
+if (!page) throw new Error(`RobotFinderToolShell: page inconnue pour « ${lang} »`);
+const shell = finderToolShell(lang);
+const articlePath = FINDER_PAGE_PATHS[lang];
+const localeDate =
+	lang === 'fr'
+		? 'fr-FR'
+		: lang === 'de'
+			? 'de-DE'
+			: lang === 'it'
+				? 'it-IT'
+				: lang === 'es'
+					? 'es-ES'
+					: lang === 'nl'
+						? 'nl-NL'
+						: 'en-GB';
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/models/makeblock-mbot2.webp',
+		width: 1200,
+		height: 900,
+		alt: page.title,
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref="#rfp-finder"
+/>
+
+<GuideRxmPoints pointsTitle={shell.pointsTitle} points={shell.points} />
+
+<section id="rfp-finder" aria-labelledby="rfp-finder-title">
+	<RxmSectionTitle id="rfp-finder-title" title={page.tocFinder} icon="ti-target" variant="y" />
+	<RobotEducationalFinder lang={lang} />
+</section>
+
+<section id="rfp-how" aria-labelledby="rfp-how-title">
+	<RxmSectionTitle id="rfp-how-title" title={shell.howTitle} icon="ti-watch" variant="v" />
+	{page.howBlocks.map((block) => (
+		<div class="rfp-how-block">
+			<h3>{block.title}</h3>
+			<p>{block.body}</p>
+		</div>
+	))}
+</section>
+
+<GuideRxmFaq
+	title={page.tocFaq}
+	items={page.faq.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />
+
+<script type="application/ld+json" set:html={JSON.stringify({
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'WebApplication',
+			name: page.title,
+			description: page.description,
+			url: new URL(withBase(articlePath), Astro.site).toString(),
+			applicationCategory: 'EducationalApplication',
+			operatingSystem: 'Any',
+			offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+			inLanguage: localeDate.split('-')[0],
+		},
+		{
+			'@type': 'FAQPage',
+			mainEntity: page.faq.map((item) => ({
+				'@type': 'Question',
+				name: item.question,
+				acceptedAnswer: { '@type': 'Answer', text: item.answer },
+			})),
+		},
+	],
+})} />
+
+<style>
+	.rfp-how-block h3 {
+		margin: 1.15rem 0 0.35rem;
+		font-size: 1.05rem;
+		font-weight: 600;
+	}
+	.rfp-how-block p {
+		margin: 0 0 0.5rem;
+		max-width: 42rem;
+	}
+</style>

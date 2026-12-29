@@ -1,0 +1,112 @@
+---
+import ScratchPythonChecklist from '../ScratchPythonChecklist.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { PARCOURS_PAGE, PARCOURS_FAQ, PARCOURS_WEEKS } from '../../data/scratchPython6Weeks.mjs';
+import { robotFrToolShell } from '../../data/robotToolShellsFr.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+const shell = robotFrToolShell('parcours');
+
+const extendedFaq = [
+	...PARCOURS_FAQ,
+	{
+		question: 'Combien de temps par séance ?',
+		answer: 'Comptez environ 1 h par case de la checklist ; les semaines 4 à 6 peuvent s’étaler si la classe découvre Python au terminal pour la première fois.',
+	},
+	{
+		question: 'Peut-on suivre le parcours sans imprimante ?',
+		answer: 'Oui : la progression est mémorisée dans le navigateur sur cette page ; la checklist reste cochable depuis un poste ou une tablette.',
+	},
+];
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/models/makeblock-mbot-mcore.webp',
+		width: 1200,
+		height: 900,
+		alt: PARCOURS_PAGE.title,
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref="#checklist"
+/>
+
+<p>{PARCOURS_PAGE.intro}</p>
+
+<p>
+	Kit robot pour les séances matériel :
+	<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot sur Amazon.fr</a>
+	·
+	<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>
+	· <a href={withBase('/calculateur-budget-robot-classe/')}>calculateur budget classe</a>.
+</p>
+
+<section id="tutoriel" aria-labelledby="tutoriel-title">
+	<RxmSectionTitle id="tutoriel-title" title={shell.tutorielTitle} icon="ti-watch" variant="v" />
+	<p>
+		Chaque bloc ci-dessous reprend l’objectif pédagogique et les liens du site à traiter dans l’ordre. La{' '}
+		<strong>checklist interactive</strong> plus bas enregistre vos cases cochées localement.
+	</p>
+	{
+		PARCOURS_WEEKS.map((w) => (
+			<div class="parcours-week">
+				<h3>
+					Semaine {w.week} — {w.title}
+				</h3>
+				<p>
+					<strong>Objectif :</strong> {w.goal}
+				</p>
+				<ul>
+					{w.items.map((item) => (
+						<li>
+							<a href={withBase(item.href)}>{item.label}</a>
+						</li>
+					))}
+				</ul>
+			</div>
+		))
+	}
+</section>
+
+<section id="checklist" aria-labelledby="checklist-title">
+	<RxmSectionTitle id="checklist-title" title={shell.checklistTitle} icon="ti-target" variant="y" />
+	<div class="scratch-python-checklist">
+		<ScratchPythonChecklist />
+	</div>
+</section>
+
+<p>
+	Installer l’environnement : <a href={withBase('/installer-mblock-5-sous-windows-10/')}>mBlock 5</a> ·{' '}
+	<a href={withBase('/programmation/python/')}>parcours Python du site</a>.
+</p>
+
+<section class="gsc-intent-conclusion rx" aria-labelledby="parcours-conclusion-title">
+	<RxmSectionTitle id="parcours-conclusion-title" title="Notre conclusion" icon="ti-star" variant="v" />
+	<p>
+		Commencez sans robot en semaine 1, ajoutez un{' '}
+		<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot</a> par binôme en semaine 2, et terminez par un
+		projet au choix après la semaine 5.
+	</p>
+</section>
+
+<GuideRxmFaq
+	title="Questions fréquentes"
+	items={extendedFaq.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />
+
+<style>
+	.parcours-week h3 {
+		margin: 1.15rem 0 0.35rem;
+		font-size: 1.05rem;
+	}
+</style>

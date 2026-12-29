@@ -3,6 +3,7 @@ import goByRobot from './robot-finder-go.json' with { type: 'json' };
 import { ROBOT_TOOL_PATHS } from '../lib/robotToolPaths.mjs';
 import { expandLangPair, findPair } from '../lib/i18n.mjs';
 import { BUDGET_LIMITS } from '../lib/robotFinderCore.mjs';
+import { requireShellLocales } from '../lib/domotiqueShellI18n.mjs';
 
 export const FINDER_PAGE_PATHS = ROBOT_TOOL_PATHS.robotFinder;
 
@@ -677,6 +678,223 @@ function localizeGuideHref(frHref, lang) {
 	if (lang === 'ca') return pair.ca || pair.en || frHref;
 	if (lang === 'nl') return pair.nl || pair.en || frHref;
 	return pair[lang] || pair.en || frHref;
+}
+
+const TOOL_SHELL_LANGS = ['fr', 'en', 'uk', 'ca', 'de', 'it', 'es', 'nl'];
+
+const FINDER_READ_ALSO = {
+	fr: [
+		{
+			href: '/quel-robot-acheter-enfant-5-ans-guide-achat/',
+			title: 'Guide 5 ans',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+		},
+		{
+			href: '/outil-quel-robot-enfant/',
+			title: 'Quiz rapide par âge',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/meilleur-robot-programmable-enfant-2026/',
+			title: 'Meilleurs robots 2026',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+	],
+	en: [
+		{
+			href: '/en/best-robot-for-a-5-year-old/',
+			title: 'Guide age 5',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+		},
+		{
+			href: '/en/which-educational-robot-by-age/',
+			title: 'Quick age quiz',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/en/best-programmable-robot-for-kids/',
+			title: 'Best robots 2026',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+	],
+	de: [
+		{
+			href: '/de/lernroboter-5-jahre/',
+			title: 'Ratgeber 5 Jahre',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+		},
+		{
+			href: '/de/bester-programmierbarer-roboter-fuer-kinder/',
+			title: 'Roboter-Vergleich 2026',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/de/lernroboter-8-jahre/',
+			title: 'Ratgeber 8 Jahre',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+	],
+	it: [
+		{
+			href: '/it/robot-programmabile-5-anni/',
+			title: 'Guida 5 anni',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+		},
+		{
+			href: '/it/miglior-robot-programmabile-per-bambini/',
+			title: 'Migliori robot 2026',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/it/robot-programmabile-6-anni/',
+			title: 'Guida 6 anni',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+	],
+	es: [
+		{
+			href: '/es/mejor-robot-programable-para-ninos/',
+			title: 'Guía compra robots',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/es/buscador-robot-educativo/',
+			title: 'Comparador educativo',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/quel-robot-acheter-enfant-8-ans-guide-achat/',
+			title: 'Guide 8 ans (FR)',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+		},
+	],
+	nl: [
+		{
+			href: '/en/best-robot-for-a-5-year-old/',
+			title: 'Gids 5 jaar',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+		},
+		{
+			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
+			title: 'Beste robots 2026',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/nl/educatieve-robot-kiezer/',
+			title: 'Robot zoekhulp',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+	],
+};
+
+FINDER_READ_ALSO.uk = FINDER_READ_ALSO.en;
+FINDER_READ_ALSO.ca = FINDER_READ_ALSO.en;
+
+const FINDER_TOOL_SHELL = {
+	fr: {
+		answerTitle: 'La réponse en 30 secondes',
+		answerHtml:
+			'Affinez <strong>âge, budget, écran, langage de code</strong> et usage maison ou classe sur 35+ robots documentés. Le score oriente vers nos fiches ; vérifiez toujours le prix du jour avant achat.',
+		answerCta: 'Ouvrir le comparateur',
+		pointsTitle: 'Lire les filtres',
+		points: [
+			{ icon: 'ti-target', title: 'Âge', text: 'La borne la plus fiable : un robot trop simple ou trop complexe décourage vite.' },
+			{ icon: 'ti-cart', title: 'Budget TTC', text: 'Fourchette indicative 2026, pas une offre garantie.' },
+			{ icon: 'ti-watch', title: 'Score', text: 'Tri relatif selon vos critères actifs et nos guides détaillés.' },
+		],
+		howTitle: 'Comment lire les résultats',
+		readAlsoTitle: 'À lire aussi',
+		readAlso: FINDER_READ_ALSO.fr,
+	},
+	en: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml:
+			'Set <strong>age, budget, screen use, coding style</strong> and home vs classroom across 35+ documented robots. Scores rank editorial fit — confirm today’s price before you buy.',
+		answerCta: 'Open the finder',
+		pointsTitle: 'How to read filters',
+		points: [
+			{ icon: 'ti-target', title: 'Age', text: 'Strongest signal: too easy or too advanced both frustrate kids.' },
+			{ icon: 'ti-cart', title: 'Budget', text: 'Indicative 2026 street prices, not a live guarantee.' },
+			{ icon: 'ti-watch', title: 'Score', text: 'Relative ranking from active filters and our long-form guides.' },
+		],
+		howTitle: 'Understanding the filters',
+		readAlsoTitle: 'Read also',
+		readAlso: FINDER_READ_ALSO.en,
+	},
+	de: {
+		answerTitle: 'Die Antwort in 30 Sekunden',
+		answerHtml:
+			'<strong>Alter, Budget, Bildschirm, Programmierung</strong> und Zuhause vs. Klasse filtern — 35+ dokumentierte Roboter. Score = redaktionelle Passung; Händlerpreis vor dem Kauf prüfen.',
+		answerCta: 'Finder öffnen',
+		pointsTitle: 'Filter lesen',
+		points: [
+			{ icon: 'ti-target', title: 'Alter', text: 'Wichtigster Faktor für Motivation und Sicherheit.' },
+			{ icon: 'ti-cart', title: 'Budget', text: 'Richtpreise 2026, kein Live-Angebot.' },
+			{ icon: 'ti-watch', title: 'Score', text: 'Relatives Ranking nach aktiven Filtern.' },
+		],
+		howTitle: 'Die Filter verstehen',
+		readAlsoTitle: 'Lesetipp',
+		readAlso: FINDER_READ_ALSO.de,
+	},
+	it: {
+		answerTitle: 'La risposta in 30 secondi',
+		answerHtml:
+			'Imposta <strong>età, budget, schermo, linguaggio</strong> e contesto casa/classe su 35+ robot documentati. Il punteggio orienta; controlla il prezzo del giorno.',
+		answerCta: 'Apri il comparatore',
+		pointsTitle: 'Leggere i filtri',
+		points: [
+			{ icon: 'ti-target', title: 'Età', text: 'Criterio principale per sicurezza e motivazione.' },
+			{ icon: 'ti-cart', title: 'Budget', text: 'Prezzi indicativi 2026.' },
+			{ icon: 'ti-watch', title: 'Punteggio', text: 'Classifica relativa con i filtri attivi.' },
+		],
+		howTitle: 'Come leggere il punteggio',
+		readAlsoTitle: 'Da leggere anche',
+		readAlso: FINDER_READ_ALSO.it,
+	},
+	es: {
+		answerTitle: 'La respuesta en 30 segundos',
+		answerHtml:
+			'Ajusta <strong>edad, presupuesto, pantalla, código</strong> y uso en casa o clase entre más de 35 robots documentados. La puntuación orienta; confirma el precio del día.',
+		answerCta: 'Abrir el buscador',
+		pointsTitle: 'Leer los filtros',
+		points: [
+			{ icon: 'ti-target', title: 'Edad', text: 'Señal principal: evita frustración por nivel incorrecto.' },
+			{ icon: 'ti-cart', title: 'Presupuesto', text: 'Precios orientativos 2026.' },
+			{ icon: 'ti-watch', title: 'Puntuación', text: 'Orden relativo según filtros activos.' },
+		],
+		howTitle: 'Interpretar los filtros',
+		readAlsoTitle: 'Leer también',
+		readAlso: FINDER_READ_ALSO.es,
+	},
+	nl: {
+		answerTitle: 'Het antwoord in 30 seconden',
+		answerHtml:
+			'Stel <strong>leeftijd, budget, scherm, code</strong> en thuis vs. klas in voor 35+ gedocumenteerde robots. Score = redactionele match; controleer de actuele prijs.',
+		answerCta: 'Zoekhulp openen',
+		pointsTitle: 'Filters lezen',
+		points: [
+			{ icon: 'ti-target', title: 'Leeftijd', text: 'Belangrijkste criterium voor motivatie.' },
+			{ icon: 'ti-cart', title: 'Budget', text: 'Indicatieve prijzen 2026.' },
+			{ icon: 'ti-watch', title: 'Score', text: 'Relatieve ranking met actieve filters.' },
+		],
+		howTitle: 'Filters uitleg',
+		readAlsoTitle: 'Lees ook',
+		readAlso: FINDER_READ_ALSO.nl,
+	},
+};
+
+FINDER_TOOL_SHELL.uk = { ...FINDER_TOOL_SHELL.en, readAlso: FINDER_READ_ALSO.uk };
+FINDER_TOOL_SHELL.ca = { ...FINDER_TOOL_SHELL.en, readAlso: FINDER_READ_ALSO.ca };
+
+requireShellLocales('FINDER_TOOL_SHELL', FINDER_TOOL_SHELL, TOOL_SHELL_LANGS);
+requireShellLocales('FINDER_READ_ALSO', FINDER_READ_ALSO, TOOL_SHELL_LANGS);
+
+/** @param {keyof typeof FINDER_TOOL_SHELL} lang */
+export function finderToolShell(lang) {
+	if (!FINDER_TOOL_SHELL[lang]) {
+		throw new Error(`finderToolShell: langue inconnue « ${lang} »`);
+	}
+	return FINDER_TOOL_SHELL[lang];
 }
 
 /** Payload robots pour le client (sans URL Amazon brutes). */

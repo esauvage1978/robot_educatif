@@ -1,0 +1,88 @@
+---
+import MbotSensorCalibrationTable from '../MbotSensorCalibrationTable.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GuideRxmPoints from '../guide-rxm/GuideRxmPoints.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { SENSOR_CALIB_PAGE } from '../../data/mbotSensorCalibration.mjs';
+import { robotFrToolShell } from '../../data/robotToolShellsFr.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+const shell = robotFrToolShell('sensorCalib');
+
+const faqSchema = [
+	{
+		question: 'Par quel capteur commencer le réglage ?',
+		answer:
+			'Commencez par le symptôme visible (ligne qui dérape, ultrason bloqué, gyro qui dérive) et filtrez le tableau ; le suiveur Quad RGB et l’ultrason sont les plus fréquents en classe.',
+	},
+	{
+		question: 'Faut-il recalibrer après chaque cours ?',
+		answer:
+			'Non, si le tapis est propre et la batterie chargée. Recalibrez après changement de sol, poussière sur les optiques ou mise à jour firmware mBlock.',
+	},
+	{
+		question: 'mBot et mBot2 utilisent-ils les mêmes réglages ?',
+		answer:
+			'Non : le gyro et le Quad RGB concernent surtout mBot2/CyberPi ; l’ultrason RJ25 reste proche du mBot classique. Filtrez la colonne robot avant d’appliquer les seuils.',
+	},
+];
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/products/mbot2.webp',
+		width: 1200,
+		height: 900,
+		alt: 'mBot2 Makeblock — capteurs à régler dans mBlock',
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref="#sensor-cal-table"
+/>
+
+<GuideRxmPoints pointsTitle={shell.pointsTitle} points={shell.points} />
+
+<p>{SENSOR_CALIB_PAGE.intro}</p>
+
+<figure>
+	<img
+		src={withBase('/images/schemas/mbot2-capteurs.svg')}
+		alt="Quatre capteurs du tableau : suiveur de ligne Quad RGB, ultrason, gyroscope CyberPi, capteur de lumière"
+		width="780"
+		height="440"
+	/>
+	<figcaption>Les quatre familles du tableau : ligne, distance, orientation et lumière.</figcaption>
+</figure>
+
+<section id="sensor-cal-table" aria-labelledby="sensor-table-title">
+	<RxmSectionTitle id="sensor-table-title" title={shell.tableTitle} icon="ti-target" variant="y" />
+	<div class="sensor-cal-table">
+		<MbotSensorCalibrationTable />
+	</div>
+</section>
+
+<p>
+	Codes erreurs fréquents :{' '}
+	<a href={withBase('/domotique/code-erreur/mbot-ultrasonic-stuck/')}>ultrason bloqué</a>
+	· <a href={withBase('/mblock-depannage-codes-erreurs-mbot-arduino/')}>dépannage mBlock mBot</a>
+	· <a href={withBase('/compatibilite-makeblock/')}>compatibilité accessoires</a>
+	. Matériel : <a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot Makeblock sur Amazon</a> (partenaire).
+</p>
+
+<section class="gsc-intent-conclusion rx" aria-labelledby="calib-conclusion-title">
+	<RxmSectionTitle id="calib-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />
+	<p>{shell.conclusionHtml}</p>
+</section>
+
+<GuideRxmFaq
+	title="Questions fréquentes"
+	items={faqSchema.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />

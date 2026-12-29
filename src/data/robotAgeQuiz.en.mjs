@@ -1,3 +1,29 @@
+export const QUIZ_SHELL_EN = {
+	answerTitle: 'The answer in 30 seconds',
+	answerHtml:
+		'Three questions — <strong>age, screen preference, budget</strong> — then a robot to start with and links to our detailed buying guides.',
+	answerCta: 'Start the quiz',
+	guidesTitle: 'Match each age band to a longer guide',
+	readAlsoTitle: 'Read also',
+	readAlso: [
+		{
+			href: '/en/best-robot-for-a-5-year-old/',
+			title: 'Guide age 5',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+		},
+		{
+			href: '/en/educational-robot-finder/',
+			title: 'Interactive finder',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+		{
+			href: '/en/best-programmable-robot-for-kids/',
+			title: 'Best robots 2026',
+			image: '/images/models/makeblock-mbot2.webp',
+		},
+	],
+};
+
 export const QUIZ_PAGE_EN = {
 	title: 'Which educational robot fits this age?',
 	description:
