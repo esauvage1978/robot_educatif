@@ -31,7 +31,7 @@ const SHARED = {
 		toolsTitle: 'Outils interactifs du site',
 		rubricsTitle: 'Parcourir par rubrique',
 		guidesTitle: 'Guides et tutoriels publiés',
-		productsTitle: 'Matériel de départ testé chez nous',
+		productsTitle: 'Matériel de départ pour une première installation',
 		conclusionTitle: 'Notre conclusion',
 		ctaTools: 'Voir les outils',
 		ctaProducts: 'Voir le matériel recommandé',
@@ -48,7 +48,7 @@ const SHARED = {
 		toolsTitle: 'Interactive tools on the site',
 		rubricsTitle: 'Browse by topic',
 		guidesTitle: 'Published guides and tutorials',
-		productsTitle: 'Starter hardware we actually use',
+		productsTitle: 'Starter kit for your first setup',
 		conclusionTitle: 'Our conclusion',
 		ctaTools: 'See the tools',
 		ctaProducts: 'See recommended gear',
@@ -65,7 +65,7 @@ const SHARED = {
 		toolsTitle: 'Interaktive Tools',
 		rubricsTitle: 'Nach Thema stöbern',
 		guidesTitle: 'Veröffentlichte Ratgeber',
-		productsTitle: 'Starter-Hardware aus unseren Tests',
+		productsTitle: 'Einstiegs-Hardware für die erste Installation',
 		conclusionTitle: 'Unser Fazit',
 		ctaTools: 'Zu den Tools',
 		ctaProducts: 'Empfohlenes Material',
@@ -82,7 +82,7 @@ const SHARED = {
 		toolsTitle: 'Strumenti interattivi',
 		rubricsTitle: 'Sfoglia per argomento',
 		guidesTitle: 'Guide e tutorial pubblicati',
-		productsTitle: 'Hardware iniziale che usiamo davvero',
+		productsTitle: 'Hardware di partenza per la prima installazione',
 		conclusionTitle: 'Conclusione',
 		ctaTools: 'Vedi gli strumenti',
 		ctaProducts: 'Vedi il materiale consigliato',
@@ -99,7 +99,7 @@ const SHARED = {
 		toolsTitle: 'Herramientas interactivas',
 		rubricsTitle: 'Explorar por tema',
 		guidesTitle: 'Guías y tutoriales publicados',
-		productsTitle: 'Material de inicio que usamos en casa',
+		productsTitle: 'Material de inicio para la primera instalación',
 		conclusionTitle: 'Conclusión',
 		ctaTools: 'Ver herramientas',
 		ctaProducts: 'Ver material recomendado',
@@ -116,7 +116,7 @@ const SHARED = {
 		toolsTitle: 'Interactieve tools',
 		rubricsTitle: 'Bladeren per onderwerp',
 		guidesTitle: 'Gepubliceerde gidsen',
-		productsTitle: 'Starthardware uit onze tests',
+		productsTitle: 'Starthardware voor je eerste installatie',
 		conclusionTitle: 'Onze conclusie',
 		ctaTools: 'Bekijk de tools',
 		ctaProducts: 'Aanbevolen materiaal',
@@ -136,7 +136,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Commencez par <strong>une pièce</strong>, installez <strong>une centrale locale</strong> (Home Assistant Green ou Raspberry Pi 5) et choisissez <strong>un protocole radio</strong> — souvent Zigbee — avant d’équiper tout le logement. Vous trouverez ici nos outils interactifs et l’ensemble de nos guides domotique.',
 		methodHtml:
-			'Nous testons le matériel chez nous, mettons à jour les prix Amazon de notre catalogue et les liens marchands passent uniquement par <code>/go/</code>. Les travaux sur le tableau électrique restent du ressort d’un professionnel.',
+			'Nous essayons le matériel à la maison avant d’en parler. Certains liens d’achat sont affiliés : si vous achetez par leur intermédiaire, nous touchons une petite commission, sans surcoût pour vous. Confiez toute intervention sur le tableau électrique à un électricien.',
 		points: [
 			{
 				icon: 'age',
@@ -191,7 +191,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Pick <strong>one room</strong>, set up <strong>one local hub</strong> (Home Assistant Green or Raspberry Pi 5) and <strong>one radio stack</strong> (often Zigbee) before filling the house with gadgets. Here you will find our interactive tools and every smart-home guide we publish.',
 		methodHtml:
-			'We test hardware at home, store Amazon prices in our catalogue, and merchant links use <code>/go/</code> only. Mains wiring stays for a qualified electrician.',
+			'We try hardware at home before we write about it. Some purchase links are affiliate links: if you buy through them, we earn a small commission at no extra cost to you. Leave any work on your electrical panel to a licensed electrician.',
 		points: [
 			{
 				icon: 'age',
@@ -228,8 +228,8 @@ export const COPY_BY_LANG = {
 				a: 'A well-supported CC2652 or Home Assistant Connect ZBT-2 — see our <a href="/en/smart-home/best-zigbee-dongle-home-assistant/">dongle comparison</a>.',
 			},
 			{
-				q: 'Will a US guide work in the UK?',
-				a: 'Ideas yes; plugs, voltage and SKUs differ. We flag market-specific notes in each guide.',
+				q: 'Do plug type and mains voltage matter?',
+				a: 'Yes. Wall outlets, 120 V vs 230 V and regional SKUs change what you can buy. We note US and UK specifics in the guides that need them.',
 			},
 		],
 		conclusionHtml:
@@ -246,7 +246,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Ein Raum</strong>, <strong>eine lokale Zentrale</strong> (Home Assistant Green oder Raspberry Pi 5) und <strong>ein Funkprotokoll</strong> (oft Zigbee) reichen zum Start. Hier finden Sie Tools und alle Ratgeber.',
 		methodHtml:
-			'Wir testen Hardware selbst, speichern Amazon-Preise im Katalog und verlinken Händler nur über <code>/go/</code>. Festinstallation: Elektrofachkraft.',
+			'Wir testen Geräte zuhause, bevor wir darüber schreiben. Einige Kauf-Links sind Affiliate-Links: Wenn Sie darüber kaufen, erhalten wir eine kleine Provision ohne Mehrkosten für Sie. Arbeiten am Sicherungskasten überlässt man einem Elektriker.',
 		points: [
 			{
 				icon: 'age',
@@ -301,7 +301,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Una stanza</strong>, <strong>una centralina locale</strong> (Home Assistant Green o Raspberry Pi 5) e <strong>un protocollo radio</strong> (spesso Zigbee) bastano all’inizio. Qui trovate strumenti e tutte le guide.',
 		methodHtml:
-			'Testiamo il materiale in casa, i prezzi Amazon nel catalogo, link affiliati solo via <code>/go/</code>. Impianto fisso: elettricista abilitato.',
+			'Proviamo il materiale a casa prima di parlarne. Alcuni link d’acquisto sono affiliati: se acquistate tramite di essi, riceviamo una piccola commissione senza costi aggiuntivi per voi. Affidate ogni intervento sul quadro elettrico a un elettricista qualificato.',
 		points: [
 			{
 				icon: 'age',
@@ -356,7 +356,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Una habitación</strong>, <strong>una central local</strong> (Home Assistant Green o Raspberry Pi 5) y <strong>un protocolo</strong> (a menudo Zigbee) bastan al principio. Aquí están las herramientas y todas las guías.',
 		methodHtml:
-			'Probamos el hardware en casa, precios Amazon en catálogo, enlaces de afiliación solo por <code>/go/</code>. Instalación fija: electricista autorizado.',
+			'Probamos el material en casa antes de hablar de él. Algunos enlaces de compra son de afiliación: si compráis a través de ellos, recibimos una pequeña comisión sin coste extra para vosotros. Confiad cualquier intervención en el cuadro eléctrico a un electricista cualificado.',
 		points: [
 			{
 				icon: 'age',
@@ -411,7 +411,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Begin met <strong>één kamer</strong>, <strong>één lokale hub</strong> (Home Assistant Green of Raspberry Pi 5) en <strong>één protocol</strong> (vaak Zigbee). Deze hub bundelt tools en gidsen.',
 		methodHtml:
-			'We testen hardware thuis, prijzen in ons catalogusbestand, affiliatielinks alleen via <code>/go/</code>. Vaste installatie: erkende installateur.',
+			'We testen het materiaal thuis voordat we erover schrijven. Sommige kooplinks zijn affiliate-links: als u daarmee koopt, ontvangen wij een kleine commissie zonder meerkosten voor u. Laat elke klus aan de meterkast over aan een erkend elektricien.',
 		points: [
 			{
 				icon: 'age',

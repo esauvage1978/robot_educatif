@@ -8,7 +8,7 @@ export const haVsHomeyProEn: GuideTemplate = {
 	],
 	h1: 'Home Assistant Green vs Homey Pro (2026): which smart home hub should you pick?',
 	lede:
-		'Home Assistant on the Green appliance (ASIN B0CXVKSG19) focuses on local control and open source; Athom’s Homey Pro 2026 streamlines Zigbee, Matter and visual Flows in one app. This duel compares budget, learning curve and integrations for 2026.',
+		'Home Assistant on the Green appliance focuses on local control and open source; Athom’s Homey Pro 2026 streamlines Zigbee, Matter and visual Flows in one app. This duel compares budget, learning curve and integrations for 2026.',
 	authorRole: 'Tests smart home gear at home with family',
 	illustration: {
 		src: '/images/products/home-assistant-green.webp',
@@ -33,7 +33,7 @@ export const haVsHomeyProEn: GuideTemplate = {
 		{ icon: 'family', title: 'Who uses the app', text: 'Homey is more <strong>family-friendly</strong>; HA often needs a <strong>house admin</strong> to maintain integrations.' },
 	],
 	productsTitle: 'Both hubs compared',
-	productsIntro: 'Amazon France ASINs used on this site for Green and Homey Pro 2026.',
+	productsIntro: 'Our picks for Home Assistant Green and Homey Pro 2026.',
 	products: [
 		{
 			id: 'home-assistant-green',

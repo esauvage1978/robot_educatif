@@ -2,15 +2,22 @@ import type { GuideTemplate } from '../guideTemplates/types';
 
 export type DomotiqueHubLang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 
+export interface DomotiqueHubLinkCard {
+	href: string;
+	label: string;
+	desc?: string;
+	image?: string;
+}
+
 export interface DomotiqueHubExtras {
 	methodologyTitle: string;
 	methodologyHtml: string;
 	toolsTitle: string;
-	toolsHtml: string;
+	toolCards: DomotiqueHubLinkCard[];
 	rubricsTitle: string;
-	rubricsHtml: string;
+	rubricCards: DomotiqueHubLinkCard[];
 	guidesTitle: string;
-	guidesHtml: string;
+	guideCards: DomotiqueHubLinkCard[];
 	productCardsTitle: string;
 	productCardIds: string[];
 	conclusionTitle: string;

@@ -1,0 +1,716 @@
+---
+layout: ../../../layouts/EnPost.astro
+title: "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+description: "Step-by-step build of a Raspberry Pi 5 with PCIe NVMe HAT and SSD, NVMe boot, PCIe Gen 3, then a Docker smart-home stack: Mosquitto, Zigbee2MQTT and Home Assistant."
+heroImage: "/images/domotique/raspberry-pi-5-nvme-serveur/07-rpi5-allume-hat-nvme.jpg"
+products: ["raspberry-pi-5-8gb", "sonoff-zbdongle-e", "samsung-990-evo-plus-1to"]
+articleTheme: refonte
+hideHeroMedia: true
+updated: "27 December 2026"
+shareTitle: "Pi 5 + NVMe + Docker: Home Assistant + Zigbee2MQTT"
+shareDescription: "Boot from NVMe, Mosquitto, Zigbee2MQTT and Home Assistant on one Pi 5 — scripts to download."
+faqSchema:
+  - question: "Can I run Zigbee2MQTT without a dongle plugged in on first boot?"
+    answer: "Yes: start only mosquitto and homeassistant with docker compose up -d mosquitto homeassistant, then add zigbee2mqtt once the dongle appears under /dev/serial/by-id/."
+  - question: "Will Home Assistant see the Mosquitto broker in Docker?"
+    answer: "The container runs with network_mode host on the HA side and Mosquitto publishes port 1883 on the host: point the MQTT integration at 127.0.0.1:1883."
+  - question: "Is PCIe Gen 3 mandatory?"
+    answer: "No: if the SSD drops off or throws errors, remove dtparam=pciex1_gen=3 to fall back to Gen 2."
+---
+
+import ProductBox from '../../../components/ProductBox.astro';
+import ProductBoxGrid from '../../../components/ProductBoxGrid.astro';
+import GtReadAlsoCardGrid from '../../../components/GtReadAlsoCardGrid.astro';
+import { nvmeReadAlso } from '../../../data/nvmePi5ReadAlso.mjs';
+
+*First article in the “Raspberry Pi 5 + NVMe SSD use cases” series. All sources (scripts, Compose, configs) are available as a [download](/downloads/domotique/rpi5_nvme_domotique_src.zip) at the end of the article.*
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>A <strong>Raspberry Pi 5</strong> booting from <strong>NVMe SSD</strong> handles 24/7 load better than microSD. With <strong>Docker</strong>, you chain <strong>Mosquitto</strong>, <strong>Zigbee2MQTT</strong> and <strong>Home Assistant</strong> on one machine: the Zigbee dongle publishes to MQTT, HA runs automations. The supplied script pack handles PCIe, init and backups.</p>
+</div><div class="ans-i"><img src="/images/domotique/raspberry-pi-5-nvme-serveur/07-rpi5-allume-hat-nvme.jpg" alt="Raspberry Pi 5 powered on with NVMe HAT and Lexar SSD at first boot" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+<p class="gt-section-intro">Three requirements for a stable Pi 5 + NVMe smart-home server.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">NVMe storage</h3><p class="gt-point__text">Boot from SSD; field-tested <code>BOOT_ORDER</code> and PCIe Gen 3.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">MQTT stack</h3><p class="gt-point__text">Authenticated Mosquitto → Zigbee2MQTT → Home Assistant at <code>127.0.0.1:1883</code>.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Power supply</h3><p class="gt-point__text">Budget for <strong>5 V / 3 A minimum</strong> (official 27 W recommended with SSD and USB peripherals).</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Hardware useful for this build</h2>
+<p class="gt-section-intro">Gear we used in this article. Amazon buttons use partner links; prices follow the site catalog rules.</p>
+<ProductBoxGrid lang="en" count={3}>
+<ProductBox layout="pick" preferLocalImage productId="raspberry-pi-5-8gb" badge="Pi 5 8 GB (tested)" lang="en" />
+<ProductBox layout="pick" preferLocalImage productId="sonoff-zbdongle-e" badge="Zigbee Ember dongle" lang="en" />
+<ProductBox layout="pick" preferLocalImage productId="samsung-990-evo-plus-1to" badge="Catalog NVMe (alternative)" lang="en" />
+</ProductBoxGrid>
+<p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">Validated with <strong>Lexar NM610 PRO 500 GB</strong> and <strong>Suptronics X1001</strong> HAT (not in catalog). Samsung card = M.2 2280 alternative. Official M.2 HAT: <a href="/go/az-us-5d0ef9ff1c/" rel="sponsored nofollow noopener">Amazon</a>. 27 W PSU: <a href="/go/az-us-765d931f34/" rel="sponsored nofollow noopener">Amazon</a>.</p>
+</section>
+
+## 1. Introduction: why Raspberry Pi 5 + NVMe SSD for smart home?
+
+A smart-home server runs 24/7 and writes constantly: Home Assistant stores sensor history in a SQLite database (**Recorder**), Zigbee2MQTT logs radio traffic, Mosquitto persists retained MQTT messages. On **microSD**, repeated small writes wear out the flash, and a power cut at the wrong time can corrupt the filesystem—one of the most common failures on Raspberry Pi hubs.
+
+Moving to an **NVMe SSD** on the Raspberry Pi 5 **PCIe** port changes the game:
+
+- **Reliability**: an NVMe SSD controller tolerates far more writes than microSD, with wear leveling and, on some models, power-loss protection.
+- **Responsiveness**: faster boot, snappier Home Assistant UI, quicker history queries. Pi 5 **PCIe Gen 3** delivers much higher throughput than the SD bus.
+- **Capacity**: **500 GB** leaves room for long history, local backups, and extra services (Frigate, Grafana, InfluxDB…) in later articles.
+- **Simplicity**: the system boots straight from SSD—no SD card.
+
+If you are starting from scratch on HA OS rather than Docker, see also [install Home Assistant on Raspberry Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/). For ZHA vs Zigbee2MQTT, read [Zigbee2MQTT or ZHA](/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/).
+
+In this article we assemble the hardware, set NVMe boot and PCIe Gen 3, then install a full smart-home stack in **Docker**:
+
+| Component | Role |
+| --- | --- |
+| **Mosquitto** | MQTT broker—the message bus between Zigbee2MQTT and Home Assistant |
+| **Zigbee2MQTT** | Drives the USB Zigbee coordinator and maps Zigbee devices to MQTT |
+| **Home Assistant** | UI, automations, dashboards, history |
+
+## 2. Hardware list
+
+| Item | Model used / recommended | Note |
+| --- | --- | --- |
+| Board | **Raspberry Pi 5 (8 GB)** | PCIe port is Pi 5–only |
+| NVMe HAT | **Suptronics X1001** (PCIe NVMe “PIP” HAT) | On brass standoffs, 30 mm FFC PCIe A/A ribbon |
+| NVMe SSD | **Lexar NM610 PRO 500 GB** (M.2 2280, PCIe Gen3x4, P/N `LNM610P500G-RNNNG`) | NVMe SSD only (not M.2 SATA) |
+| Zigbee dongle | **Sonoff ZBDongle-E** (Silicon Labs EFR32MG21, `ember` driver) | Alternative: **SLZB-06** (Ethernet/USB/Wi-Fi)—prefer Ethernet over Wi-Fi |
+| USB extension | 0.5–1 m USB 2.0 extension | Keeps the dongle away from USB 3.0 / SSD noise (strongly recommended) |
+| Power supply | **Official Raspberry Pi 27 W USB-C PSU** | Enough power for Pi 5 + SSD + USB peripherals |
+| Cooling | Official Raspberry Pi 5 active cooler | Recommended for 24/7 operation |
+| Network | Ethernet cable | Prefer wired Ethernet for a server |
+| Optional | USB NVMe enclosure, microSD card | Flash the SSD from a PC, or install via SD card |
+
+> **Zigbee dongle note**: the source pack defaults to a **Silicon Labs** adapter (`adapter: ember`, ZBDongle-E). For **ZBDongle-P** (Texas Instruments CC2652), set `ZIGBEE_ADAPTER=zstack` in `.env`.
+
+## 3. Physical assembly step by step
+
+**Before you start**: disconnect power and work on a non-conductive surface. Components are static-sensitive.
+
+### Step 1 — Prepare the SSD
+
+![Lexar NM610 PRO 500 GB SSD in packaging](/images/domotique/raspberry-pi-5-nvme-serveur/01-ssd-lexar-nm610-pro.jpg)
+
+*Lexar NM610 PRO 500 GB SSD (M.2 2280, PCIe Gen3x4, P/N `LNM610P500G-RNNNG`) still in its packaging. NVMe SSD, HAT-compatible.*
+
+Remove the SSD from its packaging by the edges—do not touch the gold contacts or chips.
+
+### Step 2 — PCIe ribbon orientation
+
+![Two 30 mm A/A FFC PCIe ribbons beside the HAT](/images/domotique/raspberry-pi-5-nvme-serveur/02-nappes-pcie-30mm.jpg)
+
+*The two supplied 30 mm A/A FFC PCIe ribbons. Each end is labeled: `RPi5` on one side, `PIP` on the other (“5V” reminds you the ribbon also carries HAT power).*
+
+The ribbon is **A/A** (contacts on the same side at both ends) but **directional by its labels**: **`RPi5`** plugs into the Raspberry Pi 5, **`PIP`** into the Suptronics HAT.
+
+### Step 3 — Mount the HAT on standoffs
+
+Fix the brass standoffs on the Raspberry Pi 5, place the HAT on top, and screw it down. Standoffs keep a fixed gap and prevent components from touching.
+
+### Step 4 — Connect the PCIe ribbon
+
+![PCIe ribbon connected: PIP on HAT side, RPi5 on Pi 5 side](/images/domotique/raspberry-pi-5-nvme-serveur/03-branchement-nappe-pcie.jpg)
+
+*Close-up of the connected ribbon: `PIP` at the top (HAT side) and `RPi5` at the bottom (Pi 5 side). On the right, the SSD mounting screw on the standoff marked `2280`.*
+
+1. Gently lift the Raspberry Pi 5 PCIe connector latch.
+2. Insert the **`RPi5`** end straight and fully.
+3. Close the latch.
+4. Repeat on the HAT side with the **`PIP`** end.
+
+A loose or crooked ribbon is the top reason the SSD is not detected—double-check alignment.
+
+### Step 5 — Install the SSD
+
+![Side view of the build: USB-C, micro-HDMI, UART, Ethernet and Lexar SSD](/images/domotique/raspberry-pi-5-nvme-serveur/04-montage-profil-hdmi-usb.jpg)
+
+*Side view: Lexar SSD on the HAT above the Raspberry Pi 5. USB-C power, UART, dual micro-HDMI, and Ethernet are visible.*
+
+1. Insert the SSD into the HAT M.2 slot at about 30°.
+2. Gently lower it onto the **`2280`** standoff (our SSD form factor).
+3. Secure with the M.2 screw—do not overtighten.
+
+![Top view: GPIO, RP1 chip, 8 GB RAM and HAT 5V IN connector](/images/domotique/raspberry-pi-5-nvme-serveur/05-montage-vue-dessus-gpio.jpg)
+
+*Top view: 40-pin GPIO, RP1 I/O chip, 8 GB RAM, and the white HAT **`5V IN`** connector on the right.*
+
+**What is `5V IN` for?** The X1001 HAT is normally fed **via the PCIe ribbon** at 5 V, then converts to 3.3 V for the SSD. The white `5V IN` is an **optional extra 5 V input** for hungry SSDs or if the drive drops out. With the Lexar NM610 PRO and the official 27 W PSU we left it unused.
+
+![Rear view: M.2 connector above Ethernet and USB ports](/images/domotique/raspberry-pi-5-nvme-serveur/06-connecteur-m2-ports-usb.jpg)
+
+*Rear view: SSD end and M.2 connector above Ethernet and USB 3.0 (blue) / USB 2.0 (black) ports.*
+
+### Step 6 — Plug in the Zigbee dongle
+
+Plug the Zigbee dongle into a **USB 2.0** port (black), ideally on an extension cable, to reduce USB 3.0 / SSD interference that hurts Zigbee range.
+
+### Step 7 — First boot: mind USB-C power
+
+![Raspberry Pi 5 powered on with NVMe HAT and Lexar SSD](/images/domotique/raspberry-pi-5-nvme-serveur/07-rpi5-allume-hat-nvme.jpg)
+
+*First boot of Raspberry Pi 5 with NVMe HAT and Lexar NM610 PRO SSD: green Pi LED on, blue HAT `ACT` LED on, Ethernet connected.*
+
+**Field note on power**: on our first try the Pi 5 was fed from a **PC USB port**. The green LED stayed solid but boot never finished: RJ45 LEDs stayed off and the Pi never appeared on the network. A PC port or phone charger does not supply enough current for a Pi 5 with NVMe SSD.
+
+On a **real 5 V / 3 A mains adapter**, boot completed and Ethernet lit up. Budget **5 V / 3 A minimum**; the official 27 W (5 V / 5 A) PSU is safest with extra USB gear. After boot, `vcgencmd get_throttled` returned **`throttled=0x0`**: no undervoltage.
+
+> If the Pi hangs very early, check the **PCIe ribbon**: disconnect it, boot from microSD only, then reconnect the ribbon with power off.
+
+## 4. System setup: NVMe boot and PCIe Gen 3
+
+### 4.1 Install Raspberry Pi OS Lite 64-bit on the SSD
+
+Two methods:
+
+- **USB NVMe enclosure**: connect the SSD to your PC, open **Raspberry Pi Imager**, pick *Raspberry Pi 5*, **Raspberry Pi OS Lite (64-bit)**, and the SSD as target. In options, enable SSH, create your user, and set Wi-Fi if needed.
+
+> **Field note**: we ultimately prepared the SSD **via microSD**. Raspberry Pi OS Lite (64-bit) was written with **Raspberry Pi Imager v2.1.0**, the Pi 5 booted from SD, then we cloned to NVMe.
+
+![Raspberry Pi Imager v2.1.0: Raspberry Pi OS Lite (64-bit) selected](/images/domotique/raspberry-pi-5-nvme-serveur/08-imager-os-lite-64bit.png)
+
+*Raspberry Pi Imager v2.1.0: **Raspberry Pi OS Lite (64-bit)** selected—no desktop, ideal for a server.*
+
+Under **Customisation**, set the Pi hostname (here `rpi5-domotique`), create the user, then under **Remote access** enable SSH and choose **public-key authentication**:
+
+![Raspberry Pi Imager: SSH enabled with public-key authentication](/images/domotique/raspberry-pi-5-nvme-serveur/09-imager-ssh-cle-publique.png)
+
+*SSH customisation: enable SSH and use public-key auth. Paste the public key in the field (generate with `ssh-keygen -t ed25519` if needed).*
+
+![Raspberry Pi Imager: write finished](/images/domotique/raspberry-pi-5-nvme-serveur/10-imager-ecriture-terminee.png)
+
+*“Write successful!” Imager recaps choices (Raspberry Pi 5, Raspberry Pi OS Lite 64-bit) and custom settings (hostname, locale, user, Wi-Fi, SSH). The drive is ejected automatically.*
+- **microSD card**: install Raspberry Pi OS on SD, boot the Pi, then use Raspberry Pi Imager **on the Pi** (or copy the system) to write the OS to SSD `/dev/nvme0n1`.
+
+> Use the **64-bit** image: Home Assistant and Zigbee2MQTT Docker images for ARM64 require it.
+
+### 4.2 Enable NVMe boot (BOOT_ORDER)
+
+The Raspberry Pi 5 bootloader can boot from NVMe, but you must set boot order. Recommended value **`BOOT_ORDER=0xf416`**, read **right to left**:
+
+| Digit | Medium |
+| --- | --- |
+| `6` | NVMe (tried first) |
+| `1` | microSD card |
+| `4` | USB |
+| `f` | Start the sequence again |
+
+From a running system (SD or NVMe):
+
+```bash
+sudo raspi-config
+# Advanced Options -> Boot Order -> NVMe/USB Boot
+```
+
+Or by editing EEPROM configuration directly:
+
+```bash
+sudo rpi-eeprom-config --edit
+# Add or edit the line:
+# BOOT_ORDER=0xf416
+```
+
+Check:
+
+```bash
+sudo rpi-eeprom-config | grep BOOT_ORDER
+```
+
+Keep the bootloader updated too: `sudo rpi-eeprom-update -a`.
+
+### 4.3 Enable PCIe and PCIe Gen 3 with the script
+
+By default the Pi 5 external PCIe connector is not always enabled, and when it is it runs at **Gen 2**. The pack script `scripts/01_setup_nvme_pcie3.sh`:
+
+- checks you are on a Raspberry Pi 5;
+- checks NVMe SSD detection (`lsblk`);
+- installs `smartmontools` and `nvme-cli` if missing;
+- adds `dtparam=pciex1` (enable PCIe) and `dtparam=pciex1_gen=3` (PCIe Gen 3) to `/boot/firmware/config.txt`, **after a timestamped backup**;
+- prints EEPROM boot order and how to verify it.
+
+It is **idempotent**: re-running does not duplicate lines or create redundant backups.
+
+```bash
+unzip rpi5_nvme_domotique_src.zip  # or the zip downloaded from the article
+cd rpi5_nvme_domotique_src
+sudo ./scripts/01_setup_nvme_pcie3.sh
+sudo reboot
+```
+
+Lines added to `config.txt`:
+
+```ini
+# --- NVMe PCIe (added by 01_setup_nvme_pcie3.sh) ---
+dtparam=pciex1
+dtparam=pciex1_gen=3
+```
+
+> PCIe Gen 3 is not officially certified on Raspberry Pi 5. Suptronics X1001 and Lexar NM610 PRO usually handle it well; if you see errors or SSD dropouts, remove `dtparam=pciex1_gen=3` to fall back to Gen 2.
+
+### 4.4 Verify SSD and PCIe link
+
+```bash
+lsblk -o NAME,SIZE,MODEL,TRAN,MOUNTPOINTS
+sudo nvme list
+```
+
+Expected output example:
+
+```text
+NAME        SIZE MODEL               TRAN   MOUNTPOINTS
+nvme0n1   465,8G LNM610P500G-RNNNG   nvme
+├─nvme0n1p1 512M                     nvme   /boot/firmware
+└─nvme0n1p2 465G                     nvme   /
+```
+
+Root `/` should be on an `nvme0n1` partition. To check link speed:
+
+```bash
+sudo lspci -vv | grep -i -A 20 nvme | grep -i lnksta
+```
+
+`Speed 8GT/s` is Gen 3, `Speed 5GT/s` is Gen 2.
+
+#### Measured results on our build
+
+| Measurement | Value recorded |
+| --- | --- |
+| System root | `/dev/nvme0n1p2` (100% NVMe boot, no microSD) |
+| SSD | Lexar SSD NM610 PRO 500GB, `465.8 GB`, firmware `GT4bf8e2` |
+| PCIe link | **PCIe Gen 3**: `Speed 8GT/s, Width x1` |
+| EEPROM | `BOOT_ORDER=0xf461` (microSD tried first, then NVMe, then USB) |
+| `smartctl` health | `PASSED`, `Critical Warning: 0x00`, `30 °C`, wear `0 %`, `0` integrity errors |
+| Boot time (`systemd-analyze`) | **`1.276s (kernel) + 10.443s (userspace) = 11.720s`** |
+| CPU temperature | `41` to `46 °C`, `throttled=0x0` |
+
+> `0xf461` and `0xf416` try the same media in different order: with `0xf461`, microSD is tried before NVMe. With no SD inserted, the Pi boots straight to NVMe—as we verified.
+
+**Sequential read (`sudo hdparm -t`)**:
+
+| Medium | Measured sequential read |
+| --- | --- |
+| **Lexar NM610 PRO SSD (NVMe, PCIe Gen 3)** | **`888.70 MB/s`** |
+| microSD card | **`87.51 MB/s`** |
+
+Roughly **10.1× faster** than the microSD card.
+
+## 5. Install Docker and initialise the stack
+
+### 5.1 Install Docker
+
+Script `scripts/02_install_docker.sh` installs **Docker Engine** and **Docker Compose** from Docker’s official APT repo, enables the service, and adds your user to the `docker` group (no more `sudo`).
+
+```bash
+sudo ./scripts/02_install_docker.sh
+```
+
+Log out and back in (or reboot) for the `docker` group, then check:
+
+```bash
+docker --version
+docker compose version
+```
+
+**Actual result on our Pi 5** (official Docker repo, Debian 13 “trixie”, arm64):
+
+```text
+Docker version 29.10.2, build 57d3ebd
+Docker Compose version v5.8.1
+```
+
+> During install, `apt-get update` first failed with `Hash Sum mismatch` on `debian-security`: two cached index files were empty (0 bytes). Deleting them under `/var/lib/apt/lists/` and re-running `apt-get update` fixed it.
+
+### 5.2 Identify the Zigbee dongle
+
+`/dev/ttyUSB0` or `/dev/ttyACM0` can change between boots or plug order. `/dev/serial/by-id/` gives a **stable** path from vendor and serial:
+
+```bash
+ls -l /dev/serial/by-id/
+```
+
+Example:
+
+```text
+usb-ITEAD_SONOFF_Zigbee_3.0_USB_Dongle_Plus_V2_xxxxxxxxxxxx-if00 -> ../../ttyACM0
+```
+
+Note the full path: `/dev/serial/by-id/usb-ITEAD_SONOFF_Zigbee_3.0_USB_Dongle_Plus_V2_xxxxxxxxxxxx-if00`.
+
+### 5.3 Initialise the stack
+
+The script `scripts/03_init_stack.sh`:
+
+1. creates `.env` from `.env.example` if missing, then validates variables;
+2. creates data folders (`data/`, `backups/`, `homeassistant/`, `mosquitto/`, `zigbee2mqtt/data/`);
+3. copies `configuration.yaml.example` to `zigbee2mqtt/data/configuration.yaml` if needed;
+4. lists USB dongles in `/dev/serial/by-id/` and checks `ZIGBEE_DEVICE`;
+5. generates `mosquitto/config/passwd` with `mosquitto_passwd` in a temporary `eclipse-mosquitto:2` container.
+
+```bash
+./scripts/03_init_stack.sh    # first run: creates .env then stops
+nano .env                     # set ZIGBEE_DEVICE and MQTT_PASSWORD
+./scripts/03_init_stack.sh    # second run: generates config
+```
+
+The `.env` file:
+
+```dotenv
+TZ=Europe/Paris
+DATA_DIR=./data
+ZIGBEE_DEVICE=/dev/serial/by-id/usb-REPLACE_ME
+ZIGBEE_ADAPTER=ember
+MQTT_USER=domotique
+MQTT_PASSWORD=CHANGE_ME_STRONG_PASSWORD
+BACKUP_DIR=./backups
+BACKUP_RETENTION_DAYS=14
+```
+
+Set `ZIGBEE_DEVICE` to the path from the previous step and `MQTT_PASSWORD` to a long random password (e.g. `openssl rand -base64 24`). The script aborts while the example password remains.
+
+**MQTT password without traces**: the password is read from `.env` and piped to `mosquitto_passwd` on **stdin**, never on the command line (`ps`) or shell history—unlike `-b`.
+
+## 6. Docker architecture of the stack
+
+Software data flow: Zigbee devices → USB dongle → Zigbee2MQTT → Mosquitto (MQTT) → Home Assistant. Each piece runs in its own container in `docker-compose.yml`.
+
+### 6.1 The docker-compose.yml file
+
+```yaml
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: mosquitto
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+    environment:
+      TZ: ${TZ:-Europe/Paris}
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - grep -qi ':075B ' /proc/net/tcp /proc/net/tcp6
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    logging: *default-logging
+
+  zigbee2mqtt:
+    image: koenkk/zigbee2mqtt:2.14.4
+    container_name: zigbee2mqtt
+    restart: unless-stopped
+    depends_on:
+      mosquitto:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./zigbee2mqtt/data:/app/data
+      - /etc/localtime:/etc/localtime:ro
+    devices:
+      - ${ZIGBEE_DEVICE}:/dev/ttyACM0
+    environment:
+      TZ: ${TZ:-Europe/Paris}
+      ZIGBEE2MQTT_CONFIG_MQTT_USER: ${MQTT_USER}
+      ZIGBEE2MQTT_CONFIG_MQTT_PASSWORD: ${MQTT_PASSWORD}
+      ZIGBEE2MQTT_CONFIG_SERIAL_ADAPTER: ${ZIGBEE_ADAPTER:-ember}
+    logging: *default-logging
+
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: homeassistant
+    restart: unless-stopped
+    network_mode: host
+    depends_on:
+      mosquitto:
+        condition: service_healthy
+    volumes:
+      - ./homeassistant:/config
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      TZ: ${TZ:-Europe/Paris}
+    logging: *default-logging
+```
+
+Design choices:
+
+- **No duplication**: log rotation is defined once (YAML anchor `x-logging`) and shared by all three services. Each container keeps at most three 10 MB log files.
+- **Controlled start order**: Zigbee2MQTT and Home Assistant wait until Mosquitto is *healthy*. The healthcheck verifies port 1883 (`075B` hex) without credentials.
+- **Auto-restart**: `restart: unless-stopped` brings containers back after Pi reboot or crash.
+- **Pinned version**: Zigbee2MQTT is pinned to `2.14.4` (latest stable December 2026). You can use `latest`, but pinning makes upgrades predictable.
+
+### 6.2 Mosquitto
+
+The broker is configured in `mosquitto/config/mosquitto.conf`:
+
+```conf
+listener 1883
+allow_anonymous false
+password_file /mosquitto/config/passwd
+persistence true
+persistence_location /mosquitto/data/
+```
+
+Anonymous connections are refused—every client must authenticate.
+
+### 6.3 Zigbee2MQTT
+
+The dongle is passed with `devices` from the stable host path to fixed `/dev/ttyACM0` in the container, so `configuration.yaml` need not change when `ttyACM*` names shift on the host.
+
+Excerpt from `zigbee2mqtt/data/configuration.yaml.example`:
+
+```yaml
+version: 5
+
+homeassistant:
+  enabled: true        # automatic discovery in Home Assistant
+
+frontend:
+  enabled: true
+  port: 8080
+
+serial:
+  port: /dev/ttyACM0
+  adapter: ember
+
+mqtt:
+  server: mqtt://mosquitto:1883
+  base_topic: zigbee2mqtt
+
+advanced:
+  network_key: GENERATE
+  # channel: 20
+```
+
+- `network_key: GENERATE`: Zigbee2MQTT generates a random encryption key on first start and writes it to `configuration.yaml`. **Treat this file as precious**—include it in backups.
+- `channel: 20` (commented): default Zigbee channel is 11. Channels 15, 20, and 25 are often less crowded vs 2.4 GHz Wi-Fi. Pick the channel **before** pairing devices.
+
+### 6.4 Home Assistant
+
+Home Assistant uses `network_mode: host` so local discovery (mDNS, SSDP…) works. It cannot resolve Docker’s internal `mosquitto` hostname, so the MQTT integration uses **`127.0.0.1:1883`**, enabled by publishing port 1883 on the host.
+
+### 6.5 Credential security
+
+- The MQTT password exists in **only two places**: `.env` (mode `600`) and hashed in `mosquitto/config/passwd`.
+- Zigbee2MQTT gets credentials via environment variables (`ZIGBEE2MQTT_CONFIG_MQTT_USER` / `ZIGBEE2MQTT_CONFIG_MQTT_PASSWORD`), not in `configuration.yaml`.
+- The supplied `.gitignore` excludes `.env`, `passwd`, data, and backups.
+
+## 7. First start and configuration
+
+### 7.1 Start the stack
+
+```bash
+docker compose up -d
+docker compose ps
+```
+
+All three containers should be `Up`, Mosquitto `healthy`. If not:
+
+```bash
+docker compose logs --tail=100 zigbee2mqtt
+```
+
+On first start Zigbee2MQTT replaces `network_key: GENERATE` with the generated key and starts its web UI.
+
+**Without a Zigbee dongle**: if the USB coordinator is not plugged in, do not start `zigbee2mqtt` (it would miss `ZIGBEE_DEVICE`). Start only:
+
+```bash
+docker compose up -d mosquitto homeassistant
+```
+
+That is what we did in testing with no dongle yet (`/dev/serial/by-id/` empty, `lsusb` showing only root hubs).
+
+#### Checks after real startup
+
+| Check | Result |
+| --- | --- |
+| `docker compose config` | Valid syntax |
+| `mosquitto` | `Up (healthy)`, port `1883` listening, Mosquitto `2.1.4` |
+| `homeassistant` | `Up`, port `8123` listening, Home Assistant `2026.12.3` |
+| `curl http://127.0.0.1:8123/` | `302` to `/onboarding.html` (first-run wizard) |
+| MQTT with credentials | Publish accepted as user `domotique` |
+| Anonymous MQTT | Refused: `Connection Refused: not authorised` |
+| `docker stats` (CPU) | Home Assistant `0,01` to `1 %`, Mosquitto `0,01 %` |
+| Resident memory (RSS) | Home Assistant ≈ `488 MB` (`499,616 KiB`), Mosquitto ≈ `6 MB` (`6,256 KiB`) |
+| System memory | `8062 MB` total, ≈ `7.0 GiB` free |
+| Temperatures | CPU `43,9 °C`, SSD `32 °C`, `throttled=0x0` |
+
+> `curl -I` sends `HEAD` and Home Assistant returns `405 Method Not Allowed`; use `curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:8123/` for the real code (`302`).
+>
+> `docker stats` shows `0B` memory because Raspberry Pi OS does not enable cgroup memory accounting (`WARNING: No memory limit support`). We used `ps` (RSS) for the figures above.
+
+**Fix from real testing**: first run Mosquitto logged `Unable to open log file /mosquitto/log/mosquitto.log for writing` because `mosquitto/log/` was owned by the Pi user while the broker runs as UID `1883`. `scripts/03_init_stack.sh` now chowns `mosquitto/data/` and `mosquitto/log/` to UID/GID `1883`; `mosquitto.log` is created correctly.
+
+Home Assistant logs may show Bluetooth errors (`hci0 ... Failed to force stop scanner`) because the container lacks `NET_ADMIN`/`NET_RAW` on the adapter. Home Assistant still works.
+
+### 7.2 Configure Home Assistant
+
+1. Open `http://pi-ip-address:8123` in your browser (first start may take a few minutes).
+
+![Home Assistant welcome screen on first access at port 8123](/images/domotique/raspberry-pi-5-nvme-serveur/11-home-assistant-onboarding.png)
+
+2. Create an admin account, name your home, set location and time zone.
+
+### 7.3 Connect Home Assistant to MQTT
+
+1. Go to **Settings → Devices & services**.
+2. **MQTT** is often auto-discovered; otherwise **Add integration → MQTT**.
+3. Set:
+   - **Broker**: `127.0.0.1`
+   - **Port**: `1883`
+   - **Username**: `MQTT_USER` (`domotique`)
+   - **Password**: `MQTT_PASSWORD`
+4. Submit.
+
+### 7.4 Pair a first Zigbee device
+
+1. Open `http://pi-ip-address:8080` for the Zigbee2MQTT web UI.
+2. Click **Permit join (All)** for a few minutes.
+3. Put the device in pairing mode (often a long button press—see its manual).
+4. Rename it clearly, e.g. `capteur_temperature_salon`.
+5. Turn **Permit join** off when done so unknown devices cannot join.
+
+With MQTT discovery the device appears in Home Assistant under **Settings → Devices & services → MQTT**.
+
+## 8. Maintenance and production reliability
+
+### 8.1 Automated backups
+
+`scripts/backup.sh` creates a timestamped `backups/domotique-AAAAMMJJ-HHMMSS.tar.gz` containing:
+
+- `homeassistant/` (config, Recorder DB, integrations);
+- `zigbee2mqtt/data/` (config, **network key**, paired devices);
+- `mosquitto/config/` and `mosquitto/data/`;
+- `.env` and `docker-compose.yml`.
+
+To keep Home Assistant’s SQLite DB consistent, the stack stops briefly during archiving then restarts; a `trap` restarts it even if backup fails. Archives are mode `600` because they hold secrets. Older than `BACKUP_RETENTION_DAYS` (14 days default) are deleted.
+
+Daily schedule at 03:00:
+
+```bash
+crontab -e
+```
+
+```cron
+0 3 * * * /home/pi/rpi5_nvme_domotique_src/scripts/backup.sh >> /home/pi/rpi5_nvme_domotique_src/backups/backup.log 2>&1
+```
+
+> **3-2-1 rule**: a backup on the same SSD does not protect against SSD failure. Copy archives elsewhere—NAS, USB disk, or cloud (`rsync`, `rclone`).
+
+Restore:
+
+```bash
+docker compose down
+tar -xzf backups/domotique-AAAAMMJJ-HHMMSS.tar.gz
+docker compose up -d
+```
+
+### 8.2 Updates
+
+```bash
+./scripts/update.sh
+```
+
+The script runs a backup first, then:
+
+```bash
+docker compose pull
+docker compose up -d --remove-orphans
+docker image prune -f
+```
+
+Update the OS occasionally: `sudo apt update && sudo apt full-upgrade`.
+
+### 8.3 Monitor NVMe SSD health
+
+```bash
+sudo smartctl -a /dev/nvme0
+sudo nvme smart-log /dev/nvme0
+```
+
+Indicators to watch:
+
+| Indicator | Meaning |
+| --- | --- |
+| `Critical Warning` | Must be `0x00` |
+| `Temperature` | Ideally below 70 °C continuous |
+| `Percentage Used` | Estimated wear (100 % = rated endurance) |
+| `Media and Data Integrity Errors` | Must stay 0 |
+| `Unsafe Shutdowns` | Abrupt power-offs; use `sudo shutdown -h now` instead of yanking power |
+
+A monthly check is enough. You can expose these metrics in Home Assistant later.
+
+### 8.4 Good practices
+
+- Give the Pi a **fixed IP** (DHCP reservation on your router).
+- Do not expose ports 1883, 8080, and 8123 to the internet; use VPN (WireGuard, Tailscale) for remote access.
+- Keep the Zigbee dongle on a USB extension.
+- Shut down cleanly before removing power.
+
+## 9. Download the source pack
+
+Download the full pack: **[rpi5_nvme_domotique_src.zip](/downloads/domotique/rpi5_nvme_domotique_src.zip)**
+
+```text
+rpi5_nvme_domotique_src/
+├── .env.example
+├── .gitignore
+├── README.md
+├── docker-compose.yml
+├── backups/
+│   └── .gitkeep
+├── data/
+│   └── .gitkeep
+├── homeassistant/
+│   └── .gitkeep
+├── mosquitto/
+│   ├── config/
+│   │   └── mosquitto.conf
+│   ├── data/
+│   │   └── .gitkeep
+│   └── log/
+│       └── .gitkeep
+├── scripts/
+│   ├── 01_setup_nvme_pcie3.sh
+│   ├── 02_install_docker.sh
+│   ├── 03_init_stack.sh
+│   ├── backup.sh
+│   └── update.sh
+└── zigbee2mqtt/
+    └── data/
+        └── configuration.yaml.example
+```
+
+Scripts are commented, idempotent, and contain no hard-coded secrets. The pack `README.md` summarises install and useful commands.
+
+---
+
+*More articles in this series will cover other uses for this Raspberry Pi 5 + NVMe SSD build.*
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Pi 5 + NVMe + Docker is a solid base for Home Assistant without microSD. Keep the Zigbee dongle on USB 2.0 with an extension, schedule backups, and do not expose MQTT or the HA UI to the internet without a VPN.</p>
+</section>
+
+<GtReadAlsoCardGrid title={nvmeReadAlso('en').title} items={nvmeReadAlso('en').items} />
+
+---
+
+*As an Amazon Associate we may earn from qualifying purchases, at no extra cost to you. Measurements and software versions were taken on the hardware used in this article (December 2026).*

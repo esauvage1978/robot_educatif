@@ -9,7 +9,7 @@ faqSchema:
   - question: "Ce contenu cible-t-il Home Assistant en local ?"
     answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
   - question: "Faut-il un abonnement cloud ?"
-    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations dépendant uniquement du cloud."
   - question: "Quel budget indicatif ?"
     answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
@@ -29,14 +29,14 @@ import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
 </section>
 
 <ArticleMascotTip variant="smart-home" lang="fr" label="Comment on a comparé">
-Comparaison basée sur nos tests Homey Pro 2026, la documentation Home Assistant / Nabu Casa et les ASIN listés sur le site (Green B0CXVKSG19, Homey Pro B0G1ZJHG9Y).
+Comparaison basée sur nos tests Homey Pro 2026, la documentation Home Assistant / Nabu Casa et les fiches des deux modèles présentées sur le site.
 </ArticleMascotTip>
 
 <div class="tableau empile"><table>
 <thead><tr><th scope="col">Critère</th><th scope="col">Home Assistant Green</th><th scope="col">Homey Pro 2026</th></tr></thead>
 <tbody>
 <tr><td data-label="Critère"><span class="td-val"><strong>Philosophie</strong></span></td><td data-label="HA"><span class="td-val">Open source, local</span></td><td data-label="Homey"><span class="td-val">Boîtier Athom, appli unique</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Amazon FR</strong></span></td><td data-label="HA"><span class="td-val"><a href="/go/az-fr-c30d633af6/" rel="sponsored nofollow">B0CXVKSG19</a></span></td><td data-label="Homey"><span class="td-val"><a href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow">B0G1ZJHG9Y</a></span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Où acheter</strong></span></td><td data-label="HA"><span class="td-val"><a href="/go/az-fr-c30d633af6/" rel="sponsored nofollow">Voir sur Amazon</a></span></td><td data-label="Homey"><span class="td-val"><a href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow">Voir sur Amazon</a></span></td></tr>
 <tr><td data-label="Critère"><span class="td-val"><strong>Configuration</strong></span></td><td data-label="HA"><span class="td-val">Intégrations, UI et YAML</span></td><td data-label="Homey"><span class="td-val">Flows / Advanced Flows</span></td></tr>
 <tr><td data-label="Critère"><span class="td-val"><strong>Zigbee</strong></span></td><td data-label="HA"><span class="td-val">Dongle USB (ZHA ou Z2M)</span></td><td data-label="Homey"><span class="td-val">Coordinateur intégré</span></td></tr>
 <tr><td data-label="Critère"><span class="td-val"><strong>Z-Wave / 433 MHz / IR</strong></span></td><td data-label="HA"><span class="td-val">Dongles ou ponts à part</span></td><td data-label="Homey"><span class="td-val">Intégrés</span></td></tr>
@@ -59,7 +59,7 @@ Dans **Homey** : Flows et **Advanced Flows** visuels ; les **clés API** permett
 
 ## Matter, Thread et cloud
 
-Les deux agissent comme **contrôleur Matter** en 2026. Avec HA, ajoutez un border router Thread (ZBT-2, Nest Hub, HomePod mini) si vous ciblez **Matter over Thread**. Homey centralise souvent commission et flows sans fichier YAML.
+Les deux agissent comme **contrôleur Matter** en 2026. Avec HA, ajoutez un routeur de bordure Thread (ZBT-2, Nest Hub, HomePod mini) si vous ciblez **Matter over Thread**. Homey centralise souvent commission et flows sans fichier YAML.
 
 **Données** : HA tourne chez vous ; l’accès distant passe par VPN ou **Nabu Casa** (optionnel). Homey exécute les flows en local ; l’appli et les mises à jour passent par le compte Athom.
 
@@ -75,7 +75,7 @@ Les abonnements (Nabu Casa, stockage caméra) restent facultatifs des deux côt�
 
 ## Home Assistant Green
 
-Boîtier **HA OS** prêt à brancher : mises à jour Supervisor, add-ons ESPHome, snapshot avant upgrade. Comparatif matériel : [Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/).
+Boîtier **HA OS** prêt à brancher : mises à jour Supervisor, add-ons ESPHome, sauvegarde avant mise à jour. Comparatif matériel : [Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/).
 
 ## Homey Pro 2026
 

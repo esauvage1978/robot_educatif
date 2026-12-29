@@ -55,7 +55,7 @@ export const mbot2VsSpheroFr: GuideTemplate = {
 		},
 	],
 	productsTitle: 'Les deux robots comparés',
-	productsIntro: 'Prix relevés sur Amazon.fr le 04/11/2026 pour le mBot2 ; Sphero : famille BOLT sur le même ASIN site.',
+	productsIntro: 'Prix du mBot2 relevé sur Amazon.fr le 04/11/2026. Côté Sphero, le lien renvoie à la gamme BOLT.',
 	products: [
 		{
 			id: 'mbot2',

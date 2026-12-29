@@ -13,7 +13,7 @@ Der **Homey Pro mini** ist die kompakte Zentrale von Athom: Zigbee, Matter, Thre
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
-<p>Der Homey Pro mini liefert flaches Ethernet-Kabel und USB‑C-Netzteil — etwa 15 Minuten bis « Alles bereit » in der App.</p>
+<p>Zum Lieferumfang des Homey Pro mini gehören ein flaches Ethernet-Kabel und ein USB‑C-Netzteil. Bis die App „Alles bereit!“ meldet, dauert es etwa 15 Minuten.</p>
 </div><div class="ans-i"><img src="/images/domotique/homey/homey-pro-mini-boite-v2.webp" alt="Homey Pro mini" width="900" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
@@ -21,9 +21,9 @@ Der **Homey Pro mini** ist die kompakte Zentrale von Athom: Zigbee, Matter, Thre
 <h2 id="gt-points-title" class="gt-h2">Worauf Sie vor dem Kauf achten sollten</h2>
 <p class="gt-section-intro">Vor dem Kauf oder Anschluss lohnen sich diese drei Checks.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">The mini already has Ethernet — skip the large Pro USB‑C adapter.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Placement</h3><p class="gt-point__text">Allow space near your router or switch.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Protocols</h3><p class="gt-point__text">Check target kit is Zigbee/Matter/Thread friendly.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">Der Homey Pro mini hat bereits einen Ethernet-Anschluss. Den USB‑C-Adapter des großen Homey Pro brauchen Sie nicht.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Standort</h3><p class="gt-point__text">Planen Sie Platz in der Nähe Ihres Routers oder Switches ein.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Protokolle</h3><p class="gt-point__text">Prüfen Sie, ob die geplanten Geräte Zigbee, Matter oder Thread unterstützen.</p></div>
 </div>
 </section>
 
@@ -34,7 +34,7 @@ Der **Homey Pro mini** ist die kompakte Zentrale von Athom: Zigbee, Matter, Thre
 <div><h3 class="pname">Homey Pro mini</h3></div>
 <div class="cmp-body">
 <a href="/go/az-de-2285c95e2d/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/homey/homey-pro-mini-boite-v2.webp" alt="Homey Pro mini" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Compact</li><li>Câble Ethernet inclus</li><li>Mêmes radios que la gamme Pro</li></ul><p><strong>−</strong></p><ul><li>Moins de marge CPU</li><li>Pas pour les très grosses maisons</li></ul><p><strong>Principal défaut :</strong> Less headroom than the large Pro in very big installs.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Kompakt</li><li>Ethernet-Kabel inklusive</li><li>Gleiche Funkstandards wie die Pro-Reihe</li></ul><p><strong>−</strong></p><ul><li>Weniger CPU-Reserve</li><li>Für sehr große Häuser ungeeignet</li></ul><p><strong>Hauptnachteil:</strong> Bei sehr großen Installationen bietet er weniger Leistungsreserven als der große Homey Pro.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Stand vom 7. November 2026</span><a class="cta v" href="/go/az-de-2285c95e2d/" rel="sponsored nofollow noopener" target="_blank">Bei Amazon ansehen</a> </div>
 </article></div></div>
@@ -52,7 +52,7 @@ Vergleich mit anderen Systemen: [Home Assistant, Jeedom, Homey](/de/smart-home/h
 - Beim Gerät hinzufügen: 433 MHz, IR, Matter, Z-Wave, Zigbee
 
 **Noch offen**
-- Mitgeliefertes Ethernet-Adapter-Kit ist für das **große** Homey Pro gedacht, nicht für das mini (eigenes RJ45)
+- Mitgeliefertes Ethernet-Adapter-Kit ist für den **großen** Homey Pro gedacht, nicht für den Homey Pro mini (eigenes RJ45)
 - Noch keine Geräte gekoppelt — Reichweite und Flows folgen in Teil 2
 
 ## Lieferumfang
@@ -86,7 +86,7 @@ Offizielle Produktseite: [Homey Pro mini](https://homey.app/de-de/homey-pro-mini
 
 ## FAQ
 
-**Ethernet-Adapter für das mini?** Nein — RJ45 ist eingebaut.
+**Ethernet-Adapter für den Homey Pro mini?** Nein — RJ45 ist eingebaut.
 
 **Dauer?** Ca. 15 Minuten in unserem Test.
 
@@ -101,22 +101,22 @@ Weiter: [Smart Home Einstieg](/de/smart-home/einstieg/). Homey Pro mini [bei Ama
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Does the USB Ethernet dongle work on the mini?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>No — the mini has RJ45 and a flat cable in the box.</p></div>
+<summary><span class="gt-fold__label">Braucht der Homey Pro mini den USB-Ethernet-Adapter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nein. Der Homey Pro mini hat einen eigenen RJ45-Anschluss, und ein flaches Kabel liegt bei.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Ethernet or Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Both; we kept the cable for stability.</p></div>
+<summary><span class="gt-fold__label">Ethernet oder WLAN?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Beides ist möglich. Wir sind wegen der höheren Stabilität beim Kabel geblieben.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">When to pair devices?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>After the “All set” screen — the series continues with Matter/Zigbee pairing.</p></div>
+<summary><span class="gt-fold__label">Wann sollte man Geräte koppeln?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Sobald der Bildschirm „Alles bereit!“ erscheint. Im nächsten Teil der Serie geht es um das Koppeln von Matter- und Zigbee-Geräten.</p></div>
 </details>
 </div>
 </section>
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Quick, straightforward setup: the mini is ready, with free Ethernet in the box.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Die Einrichtung geht schnell und unkompliziert: Der Homey Pro mini ist einsatzbereit, und das Ethernet-Kabel liegt kostenlos bei.</p></div></article></div>
 </section>
 

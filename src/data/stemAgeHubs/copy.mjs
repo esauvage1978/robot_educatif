@@ -70,20 +70,20 @@ const SHARED_UI = {
 	de: {
 		guidesNav: 'Kaufberater',
 		guidesHref: '/de/kaufberater/',
-		hubCrumb: 'Nach Altersband',
+		hubCrumb: 'Nach Altersgruppe',
 		methodTitle: 'So haben wir ausgewählt',
 		learningDefault: 'Was Kinder wirklich lernen',
-		pointsTitle: 'Vier Punkte vor dem Kauf',
+		pointsTitle: 'Vier Punkte, die Sie vor dem Kauf prüfen sollten',
 		answerTitle: 'Die Antwort in 30 Sekunden',
-		faqTitle: 'FAQ',
+		faqTitle: 'Häufige Fragen',
 		readAlso: 'Weiterlesen',
-		authorRole: 'Redaktion zu Lernrobotern und digitalem Lernen für Kinder',
-		ctaModels: 'Ausführliche Produktfiches',
-		ctaGuides: 'Einzelne Altersratgeber öffnen',
+		authorRole: 'Redakteur für Lernroboter und digitales Lernen für Kinder',
+		ctaModels: 'Modelle im Detail ansehen',
+		ctaGuides: 'Ratgeber nach Alter öffnen',
 		gscCompareTitle: 'Aktuelle Modelle vergleichen',
 		gscCompareIntro:
-			'Preise von Amazon am Tag Ihres Besuchs. Datumsangaben nennen wir nur, wenn sie im Produktkatalog hinterlegt sind.',
-		productsTitle: 'Ausführliche Produktfiches',
+			'Die Preise stammen von Amazon und gelten am Tag Ihres Besuchs. Preise mit Datum nennen wir nur, wenn sie in unserem Produktkatalog hinterlegt sind.',
+		productsTitle: 'Die Modelle im Detail',
 	},
 	it: {
 		guidesNav: "Guide all'acquisto",
@@ -91,16 +91,16 @@ const SHARED_UI = {
 		hubCrumb: 'Per fascia d’età',
 		methodTitle: 'Come abbiamo scelto',
 		learningDefault: 'Cosa impara davvero il bambino',
-		pointsTitle: 'Quattro controlli prima dell’acquisto',
+		pointsTitle: 'Quattro cose da controllare prima dell’acquisto',
 		answerTitle: 'La risposta in 30 secondi',
-		faqTitle: 'FAQ',
-		readAlso: 'Da leggere anche',
-		authorRole: 'Redazione su robot educativi e apprendimento digitale',
-		ctaModels: 'Schede prodotto dettagliate',
+		faqTitle: 'Domande frequenti',
+		readAlso: 'Leggi anche',
+		authorRole: 'Redattore specializzato in robot educativi e apprendimento digitale',
+		ctaModels: 'Vedi le schede dettagliate',
 		ctaGuides: 'Apri le guide per età',
 		gscCompareTitle: 'Confronta i modelli del momento',
 		gscCompareIntro:
-			'Prezzi da Amazon il giorno della visita. Indichiamo importi datati solo se presenti nel catalogo prodotti.',
+			'I prezzi provengono da Amazon e si riferiscono al giorno della tua visita. Indichiamo prezzi datati solo se sono presenti nel nostro catalogo.',
 		productsTitle: 'Schede prodotto dettagliate',
 	},
 	es: {
@@ -109,35 +109,35 @@ const SHARED_UI = {
 		hubCrumb: 'Por franja de edad',
 		methodTitle: 'Cómo elegimos',
 		learningDefault: 'Lo que el niño aprende de verdad',
-		pointsTitle: 'Cuatro comprobaciones antes de comprar',
+		pointsTitle: 'Cuatro cosas que revisar antes de comprar',
 		answerTitle: 'La respuesta en 30 segundos',
-		faqTitle: 'FAQ',
+		faqTitle: 'Preguntas frecuentes',
 		readAlso: 'También te puede interesar',
-		authorRole: 'Redacción sobre robots educativos y aprendizaje digital',
-		ctaModels: 'Fichas de producto detalladas',
-		ctaGuides: 'Abrir guías por edad',
+		authorRole: 'Redactor especializado en robots educativos y aprendizaje digital',
+		ctaModels: 'Ver las fichas detalladas',
+		ctaGuides: 'Abrir las guías por edad',
 		gscCompareTitle: 'Comparar los modelos actuales',
 		gscCompareIntro:
-			'Precios de Amazon el día de tu visita. Solo mencionamos importes fechados si están en el catálogo de productos.',
+			'Los precios proceden de Amazon y corresponden al día de tu visita. Solo indicamos precios con fecha si figuran en nuestro catálogo.',
 		productsTitle: 'Fichas de producto detalladas',
 	},
 	nl: {
 		guidesNav: 'Koopgidsen',
-		guidesHref: '/en/buying-guides/',
-		hubCrumb: 'Per leeftijdsband',
+		guidesHref: '/nl/beste-programmeerbare-robot-voor-kinderen/',
+		hubCrumb: 'Per leeftijdsgroep',
 		methodTitle: 'Zo kozen we',
 		learningDefault: 'Wat kinderen echt leren',
-		pointsTitle: 'Vier checks vóór je koopt',
+		pointsTitle: 'Vier aandachtspunten voordat je koopt',
 		answerTitle: 'Het antwoord in 30 seconden',
-		faqTitle: 'FAQ',
+		faqTitle: 'Veelgestelde vragen',
 		readAlso: 'Lees ook',
-		authorRole: 'Redactie over leerrobots en STEM voor kinderen',
-		ctaModels: 'Gedetailleerde productkaarten',
-		ctaGuides: 'Open leeftijdsgidsen',
+		authorRole: 'Redacteur gespecialiseerd in leerrobots en techniek voor kinderen',
+		ctaModels: 'Bekijk de modellen in detail',
+		ctaGuides: 'Open de gidsen per leeftijd',
 		gscCompareTitle: 'Vergelijk actuele modellen',
 		gscCompareIntro:
-			'Prijzen van Amazon op de dag van je bezoek. Datumprijzen noemen we alleen als ze in de productcatalogus staan.',
-		productsTitle: 'Gedetailleerde productkaarten',
+			'De prijzen komen van Amazon en gelden op de dag van je bezoek. Prijzen met een datum vermelden we alleen als ze in onze catalogus staan.',
+		productsTitle: 'De modellen in detail',
 	},
 };
 
@@ -153,7 +153,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Entre <strong>4 et 7 ans</strong>, privilégiez un robot <strong>sans écran</strong> que l’enfant programme avec des flèches ou des cartes. <strong>Botley 2.0</strong> tient jusqu’à 7 ans ; la souris <strong>Code &amp; Go</strong> reste l’entrée la plus douce. Ouvrez ensuite le guide de l’âge exact (4, 5, 6 ou 7 ans) pour le détail.',
 			methodHtml:
-				'Nous testons les robots au sol avec des enfants, vérifions les ASIN sur Amazon.fr, relevons les prix quand ils sont dans <code>products.json</code>, puis renvoyons vers les guides par année pour éviter de dupliquer le même conseil.',
+				'Nous testons les robots au sol avec des enfants, vérifions les offres sur Amazon.fr, relevons les prix lorsqu’ils sont disponibles, puis renvoyons vers les guides par année pour éviter de répéter les mêmes conseils.',
 			learningHtml:
 				'Séquences courtes, gauche/droite, anticipation d’un parcours et correction d’erreur sans jargon. C’est la base de la pensée algorithmique, avant Scratch ou Python.',
 			pillarTitle: 'Guides précis par année (4 à 7 ans)',
@@ -180,7 +180,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Between <strong>4 and 7</strong>, pick a <strong>screen-free</strong> floor robot programmed with arrows or cards. <strong>Botley 2.0</strong> lasts to about 7; <strong>Code &amp; Go</strong> is the gentlest start. Then open the exact-age guide for 4, 5, 6 or 7.',
 			methodHtml:
-				'We test floor robots with children, verify ASINs on Amazon, store prices only when listed in <code>products.json</code>, and link to single-age guides instead of duplicating advice.',
+				'We test floor robots with children, verify listings on Amazon, show prices only when we have them on record, and link to single-age guides instead of repeating the same advice.',
 			learningHtml:
 				'Short sequences, left/right, predicting a path and fixing mistakes—foundations of computational thinking before Scratch or Python.',
 			pillarTitle: 'Exact-age guides (4 to 7)',
@@ -209,7 +209,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'À <strong>6–9 ans</strong>, gardez un <strong>robot sans écran</strong> si la lecture est fragile (<strong>Botley 2.0</strong>), puis passez à <strong>Codey Rocky</strong> quand les blocs Scratch sont prêts. La souris <strong>Code &amp; Go</strong> reste le petit budget.',
 			methodHtml:
-				'Nous croisons âge scolaire, autonomie sans écran et montée vers Scratch, avec des ASIN vérifiés et des tests terrain (séances de 15–25 minutes).',
+				'Nous croisons l’âge scolaire, l’autonomie sans écran et la progression vers Scratch, avec des offres vérifiées et des tests sur le terrain (séances de 15 à 25 minutes).',
 			learningHtml:
 				'Répétitions, conditions simples, lecture de symboles et premiers projets à l’écran encadrés—sans viser Python trop tôt.',
 			pillarTitle: 'Guides par année (5 à 8 ans)',
@@ -236,7 +236,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'At <strong>6–9</strong>, keep a <strong>screen-free</strong> robot if reading is still shaky (<strong>Botley 2.0</strong>), then move to <strong>Codey Rocky</strong> when block coding fits. <strong>Code &amp; Go</strong> stays the budget floor mouse.',
 			methodHtml:
-				'We match school stage, screen-free stamina and the path to Scratch, with verified ASINs and real 15–25 minute play sessions.',
+				'We match school stage, screen-free stamina and the path to Scratch, with verified listings and real 15–25 minute play sessions.',
 			learningHtml:
 				'Loops, simple conditions, symbol reading and short supervised screen projects—without rushing Python.',
 			pillarTitle: 'Single-age guides (5 to 8)',
@@ -265,7 +265,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Entre <strong>8 et 12 ans</strong>, le <strong>mBot</strong> classique est le choix sûr à monter à deux ; <strong>Codey Rocky</strong> convient si vous voulez Scratch sans vis. En budget avancé, <strong>ELEGOO Penguin</strong> prépare Arduino avec un adulte.',
 			methodHtml:
-				'Nous évaluons temps de montage, stabilité mBlock, capteurs utiles en classe et prix Amazon relevés dans le catalogue—notamment pour le mBot testé sur plusieurs semaines.',
+				'Nous évaluons le temps de montage, la stabilité de mBlock, l’utilité des capteurs en classe et les prix Amazon relevés dans notre catalogue, notamment pour le mBot, testé pendant plusieurs semaines.',
 			learningHtml:
 				'Capteurs ultrason, boucles, variables simples et passage progressif du bloc au texte sur les modèles prévus pour le collège.',
 			pillarTitle: 'Guides par année (7 à 12 ans)',
@@ -292,7 +292,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Between <strong>8 and 12</strong>, the classic <strong>mBot</strong> is the safe build-together pick; <strong>Codey Rocky</strong> if you want Scratch without screws. On a tighter budget, <strong>ELEGOO Penguin</strong> introduces Arduino with an adult.',
 			methodHtml:
-				'We weigh build time, mBlock stability, classroom-ready sensors and catalogue Amazon prices—including multi-week mBot testing.',
+				'We weigh build time, mBlock stability, classroom-ready sensors and the Amazon prices in our catalogue, drawing in particular on several weeks of mBot testing.',
 			learningHtml:
 				'Ultrasonic sensors, loops, simple variables and a gentle move from blocks toward text on college-ready kits.',
 			pillarTitle: 'Single-age guides (7 to 12)',
@@ -321,7 +321,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Pour <strong>10–14 ans</strong>, <strong>mBot2</strong> reste le pivot Scratch puis Python. <strong>ELEGOO Robot Car</strong> convient aux ados qui veulent Arduino ; <strong>CyberPi</strong> ou un <strong>mBot</strong> classique restent des rampes plus douces.',
 			methodHtml:
-				'Nous priorisons la durée de vie logicielle (mBlock 5), capteurs IoT utiles et kits réalistes pour un atelier à la maison, avec ASIN contrôlés et limites d’âge fabricant.',
+				'Nous privilégions la durée de vie logicielle (mBlock 5), des capteurs IoT utiles et des kits réalistes pour un atelier à la maison, avec des offres contrôlées et le respect des limites d’âge fixées par le fabricant.',
 			learningHtml:
 				'Python structuré, capteurs multiples, données en direct et mini-projets type ligne suivie ou station météo.',
 			pillarTitle: 'Guides par année (10 à 14 ans)',
@@ -348,7 +348,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'For <strong>10–14</strong>, <strong>mBot2</strong> is the Scratch-to-Python hub. <strong>ELEGOO Robot Car</strong> suits teens who want Arduino; <strong>CyberPi</strong> or classic <strong>mBot</strong> are gentler on-ramps.',
 			methodHtml:
-				'We prioritise software longevity (mBlock 5), useful IoT sensors and kits that finish in a home workshop, with checked ASINs and maker age labels.',
+				'We prioritise software longevity (mBlock 5), useful IoT sensors and kits that can be finished in a home workshop, with checked listings and the maker’s age labels.',
 			learningHtml:
 				'Structured Python, multiple sensors, live data and weekend projects such as line follow or a weather station.',
 			pillarTitle: 'Single-age guides (10 to 14)',
@@ -371,10 +371,11 @@ export const BAND_COPY = {
 
 export function copyFor(band, lang) {
 	const contentLang = lang === 'uk' || lang === 'ca' ? 'en' : lang;
-	let row = BAND_COPY[band]?.[contentLang];
-	if (!row && contentLang !== 'en') row = BAND_COPY[band]?.en;
-	if (!row) throw new Error(`Missing copy ${band}/${contentLang}`);
-	const ui = SHARED_UI[contentLang] || SHARED_UI.en;
+	const ui = SHARED_UI[contentLang];
+	const rows = BAND_COPY[band];
+	if (!ui || !rows) throw new Error(`Missing copy ${band}/${contentLang}`);
+	// de, it, es, nl : les textes viennent d’EXTRA_LOCALE (buildStemAgeHubGuide.mjs).
+	const row = rows[contentLang] || { readAlsoKeys: rows.en.readAlsoKeys };
 	const illus = ILLUSTRATIONS[band];
 	return { ...ui, ...row, illustration: illus };
 }
