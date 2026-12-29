@@ -23,6 +23,10 @@ interface Props {
 	/** Conservé pour compat ; ignoré (toujours RXM natif). */
 	variant?: string;
 	showFollow?: boolean;
+	/** Outils domotique : pas de ph-head (h1 dans le contenu, ex. catalogue). */
+	hidePhHead?: boolean;
+	/** Outils interactifs : pas de colonne sommaire sticky. */
+	skipAtoc?: boolean;
 }
 
 const CHAPEAU_MIN = 60;
@@ -61,6 +65,8 @@ const {
 	proseClass,
 	extraProseClass,
 	showFollow = true,
+	hidePhHead = false,
+	skipAtoc = false,
 } = Astro.props;
 
 const lede = chapeauText(description, title, lang);
@@ -97,22 +103,24 @@ const followLang = followLangFor(lang);
 			crumbs.length > 0 && <Breadcrumb items={crumbs} ariaLabel={L.crumbs} />
 		)}
 
-		<div class="ph-head" role="banner">
-			<div class="ttl">
-				{Astro.slots.has('kicker') && (
-					<div class="rxm-ph-kicker">
-						<slot name="kicker" />
-					</div>
-				)}
-				<h1>{title}</h1>
-				{lede ? <span class="sub">{lede}</span> : null}
-				{hasByline && (
-					<div class="by">
-						<slot name="byline" />
-					</div>
-				)}
+		{!hidePhHead && (
+			<div class="ph-head" role="banner">
+				<div class="ttl">
+					{Astro.slots.has('kicker') && (
+						<div class="rxm-ph-kicker">
+							<slot name="kicker" />
+						</div>
+					)}
+					<h1>{title}</h1>
+					{lede ? <span class="sub">{lede}</span> : null}
+					{hasByline && (
+						<div class="by">
+							<slot name="byline" />
+						</div>
+					)}
+				</div>
 			</div>
-		</div>
+		)}
 
 		{(hasMeta) && (
 			<div class="rxm-meta">
@@ -123,54 +131,94 @@ const followLang = followLangFor(lang);
 		)}
 
 		<div class="gt-body">
-			<div class="atoc-box">
-				<div class="atoc-demo">
-					<GuideRxmAtoc title={L.toc} toggleLabel={L.tocTog} />
-					<div class="atoc-content">
-						<div class="gt-body__main wide">
-							{hasMedia && (
-								<figure class="rxm-hero-fig">
-									<slot name="media" />
-								</figure>
-							)}
-
-							{hasBefore && (
-								<div class="gt-before">
-									<slot name="before" />
-								</div>
-							)}
-
-							<div
-								class:list={[
-									'gt-prose',
-									'prose',
-									'rx-prose',
-									'gt-prose--rxm-host',
-									'wide',
-									proseClass,
-									extraProseClass,
-								]}
-							>
-								<slot />
-							</div>
-
-							<div class="gt-readalso-slot">
-								<slot name="readalso" />
-							</div>
-
-							<section class="gt-engage" aria-label={L.engage}>
-								{hasEngageRow && (
-									<div class="gt-engage__row">
-										<slot name="engage-row" />
-										{showFollow && <FollowBlock lang={followLang} />}
+			{skipAtoc ? (
+				<div class="gt-body__main wide">
+					{hasMedia && (
+						<figure class="rxm-hero-fig">
+							<slot name="media" />
+						</figure>
+					)}
+					{hasBefore && (
+						<div class="gt-before">
+							<slot name="before" />
+						</div>
+					)}
+					<div
+						class:list={[
+							'gt-prose',
+							'prose',
+							'rx-prose',
+							'gt-prose--rxm-host',
+							'wide',
+							proseClass,
+							extraProseClass,
+						]}
+					>
+						<slot />
+					</div>
+					<div class="gt-readalso-slot">
+						<slot name="readalso" />
+					</div>
+					<section class="gt-engage rxm-engage" aria-label={L.engage}>
+						{hasEngageRow && (
+							<div class="gt-engage__row rx-share rx">
+								<slot name="engage-row" />
+								{showFollow && (
+									<div class="rx-follow rx">
+										<FollowBlock lang={followLang} />
 									</div>
 								)}
-								<slot name="engage" />
-							</section>
+							</div>
+						)}
+						<slot name="engage" />
+					</section>
+				</div>
+			) : (
+				<div class="atoc-box">
+					<div class="atoc-demo">
+						<GuideRxmAtoc title={L.toc} toggleLabel={L.tocTog} />
+						<div class="atoc-content">
+							<div class="gt-body__main wide">
+								{hasMedia && (
+									<figure class="rxm-hero-fig">
+										<slot name="media" />
+									</figure>
+								)}
+								{hasBefore && (
+									<div class="gt-before">
+										<slot name="before" />
+									</div>
+								)}
+								<div
+									class:list={[
+										'gt-prose',
+										'prose',
+										'rx-prose',
+										'gt-prose--rxm-host',
+										'wide',
+										proseClass,
+										extraProseClass,
+									]}
+								>
+									<slot />
+								</div>
+								<div class="gt-readalso-slot">
+									<slot name="readalso" />
+								</div>
+								<section class="gt-engage" aria-label={L.engage}>
+									{hasEngageRow && (
+										<div class="gt-engage__row">
+											<slot name="engage-row" />
+											{showFollow && <FollowBlock lang={followLang} />}
+										</div>
+									)}
+									<slot name="engage" />
+								</section>
+							</div>
 						</div>
 					</div>
 				</div>
-			</div>
+			)}
 		</div>
 	</div>
 </main>

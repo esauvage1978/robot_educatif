@@ -1,15 +1,11 @@
 ---
 import DomotiqueToolLayout from '../../layouts/DomotiqueToolLayout.astro';
-import SymptomDiagnosticTree from '../../components/SymptomDiagnosticTree.astro';
+import SymptomDiagnosticToolShell from '../../components/domotique-pages/SymptomDiagnosticToolShell.astro';
 import { SYMPTOM_DIAG_PAGE } from '../../data/smartHomeSymptomDiagnostic.mjs';
-import { withBase } from '../../lib/siteUrl';
-import { amazonDpUrl } from '../../lib/amazonMarket.mjs';
-import FollowBlock from '../../components/FollowBlock.astro';
 
 const lang = 'fr';
 const pubDate = new Date('2026-10-24T00:00:00Z');
 const updatedDate = new Date('2026-11-18T12:00:00+01:00');
-const dongleUrl = amazonDpUrl('B0B6P22YJC', 'fr');
 ---
 
 <DomotiqueToolLayout
@@ -21,84 +17,8 @@ const dongleUrl = amazonDpUrl('B0B6P22YJC', 'fr');
 	articlePath="/domotique/diagnostic-par-symptome/"
 	hubLabel="Domotique"
 	repairGuide={true}
-	image={withBase('/images/products/sonoff-zbdongle-e.webp')}
+	guideTemplateStyle={true}
+	image="/images/products/sonoff-zbdongle-e.webp"
 >
-	<figure style="margin:0 0 1.25rem;">
-		<img
-			src={withBase('/images/products/sonoff-zbdongle-e.webp')}
-			alt="Clé USB Zigbee SONOFF ZBDongle-E"
-			width="1200"
-			height="900"
-			loading="eager"
-			decoding="async"
-			style="max-width:100%;height:auto;border-radius:12px;"
-		/>
-	</figure>
-	<section class="gt-answer">
-		<div class="gt-answer__body">
-			<h2 id="cat-answer">La réponse en 30 secondes</h2>
-			<p>
-				Choisissez un <strong>symptôme</strong> (appairage, capteur hors ligne, lumière qui clignote) : l’arbre propose les causes les plus fréquentes en <strong>Zigbee</strong>, <strong>Shelly</strong> et <strong>Home Assistant</strong>, avec liens vers nos fiches codes erreurs.
-			</p>
-		</div>
-		<figure class="gt-answer__media">
-			<img
-				src={withBase('/images/products/sonoff-zbdongle-e.webp')}
-				alt="Clé Zigbee SONOFF ZBDongle-E"
-				width="1200"
-				height="900"
-				loading="eager"
-				decoding="async"
-			/>
-		</figure>
-	</section>
-	<p>{SYMPTOM_DIAG_PAGE.intro}</p>
-	<figure style="margin:1rem 0 1.5rem;">
-		<img
-			src={withBase('/images/products/sonoff-zbdongle-e.webp')}
-			alt="Clé USB Zigbee SONOFF ZBDongle-E, souvent impliquée dans les pannes d’appairage"
-			width="480"
-			height="360"
-			loading="lazy"
-			decoding="async"
-			style="max-width:320px;height:auto;border-radius:10px;"
-		/>
-		<figcaption style="font-size:0.9rem;color:rgb(var(--gray-dark));margin-top:0.35rem;">
-			Un coordinateur Zigbee fiable limite les symptômes « appairage impossible » : voir le{' '}
-			<a href={withBase('/domotique/meilleur-dongle-zigbee-home-assistant/')}>comparatif des clés</a>
-			{' '}ou{' '}
-			<a href={dongleUrl} rel="sponsored nofollow noopener" target="_blank">SONOFF ZBDongle-E sur Amazon</a>.
-		</figcaption>
-	</figure>
-	<SymptomDiagnosticTree />
-	<p>
-		Répertoire détaillé :{' '}
-		<a href={withBase('/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/')}>codes erreurs Zigbee, Shelly, Home Assistant</a>
-		· <a href={withBase('/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/')}>matrice compatibilité</a>.
-	</p>
-	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-		<p>
-			Partez du symptôme visible, vérifiez l’alimentation et le coordinateur Zigbee, puis ouvrez la fiche code erreur correspondante avant de remplacer le matériel.
-		</p>
-	</section>
-	<section class="gt-faq">
-		<h2 id="gt-faq-title">FAQ</h2>
-		<details class="gt-fold gt-fold--faq">
-			<summary>Le diagnostic remplace-t-il le SAV ?</summary>
-			<p>Non — il oriente le dépannage ; la garantie passe par le revendeur.</p>
-		</details>
-		<details class="gt-fold gt-fold--faq">
-			<summary>Faut-il Home Assistant ?</summary>
-			<p>Non pour lire l’arbre ; oui pour appliquer la plupart des correctifs listés.</p>
-		</details>
-		<details class="gt-fold gt-fold--faq">
-			<summary>Et si le Zigbee est saturé ?</summary>
-			<p>Ajoutez un routeur alimenté et rapprochez le capteur du coordinateur.</p>
-		</details>
-	</section>
-	<section class="gt-readalso rx rx-ra3" aria-labelledby="gt-readalso-title" data-pagefind-ignore="all"><h2 class="st" id="gt-readalso-title"><span class="st-bubble"><svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true"><use width="24" height="24" href="#rxc-ti-robot" /></svg></span><span class="st-band">À lire aussi</span><svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg></h2><div class="ac-grid"><a class="ac" href="/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/"><div class="ac-cover"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Codes erreurs Zigbee et Home Assistant" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Codes erreurs Zigbee et Home Assistant</h3></div></a><a class="ac" href="/domotique/meilleur-dongle-zigbee-home-assistant/"><div class="ac-cover"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Meilleur dongle Zigbee" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Meilleur dongle Zigbee</h3></div></a><a class="ac" href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/"><div class="ac-cover"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Matrice compatibilité" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Matrice compatibilité</h3></div></a></div></section>
-	<aside class="rx-follow">
-		<FollowBlock lang="fr" />
-	</aside>
+	<SymptomDiagnosticToolShell lang={lang} />
 </DomotiqueToolLayout>

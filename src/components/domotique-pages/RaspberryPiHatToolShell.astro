@@ -1,0 +1,106 @@
+---
+import RaspberryPiHatMatrix from '../RaspberryPiHatMatrix.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmPoints from '../guide-rxm/GuideRxmPoints.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import ProductBoxGrid from '../ProductBoxGrid.astro';
+import ProductBox from '../ProductBox.astro';
+import { HAT_PAGE, HAT_TOOL_SHELL } from '../../data/raspberryPiHatCompat.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+interface FaqItem {
+	question: string;
+	answer: string;
+}
+
+interface Props {
+	faqSchema: FaqItem[];
+}
+
+const { faqSchema } = Astro.props;
+const shell = HAT_TOOL_SHELL;
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/products/raspberry-pi-5.webp',
+		width: 1200,
+		height: 800,
+		alt: 'Raspberry Pi 5',
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref={shell.answerCtaHash}
+	ctaProductHref="/domotique/meilleur-dongle-zigbee-home-assistant/"
+	ctaProductLabel="Comparatif dongles Zigbee"
+/>
+
+<GuideRxmPoints
+	pointsTitle={shell.pointsTitle}
+	pointsIntro={shell.pointsIntro}
+	points={shell.points.map((p) => ({
+		icon: p.icon,
+		title: p.title,
+		text: p.text,
+	}))}
+/>
+
+<p>{HAT_PAGE.intro}</p>
+<p>
+	Contexte : <a href={withBase('/domotique/')}>hub domotique</a> ·{' '}
+	<a href={withBase('/domotique/home-assistant-raspberry-pi-5-installation/')}>installer Home Assistant sur Pi 5</a> ·{' '}
+	<a href={withBase('/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/')}>matrice compatibilité hubs</a>.
+</p>
+
+<section id="hat-matrix" aria-labelledby="hat-matrix-title">
+	<RxmSectionTitle id="hat-matrix-title" title="Tableau Pi × HAT" icon="ti-target" variant="y" />
+	<RaspberryPiHatMatrix />
+</section>
+
+<section class="gt-products rxm-products" aria-labelledby="hat-product-title">
+	<RxmSectionTitle id="hat-product-title" title={shell.productSectionTitle} icon="ti-cart" variant="v" />
+	<ProductBoxGrid lang="fr" count={1} skipBuySeparately>
+		<ProductBox
+			productId="sonoff-zbdongle-e"
+			layout="pick"
+			lang="fr"
+			preferLocalImage
+			culturaUrl=""
+			partnerUrl=""
+		/>
+	</ProductBoxGrid>
+</section>
+
+<section class="rx" aria-labelledby="hat-howto-title">
+	<RxmSectionTitle id="hat-howto-title" title={shell.howToReadTitle} icon="ti-watch" variant="fq" />
+	<ul>
+		<li><strong>ok</strong> : usage courant documenté sur le site ou la communauté Home Assistant.</li>
+		<li><strong>warn</strong> : fonctionne mais alimentation ou GPIO limités (souvent Pi Zero).</li>
+		<li><strong>no</strong> : incompatible mécanique ou alimentation insuffisante — ne pas forcer.</li>
+	</ul>
+	<p>
+		Après le choix du matériel, ajoutez un coordinateur Zigbee USB : voir{' '}
+		<a href={withBase('/domotique/meilleur-dongle-zigbee-home-assistant/')}>comparatif dongles Zigbee</a>.
+	</p>
+</section>
+
+<section class="gsc-intent-conclusion rx" aria-labelledby="gsc-intent-conclusion-title">
+	<RxmSectionTitle id="gsc-intent-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />
+	<p set:html={shell.conclusionHtml} />
+</section>
+
+<GuideRxmFaq
+	title={shell.faqTitle}
+	items={faqSchema.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<GtReadAlsoRxm
+	title={shell.readAlsoTitle}
+	cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))}
+/>

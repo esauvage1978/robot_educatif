@@ -10,6 +10,50 @@ export const SYMPTOM_DIAG_PAGE = {
 		'Choisissez le symptôme principal, répondez aux questions courtes : vous obtenez une piste de dépannage avec niveau de difficulté, temps, coût et outils. Ce guide ne remplace pas le SAV constructeur.',
 };
 
+export const SYMPTOM_TOOL_SHELL = {
+	answerTitle: 'La réponse en 30 secondes',
+	answerHtml:
+		'Choisissez un <strong>symptôme</strong> (appairage, capteur hors ligne, lumière qui clignote) : l’arbre propose les causes fréquentes en <strong>Zigbee</strong>, <strong>Shelly</strong> et <strong>Home Assistant</strong>, avec liens vers nos fiches codes erreurs.',
+	answerCta: 'Ouvrir l’arbre',
+	treeTitle: 'Arbre de diagnostic',
+	conclusionTitle: 'Notre conclusion',
+	conclusionHtml:
+		'Partez du symptôme visible, vérifiez l’alimentation et le coordinateur Zigbee, puis ouvrez la fiche code erreur correspondante avant de remplacer le matériel.',
+	faqTitle: 'FAQ',
+	faq: [
+		{
+			question: 'Le diagnostic remplace-t-il le SAV ?',
+			answer: 'Non — il oriente le dépannage ; la garantie passe par le revendeur.',
+		},
+		{
+			question: 'Faut-il Home Assistant ?',
+			answer: 'Non pour lire l’arbre ; oui pour appliquer la plupart des correctifs listés.',
+		},
+		{
+			question: 'Et si le Zigbee est saturé ?',
+			answer: 'Ajoutez un routeur alimenté et rapprochez le capteur du coordinateur.',
+		},
+	],
+	readAlsoTitle: 'À lire aussi',
+	readAlso: [
+		{
+			href: '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
+			title: 'Codes erreurs Zigbee et Home Assistant',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/domotique/meilleur-dongle-zigbee-home-assistant/',
+			title: 'Meilleur dongle Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/',
+			title: 'Matrice compatibilité',
+			image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+		},
+	],
+};
+
 export const SYMPTOM_ROOTS = [
 	{ id: 'disconnect', label: 'Le module se déconnecte (Wi-Fi ou Zigbee)', start: 'disc-proto' },
 	{ id: 'latency', label: 'Latence à l’allumage (lumière, volet, prise)', start: 'lat-cloud' },
