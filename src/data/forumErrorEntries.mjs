@@ -104,8 +104,11 @@ export const FORUM_ERROR_ENTRIES = [
 			'Zertifiziertes **5 V ≥ 2 A**-Netzteil und **Daten**-USB-C-Kabel. Keine unversorgten USB-Hubs. USB Recovery Tool von Athom, wenn Bootloop nach 10 Min. offline bleibt.',
 			'Adattatore certificato **5 V ≥ 2 A** e cavo USB-C **dati**. Evitate hub USB non alimentati. USB Recovery Tool Athom se il bootloop persiste dopo 10 min offline.',
 			'Adaptador certificado **5 V ≥ 2 A** y cable USB-C de **datos**. Evite hubs USB sin alimentación. Herramienta USB Recovery Athom si el bucle persiste tras 10 min sin conexión.',
-			'Gebruik een gecertificeerde adapter **5 V ≥ 2 A** en een **data**-USB-C-kabel. Gebruik geen ongevoede USB-hubs. Probeer de USB-hersteltool van Athom als de opstartlus langer dan tien minuten aanhoudt terwijl het apparaat offline staat.',
+			'1) Sluit een gecertificeerde adapter **5 V ≥ 2 A** aan met een USB-C-kabel die gegevens doorgeeft (geen oplaadkabel). 2) Gebruik geen ongevoede USB-hub. 3) Blijft de opstartlus langer dan tien minuten offline, gebruik dan de USB-hersteltool van Athom.',
 		),
+		answer30: {
+			nl: '**Snelle diagnose:** een vaste rode LED met herstartlus duidt meestal op te weinig stroom of een kabel zonder dataverbinding. **Eerste stap:** minstens 5 V / 2 A met een echte gegevenskabel. (omgeving: Homey).',
+		},
 		savNote: t(
 			'Brick après recovery : SAV Athom via support.homey.app.',
 			'Brick after recovery: Athom support via support.homey.app.',
