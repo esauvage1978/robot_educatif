@@ -9,10 +9,10 @@ function tools(label) {
 const secteur230 = t(
 	'230 V / fil pilote : coupez le disjoncteur au tableau et vérifiez l’absence de tension avant de toucher les conducteurs. Chaudière : respectez la notice constructeur.',
 	'230 V / pilot wire: switch off the circuit breaker and prove dead before touching conductors. Boiler: follow manufacturer instructions.',
-	'230 V / Steuerleitung: Schalten Sie den Leitungsschutzschalter im Verteiler ab und prüfen Sie Spannungsfreiheit, bevor Sie Leiter berühren. Kessel: beachten Sie die Herstelleranleitung.',
-	'230 V / filo pilota: interrompete l’interruttore magnetotermico del quadro e verificate assenza di tensione prima di toccare i conduttori. Caldaia: rispettate il manuale del costruttore.',
-	'230 V / hilo piloto: corte el magnetotérmico del cuadro y compruebe ausencia de tensión antes de tocar los conductores. Caldera: respete las instrucciones del fabricante.',
-	'230 V / stuurlijn: schakel de automaat in de groepenkast uit en controleer spanningsvrijheid vóór u geleiders aanraakt. Ketel: volg de handleiding van de fabrikant.',
+	'230 V / Steuerleitung: Schalten Sie den Leitungsschutzschalter im Verteiler ab und prüfen Sie die Spannungsfreiheit, bevor Sie Leiter berühren. Heizkessel: beachten Sie die Herstelleranleitung.',
+	'230 V / filo pilota: staccate l’interruttore magnetotermico del quadro elettrico e verificate l’assenza di tensione prima di toccare i conduttori. Caldaia: rispettate il manuale del costruttore.',
+	'230 V / hilo piloto: baje el magnetotérmico del cuadro de distribución y compruebe que no hay tensión antes de tocar los conductores. Caldera: respete las instrucciones del fabricante.',
+	'230 V / stuurlijn: schakel de groepsschakelaar uit en controleer of de installatie spanningsvrij is voordat u geleiders aanraakt. Verwarmingketel: volg de handleiding van de fabrikant.',
 );
 
 /** @type {import('./unifiedErrorCatalog.mjs').CatalogErrorEntry[]} */

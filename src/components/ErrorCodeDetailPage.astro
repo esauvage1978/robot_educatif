@@ -28,6 +28,7 @@ import { withBase } from '../lib/siteUrl';
 import { ARTICLE_AUTHOR } from '../consts';
 import { buildErrorCodeSeoTitle } from '../lib/pageTitle';
 import { resolveErrorCodeOgImage } from '../lib/errorCodeOgImage';
+import { errorPageDateLocale } from '../lib/errorPageDateLocale.mjs';
 import TroubleshootingProductRail from './TroubleshootingProductRail.astro';
 
 type PageLang = 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
@@ -113,20 +114,7 @@ const howToSteps = (stepsSection?.steps ?? []).map((text, i) => ({
 	text,
 }));
 
-const dateLocale =
-	pageLang === 'fr'
-		? 'fr-FR'
-		: pageLang === 'de'
-			? 'de-DE'
-			: pageLang === 'es'
-				? 'es-ES'
-				: pageLang === 'it'
-					? 'it-IT'
-					: pageLang === 'nl'
-						? 'nl-NL'
-						: pageLang === 'uk'
-							? 'en-GB'
-							: 'en-US';
+const dateLocale = errorPageDateLocale(pageLang === 'uk' || pageLang === 'ca' ? pageLang : pageLang);
 
 const jsonLd = {
 	'@context': 'https://schema.org',

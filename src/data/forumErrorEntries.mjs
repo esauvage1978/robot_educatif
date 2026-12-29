@@ -9,10 +9,10 @@ function tools(label, de, it, es, nl) {
 const secteur230 = t(
 	'Micromodule sur secteur 230 V : coupez le disjoncteur au tableau avant toute manipulation. Ne travaillez jamais sous tension.',
 	'In-wall module on 230 V mains: switch off the circuit breaker before any work. Never work live.',
-	'Mikromodul am 230-V-Netz: schalten Sie vor jeder Arbeit den Leitungsschutzschalter im Verteiler ab. Niemals unter Spannung arbeiten.',
-	'Micromodulo su rete 230 V: interrompete l’interruttore magnetotermico del quadro prima di qualsiasi intervento. Non lavorate mai sotto tensione.',
-	'Micromódulo en red 230 V: corte el magnetotérmico del cuadro antes de manipular. Nunca trabaje bajo tensión.',
-	'Micromodule op 230 V-net: schakel de automaat in de groepenkast uit vóór elke ingreep. Werk nooit onder spanning.',
+	'Unterputzmodul am 230-V-Netz: schalten Sie vor jeder Arbeit den Leitungsschutzschalter im Verteiler aus und prüfen Sie die Spannungsfreiheit. Niemals unter Spannung arbeiten.',
+	'Micromodulo su rete 230 V: staccate l’interruttore magnetotermico del quadro elettrico prima di qualsiasi intervento. Non lavorate mai sotto tensione.',
+	'Micromódulo en red 230 V: baje el magnetotérmico del cuadro de distribución y compruebe que no hay tensión antes de manipular el circuito. No trabaje nunca bajo tensión.',
+	'Inbouwmodule op 230 V: schakel de groepsschakelaar in de meterkast uit en controleer of de installatie spanningsvrij is voordat u gaat werken. Werk nooit onder spanning.',
 );
 
 /** @type {import('./unifiedErrorCatalog.mjs').CatalogErrorEntry[]} */
@@ -44,7 +44,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'Matter- oder Thread-Geräte gehen offline; Homey-Log oder Forum: ERR_THREAD_BR_UNAVAILABLE, kein Thread-Border-Router.',
 			'Dispositivi Matter o Thread offline; log Homey o forum: ERR_THREAD_BR_UNAVAILABLE, border router Thread assente.',
 			'Dispositivos Matter o Thread se desconectan; registro Homey o foro: ERR_THREAD_BR_UNAVAILABLE, sin border router Thread.',
-			'Matter- of Thread-apparaten offline; Homey-log of forum: ERR_THREAD_BR_UNAVAILABLE, geen Thread border router.',
+			'Matter- of Thread-apparaten vallen uit; Homey-log of forum: ERR_THREAD_BR_UNAVAILABLE, geen actieve Thread-grensmodule.',
 		),
 		fix: t(
 			'Mettez Homey et l’app à jour. Activez Thread sur un Homey Pro / Bridge sur le même compte si le Mini n’est pas border router. Rapprochez le capteur Matter, redémarrez le Mini (débranchez USB 30 s). Évitez double coordinateur Thread (Home Assistant + Homey) sans plan de migration.',
@@ -52,7 +52,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'Homey und App aktualisieren. Thread auf Homey Pro/Bridge im gleichen Konto aktivieren, wenn das Mini kein Border-Router ist. Matter-Gerät näher, Mini 30 s vom USB trennen. Keine doppelten Thread-Koordinatoren (Home Assistant + Homey) ohne Migrationsplan.',
 			'Aggiornate Homey e l’app. Attivate Thread su Homey Pro/Bridge sullo stesso account se il Mini non è border router. Avvicinate il sensore Matter, riavviate il Mini (USB 30 s). Evitate doppio coordinatore Thread (Home Assistant + Homey) senza piano di migrazione.',
 			'Actualice Homey y la app. Active Thread en Homey Pro/Bridge en la misma cuenta si el Mini no es border router. Acerque el sensor Matter, reinicie el Mini (desenchufe USB 30 s). Evite dos coordinadores Thread (Home Assistant + Homey) sin plan de migración.',
-			'Werk Homey en de app bij. Schakel Thread in op Homey Pro/Bridge op hetzelfde account als de Mini geen border router is. Zet Matter-apparaat dichterbij, herstart Mini (USB 30 s los). Geen dubbele Thread-coördinator (Home Assistant + Homey) zonder migratieplan.',
+			'Werk Homey en de app bij. Schakel Thread in op een Homey Pro of Bridge op hetzelfde account als de Mini zelf geen grensmodule is. Zet het Matter-apparaat dichterbij en herstart de Mini (USB 30 s loskoppelen). Vermijd twee Thread-coördinatoren (Home Assistant + Homey) zonder migratieplan.',
 		),
 		savNote: t(
 			'Homey Mini sous garantie : support.homey.app — ne démontez pas le boîtier.',
@@ -236,7 +236,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'mDNS/Reflector bei getrennten Netzen (IoT/LAN) aktivieren. Kopplung im gleichen 2,4-GHz-SSID wie Homey. IPv6 am Router ggf. kurz deaktivieren. Matter-Gerät vor erneutem Versuch zurücksetzen.',
 			'Attivate mDNS/reflector su reti separate (IoT/LAN). Accoppiate sullo stesso SSID 2,4 GHz di Homey. Disattivate temporaneamente IPv6 sul router se consigliato. Reset di fabbrica del dispositivo Matter prima di riprovare.',
 			'Active mDNS/reflector en redes separadas (IoT/LAN). Empareje en el mismo SSID 2,4 GHz que Homey. Desactive IPv6 en el router si el foro lo recomienda. Restablecimiento de fábrica del dispositivo Matter antes de reintentar.',
-			'Schakel mDNS/reflector in bij gescheiden netwerken (IoT/LAN). Koppel op dezelfde 2,4 GHz-SSID als Homey. Zet router-IPv6 tijdelijk uit indien nodig. Factory reset Matter-apparaat vóór nieuwe poging.',
+			'Schakel mDNS/reflector in bij gescheiden netwerken (IoT/LAN). Koppel op dezelfde 2,4 GHz-SSID als Homey. Zet router-IPv6 tijdelijk uit indien uw model dat vereist. Voer een fabrieksreset van het Matter-apparaat uit vóór u opnieuw probeert.',
 		),
 	},
 	// —— Shelly ——

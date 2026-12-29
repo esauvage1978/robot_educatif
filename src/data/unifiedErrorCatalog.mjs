@@ -1334,9 +1334,9 @@ function autoAnswer30(entry, lang, ctx) {
 		fr: `**Diagnostic express :** ${symShort} **Première action :** ${firstStep}${stacks ? ` (contexte : ${stacks}).` : '.'}`,
 		en: `**Quick read:** ${symShort} **First step:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
 		de: `**Kurzdiagnose:** ${symShort} **Erster Schritt:** ${firstStep}${stacks ? ` (System: ${stacks}).` : '.'}`,
-		it: `**Diagnosi rapida:** ${symShort} **Primo passo:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
+		it: `**Diagnosi rapida:** ${symShort} **Primo passo:** ${firstStep}${stacks ? ` (ambiente: ${stacks}).` : '.'}`,
 		es: `**Diagnóstico rápido:** ${symShort} **Primer paso:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
-		nl: `**Snelle diagnose:** ${symShort} **Eerste stap:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
+		nl: `**Snelle diagnose:** ${symShort} **Eerste stap:** ${firstStep}${stacks ? ` (omgeving: ${stacks}).` : '.'}`,
 	};
 	return templates[lang] ?? templates.en;
 }
@@ -1424,17 +1424,13 @@ function buildAutoConclusion(entry, lang, ctx) {
 	return templates[lang] ?? templates.en;
 }
 
-function faqMeaningAnswer(symptoms, lang) {
+function faqSymptomSupplement(symptoms) {
 	const parts = stripMdBold(symptoms)
 		.trim()
 		.split(/(?<=[.!?])\s+/)
-		.filter(Boolean);
-	if (parts.length > 1) return parts.slice(1).join(' ');
-	const fallbacks = {
-		fr: 'Le code apparaît dans l’app ou les journaux quand la configuration ne correspond plus à l’installation d’origine.',
-		en: 'The code shows up in the app or logs when settings no longer match how the device was installed.',
-	};
-	return fallbacks[lang] ?? fallbacks.en;
+		.filter((p) => p.length > 10);
+	if (parts.length <= 1) return null;
+	return parts.slice(1).join(' ').trim();
 }
 
 function buildDefaultFaq(entry, lang, ctx) {
@@ -1445,45 +1441,47 @@ function buildDefaultFaq(entry, lang, ctx) {
 	const fix = pickEntryField(entry, 'fix', lang);
 	const caution = pickEntryField(entry, 'caution', lang);
 	const sav = pickEntryField(entry, 'savNote', lang);
+	const time = pickLocalized(entry.time, lang);
+	const meaningExtra = faqSymptomSupplement(symptoms);
+	const device = ctx.productLabel || ctx.brandName;
+	const buildFrEn = (labels) => {
+		const items = [];
+		if (meaningExtra) {
+			items.push({ question: labels.meaning, answer: meaningExtra });
+		}
+		items.push(
+			{ question: labels.first, answer: splitFixSteps(fix)[0] || fix },
+			{
+				question: labels.support,
+				answer:
+					sav ||
+					(caution
+						? `${caution} ${labels.supportHint}`
+						: labels.supportFallback),
+			},
+			{ question: labels.duration, answer: labels.durationAnswer },
+		);
+		return items;
+	};
 	const q = {
-		fr: [
-			{
-				question: `Que signifie « ${ctx.code} » sur ${ctx.productLabel || ctx.brandName} ?`,
-				answer: faqMeaningAnswer(symptoms, 'fr'),
-			},
-			{ question: `Quelle est la première chose à essayer ?`, answer: splitFixSteps(fix)[0] || fix },
-			{
-				question: `Faut-il contacter le SAV constructeur ?`,
-				answer:
-					sav ||
-					(caution
-						? `${caution} Si l’appareil est sous garantie, privilégiez le support officiel avant d’ouvrir le boîtier.`
-						: `Si les étapes ci-dessus échouent deux fois, contactez le support ${ctx.brandName} avec photos et version firmware.`),
-			},
-			{
-				question: `Combien de temps prend la réparation ?`,
-				answer: `Comptez environ ${pickLocalized(entry.time, lang) || entry.time} pour un diagnostic méthodique (difficulté ${entry.difficulty}/5).`,
-			},
-		],
-		en: [
-			{
-				question: `What does « ${ctx.code} » mean on ${ctx.productLabel || ctx.brandName}?`,
-				answer: faqMeaningAnswer(symptoms, 'en'),
-			},
-			{ question: `What should I try first?`, answer: splitFixSteps(fix)[0] || fix },
-			{
-				question: `Should I contact manufacturer support?`,
-				answer:
-					sav ||
-					(caution
-						? `${caution} If the device is in warranty, use official support before opening the enclosure.`
-						: `If the steps above fail twice, contact ${ctx.brandName} support with photos and firmware version.`),
-			},
-			{
-				question: `How long does troubleshooting take?`,
-				answer: `Plan roughly ${pickLocalized(entry.time, lang) || entry.time} for a careful pass (difficulty ${entry.difficulty}/5).`,
-			},
-		],
+		fr: buildFrEn({
+			meaning: `Que signifie « ${ctx.code} » sur ${device} ?`,
+			first: `Quelle est la première chose à essayer ?`,
+			support: `Faut-il contacter le SAV constructeur ?`,
+			duration: `Combien de temps prend la réparation ?`,
+			supportHint: `Si l’appareil est sous garantie, privilégiez le support officiel avant d’ouvrir le boîtier.`,
+			supportFallback: `Si les étapes ci-dessus échouent deux fois, contactez le support ${ctx.brandName} avec photos et version firmware.`,
+			durationAnswer: `Comptez environ ${time} pour un diagnostic méthodique (difficulté ${entry.difficulty}/5).`,
+		}),
+		en: buildFrEn({
+			meaning: `What does « ${ctx.code} » mean on ${device}?`,
+			first: `What should I try first?`,
+			support: `Should I contact manufacturer support?`,
+			duration: `How long does troubleshooting take?`,
+			supportHint: `If the device is in warranty, use official support before opening the enclosure.`,
+			supportFallback: `If the steps above fail twice, contact ${ctx.brandName} support with photos and firmware version.`,
+			durationAnswer: `Plan roughly ${time} for a careful pass (difficulty ${entry.difficulty}/5).`,
+		}),
 	};
 	const pack = q[lang] ?? q.en;
 	return pack.map((item) => ({ question: item.question, answer: stripMdBold(item.answer) }));
