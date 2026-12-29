@@ -134,9 +134,9 @@ export const COPY_BY_LANG = {
 		lede:
 			'Home Assistant en local, capteurs Zigbee, projets ESP32 et aspirateurs connectés : des guides indépendants pour comprendre, bricoler et acheter sans mauvaises surprises.',
 		answerHtml:
-			'Commencez par <strong>une pièce</strong>, <strong>une centralisation locale</strong> (Home Assistant Green ou Raspberry Pi 5) et <strong>un protocole radio</strong> — souvent Zigbee — avant d’acheter des capteurs partout. Ce hub regroupe nos outils interactifs et chaque guide publié.',
+			'Commencez par <strong>une pièce</strong>, installez <strong>une centrale locale</strong> (Home Assistant Green ou Raspberry Pi 5) et choisissez <strong>un protocole radio</strong> — souvent Zigbee — avant d’équiper tout le logement. Vous trouverez ici nos outils interactifs et l’ensemble de nos guides domotique.',
 		methodHtml:
-			'Nous testons le matériel chez nous, relevons les prix Amazon via notre catalogue (<code>products.json</code>) et les liens marchands passent uniquement par <code>/go/</code>. Les travaux sur le tableau électrique restent du ressort d’un professionnel.',
+			'Nous testons le matériel chez nous, mettons à jour les prix Amazon de notre catalogue et les liens marchands passent uniquement par <code>/go/</code>. Les travaux sur le tableau électrique restent du ressort d’un professionnel.',
 		points: [
 			{
 				icon: 'age',
@@ -189,7 +189,7 @@ export const COPY_BY_LANG = {
 		lede:
 			'Home Assistant on your LAN, Zigbee sensors, ESP32 builds and robot vacuums — practical guides with UK and US plug notes where it matters.',
 		answerHtml:
-			'Pick <strong>one room</strong>, <strong>one local hub</strong> (Home Assistant Green or Raspberry Pi 5) and <strong>one radio</strong> (often Zigbee) before filling the house with gadgets. This hub lists every tool and published guide.',
+			'Pick <strong>one room</strong>, set up <strong>one local hub</strong> (Home Assistant Green or Raspberry Pi 5) and <strong>one radio stack</strong> (often Zigbee) before filling the house with gadgets. Here you will find our interactive tools and every smart-home guide we publish.',
 		methodHtml:
 			'We test hardware at home, store Amazon prices in our catalogue, and merchant links use <code>/go/</code> only. Mains wiring stays for a qualified electrician.',
 		points: [

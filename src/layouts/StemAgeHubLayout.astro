@@ -25,6 +25,7 @@ import GtReadAlsoRxm from '../components/guide-rxm/GtReadAlsoRxm.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import ProductBox from '../components/ProductBox.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
+import GuideRxmAnswer from '../components/guide-rxm/GuideRxmAnswer.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
@@ -138,31 +139,15 @@ const isFr = lang === 'fr';
 
 				<div class="gt-body">
 					<div class="gt-body__main wide">
-						<section id="cat-answer" class:list={['gt-answer', 'gt-answer--refonte']} aria-labelledby="gt-answer-title">
-							<div class="gt-answer__copy">
-								<div class="gt-answer__head">
-									<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
-									<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
-								</div>
-								<div class="gt-answer__body"><p set:html={guide.answer.html} /></div>
-							</div>
-							<figure class="gt-answer__media">
-								<img
-									src={withBase(guide.illustration.src)}
-									srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
-									sizes="(max-width: 900px) 92vw, 360px"
-									width={guide.illustration.width}
-									height={guide.illustration.height}
-									alt={guide.illustration.alt}
-									loading="lazy"
-									decoding="async"
-								/>
-							</figure>
-							<div class="gt-answer__ctas">
-								<a class="gp-btn gp-btn--primary gt-answer__cta" href="#fiches-produits">{guide.answer.ctaProductLabel} <GuideIcon name="arrow" size={18} /></a>
-								<a class="gp-btn gp-btn--primary gt-answer__cta" href="#guides-age">{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} /></a>
-							</div>
-						</section>
+						<GuideRxmAnswer
+							title={guide.answer.title}
+							html={guide.answer.html}
+							illustration={guide.illustration}
+							ctaLabel={guide.answer.ctaLabel}
+							ctaHref="#guides-age"
+							ctaProductHref="#fiches-produits"
+							ctaProductLabel={guide.answer.ctaProductLabel}
+						/>
 
 						{gscIntent && (
 							<section class="gt-compare gt-compare--early" aria-labelledby="gt-pick-title">

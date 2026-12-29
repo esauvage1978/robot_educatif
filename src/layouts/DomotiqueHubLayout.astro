@@ -25,6 +25,7 @@ import GtReadAlsoRxm from '../components/guide-rxm/GtReadAlsoRxm.astro';
 import ProductBox from '../components/ProductBox.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import GuideRxmPoints from '../components/guide-rxm/GuideRxmPoints.astro';
+import GuideRxmAnswer from '../components/guide-rxm/GuideRxmAnswer.astro';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import type { DomotiqueHubExtras } from '../data/domotiqueHubs/types';
 import { withBase } from '../lib/siteUrl';
@@ -136,37 +137,15 @@ const aboutHref = isFr ? '/about/' : lang === 'de' ? '/de/ueber-uns/' : lang ===
 
 				<div class="gt-body">
 					<div class="gt-body__main wide">
-						<section id="cat-answer" class:list={['gt-answer', 'gt-answer--refonte']} aria-labelledby="gt-answer-title">
-							<div class="gt-answer__copy">
-								<div class="gt-answer__head">
-									<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
-									<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
-								</div>
-								<div class="gt-answer__body"><p set:html={guide.answer.html} /></div>
-							</div>
-							<figure class="gt-answer__media">
-								<img
-									src={withBase(guide.illustration.src)}
-									srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
-									sizes="(max-width: 900px) 92vw, 360px"
-									width={guide.illustration.width}
-									height={guide.illustration.height}
-									alt={guide.illustration.alt}
-									loading="eager"
-									decoding="async"
-								/>
-							</figure>
-							<div class="gt-answer__ctas">
-								{guide.answer.ctaProductHref && (
-									<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaProductHref}>
-										{guide.answer.ctaProductLabel} <GuideIcon name="arrow" size={18} />
-									</a>
-								)}
-								<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaHref}>
-									{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
-								</a>
-							</div>
-						</section>
+						<GuideRxmAnswer
+							title={guide.answer.title}
+							html={guide.answer.html}
+							illustration={guide.illustration}
+							ctaLabel={guide.answer.ctaLabel}
+							ctaHref={guide.answer.ctaHref}
+							ctaProductHref={guide.answer.ctaProductHref}
+							ctaProductLabel={guide.answer.ctaProductLabel}
+						/>
 
 						<section class="gt-method dom-hub-method" aria-labelledby="gt-method-title">
 							<h2 id="gt-method-title" class="gt-h2">{extras.methodologyTitle}</h2>

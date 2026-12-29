@@ -93,6 +93,10 @@ const STEPS = [
 	{ label: "verify-gsc-publication", fn: () => node("verify-gsc-publication.mjs", dist) },
 	{ label: "check-go-ids-in-table", fn: () => node("check-go-ids-in-table.mjs", dist) },
 	{ label: "ensure-body-rxm-dist", fn: () => node("ensure-body-rxm-dist.mjs", dist) },
+	{
+		label: "verify-gt-answer-refonte-grid",
+		fn: () => node("verify-gt-answer-refonte-grid.mjs", dist),
+	},
 	{ label: "check-html-integrity", fn: () => node("check-html-integrity.mjs", dist) },
 	{ label: "verify-rxm-dist", fn: () => node("massxf/verify-rxm-dist.mjs", dist) },
 	{ label: "gen-llms-full", fn: () => node("gen-llms-full.mjs") },
