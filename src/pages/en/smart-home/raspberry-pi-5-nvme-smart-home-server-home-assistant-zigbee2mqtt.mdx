@@ -4,6 +4,8 @@ title: "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home 
 description: "Step-by-step build of a Raspberry Pi 5 with PCIe NVMe HAT and SSD, NVMe boot, PCIe Gen 3, then a Docker smart-home stack: Mosquitto, Zigbee2MQTT and Home Assistant."
 heroImage: "/images/domotique/raspberry-pi-5-nvme-serveur/07-rpi5-allume-hat-nvme.jpg"
 products: ["raspberry-pi-5-8gb", "sonoff-zbdongle-e", "samsung-990-evo-plus-1to"]
+articleTheme: refonte
+hideHeroMedia: true
 updated: "27 December 2026"
 shareTitle: "Pi 5 + NVMe + Docker: Home Assistant + Zigbee2MQTT"
 shareDescription: "Boot from NVMe, Mosquitto, Zigbee2MQTT and Home Assistant on one Pi 5 — scripts to download."
@@ -17,11 +19,11 @@ faqSchema:
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
+import ProductBoxGrid from '../../../components/ProductBoxGrid.astro';
+import GtReadAlsoCardGrid from '../../../components/GtReadAlsoCardGrid.astro';
+import { nvmeReadAlso } from '../../../data/nvmePi5ReadAlso.mjs';
 
-
-
-
-> **Direct answer (December 2026)** — Build a **Raspberry Pi 5** with an **NVMe SSD** (reliable boot), enable **PCIe Gen 3**, then deploy **Mosquitto**, **Zigbee2MQTT** and **Home Assistant** under **Docker**. Scripts and `docker-compose.yml` are included in the download pack. **Home Assistant** hub; **ZBDongle-E** (Ember) dongle documented. **Verdict**: stack table below.
+<GtReadAlsoCardGrid title={nvmeReadAlso('en').title} items={nvmeReadAlso('en').items} />
 
 *First article in the “Raspberry Pi 5 + NVMe SSD use cases” series. All sources (scripts, Compose, configs) are available as a [download](/downloads/domotique/rpi5_nvme_domotique_src.zip) at the end of the article.*
 
@@ -44,11 +46,13 @@ import ProductBox from '../../../components/ProductBox.astro';
 
 <section class="gt-products" aria-labelledby="gt-products-title">
 <h2 id="gt-products-title" class="gt-h2">Hardware useful for this build</h2>
-<p class="gt-section-intro">Models tested in this article; links use our <code>/go/</code> system (prices on the product page, no direct Amazon links).</p>
-<ProductBox productId="raspberry-pi-5-8gb" badge="Pi 5 8 GB (tested)" lang="en" position={1} />
-<ProductBox productId="sonoff-zbdongle-e" badge="Zigbee Ember dongle" lang="en" position={2} />
-<ProductBox productId="samsung-990-evo-plus-1to" badge="NVMe M.2 2280 (catalog)" lang="en" position={3} />
-<p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">Official M.2 NVMe HAT: <a href="/go/az-us-5d0ef9ff1c/" rel="sponsored nofollow noopener">Amazon listing via /go/</a>. Official 27 W PSU: <a href="/go/az-us-765d931f34/" rel="sponsored nofollow noopener">/go/ link</a>. This build was validated with a Lexar NM610 PRO 500 GB SSD and a Suptronics X1001 HAT (not in our product catalog). The Samsung NVMe in the ProductBox above is a catalog alternative only.</p>
+<p class="gt-section-intro">Gear we used in this article. Amazon buttons use partner links; prices follow the site catalog rules.</p>
+<ProductBoxGrid lang="en" count={3}>
+<ProductBox layout="pick" preferLocalImage productId="raspberry-pi-5-8gb" badge="Pi 5 8 GB (tested)" lang="en" />
+<ProductBox layout="pick" preferLocalImage productId="sonoff-zbdongle-e" badge="Zigbee Ember dongle" lang="en" />
+<ProductBox layout="pick" preferLocalImage productId="samsung-990-evo-plus-1to" badge="Catalog NVMe (alternative)" lang="en" />
+</ProductBoxGrid>
+<p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">Validated with <strong>Lexar NM610 PRO 500 GB</strong> and <strong>Suptronics X1001</strong> HAT (not in catalog). Samsung card = M.2 2280 alternative. Official M.2 HAT: <a href="/go/az-us-5d0ef9ff1c/" rel="sponsored nofollow noopener">Amazon</a>. 27 W PSU: <a href="/go/az-us-765d931f34/" rel="sponsored nofollow noopener">Amazon</a>.</p>
 </section>
 
 ## 1. Introduction: why Raspberry Pi 5 + NVMe SSD for smart home?
@@ -332,7 +336,7 @@ Docker Compose version v5.8.1
 ls -l /dev/serial/by-id/
 ```
 
-Exemple :
+Example:
 
 ```text
 usb-ITEAD_SONOFF_Zigbee_3.0_USB_Dongle_Plus_V2_xxxxxxxxxxxx-if00 -> ../../ttyACM0
@@ -342,7 +346,7 @@ Note the full path: `/dev/serial/by-id/usb-ITEAD_SONOFF_Zigbee_3.0_USB_Dongle_Pl
 
 ### 5.3 Initialise the stack
 
-Le script `scripts/03_init_stack.sh` :
+The script `scripts/03_init_stack.sh`:
 
 1. creates `.env` from `.env.example` if missing, then validates variables;
 2. creates data folders (`data/`, `backups/`, `homeassistant/`, `mosquitto/`, `zigbee2mqtt/data/`);
@@ -356,7 +360,7 @@ nano .env                     # set ZIGBEE_DEVICE and MQTT_PASSWORD
 ./scripts/03_init_stack.sh    # second run: generates config
 ```
 
-Le fichier `.env` :
+The `.env` file:
 
 ```dotenv
 TZ=Europe/Paris
@@ -538,7 +542,7 @@ That is what we did in testing with no dongle yet (`/dev/serial/by-id/` empty, `
 
 | Check | Result |
 | --- | --- |
-| `docker compose config` | Syntaxe valide |
+| `docker compose config` | Valid syntax |
 | `mosquitto` | `Up (healthy)`, port `1883` listening, Mosquitto `2.1.4` |
 | `homeassistant` | `Up`, port `8123` listening, Home Assistant `2026.12.3` |
 | `curl http://127.0.0.1:8123/` | `302` to `/onboarding.html` (first-run wizard) |
@@ -707,14 +711,8 @@ Scripts are commented, idempotent, and contain no hard-coded secrets. The pack `
 <p>Pi 5 + NVMe + Docker is a solid base for Home Assistant without microSD. Keep the Zigbee dongle on USB 2.0 with an extension, schedule backups, and do not expose MQTT or the HA UI to the internet without a VPN.</p>
 </section>
 
-## Read next
-
-- [Install Home Assistant on Raspberry Pi 5 (HA OS)](/en/smart-home/install-home-assistant-raspberry-pi-5/)
-- [Zigbee2MQTT or ZHA](/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/)
-- [Best Zigbee dongle for Home Assistant](/en/smart-home/best-zigbee-dongle-home-assistant/)
-- [Pi × HAT × power-supply matrix](/domotique/tableau-raspberry-hat/)
-- [Smart-home hub](/en/smart-home/)
+<GtReadAlsoCardGrid title={nvmeReadAlso('en').title} items={nvmeReadAlso('en').items} />
 
 ---
 
-*Affiliate disclosure: <code>/go/</code> links on this page are affiliate links; a purchase may earn Robot Éducatif a commission at no extra cost to you. Measurements and software versions were taken on the hardware used in this article (December 2026).*
+*As an Amazon Associate we may earn from qualifying purchases, at no extra cost to you. Measurements and software versions were taken on the hardware used in this article (December 2026).*

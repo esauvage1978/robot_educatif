@@ -18,6 +18,9 @@ faqSchema:
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
+import ProductBoxGrid from '../../components/ProductBoxGrid.astro';
+import GtReadAlsoCardGrid from '../../components/GtReadAlsoCardGrid.astro';
+import { nvmeReadAlso } from '../../data/nvmePi5ReadAlso.mjs';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -26,8 +29,6 @@ export const Photo = ({src, alt, caption, portrait}) => (
   </figure>
 );
 
-
-> **Réponse directe (décembre 2026)** — Montez un **Raspberry Pi 5** avec **SSD NVMe** (boot fiable), activez **PCIe Gen 3**, puis déployez **Mosquitto**, **Zigbee2MQTT** et **Home Assistant** sous **Docker**. Scripts et `docker-compose.yml` inclus en téléchargement. Hub **Home Assistant** ; dongle **ZBDongle-E** (Ember) documenté. **Verdict** : tableau de stack ci-dessous.
 
 *Premier article de la série « Les usages du Raspberry Pi 5 + SSD NVMe ». Toutes les sources (scripts, Compose, configurations) sont en [téléchargement](/downloads/domotique/rpi5_nvme_domotique_src.zip) en fin d’article.*
 
@@ -50,11 +51,13 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 <section class="gt-products" aria-labelledby="gt-products-title">
 <h2 id="gt-products-title" class="gt-h2">Matériel utile pour ce montage</h2>
-<p class="gt-section-intro">Modèles testés dans l’article ; les liens passent par notre système <code>/go/</code> (prix relevés sur la fiche, sans lien Amazon direct).</p>
-<ProductBox productId="raspberry-pi-5-8gb" badge="Pi 5 8 Go (testé)" position={1} />
-<ProductBox productId="sonoff-zbdongle-e" badge="Dongle Zigbee Ember" position={2} />
-<ProductBox productId="samsung-990-evo-plus-1to" badge="NVMe M.2 2280 (catalogue)" position={3} />
-<p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">HAT M.2 NVMe officiel : <a href="/go/az-fr-4a24e445d0/" rel="sponsored nofollow noopener">fiche Amazon via /go/</a>. Alimentation officielle 27 W : <a href="/go/az-fr-04f520170b/" rel="sponsored nofollow noopener">lien /go/</a>. L’article a été validé avec un SSD Lexar NM610 PRO 500 Go et un HAT Suptronics X1001 (non listés dans notre catalogue produits).</p>
+<p class="gt-section-intro">Modèles éprouvés dans cet article. Les boutons Amazon passent par nos liens partenaires ; les prix suivent le mécanisme catalogue du site.</p>
+<ProductBoxGrid lang="fr" count={3}>
+<ProductBox layout="pick" preferLocalImage productId="raspberry-pi-5-8gb" badge="Pi 5 8 Go (testé)" />
+<ProductBox layout="pick" preferLocalImage productId="sonoff-zbdongle-e" badge="Dongle Zigbee Ember" />
+<ProductBox layout="pick" preferLocalImage productId="samsung-990-evo-plus-1to" badge="NVMe catalogue (alternative)" />
+</ProductBoxGrid>
+<p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">Montage validé avec un SSD <strong>Lexar NM610 PRO 500 Go</strong> et un HAT <strong>Suptronics X1001</strong> (hors catalogue). La Samsung ci-dessus est une alternative M.2 2280. HAT M.2 officiel : <a href="/go/az-fr-4a24e445d0/" rel="sponsored nofollow noopener">voir sur Amazon</a>. Alimentation 27 W : <a href="/go/az-fr-04f520170b/" rel="sponsored nofollow noopener">voir sur Amazon</a>.</p>
 </section>
 
 ## 1. Introduction : pourquoi un Raspberry Pi 5 + SSD NVMe pour la domotique ?
@@ -713,14 +716,8 @@ Les scripts sont commentés, idempotents et ne contiennent aucun secret en dur. 
 <p>Pi 5 + NVMe + Docker est un socle solide pour Home Assistant sans microSD. Gardez le dongle Zigbee sur USB 2.0 et une rallonge, planifiez les sauvegardes, et ne exposez pas MQTT ni l’interface HA sur Internet sans VPN.</p>
 </section>
 
-## Pour aller plus loin
-
-- [Installer Home Assistant sur Raspberry Pi 5 (HA OS)](/domotique/home-assistant-raspberry-pi-5-installation/)
-- [Zigbee2MQTT ou ZHA](/domotique/home-assistant-zigbee2mqtt-ou-zha/)
-- [Meilleur dongle Zigbee pour Home Assistant](/domotique/meilleur-dongle-zigbee-home-assistant/)
-- [Tableau Pi × HAT × alimentation](/domotique/tableau-raspberry-hat/)
-- [Accueil domotique](/domotique/)
+<GtReadAlsoCardGrid title={nvmeReadAlso('fr').title} items={nvmeReadAlso('fr').items} />
 
 ---
 
-*Affiliation : les liens <code>/go/</code> de cette page sont des liens affiliés ; un achat peut rapporter une commission à Robot Éducatif, sans surcoût pour vous. Mesures et versions logicielles relevées sur le montage de l’article (décembre 2026).*
+*En tant que partenaire Amazon, nous pouvons percevoir une commission sur les achats éligibles, sans surcoût pour vous. Mesures et versions logicielles relevées sur le montage de l’article (décembre 2026).*
