@@ -19,6 +19,9 @@ const META_REFRESH = /<meta\s+http-equiv\s*=\s*["']refresh["']/i;
 const SMART_HOME_TOOL_PREFIX =
 	/^(domotique\/|fr-ca\/domotique\/|en\/smart-home\/|uk\/smart-home\/|ca\/smart-home\/|de\/smart-home\/|it\/domotica\/|es\/domotica\/|nl\/smart-home\/)/;
 
+const ROBOT_TOOL_PREFIX =
+	/^(quel-robot-educatif-choisir\/|outil-quel-robot-enfant\/|calculateur-budget-robot-classe\/|configurateur-kit-robotique-classe\/|compatibilite-makeblock\/|parcours-scratch-python-6-semaines\/|generateur-fiche-seance-robotique-pdf\/|ressources-svg-schemas-mbot-capteurs\/|tableau-reglages-capteurs-mbot2-depannage\/|en\/educational-robot-finder\/|en\/which-educational-robot-by-age\/|uk\/educational-robot-finder\/|uk\/which-educational-robot-by-age\/|ca\/educational-robot-finder\/|ca\/which-educational-robot-by-age\/|de\/lernroboter-finder\/|es\/buscador-robot-educativo\/|it\/trova-robot-educativo\/|nl\/educatieve-robot-kiezer\/)/;
+
 const WITNESS_GUIDE_SHELL = [
 	'domotique/tableau-raspberry-hat/index.html',
 	'domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/index.html',
@@ -29,6 +32,8 @@ const WITNESS_GUIDE_SHELL = [
 	'domotique/simulateur-couverture-zigbee/index.html',
 	'domotique/testeur-portee-zigbee-homey-pro-esp32-c6/index.html',
 	'quel-robot-acheter-enfant-5-ans-guide-achat/index.html',
+	'quel-robot-educatif-choisir/index.html',
+	'en/educational-robot-finder/index.html',
 	'uk/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/index.html',
 	'ca/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/index.html',
 ];
@@ -67,11 +72,13 @@ for (const file of walkHtml(dist)) {
 	const classes = bodyClasses(html);
 	const main = html.match(/<main\b[\s\S]*?<\/main>/i)?.[0] ?? html;
 
-	if (SMART_HOME_TOOL_PREFIX.test(rel)) {
+	const isSmartHomeTool = SMART_HOME_TOOL_PREFIX.test(rel);
+	const isRobotTool = ROBOT_TOOL_PREFIX.test(rel);
+	if (isSmartHomeTool || isRobotTool) {
 		if (classes.includes('rxm-layout') && !classes.includes('guide-tpl-body')) {
 			legacySmartHome.push(rel);
 		}
-		/** Ancien DomotiqueToolLayout : article-header + badge hors ph-head. */
+		/** Ancien layout outil : article-header + badge hors ph-head. */
 		if (/\bclass=["'][^"']*article-header[^"']*["']/.test(main) && /\bcategory-badge\b/.test(main)) {
 			legacyToolArticleHeader.push(rel);
 		}

@@ -42,6 +42,7 @@ const STEPS = [
 	},
 	{ label: "verify-domotique-shell-i18n", fn: () => node("verify-domotique-shell-i18n.mjs") },
 	{ label: "verify-domotique-tool-layout-static", fn: () => node("verify-domotique-tool-layout-static.mjs") },
+	{ label: "verify-robot-tool-layout-static", fn: () => node("verify-robot-tool-layout-static.mjs") },
 	{ label: "check-product-jsonld", fn: () => node("check-product-jsonld.mjs", dist) },
 	{ label: "rewrite-relative-assets", fn: () => node("rewrite-relative-assets.mjs") },
 	{ label: "ensure-inline-css-live-parity", fn: () => node("ensure-inline-css-live-parity.mjs", dist) },

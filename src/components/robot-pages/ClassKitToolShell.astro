@@ -1,0 +1,35 @@
+---
+import ClassKitConfigurator from '../ClassKitConfigurator.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { KIT_PAGE } from '../../data/classKitConfigurator.mjs';
+import { robotFrToolShell } from '../../data/robotToolShellsFr.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+const shell = robotFrToolShell('kit');
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/models/makeblock-mbot-mcore.webp',
+		width: 1200,
+		height: 900,
+		alt: KIT_PAGE.title,
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref="#kit-configurator"
+/>
+
+<p>{KIT_PAGE.intro}</p>
+
+<section id="kit-configurator" aria-labelledby="kit-config-title">
+	<RxmSectionTitle id="kit-config-title" title="Configurateur de kit" icon="ti-target" variant="y" />
+	<div class="kit-configurator">
+		<ClassKitConfigurator />
+	</div>
+</section>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />

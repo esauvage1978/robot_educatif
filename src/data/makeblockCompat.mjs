@@ -7,6 +7,24 @@ export const ROBOTS = [
 	{ id: 'cyberpi', label: 'CyberPi' },
 ];
 
+export const MAKEBLOCK_FAQ = [
+	{
+		question: 'Comment choisir entre RJ25 et mBuild ?',
+		answer:
+			'Le mBot classique utilise des capteurs RJ25 sur la carte mCore. Le mBot2 et la plupart des extensions récentes passent par le bus mBuild. Un capteur RJ25 ne se branche pas directement sur un mBot2 sans adaptateur prévu par Makeblock.',
+	},
+	{
+		question: 'Faut-il choisir le mBot ou le mBot2 pour un premier achat ?',
+		answer:
+			'Choisissez le mBot pour découvrir la robotique avec les blocs de mBlock. Préférez le mBot2 si vous voulez programmer en Python et profiter de l’écran du CyberPi et du Wi-Fi. Vous trouverez une comparaison des deux modèles dans notre guide dédié.',
+	},
+	{
+		question: 'Où acheter un mBot compatible ?',
+		answer:
+			'Vous pouvez passer par notre lien partenaire vers Amazon.fr, où nous avons relevé le prix le 19 décembre 2026. Avant de commander, vérifiez la référence exacte et le type de connecteur, RJ25 ou mBuild.',
+	},
+];
+
 export const MAKEBLOCK_PAGE = {
 	title: 'Compatibilité accessoires Makeblock × robots',
 	description:

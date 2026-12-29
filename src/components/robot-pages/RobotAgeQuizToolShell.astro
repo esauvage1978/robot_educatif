@@ -1,0 +1,173 @@
+---
+import RobotAgeQuiz from '../RobotAgeQuiz.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { QUIZ_PAGE } from '../../data/robotAgeQuiz.mjs';
+import { QUIZ_PAGE_EN, QUIZ_SHELL_EN } from '../../data/robotAgeQuiz.en.mjs';
+import { QUIZ_FAQ_EN, QUIZ_FAQ_FR } from '../../data/robotAgeQuizFaq.mjs';
+import { localizeReadAlsoCards } from '../../lib/robotReadAlsoCards.mjs';
+import { robotFrToolShell } from '../../data/robotToolShellsFr.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+type Lang = 'fr' | 'en' | 'uk' | 'ca';
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+const isFr = lang === 'fr';
+const page = isFr ? QUIZ_PAGE : QUIZ_PAGE_EN;
+const shell = isFr
+	? robotFrToolShell('quiz')
+	: {
+			...QUIZ_SHELL_EN,
+			readAlso: localizeReadAlsoCards(QUIZ_SHELL_EN.readAlso, lang),
+			readAlsoTitle: lang === 'en' || lang === 'uk' || lang === 'ca' ? 'Further reading' : QUIZ_SHELL_EN.readAlsoTitle,
+		};
+
+const ageRowsFr = [
+	{
+		age: '4–6 ans',
+		links: [
+			{ label: 'Un robot dès 4 ans', href: '/robot-enfant-4-ans/' },
+			{ label: 'Les robots sans écran', href: '/robot-educatif-sans-ecran-guide/' },
+		],
+		ex: 'Tale-Bot, Code & Go',
+	},
+	{
+		age: '7–9 ans',
+		links: [{ label: 'Guide pour un enfant de 8 ans', href: '/quel-robot-acheter-enfant-8-ans-guide-achat/' }],
+		ex: 'Codey Rocky, ELEGOO Penguin',
+	},
+	{
+		age: '10–13 ans',
+		links: [
+			{ label: 'Guide pour un enfant de 10 ans', href: '/quel-robot-acheter-enfant-10-ans-guide-achat/' },
+			{ label: 'mBot ou mBot2 ?', href: '/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/' },
+		],
+		ex: 'mBot2, CyberPi',
+	},
+	{
+		age: '14 ans et plus',
+		links: [
+			{ label: 'Guide pour un enfant de 12 ans', href: '/quel-robot-acheter-enfant-12-ans-guide-achat/' },
+			{ label: 'Kit Arduino', href: '/meilleur-robot-educatif-arduino-kit-choisir/' },
+		],
+		ex: 'ELEGOO, Raspberry Pi',
+	},
+];
+
+const ageRowsEn = [
+	{ age: '4–6', guide: '/en/best-robot-for-a-4-year-old/', label: 'Robots from age 4', ex: 'Tale-Bot, Code & Go' },
+	{ age: '7–9', guide: '/en/best-robot-for-an-8-year-old/', label: 'Guide for 8-year-olds', ex: 'Codey Rocky, ELEGOO Penguin' },
+	{
+		age: '10–13',
+		guide: '/en/best-robot-for-a-10-year-old/',
+		label: 'Guide for 10-year-olds',
+		extra: { href: '/en/mbot-vs-mbot2/', label: 'mBot or mBot2?' },
+		ex: 'mBot2, CyberPi',
+	},
+	{
+		age: '14 and over',
+		guide: '/en/best-robot-for-a-12-year-old/',
+		label: 'Guide for 12-year-olds',
+		extra: { href: '/en/arduino-robot-kit-for-kids/', label: 'Arduino kit' },
+		ex: 'ELEGOO, Raspberry Pi',
+	},
+];
+
+const quizFaq = isFr ? QUIZ_FAQ_FR : QUIZ_FAQ_EN;
+
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/models/makeblock-mbot2.webp',
+		width: 1200,
+		height: 900,
+		alt: page.title,
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref="#robot-age-quiz"
+/>
+
+<section id="robot-age-quiz" aria-labelledby="robot-quiz-title">
+	<RxmSectionTitle id="robot-quiz-title" title={isFr ? 'Quiz interactif' : 'Interactive quiz'} icon="ti-target" variant="y" />
+	<div class="robot-age-quiz">
+		<RobotAgeQuiz lang={lang} />
+	</div>
+</section>
+
+<section aria-labelledby="quiz-guides-title">
+	<RxmSectionTitle id="quiz-guides-title" title={shell.guidesTitle} icon="ti-watch" variant="v" />
+	{isFr ? (
+		<>
+			<p>
+				Le quiz vous oriente vers un modèle. Nos guides par âge détaillent ensuite le montage, les logiciels comme{' '}
+				<strong>Scratch</strong> et <strong>Python</strong>, ainsi que le budget réel <strong>TTC</strong>.
+			</p>
+			<div class="rf-table-wrap">
+				<table>
+					<thead>
+						<tr><th>Âge</th><th>Guides sur le site</th><th>Exemples de robots</th></tr>
+					</thead>
+					<tbody>
+						{ageRowsFr.map((row) => (
+							<tr>
+								<td>{row.age}</td>
+								<td>
+									{row.links.map((l, i) => (
+										<>
+											{i > 0 ? ' · ' : ''}
+											<a href={withBase(l.href)}>{l.label}</a>
+										</>
+									))}
+								</td>
+								<td>{row.ex}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</div>
+		</>
+	) : (
+		<div class="rf-table-wrap">
+			<table>
+				<thead>
+					<tr><th>Age</th><th>Guides</th><th>Example robots</th></tr>
+				</thead>
+				<tbody>
+					{ageRowsEn.map((row) => (
+						<tr>
+							<td>{row.age}</td>
+							<td>
+								<a href={withBase(row.guide)}>{row.label}</a>
+								{row.extra ? (
+									<>
+										{' '}· <a href={withBase(row.extra.href)}>{row.extra.label}</a>
+									</>
+								) : null}
+							</td>
+							<td>{row.ex}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</div>
+	)}
+</section>
+
+<GuideRxmFaq
+	title={isFr ? 'Questions fréquentes' : 'Frequently asked questions'}
+	items={quizFaq.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />

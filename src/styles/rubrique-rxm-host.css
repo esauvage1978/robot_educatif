@@ -30,6 +30,8 @@
 
 .catalog-pilot .guide-tpl .gt-prose--rxm-host nav.breadcrumb,
 .catalog-pilot .guide-tpl .gt-prose--rxm-host .page-toc,
-.catalog-pilot .guide-tpl .gt-prose--rxm-host .article-toc {
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .article-toc,
+.catalog-pilot .guide-tpl .gt-prose--rxm-host nav.rfp-toc,
+.catalog-pilot .guide-tpl .robot-tool-host nav.tool-toc {
 	display: none !important;
 }

@@ -11,6 +11,22 @@ interface Props {
 
 const { lang } = Astro.props;
 const ui = FINDER_UI[lang] || FINDER_UI.fr;
+const dateLocale =
+	lang === 'fr'
+		? 'fr-FR'
+		: lang === 'de'
+			? 'de-DE'
+			: lang === 'it'
+				? 'it-IT'
+				: lang === 'es'
+					? 'es-ES'
+					: lang === 'nl'
+						? 'nl-NL'
+						: lang === 'uk'
+							? 'en-GB'
+							: lang === 'ca'
+								? 'en-CA'
+								: 'en-US';
 const limits = BUDGET_LIMITS[lang] || BUDGET_LIMITS.fr;
 const robots = buildFinderRobotsForLang(lang);
 const robotsJson = JSON.stringify(robots);
@@ -53,6 +69,8 @@ const uiJson = JSON.stringify({
 	strengthCol: ui.strengthCol,
 	forWhoCol: ui.forWhoCol,
 	hint: ui.hint,
+	priceAsOf: ui.priceAsOf || '',
+	dateLocale,
 });
 ---
 
@@ -237,9 +255,13 @@ const uiJson = JSON.stringify({
 		font-size: 0.86rem;
 		color: rgb(var(--gray-dark));
 	}
-	:global(.rf-pick__actions) {
+	:global(.rf-pick__actions),
+	:global(.rf-pick__shop) {
 		margin: 0.5rem 0 0;
 		font-size: 0.86rem;
+	}
+	:global(.rf-pick__shop) {
+		margin-top: 0.35rem;
 	}
 	:global(.rf-go--primary) {
 		font-weight: 700;

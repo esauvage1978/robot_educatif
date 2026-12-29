@@ -54,6 +54,22 @@ function screenLabel(screen, ui) {
 	return ui.screenOk;
 }
 
+function formatPriceDate(iso, locale, priceAsOf) {
+	if (!iso) return '—';
+	try {
+		const [y, m, d] = String(iso).split('-').map(Number);
+		if (!y || !m || !d) return iso;
+		const formatted = new Intl.DateTimeFormat(locale || 'fr-FR', {
+			year: 'numeric',
+			month: 'short',
+			day: 'numeric',
+		}).format(new Date(y, m - 1, d));
+		return priceAsOf ? `${priceAsOf} ${formatted}` : formatted;
+	} catch {
+		return iso;
+	}
+}
+
 function codingLabel(coding, ui) {
 	if (coding.includes('python')) return ui.codingPython;
 	if (coding.includes('arduino')) return ui.codingArduino;
@@ -77,17 +93,20 @@ function renderTop3(root, ranked, ui, withBase) {
 					(h, i) =>
 						`<a class="rf-go${i === 0 ? ' rf-go--primary' : ''}" href="${escapeHtml(withBase(h))}" rel="sponsored nofollow noopener" target="_blank">${escapeHtml(i === 0 ? ui.amazon : ui.partner)}</a>`,
 				)
-				.join(' ');
+				.join(' · ');
+			const priceWhen = formatPriceDate(r.priceDate, ui.dateLocale, ui.priceAsOf);
+			const hi = r.highlight ? `<p class="rf-pick__hi">${escapeHtml(r.highlight)}</p>` : '';
+			const shop = goes ? `<p class="rf-pick__shop">${goes}</p>` : '';
 			return `<article class="rf-pick">
 				<div class="rf-pick__badge">${escapeHtml(ui.compat)} ${score}%</div>
 				<h3 class="rf-pick__title">${escapeHtml(r.name)}</h3>
 				<p class="rf-pick__meta"><span>${escapeHtml(ui.ages)} ${r.ageMin}–${r.ageMax}</span> · <span>${escapeHtml(ui.longevity)} ${r.longevityYears}</span></p>
-				<p class="rf-pick__price">${escapeHtml(r.priceLabel)} <small>(${escapeHtml(r.priceDate)})</small></p>
-				<p class="rf-pick__hi">${escapeHtml(r.highlight || '')}</p>
+				<p class="rf-pick__price">${escapeHtml(r.priceLabel)} <small>(${escapeHtml(priceWhen)})</small></p>
+				${hi}
 				<p class="rf-pick__actions">
 					<a class="rf-pick__guide" href="${escapeHtml(withBase(r.href))}">${escapeHtml(ui.seeGuide)}</a>
-					${goes ? ` ${goes}` : ''}
 				</p>
+				${shop}
 			</article>`;
 		})
 		.join('');
