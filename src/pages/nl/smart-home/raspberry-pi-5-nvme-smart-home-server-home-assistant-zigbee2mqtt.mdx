@@ -77,7 +77,7 @@ In dit artikel bouwen we de hardware, stellen NVMe boot en PCIe Gen 3 in en inst
 |Posten |Gebruikt/aanbevolen model |Opmerking |
 |--- |--- |--- |
 |bord |**Raspberry Pi 5 (8 GB)** |PCIe-poort alleen op Pi 5 |
-|NVMe-HAT |**Suptronics X1001** (PCIe NVMe «PIP»-HAT) |Op messing afstandhouders, 30 mm FFC PCIe A/A dop |
+|NVMe-HAT |**Suptronics X1001** (PCIe NVMe «PIP»-HAT) |Op messing afstandhouders, 30 mm FFC PCIe A/A-kabel |
 |NVMe SSD |**Lexar NM610 PRO 500 GB** (M.2 2280, PCIe Gen3x4, onderdeelnr. `LNM610P500G-RNNNG`) |Alleen NVMe (geen M.2 SATA) |
 |Zigbee-dongle |**Sonoff ZBDongle-E** (Silicon Labs EFR32MG21, stuurprogramma `ember`) |Alternatief: **SLZB-06** (Ethernet/USB/WLAN) – geef de voorkeur aan Ethernet boven WLAN |
 |USB-extensie |USB 2.0-verlenging 0,5-1m |Houd de dongle uit de buurt van USB 3.0/SSD-interferentie (sterk aanbevolen) |
@@ -99,7 +99,7 @@ Verwijder de SSD van de randen – raak de gouden contacten en chips niet aan.
 #### Stap 2 — Uitlijning van de PCIe-cup
 ![Zwei 30-mm-A/A-FFC-PCIe-Nappen neben dem HAT](/images/domotique/raspberry-pi-5-nvme-serveur/02-nappes-pcie-30mm.jpg)
 *De twee meegeleverde 30 mm A/A FFC PCIe-noppen.Elke kant is gelabeld: `RPi5` aan de ene kant, `PIP` aan de andere kant (“5V” herinnert ons eraan dat de Nappe ook de HAT-voeding draagt).*
-De nappe is **A/A** (contacten aan dezelfde kant aan beide uiteinden), maar **über die Beschriftung gerichtet**: **§2§** bevindt zich op de Raspberry Pi 5, **§3§** op de Suptronics HAT.
+De nappe is **A/A** (contacten aan dezelfde kant aan beide uiteinden), maar **über die Beschriftung gerichtet**: **`RPi5`** op de Raspberry Pi 5, **`PIP`** op de Suptronics HAT.
 
 #### Stap 3 — Monteer HAT op afstandhouders
 Bevestig de messing afstandshouder op de Raspberry Pi 5, plaats de HAT erop en schroef hem in elkaar.De afstandhouders behouden de afstand en voorkomen contact tussen componenten.
@@ -108,20 +108,20 @@ Bevestig de messing afstandshouder op de Raspberry Pi 5, plaats de HAT erop en s
 ![Angeschlossene PCIe-Nappe: PIP am HAT, RPi5 am Pi 5](/images/domotique/raspberry-pi-5-nvme-serveur/03-branchement-nappe-pcie.jpg)
 *Close-up: `PIP` boven (HAT-zijde), `RPi5` onder (Pi-5-zijde).Rechts de SSD-bevestigingsschroef op de afstandshouder `2280`.*
 1. Til de PCIe-vergrendeling op de Raspberry Pi 5 voorzichtig omhoog.
-2. Steek het uiteinde **§3§** recht en volledig in.
+2. Steek het uiteinde **`RPi5`** recht en volledig in.
 3. Sluit de vergrendeling.
-4. Ben HAT hetzelfde met het einde **§4§**.
+4. Ben HAT hetzelfde met het einde **`PIP`**.
 Een losse of kromme hub is de meest voorkomende reden waarom de SSD niet wordt herkend - controleer de uitlijning.
 
 #### Stap 5 — Installeer SSD
 ![Seitenansicht: USB-C, micro-HDMI, UART, Ethernet und Lexar-SSD](/images/domotique/raspberry-pi-5-nvme-serveur/04-montage-profil-hdmi-usb.jpg)
 *Zijaanzicht: Lexar SSD op de HAT boven de Raspberry Pi 5. USB-C, UART, dual micro-HDMI en Ethernet zichtbaar.*
 1. Plaats de SSD onder een hoek (ca. 30°) in de M.2-sleuf van de HAT.
-2. Laat hem voorzichtig op het afstandsstuk **§0§** (onze vormfactor) zakken.
+2. Laat hem voorzichtig op het afstandsstuk **`2280`** (onze vormfactor) zakken.
 3. Bevestig met de M.2-schroef (niet te vast aandraaien).
 ![Draufsicht: GPIO, RP1, 8 GB RAM und HAT-5V-IN](/images/domotique/raspberry-pi-5-nvme-serveur/05-montage-vue-dessus-gpio.jpg)
-*Bovenaanzicht: 40-pins GPIO, RP1 I/O-chip, 8 GB RAM en de witte HAT-connector **§1§** aan de rechterkant.*
-**Wofür ist §2§?** De X1001-HAT wordt normaal gesproken geleverd met 5 V en wordt omgezet naar 3,3 V voor de SSD.De witte `5V IN` is een **optionaler Zusatz-Eingang** voor prestatie-hongerige SSD's of als de schijf defect raakt.Met Lexar NM610 PRO en officiële 27W-voeding bleef hij ongebruikt.
+*Bovenaanzicht: 40-pins GPIO, RP1 I/O-chip, 8 GB RAM en de witte HAT-connector **`5V IN`** aan de rechterkant.*
+**Waarvoor is `5V IN`?** De X1001-HAT wordt normaal gesproken geleverd met 5 V en wordt omgezet naar 3,3 V voor de SSD.De witte `5V IN` is een **optionele extra 5 V-ingang** voor prestatie-hongerige SSD's of als de schijf defect raakt.Met Lexar NM610 PRO en officiële 27W-voeding bleef hij ongebruikt.
 ![Rückansicht: M.2 über Ethernet- und USB-Ports](/images/domotique/raspberry-pi-5-nvme-serveur/06-connecteur-m2-ports-usb.jpg)
 *Achteraanzicht: SSD-uiteinde en M.2-connector via Ethernet en USB 3.0 (blauw) / USB 2.0 (zwart).*
 
@@ -132,7 +132,7 @@ Dongle naar een **USB-2.0**-poort (zwart), ideaal via verlengkabel om USB 3.0/SS
 ![Raspberry Pi 5 mit NVMe-HAT und Lexar-SSD eingeschaltet](/images/domotique/raspberry-pi-5-nvme-serveur/07-rpi5-allume-hat-nvme.jpg)
 *Eerste keer opstarten met NVMe HAT en Lexar NM610 PRO: groene Pi-LED, blauwe HAT `ACT` LED, Ethernet aangesloten.*
 **Praxis zur Spannungsversorgung**: Bij de eerste poging liep de Pi 5 over een **PC-USB-Port**.De groene LED brandde permanent, maar het opstarten werd niet voltooid: de RJ45-LED's bleven uit, de Pi verscheen niet op het netwerk.PC-poort of mobiele telefoonoplader levert niet genoeg stroom voor Pi 5 met NVMe SSD.
-Het systeem startte op met een **echten Netzteil 5 V / 3 A**, Ethernet lichtte op.Plan minimaal **5 V / 3 A**;de officiële 27W (5V/5A) voedingsadapter is het veiligst met extra USB.Nadat de boot `vcgencmd get_throttled` **§2§** heeft opgegeven: geen onderspanning.
+Het systeem startte op met een **echte voeding 5 V / 3 A**, Ethernet lichtte op.Plan minimaal **5 V / 3 A**;de officiële 27W (5V/5A) voedingsadapter is het veiligst met extra USB.Nadat de boot `vcgencmd get_throttled` `throttled=0x0`: geen onderspanning.
 
 > Als de Pi heel vroeg blijft hangen: Controleer **PCIe-Nappe** – koppel hem los, start hem alleen vanaf microSD, sluit de nappe opnieuw aan met uitgeschakelde spanning.
 
@@ -166,7 +166,7 @@ Stel de hostnaam in onder **Anpassen** (hier `rpi5-domotique`), maak een gebruik
 
 #### 4.2 NVMe-opstarten inschakelen (BOOT_ORDER)
 
-De bootloader van de Raspberry Pi 5 kan opstarten vanaf NVMe;de opstartvolgorde moet worden ingesteld.Aanbevolen **§0§**, lees vanaf **rechts nach links**:
+De bootloader van de Raspberry Pi 5 kan opstarten vanaf NVMe;de opstartvolgorde moet worden ingesteld.Aanbevolen **`BOOT_ORDER=0xf416`**, van **rechts naar links** gelezen:
 
 | cijfer | medium |
 | --- | --- |
@@ -260,17 +260,17 @@ sudo lspci -vv | grep -i -A 20 nvme | grep -i lnksta
 | PCIe-link | **PCIe Gen 3**: `Speed 8GT/s, Width x1` |
 | EEPROM | `BOOT_ORDER=0xf461` (microSD zuerst, dann NVMe, dann USB) |
 | `smartctl`-Zustand | `PASSED`, `Critical Warning: 0x00`, `30 °C`, Verschleiß `0 %`, `0` Integritätsfehler |
-| Opstarttijd (`systemd-analyze`) | **§0§** |
+| Opstarttijd (`systemd-analyze`) | **** |
 | CPU-temperatuur | `41` bis `46 °C`, `throttled=0x0` |
 
 > `0xf461` en `0xf416` proberen dezelfde media in een andere volgorde: in `0xf461` wordt microSD geprobeerd vóór NVMe.Zonder SD start de Pi rechtstreeks op vanuit NVMe - door ons geverifieerd.
 
-**Sequenzielles Lesen (§0§)**:
+**Sequentieel lezen (`sudo hdparm -t`)**:
 
 | medium | Gemeten sequentiële aflezing |
 | --- | --- |
-| **Lexar NM610 PRO SSD (NVMe, PCIe Gen 3)** | **§0§** |
-| microSD-kaart | **§0§** |
+| **Lexar NM610 PRO SSD (NVMe, PCIe Gen 3)** | **`888,70 MB/s`** |
+| microSD-kaart | **`87,51 MB/s`** |
 
 Rond **10,1-mal schneller** als de microSD-kaart.
 
@@ -480,7 +480,7 @@ netwerksleutel: GENEREREN
 
 #### 6.4 Thuisassistent
 
-Home Assistant gebruikt `network_mode: host` voor lokale detectie (mDNS, SSDP…).De interne Docker-hostnaam `mosquitto` kan niet worden opgelost;De MQTT-integratie maakt daarom gebruik van **§2§** omdat poort 1883 op de host wordt gepubliceerd.
+Home Assistant gebruikt `network_mode: host` voor lokale detectie (mDNS, SSDP…).De interne Docker-hostnaam `mosquitto` kan niet worden opgelost;De MQTT-integratie maakt daarom gebruik van **`127.0.0.1:1883`**, omdat poort 1883 op de host wordt gepubliceerd.
 
 #### 6.5 Beveiliging van toegangsgegevens
 
@@ -642,7 +642,7 @@ Een maandelijkse controle is voldoende.De statistieken kunnen later worden geïn
 
 ## 9. Download het bronpakket
 
-Volledig pakket downloaden: **§0§**
+Volledig pakket downloaden: **[rpi5_nvme_domotique_src.zip](/downloads/domotique/rpi5_nvme_domotique_src.zip)**
 
 ```text
 rpi5_nvme_domotique_src/
@@ -687,7 +687,6 @@ De scripts zijn becommentarieerd, idempotent en zonder hardgecodeerde geheimen.D
 
 ---
 
-<GtReadAlsoCardGrid title={nvmeReadAlso('nl').title} items={nvmeReadAlso('nl').items} />
 
 ---
 

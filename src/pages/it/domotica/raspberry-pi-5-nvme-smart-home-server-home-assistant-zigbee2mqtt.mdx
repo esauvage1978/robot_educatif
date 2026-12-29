@@ -328,8 +328,8 @@ Das Skript `scripts/03_init_stack.sh`:
 5. crea "mosquitto/config/passwd" con "mosquitto passwd" in un contenitore temporaneo "eclipse-mosquitto:2".
 
 ```bash
-./scripts/03_init_stack.sh    # erster Lauf: erstellt .env und stoppt
-nano .env                     # ZIGBEE_DEVICE und MQTT_PASSWORD setzen
+./scripts/03_init_stack.sh    # primo avvio: crea .env e termina
+nano .env                     # impostate ZIGBEE_DEVICE e MQTT_PASSWORD
 ./scripts/03_init_stack.sh    # zweiter Lauf: erzeugt Konfiguration
 ```
 

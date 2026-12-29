@@ -17,7 +17,6 @@ faqSchema:
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
-import ProductBoxGrid from '../../../components/ProductBoxGrid.astro';
 import GtReadAlsoCardGrid from '../../../components/GtReadAlsoCardGrid.astro';
 import { nvmeReadAlso } from '../../../data/nvmePi5ReadAlso.mjs';
 
@@ -43,12 +42,12 @@ import { nvmeReadAlso } from '../../../data/nvmePi5ReadAlso.mjs';
 <section class="gt-products" aria-labelledby="gt-products-title">
 <h2 id="gt-products-title" class="gt-h2">Hardware für diesen Aufbau</h2>
 <p class="gt-section-intro">Im Artikel getestete Modelle. Amazon-Buttons über Partnerlinks; Preise gemäß Kataloglogik der Website.</p>
-<ProductBoxGrid lang="de" count={3}>
-<ProductBox layout="pick" preferLocalImage productId="raspberry-pi-5-8gb" badge="Pi 5 8 GB (getestet)" lang="de" />
-<ProductBox layout="pick" preferLocalImage productId="sonoff-zbdongle-e" badge="Zigbee-Ember-Dongle" lang="de" />
-<ProductBox layout="pick" preferLocalImage productId="samsung-990-evo-plus-1to" badge="NVMe Katalog (Alternative)" lang="de" />
-</ProductBoxGrid>
-<p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">Tested with <strong>Lexar NM610 PRO 500 GB</strong> and <strong>Suptronics X1001</strong> HAT. Samsung = catalog alternative. HAT: <a href="/go/az-de-8a29346371/" rel="sponsored nofollow noopener">Amazon</a>. PSU: <a href="/go/az-de-61e92b2895/" rel="sponsored nofollow noopener">Amazon</a>.</p>
+<div class="gt-products__list">
+<ProductBox productId="raspberry-pi-5-8gb" badge="Pi 5 8 GB (getestet)" lang="de" position={1} layout="stack" />
+<ProductBox productId="sonoff-zbdongle-e" badge="Zigbee-Ember-Dongle" lang="de" position={2} layout="stack" />
+<ProductBox productId="samsung-990-evo-plus-1to" badge="NVMe Katalog (Alternative)" lang="de" position={3} layout="stack" />
+</div>
+<p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">Montage validiert mit <strong>Lexar NM610 PRO 500 GB</strong> und HAT <strong>Suptronics X1001</strong> (nicht im Produktkatalog). Die Samsung-Karte oben ist eine M.2-2280-Alternative aus dem Katalog. Offizielles M.2-HAT: <a href="/go/az-de-8a29346371/" rel="sponsored nofollow noopener">bei Amazon ansehen</a>. Offizielles 27-W-Netzteil: <a href="/go/az-de-61e92b2895/" rel="sponsored nofollow noopener">bei Amazon ansehen</a>.</p>
 </section>
 
 ## 1. Einführung: Warum Raspberry Pi 5 + NVMe-SSD für Smart Home?
