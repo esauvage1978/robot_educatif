@@ -1,16 +1,16 @@
 ---
 import SmartHomeCompatMatrix from '../SmartHomeCompatMatrix.astro';
 import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
-import { compatMarketAffiliate } from '../../data/smartHomeCompat.mjs';
+import { COMPAT_AFFILIATE } from '../../data/smartHomeCompat.mjs';
 import { withBase } from '../../lib/siteUrl';
 
 interface Props {
-	lang: 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
 	intro?: string;
 }
 
 const { lang, intro } = Astro.props;
-const affLink = compatMarketAffiliate(lang);
+const affLink = COMPAT_AFFILIATE[lang];
 const matTitle =
 	lang === 'fr' ? 'Tableau interactif' : lang === 'de' ? 'Interaktive Tabelle' : lang === 'it' ? 'Tabella interattiva' : lang === 'es' ? 'Tabla interactiva' : 'Interactive table';
 const faqTitle = lang === 'fr' ? 'FAQ' : lang === 'de' ? 'FAQ' : lang === 'it' ? 'FAQ' : lang === 'es' ? 'Preguntas frecuentes' : 'FAQ';
@@ -82,22 +82,10 @@ const faqTitle = lang === 'fr' ? 'FAQ' : lang === 'de' ? 'FAQ' : lang === 'it' ?
 						? 'directorio de códigos de error'
 						: 'error codes & troubleshooting hub'}
 	</a>.
-	{affLink ? (
+	{affLink && lang === 'fr' ? (
 		<>
 			{' '}
-			{lang === 'fr' ? (
-				<>Coordinateur Zigbee courant : </>
-			) : lang === 'de' ? (
-				<>Aktueller Zigbee-Coordinator: </>
-			) : lang === 'it' ? (
-				<>Coordinator Zigbee consigliato: </>
-			) : lang === 'es' ? (
-				<>Coordinador Zigbee recomendado: </>
-			) : lang === 'nl' ? (
-				<>Huidige Zigbee-coördinator: </>
-			) : (
-				<>Recommended Zigbee coordinator: </>
-			)}
+			Coordinateur Zigbee courant :{' '}
 			<a href={withBase(affLink.go)} rel="sponsored nofollow noopener" target="_blank">
 				{affLink.label}
 			</a>
