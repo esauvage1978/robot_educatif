@@ -240,7 +240,7 @@ const shownDate = updatedDate;
 		]}
 	>
 		<Header />
-		{lang === 'fr' && <DomotiqueSubNav currentCategory="home-assistant" />}
+		<DomotiqueSubNav currentCategory="home-assistant" lang={formLang} />
 		{rxmGuideShell ? (
 			<main class="guide-tpl" data-guide-template="rxm-v1">
 				<div class="gt-wrap rxm-wrap">
