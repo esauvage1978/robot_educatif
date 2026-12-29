@@ -1220,6 +1220,13 @@ header .header-bar,
     font-weight: 700;
   }
   .tableau.empile td > .td-val { flex: 1 1 58% !important; min-width: 0 !important; text-align: right !important; }
+  .tableau.empile td > .td-val,
+  .tableau.empile td > .td-val strong,
+  .tableau.empile th[scope='row'] .td-val {
+    word-break: keep-all !important;
+    overflow-wrap: normal !important;
+    hyphens: manual !important;
+  }
 }
 
 
