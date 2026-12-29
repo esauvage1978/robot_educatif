@@ -43,7 +43,10 @@
     "preview:wamp": "cross-env ASTRO_BASE=/site_vitrine/robot_educatif/ astro preview",
     "astro": "astro",
     "routine": "node public/cron/routine.mjs",
-    "releve-prix": "node public/cron/releve-prix.mjs"
+    "releve-prix": "node public/cron/releve-prix.mjs",
+    "produits-phares": "node public/cron/produits-phares.mjs",
+    "test:produits-phares": "node --test scripts/verify-produits-phares.test.mjs",
+    "test:produits-phares-pays": "node --test scripts/verify-produits-phares-pays.test.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.5",
