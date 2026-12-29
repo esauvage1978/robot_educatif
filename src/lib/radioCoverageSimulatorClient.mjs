@@ -5,6 +5,10 @@ import {
 	inspectPoint,
 	suggestRepeaterSite,
 	WALL_MATERIALS,
+	pickWallAtPoint,
+	removeWallById,
+	outlineWallsForRect,
+	wallsAfterCustomResize,
 } from './radioCoverageSimulatorCore.mjs';
 
 const STATUS_COLOR = {
@@ -41,6 +45,7 @@ export function initRadioCoverageSimulator(root) {
 		suggestion: null,
 		probe: null,
 		selectedRepeater: null,
+		selectedWall: null,
 		tempWall: null,
 	};
 
@@ -75,7 +80,7 @@ export function initRadioCoverageSimulator(root) {
 		state.wallsByFloor = {};
 		for (let f = 0; f < p.floors; f++) {
 			state.wallsByFloor[f] =
-				id === 'custom' ? presetWalls('apt65', f, p.widthM, p.heightM).slice(0, 4) : presetWalls(id, f, p.widthM, p.heightM);
+				id === 'custom' ? outlineWallsForRect(p.widthM, p.heightM) : presetWalls(id, f, p.widthM, p.heightM);
 		}
 		state.coord = { x: p.widthM * 0.25, y: p.heightM * 0.3, floor: 0 };
 		state.repeaters = [];
@@ -158,15 +163,23 @@ export function initRadioCoverageSimulator(root) {
 
 		ctx.strokeStyle = '#64748b';
 		ctx.lineWidth = 3;
-		const drawWall = (wall) => {
+		const drawWall = (wall, selected = false) => {
 			const a = worldToCanvas(wall.x1, wall.y1);
 			const b = worldToCanvas(wall.x2, wall.y2);
+			ctx.strokeStyle = selected ? '#ea580c' : '#64748b';
+			ctx.lineWidth = selected ? 5 : 3;
+			if (selected) {
+				ctx.setLineDash([6, 4]);
+			}
 			ctx.beginPath();
 			ctx.moveTo(a.cx, a.cy);
 			ctx.lineTo(b.cx, b.cy);
 			ctx.stroke();
+			ctx.setLineDash([]);
 		};
-		for (const wall of walls) drawWall(wall);
+		for (const wall of walls) {
+			drawWall(wall, state.selectedWall === wall.id);
+		}
 		if (state.tempWall) drawWall(state.tempWall);
 
 		const drawNode = (x, y, color, label) => {
@@ -254,9 +267,19 @@ export function initRadioCoverageSimulator(root) {
 		const rep = pickRepeater(pt);
 		if (rep) {
 			state.selectedRepeater = rep.id;
+			state.selectedWall = null;
 			state.drag = { type: 'repeater', id: rep.id };
 			redraw();
 			return;
+		}
+		if (state.tool === 'select') {
+			const wall = pickWallAtPoint(pt.x, pt.y, wallsForFloor(state.floor));
+			if (wall) {
+				state.selectedWall = wall.id;
+				state.selectedRepeater = null;
+				redraw();
+				return;
+			}
 		}
 		if (state.tool === 'repeater') {
 			state.repeaters.push({ id: uid('rep'), x: pt.x, y: pt.y, floor: state.floor });
@@ -266,7 +289,25 @@ export function initRadioCoverageSimulator(root) {
 			return;
 		}
 		state.selectedRepeater = null;
+		state.selectedWall = null;
 		redraw();
+	}
+
+	function deleteSelection() {
+		if (state.selectedWall) {
+			const f = state.floor;
+			state.wallsByFloor[f] = removeWallById(wallsForFloor(f), state.selectedWall);
+			state.selectedWall = null;
+			redraw();
+			return true;
+		}
+		if (state.selectedRepeater) {
+			state.repeaters = state.repeaters.filter((r) => r.id !== state.selectedRepeater);
+			state.selectedRepeater = null;
+			redraw();
+			return true;
+		}
+		return false;
 	}
 
 	function onPointerMove(e) {
@@ -346,9 +387,12 @@ export function initRadioCoverageSimulator(root) {
 	for (const el of [els.width, els.height]) {
 		el?.addEventListener('change', () => {
 			if (state.presetId !== 'custom') return;
-			state.widthM = Math.max(4, Math.min(25, Number(els.width.value) || 10));
-			state.heightM = Math.max(4, Math.min(25, Number(els.height.value) || 8));
-			state.wallsByFloor[state.floor] = presetWalls('custom', state.floor, state.widthM, state.heightM).slice(0, 4);
+			const newW = Math.max(4, Math.min(25, Number(els.width.value) || 10));
+			const newH = Math.max(4, Math.min(25, Number(els.height.value) || 8));
+			state.wallsByFloor[state.floor] = wallsAfterCustomResize(wallsForFloor(state.floor), newW, newH);
+			state.widthM = newW;
+			state.heightM = newH;
+			state.selectedWall = null;
 			redraw();
 		});
 	}
@@ -356,11 +400,12 @@ export function initRadioCoverageSimulator(root) {
 		state.wallMaterial = els.mat.value;
 	});
 
-	els.deleteBtn?.addEventListener('click', () => {
-		if (state.selectedRepeater) {
-			state.repeaters = state.repeaters.filter((r) => r.id !== state.selectedRepeater);
-			state.selectedRepeater = null;
-			redraw();
+	els.deleteBtn?.addEventListener('click', () => deleteSelection());
+
+	root.addEventListener('keydown', (e) => {
+		if (e.target.closest('input, select, textarea')) return;
+		if (e.key === 'Delete' || e.key === 'Backspace') {
+			if (deleteSelection()) e.preventDefault();
 		}
 	});
 
