@@ -1,4 +1,5 @@
 import { normalizePath } from './gscIntentPages.mjs';
+import { NVME_PI5_ARTICLE_PATHS } from './nvmePi5ArticlePaths.mjs';
 
 /** Pages institutionnelles / baisses de prix — pas d’injection automatique de cartes affiliées (manifeste re-audit bb38646b). */
 const EXCLUDED = new Set([
@@ -43,6 +44,7 @@ const EXCLUDED = new Set([
 	'/uk/partnership/',
 	'/uk/price-drops/',
 	'/uk/price-drops/how-we-measure/',
+	...NVME_PI5_ARTICLE_PATHS,
 ]);
 
 export function isMonetizationExcluded(pathname) {

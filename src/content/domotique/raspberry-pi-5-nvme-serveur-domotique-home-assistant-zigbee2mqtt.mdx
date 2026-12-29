@@ -55,7 +55,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <ProductBoxGrid lang="fr" count={3}>
 <ProductBox layout="pick" preferLocalImage productId="raspberry-pi-5-8gb" badge="Pi 5 8 Go (testé)" />
 <ProductBox layout="pick" preferLocalImage productId="sonoff-zbdongle-e" badge="Dongle Zigbee Ember" />
-<ProductBox layout="pick" preferLocalImage productId="samsung-990-evo-plus-1to" badge="NVMe catalogue (alternative)" />
+<ProductBox layout="pick" preferLocalImage productId="samsung-990-evo-plus-1to" badge="Alternative au Lexar" />
 </ProductBoxGrid>
 <p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">Montage validé avec un SSD <strong>Lexar NM610 PRO 500 Go</strong> et un HAT <strong>Suptronics X1001</strong> (hors catalogue). La Samsung ci-dessus est une alternative M.2 2280. HAT M.2 officiel : <a href="/go/az-fr-4a24e445d0/" rel="sponsored nofollow noopener">voir sur Amazon</a>. Alimentation 27 W : <a href="/go/az-fr-04f520170b/" rel="sponsored nofollow noopener">voir sur Amazon</a>.</p>
 </section>
@@ -178,7 +178,7 @@ Deux méthodes possibles :
 
 - **Avec un boîtier USB NVMe** : branchez le SSD sur votre PC, ouvrez **Raspberry Pi Imager**, choisissez *Raspberry Pi 5*, **Raspberry Pi OS Lite (64-bit)**, puis le SSD comme cible. Dans les options, activez SSH, créez votre utilisateur et configurez le Wi-Fi si besoin.
 
-> **Retour terrain** : dans notre cas, le SSD a finalement été préparé **via une carte microSD**. Raspberry Pi OS Lite (64-bit) a été écrit sur la carte microSD avec **Raspberry Pi Imager v2.1.0**, puis le Pi 5 a démarré sur cette carte et le système a été cloné sur le SSD NVMe (voir 4.5).
+> **Retour terrain** : dans notre cas, le SSD a finalement été préparé **via une carte microSD**. Raspberry Pi OS Lite (64-bit) a été écrit sur la carte microSD avec **Raspberry Pi Imager v2.1.0**, puis le Pi 5 a démarré sur cette carte et le système a été cloné sur le SSD NVMe (voir § 4.1).
 
 ![Raspberry Pi Imager v2.1.0 : choix de Raspberry Pi OS Lite (64-bit)](/images/domotique/raspberry-pi-5-nvme-serveur/08-imager-os-lite-64bit.png)
 
@@ -713,7 +713,7 @@ Les scripts sont commentés, idempotents et ne contiennent aucun secret en dur. 
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<p>Pi 5 + NVMe + Docker est un socle solide pour Home Assistant sans microSD. Gardez le dongle Zigbee sur USB 2.0 et une rallonge, planifiez les sauvegardes, et ne exposez pas MQTT ni l’interface HA sur Internet sans VPN.</p>
+<p>Pi 5 + NVMe + Docker est un socle solide pour Home Assistant sans microSD. Gardez le dongle Zigbee sur USB 2.0 et une rallonge, planifiez les sauvegardes, et n’exposez pas MQTT ni l’interface HA sur Internet sans VPN.</p>
 </section>
 
 <GtReadAlsoCardGrid title={nvmeReadAlso('fr').title} items={nvmeReadAlso('fr').items} />

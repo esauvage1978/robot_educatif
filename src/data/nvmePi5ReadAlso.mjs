@@ -146,18 +146,18 @@ export const NVME_READ_ALSO = {
 		title: 'Verder lezen',
 		items: [
 			{
-				href: '/nl/smart-home/install-home-assistant-raspberry-pi-5/',
-				titre: 'Home Assistant op de Pi 5',
+				href: '/en/smart-home/install-home-assistant-raspberry-pi-5/',
+				titre: 'Home Assistant op de Pi 5 (Engels)',
 				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
 			},
 			{
-				href: '/nl/smart-home/zigbee2mqtt-vs-zha-home-assistant/',
-				titre: 'Zigbee2MQTT of ZHA',
+				href: '/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/',
+				titre: 'Zigbee2MQTT of ZHA (Engels)',
 				image: '/images/products/sonoff-zbdongle-e.webp',
 			},
 			{
-				href: '/nl/smart-home/best-zigbee-dongle-home-assistant/',
-				titre: 'Beste Zigbee-dongle',
+				href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
+				titre: 'Beste Zigbee-dongle (Engels)',
 				image: '/images/products/sonoff-zbdongle-e.webp',
 			},
 		],

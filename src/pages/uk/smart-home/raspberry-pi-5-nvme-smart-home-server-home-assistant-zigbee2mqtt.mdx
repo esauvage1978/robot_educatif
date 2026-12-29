@@ -24,8 +24,6 @@ import ProductBoxGrid from '../../../components/ProductBoxGrid.astro';
 import GtReadAlsoCardGrid from '../../../components/GtReadAlsoCardGrid.astro';
 import { nvmeReadAlso } from '../../../data/nvmePi5ReadAlso.mjs';
 
-<GtReadAlsoCardGrid title={nvmeReadAlso('uk').title} items={nvmeReadAlso('uk').items} />
-
 *First article in the “Raspberry Pi 5 + NVMe SSD use cases” series. All sources (scripts, Compose, configs) are available as a [download](/downloads/domotique/rpi5_nvme_domotique_src.zip) at the end of the article.*
 
 <section id="cat-answer">
@@ -174,7 +172,7 @@ Two methods:
 
 - **USB NVMe enclosure**: connect the SSD to your PC, open **Raspberry Pi Imager**, pick *Raspberry Pi 5*, **Raspberry Pi OS Lite (64-bit)**, and the SSD as target. In options, enable SSH, create your user, and set Wi-Fi if needed.
 
-> **Field note**: we ultimately prepared the SSD **via microSD**. Raspberry Pi OS Lite (64-bit) was written with **Raspberry Pi Imager v2.1.0**, the Pi 5 booted from SD, then we cloned to NVMe (see 4.5).
+> **Field note**: we ultimately prepared the SSD **via microSD**. Raspberry Pi OS Lite (64-bit) was written with **Raspberry Pi Imager v2.1.0**, the Pi 5 booted from SD, then we cloned to NVMe (see § 4.1).
 
 ![Raspberry Pi Imager v2.1.0: Raspberry Pi OS Lite (64-bit) selected](/images/domotique/raspberry-pi-5-nvme-serveur/08-imager-os-lite-64bit.png)
 
@@ -215,7 +213,7 @@ Or by editing EEPROM configuration directly:
 
 ```bash
 sudo rpi-eeprom-config --edit
-# Ajouter ou modifier la ligne :
+# Add or edit the line:
 # BOOT_ORDER=0xf416
 ```
 
@@ -550,8 +548,8 @@ That is what we did in testing with no dongle yet (`/dev/serial/by-id/` empty, `
 | MQTT with credentials | Publish accepted as user `domotique` |
 | Anonymous MQTT | Refused: `Connection Refused: not authorised` |
 | `docker stats` (CPU) | Home Assistant `0,01` to `1 %`, Mosquitto `0,01 %` |
-| Resident memory (RSS) | Home Assistant ≈ `488 Mio` (`499 616 Kio`), Mosquitto ≈ `6 Mio` (`6 256 Kio`) |
-| System memory | `8062 Mio` total, ≈ `7,0 Gio` free |
+| Resident memory (RSS) | Home Assistant ≈ `488 MB` (`499,616 KiB`), Mosquitto ≈ `6 MB` (`6,256 KiB`) |
+| System memory | `8062 MB` total, ≈ `7.0 GiB` free |
 | Temperatures | CPU `43,9 °C`, SSD `32 °C`, `throttled=0x0` |
 
 > `curl -I` sends `HEAD` and Home Assistant returns `405 Method Not Allowed`; use `curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:8123/` for the real code (`302`).
@@ -712,6 +710,7 @@ Scripts are commented, idempotent, and contain no hard-coded secrets. The pack `
 <p>Pi 5 + NVMe + Docker is a solid base for Home Assistant without microSD. Keep the Zigbee dongle on USB 2.0 with an extension, schedule backups, and do not expose MQTT or the HA UI to the internet without a VPN.</p>
 </section>
 
+<GtReadAlsoCardGrid title={nvmeReadAlso('uk').title} items={nvmeReadAlso('uk').items} />
 
 ---
 
