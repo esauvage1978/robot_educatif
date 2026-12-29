@@ -13,12 +13,12 @@ const shell = robotFrToolShell('parcours');
 const extendedFaq = [
 	...PARCOURS_FAQ,
 	{
-		question: 'Combien de temps par séance ?',
-		answer: 'Comptez environ 1 h par case de la checklist ; les semaines 4 à 6 peuvent s’étaler si la classe découvre Python au terminal pour la première fois.',
+		question: 'Combien de temps dure une séance ?',
+		answer: 'Comptez environ une heure par case de la checklist. Les semaines 4 à 6 peuvent prendre plus de temps si la classe découvre Python dans le terminal pour la première fois.',
 	},
 	{
 		question: 'Peut-on suivre le parcours sans imprimante ?',
-		answer: 'Oui : la progression est mémorisée dans le navigateur sur cette page ; la checklist reste cochable depuis un poste ou une tablette.',
+		answer: 'Oui. Votre progression sur cette page est enregistrée dans le navigateur, et vous pouvez cocher la checklist depuis un ordinateur ou une tablette.',
 	},
 ];
 ---
@@ -43,26 +43,25 @@ const extendedFaq = [
 	</div>
 </section>
 
-<p class="tool-inline-links">
-	<span>Kit robot pour les séances matériel :</span>
-	<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot sur Amazon.fr</a>
-	<span aria-hidden="true">·</span>
-	<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>
-	<span aria-hidden="true">·</span>
-	<a href={withBase('/calculateur-budget-robot-classe/')}>calculateur budget classe</a>.
+<p>
+	Pour les séances avec du matériel, vous pouvez utiliser un{' '}
+	<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot, disponible sur Amazon.fr</a>, ou un{' '}
+	<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>. Estimez le coût avec notre{' '}
+	<a href={withBase('/calculateur-budget-robot-classe/')}>calculateur de budget pour la classe</a>.
 </p>
 
 <p>
-	Installer l’environnement : <a href={withBase('/installer-mblock-5-sous-windows-10/')}>mBlock 5</a> ·{' '}
+	Pour préparer l’environnement de travail, suivez notre guide d’installation de{' '}
+	<a href={withBase('/installer-mblock-5-sous-windows-10/')}>mBlock 5</a> et consultez le{' '}
 	<a href={withBase('/programmation/python/')}>parcours Python du site</a>.
 </p>
 
 <section class="gsc-intent-conclusion rx" aria-labelledby="parcours-conclusion-title">
 	<RxmSectionTitle id="parcours-conclusion-title" title="Notre conclusion" icon="ti-star" variant="v" />
 	<p>
-		Commencez sans robot en semaine 1, ajoutez un{' '}
-		<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot</a> par binôme en semaine 2, et terminez par un
-		projet au choix après la semaine 5.
+		Commencez sans robot la première semaine, ajoutez un{' '}
+		<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot</a> par binôme dès la deuxième semaine, puis terminez par un
+		projet au choix après la cinquième semaine.
 	</p>
 </section>
 

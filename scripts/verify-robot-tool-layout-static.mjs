@@ -40,7 +40,7 @@ async function main() {
 		if (html.includes('nav class="rfp-toc"') || html.includes('nav aria-label="Sommaire" class="tool-toc"')) {
 			failures.push(`${route} : sommaire liste à puces legacy`);
 		}
-		const readAlsoBands = (html.match(/st-band">(À lire aussi|Read also|Lees ook|Lesetipp|Da leggere anche|Leer también)/g) || [])
+		const readAlsoBands = (html.match(/st-band">(À lire aussi|Read also|Further reading|Lees ook|Das könnte Sie auch interessieren|Leggi anche|También te puede interesar)/g) || [])
 			.length;
 		if (readAlsoBands > 1) failures.push(`${route} : ${readAlsoBands} blocs « à lire aussi » titrés`);
 	}

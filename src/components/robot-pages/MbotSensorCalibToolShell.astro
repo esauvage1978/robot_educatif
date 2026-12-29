@@ -15,17 +15,17 @@ const faqSchema = [
 	{
 		question: 'Par quel capteur commencer le réglage ?',
 		answer:
-			'Commencez par le symptôme visible (ligne qui dérape, ultrason bloqué, gyro qui dérive) et filtrez le tableau ; le suiveur Quad RGB et l’ultrason sont les plus fréquents en classe.',
+			'Partez du symptôme que vous observez, par exemple un robot qui quitte la ligne, un capteur à ultrasons bloqué ou un gyroscope qui dérive, puis filtrez le tableau. En classe, les problèmes les plus fréquents concernent le suiveur Quad RGB et le capteur à ultrasons.',
 	},
 	{
 		question: 'Faut-il recalibrer après chaque cours ?',
 		answer:
-			'Non, si le tapis est propre et la batterie chargée. Recalibrez après changement de sol, poussière sur les optiques ou mise à jour firmware mBlock.',
+			'Non, ce n’est pas nécessaire si le tapis est propre et la batterie chargée. Recalibrez en revanche après un changement de sol, si de la poussière s’est déposée sur les optiques ou après une mise à jour du firmware dans mBlock.',
 	},
 	{
 		question: 'mBot et mBot2 utilisent-ils les mêmes réglages ?',
 		answer:
-			'Non : le gyro et le Quad RGB concernent surtout mBot2/CyberPi ; l’ultrason RJ25 reste proche du mBot classique. Filtrez la colonne robot avant d’appliquer les seuils.',
+			'Non. Le gyroscope et le Quad RGB concernent surtout le mBot2 et le CyberPi, tandis que le capteur à ultrasons RJ25 fonctionne de façon proche de celui du mBot classique. Filtrez la colonne du robot avant d’appliquer les seuils.',
 	},
 ];
 ---
@@ -37,7 +37,7 @@ const faqSchema = [
 		src: '/images/products/mbot2.webp',
 		width: 1200,
 		height: 900,
-		alt: 'mBot2 Makeblock — capteurs à régler dans mBlock',
+		alt: 'Le mBot2 de Makeblock, dont les capteurs se règlent dans mBlock',
 	}}
 	ctaLabel={shell.answerCta}
 	ctaHref="#sensor-cal-table"
@@ -54,7 +54,7 @@ const faqSchema = [
 		width="780"
 		height="440"
 	/>
-	<figcaption>Les quatre familles du tableau : ligne, distance, orientation et lumière.</figcaption>
+	<figcaption>Le tableau couvre quatre familles de capteurs, qui mesurent la ligne, la distance, l’orientation et la lumière.</figcaption>
 </figure>
 
 <section id="sensor-cal-table" aria-labelledby="sensor-table-title">
@@ -65,11 +65,11 @@ const faqSchema = [
 </section>
 
 <p>
-	Codes erreurs fréquents :{' '}
-	<a href={withBase('/domotique/code-erreur/mbot-ultrasonic-stuck/')}>ultrason bloqué</a>
-	· <a href={withBase('/mblock-depannage-codes-erreurs-mbot-arduino/')}>dépannage mBlock mBot</a>
-	· <a href={withBase('/compatibilite-makeblock/')}>compatibilité accessoires</a>
-	. Matériel : <a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot Makeblock sur Amazon</a> (partenaire).
+	Pour les erreurs fréquentes, consultez nos pages sur le{' '}
+	<a href={withBase('/domotique/code-erreur/mbot-ultrasonic-stuck/')}>capteur à ultrasons bloqué</a>, le{' '}
+	<a href={withBase('/mblock-depannage-codes-erreurs-mbot-arduino/')}>dépannage de mBlock avec le mBot</a> et la{' '}
+	<a href={withBase('/compatibilite-makeblock/')}>compatibilité des accessoires</a>. Côté matériel, vous trouverez le{' '}
+	<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot de Makeblock sur Amazon</a> (lien partenaire).
 </p>
 
 <section class="gsc-intent-conclusion rx" aria-labelledby="calib-conclusion-title">

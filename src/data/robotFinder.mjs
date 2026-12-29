@@ -223,21 +223,21 @@ const PAGE_DE = {
 	guideLinks: PAGE_EN.guideLinks,
 	faq: [
 		{
-			question: 'Sind die Preise live?',
-			answer: 'Nein — Richtwerte aus 2026. Vor dem Kauf beim Händler prüfen.',
+			question: 'Werden die Preise in Echtzeit aktualisiert?',
+			answer: 'Nein, es handelt sich um Richtwerte aus dem Jahr 2026. Prüfen Sie den aktuellen Preis vor dem Kauf beim Händler.',
 		},
 		{
-			question: 'Scratch oder Python?',
-			answer: 'Scratch-Blöcke ab ca. 8 Jahren; Python-Text ab 10–11 Jahren.',
+			question: 'Sollte man mit Scratch oder mit Python anfangen?',
+			answer: 'Mit den Blöcken von Scratch können Kinder ab etwa 8 Jahren beginnen. Für Python als Textsprache eignet sich ein Einstieg ab 10 bis 11 Jahren.',
 		},
 		{
-			question: 'Finder vs. Quiz?',
-			answer: 'Quiz = schnell. Finder für Budget, Sprache oder Schulbetrieb.',
+			question: 'Was unterscheidet den Finder vom Quiz?',
+			answer: 'Das Quiz liefert schneller ein Ergebnis. Nutzen Sie den Finder, wenn Sie nach Budget, Programmiersprache oder Einsatz in der Schule auswählen möchten.',
 		},
 		{
-			question: 'Fehlt ein Roboter?',
+			question: 'Warum fehlt ein bestimmter Roboter?',
 			answer:
-				'Hier erscheinen nur Modelle, die wir dokumentieren. Erweitere die Filter oder öffne den Überblick 2026.',
+				'Hier erscheinen nur Modelle, die wir dokumentiert haben. Lockern Sie die Filter oder lesen Sie unseren Überblick für 2026.',
 		},
 	],
 };
@@ -268,29 +268,29 @@ const PAGE_ES = {
 	guideLinks: (lang) => {
 		const gl = guideLinks(lang);
 		return [
-			{ href: gl('age4'), label: 'Desde 4 años' },
-			{ href: gl('age8'), label: 'Guía 8 años' },
-			{ href: gl('age10'), label: 'Guía 10 años' },
-			{ href: gl('quiz'), label: 'Quiz rápido' },
+			{ href: gl('age4'), label: 'Robots desde los 4 años' },
+			{ href: gl('age8'), label: 'Guía para niños de 8 años' },
+			{ href: gl('age10'), label: 'Guía para niños de 10 años' },
+			{ href: gl('quiz'), label: 'Quiz rápido por edad' },
 			{ href: gl('class'), label: 'Equipar una clase' },
 		];
 	},
 	faq: [
 		{
-			question: '¿Los precios son en tiempo real?',
-			answer: 'No — son cifras orientativas de 2026. Comprueba el precio del día en la ficha o en la tienda.',
+			question: '¿Los precios se actualizan en tiempo real?',
+			answer: 'No, son cifras orientativas de 2026. Comprueba el precio del día en la ficha del producto o en la tienda.',
 		},
 		{
-			question: '¿Scratch o Python primero?',
-			answer: 'Bloques tipo Scratch desde unos 8 años; Python en texto a partir de 10–11 años.',
+			question: '¿Conviene empezar por Scratch o por Python?',
+			answer: 'Los niños pueden empezar con bloques como los de Scratch hacia los 8 años. Python, que se escribe en texto, es más adecuado a partir de los 10 u 11 años.',
 		},
 		{
-			question: '¿Buscador o quiz por edad?',
-			answer: 'El quiz es más rápido (tres preguntas). Usa el buscador para presupuesto, lenguaje o uso en clase.',
+			question: '¿Qué diferencia hay entre el buscador y el quiz por edad?',
+			answer: 'El quiz es más rápido, porque solo tiene tres preguntas. Usa el buscador si quieres elegir según el presupuesto, el lenguaje de programación o el uso en clase.',
 		},
 		{
-			question: '¿Falta algún robot?',
-			answer: 'Solo aparecen los modelos que documentamos. Amplía los filtros o consulta el panorama 2026.',
+			question: '¿Por qué no aparece algún robot?',
+			answer: 'Aquí solo aparecen los modelos que hemos documentado. Amplía los filtros o consulta nuestra comparativa de 2026.',
 		},
 	],
 };
@@ -307,7 +307,7 @@ const PAGE_IT = {
 	tocFaq: 'FAQ',
 	intro:
 		'Classifica i robot del nostro catalogo editoriale (prezzi indicativi 2026). Imposta età, budget, schermo, linguaggio e contesto; poi apri la scheda.',
-	howTitle: 'Leggere i filtri',
+	howTitle: 'Cosa sapere sui filtri',
 	howBlocks: [
 		{ title: 'Età e budget', body: "L'età resta il criterio principale. Le fasce di prezzo sono indicative." },
 		{ title: 'Con o senza schermo', body: 'Senza schermo: pulsanti, carte. Con schermo: tablet/PC per Scratch, mBlock o Python.' },
@@ -318,29 +318,29 @@ const PAGE_IT = {
 	guideLinks: (lang) => {
 		const gl = guideLinks(lang);
 		return [
-			{ href: gl('age4'), label: 'Da 4 anni' },
-			{ href: gl('age8'), label: 'Guida 8 anni' },
-			{ href: gl('age10'), label: 'Guida 10 anni' },
+			{ href: gl('age4'), label: 'Robot dai 4 anni' },
+			{ href: gl('age8'), label: 'Guida per bambini di 8 anni' },
+			{ href: gl('age10'), label: 'Guida per bambini di 10 anni' },
 			{ href: gl('quiz'), label: 'Quiz rapido' },
-			{ href: gl('class'), label: 'Classe scolastica' },
+			{ href: gl('class'), label: 'Attrezzare una classe' },
 		];
 	},
 	faq: [
 		{
 			question: 'I prezzi sono aggiornati in tempo reale?',
-			answer: 'No — sono ordini di grandezza 2026. Controlla il prezzo del giorno prima dell’acquisto.',
+			answer: 'No, sono cifre indicative del 2026. Controlla il prezzo del giorno prima di acquistare.',
 		},
 		{
-			question: 'Scratch o Python per primo?',
-			answer: 'Blocchi Scratch verso gli 8 anni; Python testuale dai 10–11 anni.',
+			question: 'È meglio iniziare con Scratch o con Python?',
+			answer: 'Si può iniziare con i blocchi di Scratch verso gli 8 anni. Python, che si scrive in forma testuale, è più adatto a partire dai 10 o 11 anni.',
 		},
 		{
-			question: 'Comparatore o quiz per età?',
-			answer: 'Il quiz è più veloce. Usa il comparatore per budget, linguaggio o uso in classe.',
+			question: 'Che differenza c’è tra il comparatore e il quiz per età?',
+			answer: 'Il quiz è più veloce. Usa il comparatore se vuoi scegliere in base al budget, al linguaggio di programmazione o all’uso in classe.',
 		},
 		{
-			question: 'Manca un robot?',
-			answer: 'Elenco limitato ai modelli documentati sul sito. Allarga i filtri o apri la guida 2026.',
+			question: 'Perché manca un robot?',
+			answer: 'L’elenco comprende solo i modelli documentati sul sito. Allarga i filtri oppure consulta la guida del 2026.',
 		},
 	],
 };
@@ -357,19 +357,19 @@ const PAGE_NL = {
 	tocFaq: 'FAQ',
 	intro:
 		'Rankt robots uit onze redactionele catalogus (indicatieve prijzen 2026). Stel leeftijd, budget, scherm, code en context in en open de gids.',
-	howTitle: 'Filters lezen',
+	howTitle: 'Wat je moet weten over de filters',
 	howBlocks: [
 		{
 			title: 'Leeftijd en budget',
-			body: 'Leeftijd is het belangrijkste criterium. Budget = typische straatprijzen — controleer altijd de actuele prijs.',
+			body: 'Leeftijd is het belangrijkste criterium. De bedragen zijn gangbare winkelprijzen, dus controleer altijd de actuele prijs.',
 		},
 		{
 			title: 'Met of zonder scherm',
-			body: 'Zonder scherm: knoppen, kaarten, markers. Met scherm: tablet of pc voor Scratch, mBlock of Python.',
+			body: 'Robots zonder scherm bedien je met knoppen, kaarten of stiften. Voor robots met scherm heb je een tablet of pc nodig om met Scratch, mBlock of Python te werken.',
 		},
 		{
 			title: 'Relatieve score',
-			body: 'Sortering bevoordeelt leeftijdspassing, actieve filters en vaak aanbevolen modellen. Vergelijk twee of drie kandidaten.',
+			body: 'De sortering geeft voorrang aan robots die bij de leeftijd en je actieve filters passen, en aan modellen die we vaak aanbevelen. Vergelijk twee of drie kandidaten.',
 		},
 	],
 	guidesTitle: 'Verder lezen',
@@ -377,29 +377,29 @@ const PAGE_NL = {
 	guideLinks: (lang) => {
 		const gl = guideLinks(lang);
 		return [
-			{ href: gl('age4'), label: 'Robot vanaf 4 jaar' },
-			{ href: gl('age8'), label: 'Gids 8 jaar' },
-			{ href: gl('age10'), label: 'Gids 10 jaar' },
+			{ href: gl('age4'), label: 'Robots vanaf 4 jaar' },
+			{ href: gl('age8'), label: 'Gids voor kinderen van 8 jaar' },
+			{ href: gl('age10'), label: 'Gids voor kinderen van 10 jaar' },
 			{ href: gl('quiz'), label: 'Snelle leeftijdsquiz' },
-			{ href: gl('class'), label: 'Klas uitrusten' },
+			{ href: gl('class'), label: 'Een klas uitrusten' },
 		];
 	},
 	faq: [
 		{
-			question: 'Zijn de prijzen live?',
-			answer: 'Nee — indicatieve bedragen uit 2026. Controleer de prijs bij de verkoper vóór aankoop.',
+			question: 'Worden de prijzen live bijgewerkt?',
+			answer: 'Nee, het zijn indicatieve bedragen uit 2026. Controleer de prijs bij de verkoper voordat je iets koopt.',
 		},
 		{
-			question: 'Scratch of Python eerst?',
-			answer: 'Scratch-blokken vanaf ongeveer 8 jaar; Python-tekst vanaf 10–11 jaar.',
+			question: 'Kun je beter met Scratch of met Python beginnen?',
+			answer: 'Kinderen kunnen vanaf ongeveer 8 jaar met de blokken van Scratch beginnen. Python, een tekstuele programmeertaal, past beter vanaf 10 of 11 jaar.',
 		},
 		{
-			question: 'Zoekhulp vs. leeftijdsquiz?',
-			answer: 'De quiz is sneller (drie vragen). Gebruik de zoekhulp voor budget, taal of klasgebruik.',
+			question: 'Wat is het verschil tussen de zoekhulp en de leeftijdsquiz?',
+			answer: 'De quiz is sneller, want die bestaat uit drie vragen. Gebruik de zoekhulp als je wilt kiezen op budget, programmeertaal of gebruik in de klas.',
 		},
 		{
-			question: 'Ontbreekt een robot?',
-			answer: 'Alleen gedocumenteerde modellen staan in de lijst. Verbreed filters of open de gids 2026.',
+			question: 'Waarom ontbreekt er een robot?',
+			answer: 'Alleen gedocumenteerde modellen staan in de lijst. Maak de filters ruimer of bekijk onze gids voor 2026.',
 		},
 	],
 };
@@ -798,137 +798,137 @@ const FINDER_READ_ALSO = {
 	fr: [
 		{
 			href: '/quel-robot-acheter-enfant-5-ans-guide-achat/',
-			title: 'Guide 5 ans',
-			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-5-ans-guide-achat.webp',
+			title: 'Quel robot acheter pour un enfant de 5 ans ?',
+			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/outil-quel-robot-enfant/',
-			title: 'Quiz rapide par âge',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Le quiz rapide pour choisir selon l’âge',
+			image: '/images/products/codey-rocky.webp',
 		},
 		{
 			href: '/meilleur-robot-programmable-enfant-2026/',
-			title: 'Meilleurs robots 2026',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Les meilleurs robots programmables de 2026',
+			image: '/images/products/mbot2.webp',
 		},
 	],
 	en: [
 		{
 			href: '/en/best-robot-for-a-5-year-old/',
-			title: 'Guide age 5',
+			title: 'Which robot should you buy for a 5-year-old?',
 			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/en/which-educational-robot-by-age/',
-			title: 'Quick age quiz',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Take the quick quiz to choose by age',
+			image: '/images/products/codey-rocky.webp',
 		},
 		{
 			href: '/en/best-programmable-robot-for-kids/',
-			title: 'Best robots 2026',
+			title: 'The best programmable robots of 2026',
 			image: '/images/products/mbot2.webp',
 		},
 	],
 	uk: [
 		{
 			href: '/uk/best-robot-for-a-5-year-old/',
-			title: 'Guide age 5',
+			title: 'Which robot should you buy for a 5-year-old?',
 			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/uk/which-educational-robot-by-age/',
-			title: 'Quick age quiz',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Take the quick quiz to choose by age',
+			image: '/images/products/codey-rocky.webp',
 		},
 		{
 			href: '/uk/best-programmable-robot-for-kids/',
-			title: 'Best robots 2026',
+			title: 'The best programmable robots of 2026',
 			image: '/images/products/mbot2.webp',
 		},
 	],
 	ca: [
 		{
 			href: '/ca/best-robot-for-a-5-year-old/',
-			title: 'Guide age 5',
+			title: 'Which robot should you buy for a 5-year-old?',
 			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/ca/which-educational-robot-by-age/',
-			title: 'Quick age quiz',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Take the quick quiz to choose by age',
+			image: '/images/products/codey-rocky.webp',
 		},
 		{
 			href: '/ca/best-programmable-robot-for-kids/',
-			title: 'Best robots 2026',
+			title: 'The best programmable robots of 2026',
 			image: '/images/products/mbot2.webp',
 		},
 	],
 	de: [
 		{
 			href: '/de/lernroboter-5-jahre/',
-			title: 'Ratgeber 5 Jahre',
+			title: 'Welcher Lernroboter passt für 5-Jährige?',
 			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/de/bester-programmierbarer-roboter-fuer-kinder/',
-			title: 'Roboter-Vergleich 2026',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Programmierbare Roboter im Vergleich 2026',
+			image: '/images/products/mbot2.webp',
 		},
 		{
 			href: '/de/lernroboter-8-jahre/',
-			title: 'Ratgeber 8 Jahre',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Welcher Lernroboter passt für 8-Jährige?',
+			image: '/images/products/mbot.webp',
 		},
 	],
 	it: [
 		{
 			href: '/it/robot-programmabile-5-anni/',
-			title: 'Guida 5 anni',
+			title: 'Quale robot scegliere a 5 anni?',
 			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/it/miglior-robot-programmabile-per-bambini/',
-			title: 'Migliori robot 2026',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'I migliori robot programmabili del 2026',
+			image: '/images/products/mbot2.webp',
 		},
 		{
 			href: '/it/robot-programmabile-6-anni/',
-			title: 'Guida 6 anni',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Quale robot scegliere a 6 anni?',
+			image: '/images/products/codey-rocky.webp',
 		},
 	],
 	es: [
 		{
 			href: '/es/mejor-robot-programable-para-ninos/',
-			title: 'Guía compra robots',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'Guía para comprar un robot programable',
+			image: '/images/products/mbot2.webp',
 		},
 		{
 			href: '/es/robot-educativo-menos-de-100-euros/',
-			title: 'Robots por menos de 100 €',
-			image: '/images/blog-thumbnails/robot-moins-de-100-euros.webp',
+			title: 'Robots educativos por menos de 100 €',
+			image: '/images/products/elegoo-penguin.webp',
 		},
 		{
 			href: '/es/robot-programable-8-anos/',
-			title: 'Guía 8 años',
-			image: '/images/products/mbot2.webp',
+			title: '¿Qué robot elegir para un niño de 8 años?',
+			image: '/images/products/mbot.webp',
 		},
 	],
 	nl: [
 		{
 			href: '/nl/beste-educatieve-robot-5-jaar/',
-			title: 'Gids 5 jaar',
+			title: 'Welke robot kies je voor een kind van 5 jaar?',
 			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
-			title: 'Beste robots 2026',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'De beste programmeerbare robots van 2026',
+			image: '/images/products/mbot2.webp',
 		},
 		{
 			href: '/nl/educatieve-robots-8-12-jaar/',
-			title: 'Educatieve robots 8–12 jaar',
-			image: '/images/models/makeblock-mbot-mcore.webp',
+			title: 'Educatieve robots voor kinderen van 8 tot 12 jaar',
+			image: '/images/products/mbot.webp',
 		},
 	],
 };
@@ -938,13 +938,13 @@ const FINDER_TOOL_SHELL = {
 	fr: {
 		answerTitle: 'La réponse en 30 secondes',
 		answerHtml:
-			'Affinez <strong>âge, budget, écran, langage de code</strong> et usage maison ou classe sur 35+ robots documentés. Le score oriente vers nos fiches ; vérifiez toujours le prix du jour avant achat.',
+			'Choisissez <strong>l’âge, le budget, l’usage d’un écran et le langage de programmation</strong>, puis précisez si le robot servira à la maison ou en classe. Le comparateur filtre plus de 35 robots documentés et son score vous oriente vers nos fiches. Vérifiez toujours le prix du jour avant d’acheter.',
 		answerCta: 'Ouvrir le comparateur',
-		pointsTitle: 'Lire les filtres',
+		pointsTitle: 'Ce qu’il faut savoir sur les filtres',
 		points: [
-			{ icon: 'ti-target', title: 'Âge', text: 'La borne la plus fiable : un robot trop simple ou trop complexe décourage vite.' },
-			{ icon: 'ti-cart', title: 'Budget TTC', text: 'Fourchette indicative 2026, pas une offre garantie.' },
-			{ icon: 'ti-watch', title: 'Score', text: 'Tri relatif selon vos critères actifs et nos guides détaillés.' },
+			{ icon: 'ti-target', title: 'Âge', text: 'C’est le repère le plus fiable, car un robot trop simple ou trop complexe décourage vite.' },
+			{ icon: 'ti-cart', title: 'Budget TTC', text: 'Les fourchettes de prix sont indicatives pour 2026 et ne constituent pas une offre garantie.' },
+			{ icon: 'ti-watch', title: 'Score', text: 'Il classe les robots les uns par rapport aux autres selon vos critères actifs et nos guides détaillés.' },
 		],
 		howTitle: 'Comment lire les résultats',
 		readAlsoTitle: 'À lire aussi',
@@ -953,13 +953,13 @@ const FINDER_TOOL_SHELL = {
 	en: {
 		answerTitle: 'The answer in 30 seconds',
 		answerHtml:
-			'Set <strong>age, budget, screen use, coding style</strong> and home vs classroom across 35+ documented robots. Scores rank editorial fit — confirm today’s price before you buy.',
+			'Choose the <strong>age, budget, screen use and coding style</strong>, and say whether the robot is for home or the classroom. The finder searches more than 35 documented robots, and each score shows how well a model fits in our editors’ view. Check today’s price before you buy.',
 		answerCta: 'Open the finder',
-		pointsTitle: 'How to read filters',
+		pointsTitle: 'What to know about the filters',
 		points: [
-			{ icon: 'ti-target', title: 'Age', text: 'Strongest signal: too easy or too advanced both frustrate kids.' },
-			{ icon: 'ti-cart', title: 'Budget', text: 'Indicative 2026 street prices, not a live guarantee.' },
-			{ icon: 'ti-watch', title: 'Score', text: 'Relative ranking from active filters and our long-form guides.' },
+			{ icon: 'ti-target', title: 'Age', text: 'Age is the most reliable guide, because a robot that is too easy or too advanced will frustrate a child.' },
+			{ icon: 'ti-cart', title: 'Budget', text: 'These are typical 2026 prices for guidance only, not guaranteed live offers.' },
+			{ icon: 'ti-watch', title: 'Score', text: 'The score ranks robots against each other using your active filters and our in-depth guides.' },
 		],
 		howTitle: 'Understanding the filters',
 		readAlsoTitle: 'Further reading',
@@ -968,60 +968,60 @@ const FINDER_TOOL_SHELL = {
 	de: {
 		answerTitle: 'Die Antwort in 30 Sekunden',
 		answerHtml:
-			'<strong>Alter, Budget, Bildschirm, Programmierung</strong> und Zuhause vs. Klasse filtern — 35+ dokumentierte Roboter. Score = redaktionelle Passung; Händlerpreis vor dem Kauf prüfen.',
+			'Wählen Sie <strong>Alter, Budget, Bildschirmnutzung und Art der Programmierung</strong> und geben Sie an, ob der Roboter zu Hause oder im Unterricht eingesetzt wird. Der Finder durchsucht mehr als 35 dokumentierte Roboter. Der Score zeigt, wie gut ein Modell aus Sicht unserer Redaktion passt. Prüfen Sie vor dem Kauf den Preis beim Händler.',
 		answerCta: 'Finder öffnen',
-		pointsTitle: 'Filter lesen',
+		pointsTitle: 'Was Sie über die Filter wissen sollten',
 		points: [
-			{ icon: 'ti-target', title: 'Alter', text: 'Wichtigster Faktor für Motivation und Sicherheit.' },
-			{ icon: 'ti-cart', title: 'Budget', text: 'Richtpreise 2026, kein Live-Angebot.' },
-			{ icon: 'ti-watch', title: 'Score', text: 'Relatives Ranking nach aktiven Filtern.' },
+			{ icon: 'ti-target', title: 'Alter', text: 'Das Alter ist der wichtigste Faktor für Motivation und Sicherheit.' },
+			{ icon: 'ti-cart', title: 'Budget', text: 'Die Angaben sind Richtpreise für 2026 und keine aktuellen Angebote.' },
+			{ icon: 'ti-watch', title: 'Score', text: 'Der Score ordnet die Roboter anhand Ihrer aktiven Filter im Verhältnis zueinander ein.' },
 		],
-		howTitle: 'Die Filter verstehen',
-		readAlsoTitle: 'Lesetipp',
+		howTitle: 'So funktionieren die Filter',
+		readAlsoTitle: 'Das könnte Sie auch interessieren',
 		readAlso: FINDER_READ_ALSO.de,
 	},
 	it: {
 		answerTitle: 'La risposta in 30 secondi',
 		answerHtml:
-			'Imposta <strong>età, budget, schermo, linguaggio</strong> e contesto casa/classe su 35+ robot documentati. Il punteggio orienta; controlla il prezzo del giorno.',
+			'Scegli <strong>età, budget, uso dello schermo e linguaggio di programmazione</strong> e indica se il robot servirà a casa o in classe. Il comparatore filtra più di 35 robot documentati e il punteggio ti aiuta a orientarti. Controlla sempre il prezzo del giorno.',
 		answerCta: 'Apri il comparatore',
-		pointsTitle: 'Leggere i filtri',
+		pointsTitle: 'Cosa sapere sui filtri',
 		points: [
-			{ icon: 'ti-target', title: 'Età', text: 'Criterio principale per sicurezza e motivazione.' },
-			{ icon: 'ti-cart', title: 'Budget', text: 'Prezzi indicativi 2026.' },
-			{ icon: 'ti-watch', title: 'Punteggio', text: 'Classifica relativa con i filtri attivi.' },
+			{ icon: 'ti-target', title: 'Età', text: 'È il criterio principale per la sicurezza e la motivazione.' },
+			{ icon: 'ti-cart', title: 'Budget', text: 'I prezzi mostrati sono indicativi e si riferiscono al 2026.' },
+			{ icon: 'ti-watch', title: 'Punteggio', text: 'Ordina i robot l’uno rispetto all’altro in base ai filtri attivi.' },
 		],
 		howTitle: 'Come leggere il punteggio',
-		readAlsoTitle: 'Da leggere anche',
+		readAlsoTitle: 'Leggi anche',
 		readAlso: FINDER_READ_ALSO.it,
 	},
 	es: {
 		answerTitle: 'La respuesta en 30 segundos',
 		answerHtml:
-			'Ajusta <strong>edad, presupuesto, pantalla, código</strong> y uso en casa o clase entre más de 35 robots documentados. La puntuación orienta; confirma el precio del día.',
+			'Elige <strong>la edad, el presupuesto, el uso de pantalla y el lenguaje de programación</strong>, e indica si el robot se usará en casa o en clase. El buscador filtra más de 35 robots documentados y la puntuación te sirve de orientación. Confirma siempre el precio del día.',
 		answerCta: 'Abrir el buscador',
-		pointsTitle: 'Leer los filtros',
+		pointsTitle: 'Lo que debes saber sobre los filtros',
 		points: [
-			{ icon: 'ti-target', title: 'Edad', text: 'Señal principal: evita frustración por nivel incorrecto.' },
-			{ icon: 'ti-cart', title: 'Presupuesto', text: 'Precios orientativos 2026.' },
-			{ icon: 'ti-watch', title: 'Puntuación', text: 'Orden relativo según filtros activos.' },
+			{ icon: 'ti-target', title: 'Edad', text: 'Es el criterio principal, porque un nivel adecuado evita que el niño se frustre.' },
+			{ icon: 'ti-cart', title: 'Presupuesto', text: 'Los precios que mostramos son orientativos y corresponden a 2026.' },
+			{ icon: 'ti-watch', title: 'Puntuación', text: 'Ordena los robots unos respecto a otros según los filtros activos.' },
 		],
-		howTitle: 'Interpretar los filtros',
-		readAlsoTitle: 'Leer también',
+		howTitle: 'Cómo interpretar los filtros',
+		readAlsoTitle: 'También te puede interesar',
 		readAlso: FINDER_READ_ALSO.es,
 	},
 	nl: {
 		answerTitle: 'Het antwoord in 30 seconden',
 		answerHtml:
-			'Stel <strong>leeftijd, budget, scherm, code</strong> en thuis vs. klas in voor 35+ gedocumenteerde robots. Score = redactionele match; controleer de actuele prijs.',
+			'Kies <strong>de leeftijd, het budget, het gebruik van een scherm en de programmeertaal</strong> en geef aan of de robot thuis of in de klas wordt gebruikt. De zoekhulp filtert meer dan 35 gedocumenteerde robots. De score laat zien hoe goed een model volgens onze redactie past. Controleer altijd de actuele prijs.',
 		answerCta: 'Zoekhulp openen',
-		pointsTitle: 'Filters lezen',
+		pointsTitle: 'Wat je moet weten over de filters',
 		points: [
-			{ icon: 'ti-target', title: 'Leeftijd', text: 'Belangrijkste criterium voor motivatie.' },
-			{ icon: 'ti-cart', title: 'Budget', text: 'Indicatieve prijzen 2026.' },
-			{ icon: 'ti-watch', title: 'Score', text: 'Relatieve ranking met actieve filters.' },
+			{ icon: 'ti-target', title: 'Leeftijd', text: 'Leeftijd is het belangrijkste criterium om een kind gemotiveerd te houden.' },
+			{ icon: 'ti-cart', title: 'Budget', text: 'De getoonde prijzen zijn indicatief en gelden voor 2026.' },
+			{ icon: 'ti-watch', title: 'Score', text: 'De score rangschikt de robots ten opzichte van elkaar op basis van je actieve filters.' },
 		],
-		howTitle: 'Filters uitleg',
+		howTitle: 'Zo werken de filters',
 		readAlsoTitle: 'Lees ook',
 		readAlso: FINDER_READ_ALSO.nl,
 	},
@@ -1041,7 +1041,7 @@ export function finderToolShell(lang) {
 	const shell = FINDER_TOOL_SHELL[lang];
 	return {
 		...shell,
-		readAlso: shell.readAlso.map((card) => localizeReadAlsoCard(card, lang)),
+		readAlso: shell.readAlso.map((card) => localizeReadAlsoCard(card, lang, { productOnly: true })),
 	};
 }
 

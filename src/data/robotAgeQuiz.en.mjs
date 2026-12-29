@@ -1,24 +1,24 @@
 export const QUIZ_SHELL_EN = {
 	answerTitle: 'The answer in 30 seconds',
 	answerHtml:
-		'Three questions — <strong>age, screen preference, budget</strong> — then a robot to start with and links to our detailed buying guides.',
+		'Answer three questions about <strong>age, screen preference and budget</strong>. You will get a robot to start with and links to our detailed buying guides.',
 	answerCta: 'Start the quiz',
-	guidesTitle: 'Match each age band to a longer guide',
+	guidesTitle: 'In-depth guides for each age group',
 	readAlsoTitle: 'Further reading',
 	readAlso: [
 		{
 			href: '/en/best-robot-for-a-5-year-old/',
-			title: 'Guide age 5',
+			title: 'Which robot should you buy for a 5-year-old?',
 			image: '/images/products/botley-2.webp',
 		},
 		{
 			href: '/en/educational-robot-finder/',
-			title: 'Interactive finder',
-			image: '/images/models/makeblock-mbot2.webp',
+			title: 'The interactive robot finder',
+			image: '/images/products/codey-rocky.webp',
 		},
 		{
 			href: '/en/best-programmable-robot-for-kids/',
-			title: 'Best robots 2026',
+			title: 'The best programmable robots of 2026',
 			image: '/images/products/mbot2.webp',
 		},
 	],
@@ -27,7 +27,7 @@ export const QUIZ_SHELL_EN = {
 export const QUIZ_PAGE_EN = {
 	title: 'Which educational robot fits this age?',
 	description:
-		'Three questions — age, screen or no screen, budget — then a robot to start with and links to our buying guides and partner stores.',
+		'Answer three questions on age, screen use and budget to find a robot to start with, plus links to our buying guides and partner stores.',
 	intro:
 		'Pick an age, say whether you want coding **without a screen** (buttons and cards) or **with a tablet or computer** (Scratch, mBlock, Python), and set a rough budget. The quiz suggests one robot, a couple of alternatives, and links to our [2026 buying guides](/en/best-programmable-robot-for-kids/).',
 };

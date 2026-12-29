@@ -29,10 +29,10 @@ const shell = robotFrToolShell('makeblock');
 <GuideRxmPoints pointsTitle={shell.pointsTitle} points={shell.points} />
 
 <p>
-	Hub Makeblock : <a href={withBase('/accessoires-mbot-par-ou-commencer/')}>accessoires mBot — par où commencer</a> ·{' '}
-	<a href={withBase('/marque-makeblock/')}>notre avis sur la marque Makeblock</a> ·{' '}
-	<a href={withBase('/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/')}>mBot vs mBot2</a> ·{' '}
-	<a href={withBase('/logiciel-mblock-makeblock-mbot-quel-choisir/')}>mBlock vs robot</a>.
+	Pour aller plus loin, découvrez <a href={withBase('/accessoires-mbot-par-ou-commencer/')}>par où commencer avec les accessoires mBot</a>,{' '}
+	lisez <a href={withBase('/marque-makeblock/')}>notre avis sur la marque Makeblock</a>, comparez{' '}
+	<a href={withBase('/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/')}>le mBot et le mBot2</a> ou consultez notre guide pour{' '}
+	<a href={withBase('/logiciel-mblock-makeblock-mbot-quel-choisir/')}>choisir le bon logiciel mBlock</a>.
 </p>
 <p>{MAKEBLOCK_PAGE.intro}</p>
 
@@ -86,12 +86,12 @@ const shell = robotFrToolShell('makeblock');
 	<RxmSectionTitle id="makeblock-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />
 	<p>
 		{shell.conclusionHtml}{' '}
-		<a href={withBase('/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/')}>mBot vs mBot2</a>.
+		<a href={withBase('/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/')}>comparatif entre le mBot et le mBot2</a>.
 	</p>
 </section>
 
 <GuideRxmFaq
-	title="FAQ"
+	title="Questions fréquentes"
 	items={MAKEBLOCK_FAQ.map((item) => ({
 		question: item.question,
 		answerHtml: item.answer,

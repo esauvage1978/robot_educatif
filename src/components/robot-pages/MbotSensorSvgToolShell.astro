@@ -24,11 +24,10 @@ const shell = robotFrToolShell('sensorSvg');
 	ctaHref="#svg-library"
 />
 
-<p class="tool-inline-links">
-	<span>Matériel de référence (liens partenaires, prix du jour sur Amazon) :</span>
-	<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot classique</a>
-	<span aria-hidden="true">·</span>
-	<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>.
+<p>
+	Ces schémas s’appuient sur le{' '}
+	<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot classique</a> et le{' '}
+	<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>. Ces liens partenaires affichent le prix du jour sur Amazon.
 </p>
 
 <section id="svg-library" aria-labelledby="svg-lib-title">
@@ -39,7 +38,7 @@ const shell = robotFrToolShell('sensorSvg');
 </section>
 
 <GuideRxmFaq
-	title="FAQ"
+	title="Questions fréquentes"
 	items={SVG_LIBRARY_FAQ.map((item) => ({
 		question: item.question,
 		answerHtml: item.answer,
@@ -50,7 +49,7 @@ const shell = robotFrToolShell('sensorSvg');
 	<RxmSectionTitle id="svg-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />
 	<p>
 		{shell.conclusionHtml}{' '}
-		<a href={withBase('/tableau-reglages-capteurs-mbot2-depannage/')}>tableau de réglages mBot2</a>.
+		<a href={withBase('/tableau-reglages-capteurs-mbot2-depannage/')}>tableau des réglages du mBot2</a>.
 	</p>
 </section>
 

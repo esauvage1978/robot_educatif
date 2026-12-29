@@ -32,28 +32,28 @@ const ageRowsFr = [
 	{
 		age: '4–6 ans',
 		links: [
-			{ label: 'Robot dès 4 ans', href: '/robot-enfant-4-ans/' },
-			{ label: 'Sans écran', href: '/robot-educatif-sans-ecran-guide/' },
+			{ label: 'Un robot dès 4 ans', href: '/robot-enfant-4-ans/' },
+			{ label: 'Les robots sans écran', href: '/robot-educatif-sans-ecran-guide/' },
 		],
 		ex: 'Tale-Bot, Code & Go',
 	},
 	{
 		age: '7–9 ans',
-		links: [{ label: 'Guide 8 ans', href: '/quel-robot-acheter-enfant-8-ans-guide-achat/' }],
+		links: [{ label: 'Guide pour un enfant de 8 ans', href: '/quel-robot-acheter-enfant-8-ans-guide-achat/' }],
 		ex: 'Codey Rocky, ELEGOO Penguin',
 	},
 	{
 		age: '10–13 ans',
 		links: [
-			{ label: 'Guide 10 ans', href: '/quel-robot-acheter-enfant-10-ans-guide-achat/' },
-			{ label: 'mBot vs mBot2', href: '/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/' },
+			{ label: 'Guide pour un enfant de 10 ans', href: '/quel-robot-acheter-enfant-10-ans-guide-achat/' },
+			{ label: 'mBot ou mBot2 ?', href: '/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/' },
 		],
 		ex: 'mBot2, CyberPi',
 	},
 	{
-		age: '14 ans et +',
+		age: '14 ans et plus',
 		links: [
-			{ label: 'Guide 12 ans', href: '/quel-robot-acheter-enfant-12-ans-guide-achat/' },
+			{ label: 'Guide pour un enfant de 12 ans', href: '/quel-robot-acheter-enfant-12-ans-guide-achat/' },
 			{ label: 'Kit Arduino', href: '/meilleur-robot-educatif-arduino-kit-choisir/' },
 		],
 		ex: 'ELEGOO, Raspberry Pi',
@@ -61,19 +61,19 @@ const ageRowsFr = [
 ];
 
 const ageRowsEn = [
-	{ age: '4–6', guide: '/en/best-robot-for-a-4-year-old/', label: 'Robot from age 4', ex: 'Tale-Bot, Code & Go' },
-	{ age: '7–9', guide: '/en/best-robot-for-an-8-year-old/', label: 'Guide for age 8', ex: 'Codey Rocky, ELEGOO Penguin' },
+	{ age: '4–6', guide: '/en/best-robot-for-a-4-year-old/', label: 'Robots from age 4', ex: 'Tale-Bot, Code & Go' },
+	{ age: '7–9', guide: '/en/best-robot-for-an-8-year-old/', label: 'Guide for 8-year-olds', ex: 'Codey Rocky, ELEGOO Penguin' },
 	{
 		age: '10–13',
 		guide: '/en/best-robot-for-a-10-year-old/',
-		label: 'Guide for age 10',
-		extra: { href: '/en/mbot-vs-mbot2/', label: 'mBot vs mBot2' },
+		label: 'Guide for 10-year-olds',
+		extra: { href: '/en/mbot-vs-mbot2/', label: 'mBot or mBot2?' },
 		ex: 'mBot2, CyberPi',
 	},
 	{
-		age: '14+',
+		age: '14 and over',
 		guide: '/en/best-robot-for-a-12-year-old/',
-		label: 'Guide for age 12',
+		label: 'Guide for 12-year-olds',
 		extra: { href: '/en/arduino-robot-kit-for-kids/', label: 'Arduino kit' },
 		ex: 'ELEGOO, Raspberry Pi',
 	},
@@ -108,13 +108,13 @@ const quizFaq = isFr ? QUIZ_FAQ_FR : QUIZ_FAQ_EN;
 	{isFr ? (
 		<>
 			<p>
-				Le quiz oriente vers un modèle ; nos guides par âge détaillent montage, logiciels (<strong>Scratch</strong>,{' '}
-				<strong>Python</strong>) et budget réel (<strong>TTC</strong>).
+				Le quiz vous oriente vers un modèle. Nos guides par âge détaillent ensuite le montage, les logiciels comme{' '}
+				<strong>Scratch</strong> et <strong>Python</strong>, ainsi que le budget réel <strong>TTC</strong>.
 			</p>
 			<div class="rf-table-wrap">
 				<table>
 					<thead>
-						<tr><th>Âge</th><th>Guide sur le site</th><th>Exemple de robot</th></tr>
+						<tr><th>Âge</th><th>Guides sur le site</th><th>Exemples de robots</th></tr>
 					</thead>
 					<tbody>
 						{ageRowsFr.map((row) => (
@@ -139,7 +139,7 @@ const quizFaq = isFr ? QUIZ_FAQ_FR : QUIZ_FAQ_EN;
 		<div class="rf-table-wrap">
 			<table>
 				<thead>
-					<tr><th>Age</th><th>Guide</th><th>Example</th></tr>
+					<tr><th>Age</th><th>Guides</th><th>Example robots</th></tr>
 				</thead>
 				<tbody>
 					{ageRowsEn.map((row) => (
@@ -163,7 +163,7 @@ const quizFaq = isFr ? QUIZ_FAQ_FR : QUIZ_FAQ_EN;
 </section>
 
 <GuideRxmFaq
-	title="FAQ"
+	title={isFr ? 'Questions fréquentes' : 'Frequently asked questions'}
 	items={quizFaq.map((item) => ({
 		question: item.question,
 		answerHtml: item.answer,
