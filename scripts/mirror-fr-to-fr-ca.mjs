@@ -3,7 +3,7 @@
  * Duplique les pages FR (racine du dist) vers /fr-ca/ — contenu FR réutilisé, marché Amazon.ca.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative, resolve } from 'node:path';
+import { dirname, join, relative } from 'node:path';
 import {
 	buildSearchAsinIndex,
 	isGenericPythonBookQuery,
@@ -68,44 +68,6 @@ function readdirSafe(dir) {
 	}
 }
 
-const ASSET_PREFIX = /^(?:(?:\.\.\/)+|\.\/)((?:images|_astro|fonts|capture|programmes)\/.*)$/;
-
-/** Préfixe relatif depuis dist/ vers la racine (ex. fr-ca/foo/ → ../../). */
-export function relBaseFromDistHtml(distRoot, htmlFile) {
-	const rel = relative(distRoot, htmlFile).replace(/\\/g, '/');
-	const dir = dirname(rel);
-	const depth = dir === '.' ? 0 : dir.split('/').filter(Boolean).length;
-	return depth === 0 ? './' : '../'.repeat(depth);
-}
-
-export function normalizeFrCaAssetUrl(url, relBase) {
-	const m = String(url).match(ASSET_PREFIX);
-	if (!m) return url;
-	return `${relBase}${m[1]}`;
-}
-
-/** Réécrit images/_astro/fonts vers le bon nombre de ../ depuis dist/fr-ca/… */
-export function normalizeFrCaAssetPaths(html, relBase) {
-	let out = html.replace(
-		/(["'(])((?:\.\.\/)+|\.\/)((?:images|_astro|fonts|capture|programmes)\/[^"'()]*)/g,
-		(full, q, _rel, assetPath) => `${q}${relBase}${assetPath}`,
-	);
-	out = out.replace(/\b(srcset|imagesrcset)=["']([^"']+)["']/gi, (full, attr, value) => {
-		const next = value
-			.split(',')
-			.map((part) => {
-				const t = part.trim();
-				const sp = t.lastIndexOf(' ');
-				const url = sp === -1 ? t : t.slice(0, sp).trim();
-				const rest = sp === -1 ? '' : t.slice(sp);
-				return `${normalizeFrCaAssetUrl(url, relBase)}${rest}`;
-			})
-			.join(', ');
-		return `${attr}="${next}"`;
-	});
-	return out;
-}
-
 function retargetAmazonAttrs(html) {
 	const { host, tag } = MARKET;
 	return html.replace(/=\s*(["'])([^"']*amazon\.[^"']*)\1/gi, (full, q, url) => {
@@ -125,39 +87,59 @@ function frRelToPublicPath(rel) {
 	return dir ? `/${dir}/` : '/';
 }
 
-const SKIP_HREF_TOP = new Set([
-	'en',
-	'uk',
-	'ca',
-	'de',
-	'it',
-	'es',
-	'nl',
-	'us',
-	'partenaires',
-	'go',
-	'pagefind',
-	'fr-ca',
-	'_astro',
-	'images',
-	'fonts',
-	'capture',
-	'programmes',
-	'cron',
-	'apercu',
-	'downloads',
-	'recherche',
-	'site_vitrine',
-]);
+const SHARED_TOP =
+	'(?:images|_astro|fonts|rxm|capture|downloads|pagefind|cron|apercu|programmes)';
+const ROOT_LINK_SKIP =
+	/^(?:en|de|it|es|nl|uk|ca|us|fr-ca|go|partenaires|recherche|site_vitrine|sitemap|favicon|rss|robots\.txt|site\.webmanifest|llms(?:-full)?\.txt)(?:\/|$|[?#])/i;
 
-/** href="/…" internes FR → /fr-ca/… sans toucher /en/, /go/, etc. */
-function rewriteFrRootHrefs(html) {
-	return html.replace(/href=(["'])\/([^"']*)\1/g, (m, q, rest) => {
-		if (rest === '') return `href=${q}/fr-ca/${q}`;
-		const top = rest.split('/')[0];
-		if (SKIP_HREF_TOP.has(top)) return m;
-		return `href=${q}/fr-ca/${rest}${q}`;
-	});
+/** Chemins relatifs (../) vers assets dist partagés → URL absolues à la racine. */
+function absolutizeSharedAssets(html) {
+	return html
+		.replace(
+			new RegExp(
+				`(\\b(?:src|href|content|srcset|imagesrcset)=["'])(?:\\.\\./)+(${SHARED_TOP}/[^"']*)`,
+				'gi',
+			),
+			'$1/$2',
+		)
+		.replace(
+			new RegExp(
+				`(\\b(?:src|href|content|srcset|imagesrcset)=["'])\\./(${SHARED_TOP}/[^"']*)`,
+				'gi',
+			),
+			'$1/$2',
+		)
+		.replace(
+			new RegExp(`url\\(\\s*["']?(?:\\.\\./)+(${SHARED_TOP}/[^"')]+)`, 'gi'),
+			'url(/$1',
+		)
+		.replace(
+			/(\bhref=["'])(?:\.\.\/)+sitemap/gi,
+			'$1/sitemap',
+		)
+		.replace(/\/fr-ca\/(favicon[^/"']*)/gi, '/$1')
+		.replace(/\/fr-ca\/(sitemap[^/"']*|rss\.xml)/gi, '/$1')
+		.replace(
+			/\/fr-ca\/(images|_astro|fonts|rxm|capture|downloads|pagefind|go|cron|apercu)\b/gi,
+			'/$1',
+		)
+		.replace(
+			new RegExp(`(?:\\.\\.\\/|\\.\\/)+(${SHARED_TOP})/`, 'gi'),
+			'/$1/',
+		);
+}
+
+/** Liens internes FR racine → préfixe /fr-ca/ (pas les assets /go /images …). */
+function rewriteInternalRootLinks(html) {
+	return html.replace(
+		/(\b(?:href|content)=["'])\/([^"']*)/gi,
+		(full, prefix, rest) => {
+			if (!rest) return `${prefix}/fr-ca/`;
+			if (ROOT_LINK_SKIP.test(rest)) return full;
+			if (rest.startsWith('fr-ca/')) return full;
+			return `${prefix}/fr-ca/${rest}`;
+		},
+	);
 }
 
 function patchHtml(html, publicFrPath) {
@@ -166,15 +148,11 @@ function patchHtml(html, publicFrPath) {
 	const site = 'https://robot-educatif.info';
 
 	let out = html;
-	out = out.replaceAll(`${site}${publicFrPath}`, `${site}${frCaPath}`);
-	if (publicFrPath === '/') {
-		out = rewriteFrRootHrefs(out);
-	} else {
-		out = out
-			.replaceAll(`href="${publicFrPath}`, `href="${frCaPath}`)
-			.replaceAll(`href='${publicFrPath}`, `href='${frCaPath}`);
-	}
-	out = out.replaceAll(`content="${publicFrPath}`, `content="${frCaPath}`);
+	out = out
+		.replaceAll(`${site}${publicFrPath}`, `${site}${frCaPath}`)
+		.replaceAll(`href="${publicFrPath}`, `href="${frCaPath}`)
+		.replaceAll(`href='${publicFrPath}`, `href='${frCaPath}`)
+		.replaceAll(`content="${publicFrPath}`, `content="${frCaPath}`);
 	// Fichiers .mblock : canonique à la racine /programmes/, pas sous /fr-ca/programmes/
 	out = out.replace(/href=(["'])\/fr-ca\/programmes\//g, 'href=$1/programmes/');
 
@@ -211,6 +189,9 @@ function patchHtml(html, publicFrPath) {
 		.replace(/https:\/\/www\.amazon\.fr\//gi, `https://${MARKET.host}/`)
 		.replace(/(?<!media-)\bamazon\.fr\b/gi, 'amazon.ca');
 
+	out = absolutizeSharedAssets(out);
+	out = rewriteInternalRootLinks(out);
+
 	return out;
 }
 
@@ -230,10 +211,7 @@ for (const { abs, rel } of walkFrHtml(dist)) {
 	if (/<meta[^>]+name=["']robots["'][^>]+noindex/i.test(html.split(/<\/head>/i)[0] || '')) {
 		continue;
 	}
-	const distRoot = resolve(dist);
-	const relBase = relBaseFromDistHtml(distRoot, dest);
-	let next = patchHtml(html, publicFrPath);
-	next = normalizeFrCaAssetPaths(next, relBase);
+	const next = patchHtml(html, publicFrPath);
 	writeFileSync(dest, next);
 	copied++;
 	if (next !== html) patched++;

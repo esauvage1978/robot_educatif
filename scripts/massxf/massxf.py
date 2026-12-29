@@ -959,7 +959,9 @@ def transform(s, url):
     rep = {'url': url, 'statut': '', 'raison': '', 'blocs': [], 'nonfait': [], 'notes': [], 'n_st': 0}
     USED.clear()
     if url.startswith('/fr-ca/') or url == '/fr-ca/':
-        rep['statut'] = 'ignoree'; rep['raison'] = 'miroir fr-CA généré après massxf'; return s, rep
+        rep['statut'] = 'ignoree'
+        rep['raison'] = 'miroir fr-CA (dérivé du FR après massxf)'
+        return s, rep
     if url in EXCLUDE:
         rep['statut'] = 'exclue'; rep['raison'] = 'page validée en ligne (hors périmètre)'; return s, rep
     has_meta = bool(re.search(r'<meta\s+name="rxm"\s+content=', s))

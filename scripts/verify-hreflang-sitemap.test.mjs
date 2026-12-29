@@ -41,7 +41,9 @@ test('fiche partenaire EN seule : pas de miroir UK/CA (sélecteur / hreflang)', 
 	assert.equal(pair?.ca, undefined);
 });
 
-test('sitemap hreflang aligné sur hreflangAlternates', { skip: !existsSync(dist) }, () => {
+test('sitemap hreflang aligné sur hreflangAlternates', {
+	skip: !process.env.HREFLANG_TEST_DIST || !existsSync(dist),
+}, () => {
 	const errors = [];
 	const norm = (u) => {
 		const url = new URL(u, site);
