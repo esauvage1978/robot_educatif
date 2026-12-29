@@ -2,7 +2,7 @@
 layout: ../../../layouts/EsPost.astro
 title: "Probador de cobertura Zigbee 3.0 para Homey Pro con el ESP32-C6 (Waveshare LCD 1,47)"
 description: "Tutorial completo: firmware Arduino Zigbee ED en Waveshare ESP32-C6-LCD-1.47, emparejamiento con Homey Pro, medidas RSSI/LQI sobre el terreno y archivo fuente descargable."
-updated: "28 de diciembre de 2026"
+updated: "29 de diciembre de 2026"
 heroImage: "/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
 faqSchema:
   - question: "Homey muestra « dispositivo Zigbee desconocido »: ¿es un bloqueo?"
@@ -15,6 +15,7 @@ faqSchema:
 
 import GtReadAlsoRxm from '../../../components/guide-rxm/GtReadAlsoRxm.astro';
 import ZigbeeTesterHardware from '../../../components/domotique/ZigbeeTesterHardware.astro';
+import ZigbeeTesterCaseStudy from '../../../components/domotique/ZigbeeTesterCaseStudy.astro';
 
 export const IMG = '/images/domotique/zigbee-tester-homey/';
 export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
@@ -424,6 +425,8 @@ El recorrido se hizo con el probador alimentado por una batería externa RAVPowe
 <Photo src="/images/domotique/zigbee-tester-homey/08-signal-limite-portee.webp" alt="Límite de cobertura: −84 dBm, LQI 0, FAIBLE" caption="Límite de cobertura: −84 dBm, LQI 0, FAIBLE" landscape />
 
 Estos valores son lecturas puntuales propias de esta casa. Los muros, los forjados, la orientación de la placa y las interferencias modifican los resultados: vuelve a hacer el recorrido en tu casa antes de elegir el emplazamiento definitivo de un sensor o de un router.
+
+<ZigbeeTesterCaseStudy lang="es" />
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
