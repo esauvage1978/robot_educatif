@@ -1335,7 +1335,7 @@ function autoAnswer30(entry, lang, ctx) {
 		en: `**Quick read:** ${symShort} **First step:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
 		de: `**Kurzdiagnose:** ${symShort} **Erster Schritt:** ${firstStep}${stacks ? ` (System: ${stacks}).` : '.'}`,
 		it: `**Diagnosi rapida:** ${symShort} **Primo passo:** ${firstStep}${stacks ? ` (ambiente: ${stacks}).` : '.'}`,
-		es: `**Diagnóstico rápido:** ${symShort} **Primer paso:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
+		es: `**Diagnóstico rápido:** ${symShort} **Primer paso:** ${firstStep}${stacks ? ` (entorno: ${stacks}).` : '.'}`,
 		nl: `**Snelle diagnose:** ${symShort} **Eerste stap:** ${firstStep}${stacks ? ` (omgeving: ${stacks}).` : '.'}`,
 	};
 	return templates[lang] ?? templates.en;

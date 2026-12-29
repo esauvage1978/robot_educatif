@@ -114,7 +114,7 @@ const howToSteps = (stepsSection?.steps ?? []).map((text, i) => ({
 	text,
 }));
 
-const dateLocale = errorPageDateLocale(pageLang === 'uk' || pageLang === 'ca' ? pageLang : pageLang);
+const dateLocale = errorPageDateLocale(pageLang);
 
 const jsonLd = {
 	'@context': 'https://schema.org',

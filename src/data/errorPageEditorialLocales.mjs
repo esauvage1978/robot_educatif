@@ -238,7 +238,6 @@ export function buildStepsIntroForLang(lang, ctx) {
 		it: `Prevedete circa ${time} e tenete a portata ${tools || 'gli strumenti indicati'}. Spuntate ogni passo; su Zigbee un’intervista interrotta crea dispositivi fantasma.`,
 		nl: `Reken op ${time} en zorg voor ${tools || 'het juiste gereedschap'}. Vink elke stap af; bij Zigbee levert een halve interview vaak dubbele apparaten op.`,
 	};
-	const line = lines[lang];
-	if (line == null) throw new Error(`buildStepsIntroForLang: langue non gérée « ${lang} »`);
+	const line = lines[lang] ?? lines.en;
 	return line;
 }
