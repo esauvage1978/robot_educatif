@@ -37,6 +37,12 @@ interface Props {
 	preferLocalImage?: boolean;
 	/** Ancre sur la fiche (ex. fiche-tale-bot-pro). */
 	anchorId?: string;
+	/** Marché affilié Amazon (sinon déduit de l’URL). */
+	affiliateMarket?: string;
+	/** Marché du relevé prix Creators (ex. NL → DE). */
+	priceLookupMarket?: string;
+	/** Date affichée quand le prix vient du catalogue statique. */
+	prixReleveLe?: string;
 }
 
 const {
@@ -63,6 +69,9 @@ const {
 	layout = 'row',
 	preferLocalImage = false,
 	anchorId = '',
+	affiliateMarket: propAffiliateMarket,
+	priceLookupMarket: propPriceLookupMarket,
+	prixReleveLe: propPrixReleveLe,
 } = Astro.props;
 
 const UI = {
@@ -206,13 +215,18 @@ const product = fromCatalog || {
 
 const locale = uiLocale(Astro.url.pathname, lang);
 const ui = UI[locale as keyof typeof UI] || UI.fr;
-const affiliateMarket = marketFromPathname(Astro.url.pathname);
-const priceCatalogMarket = priceMarket(affiliateMarket) || affiliateMarket;
+const affiliateMarket = propAffiliateMarket || marketFromPathname(Astro.url.pathname);
+const priceCatalogMarket =
+	priceMarket(propPriceLookupMarket || '') ||
+	priceMarket(affiliateMarket) ||
+	propPriceLookupMarket ||
+	affiliateMarket;
 const marketCfg = MARKET_CONFIG[affiliateMarket] || MARKET_CONFIG.fr;
+const priceCfg = MARKET_CONFIG[priceCatalogMarket as keyof typeof MARKET_CONFIG] || marketCfg;
 const finalAsin = String(asin || product.asin || '').trim();
 /** US card prices are injected on dist/en after live-import (massxf-safe). */
 const offer =
-	marketCfg.showPrices && affiliateMarket !== 'us' && finalAsin
+	priceCfg.showPrices !== false && finalAsin && (propPriceLookupMarket || affiliateMarket !== 'us')
 		? amazonOffer(priceCatalogMarket, finalAsin)
 		: null;
 const snap = finalAsin ? amazonSnapshot(priceCatalogMarket) : null;
@@ -259,7 +273,8 @@ const placeholderPrice = (value: string) =>
 	!value || /vérifier|voir prix|see today|to check|tagespreis|precio del día|prezzo del giorno|consultar el precio|consulter le prix/i.test(value);
 
 const explicitPrice = !placeholderPrice(propPriceRange || '') ? propPriceRange : '';
-const catalogPrice = affiliateMarket === 'fr' && !placeholderPrice(product.priceRange || '') ? product.priceRange : '';
+const catalogPrice =
+	!explicitPrice && !placeholderPrice(product.priceRange || '') ? product.priceRange : '';
 
 let priceMode: 'amount' | 'unavailable' | 'phrase' = 'phrase';
 let priceValue = ui.seePrice;
@@ -285,11 +300,12 @@ let checkedOn = (offer || unavailable) && snap?.releveAffichage
 		? `Price as of ${dateForChecked(snap.releveAffichage)}`
 		: ui.checked(dateForChecked(snap.releveAffichage))
 	: '';
-if (!checkedOn && priceMode === 'amount' && product.prixReleveLe) {
+const releveCatalog = propPrixReleveLe || product.prixReleveLe || '';
+if (!checkedOn && priceMode === 'amount' && releveCatalog) {
 	checkedOn =
 		affiliateMarket === 'us'
-			? `Price as of ${dateForChecked(product.prixReleveLe)}`
-			: ui.checked(dateForChecked(product.prixReleveLe));
+			? `Price as of ${dateForChecked(releveCatalog)}`
+			: ui.checked(dateForChecked(releveCatalog));
 }
 if (priceMode === 'amount' && !checkedOn) {
 	priceMode = 'phrase';

@@ -1,0 +1,72 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { resolveArticleOgImage } from '../../lib/articleOgImage.mjs';
+import { readAlsoCoverAlt } from '../../lib/rxmImageAlt.mjs';
+import { withImageVersion } from '../../lib/imageVersion';
+
+export interface HubCard {
+	href: string;
+	label: string;
+	desc?: string;
+	/** Force cover URL; otherwise resolved from href when withCovers. */
+	image?: string;
+}
+
+interface Props {
+	cards: HubCard[];
+	/** Article thumbnails from path (guides). */
+	withCovers?: boolean;
+	class?: string;
+}
+
+const { cards, withCovers = false, class: className = '' } = Astro.props;
+const FALLBACK = '/images/mascotte/b0t-idee.webp';
+
+function coverFor(href: string, image?: string) {
+	if (image) return image.startsWith('http') ? image : withBase(image);
+	const path = href.startsWith('http') ? href : href;
+	const img = resolveArticleOgImage({ pathname: path });
+	if (!img) return withBase(FALLBACK);
+	return img.startsWith('http') ? img : withImageVersion(withBase(img.split('?')[0]));
+}
+---
+
+{
+	cards.length > 0 && (
+		<div class:list={['ac-grid', 'dom-hub-card-grid', className]}>
+			{cards.map((card) => (
+				<a class:list={['ac', { 'ac--hub-text': !withCovers }]} href={withBase(card.href)}>
+					{withCovers && (
+						<div class="ac-cover">
+							<img
+								src={coverFor(card.href, card.image)}
+								alt={readAlsoCoverAlt(card.label)}
+								width="1200"
+								height="630"
+								loading="lazy"
+								decoding="async"
+								data-nozoom
+							/>
+						</div>
+					)}
+					<div class="ac-body">
+						<h3>{card.label}</h3>
+						{card.desc && <p>{card.desc}</p>}
+					</div>
+				</a>
+			))}
+		</div>
+	)
+}
+
+<style>
+	.dom-hub-card-grid {
+		margin-top: 1rem;
+	}
+	.dom-hub-card-grid :global(.ac--hub-text .ac-body) {
+		min-height: 5.5rem;
+	}
+	.dom-hub-card-grid :global(.ac--hub-text h3) {
+		font-size: 1.05rem;
+	}
+</style>

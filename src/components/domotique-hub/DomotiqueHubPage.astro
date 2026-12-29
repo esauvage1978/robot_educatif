@@ -1,8 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
 import DomotiqueHubLayout from '../../layouts/DomotiqueHubLayout.astro';
-import { buildDomotiqueHubPage } from '../../data/domotiqueHubs/buildDomotiqueHubGuide.mjs';
+import { buildDomotiqueHubPage, mergeDomotiqueHubGuides } from '../../data/domotiqueHubs/buildDomotiqueHubGuide.mjs';
 import { isDebuterGuideLoserContentId } from '../../lib/debuterGuideRedirectPaths.mjs';
+import { latestDomotiqueHubGuideCards } from '../../data/domotiqueHubs/collectionGuides.mjs';
 
 interface Props {
 	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -10,31 +11,24 @@ interface Props {
 
 const { lang } = Astro.props;
 
-let latestGuidesAppend = '';
-if (lang === 'fr') {
-	const posts = (await getCollection('domotique'))
-		.filter((post) => !isDebuterGuideLoserContentId(post.id))
-		.sort((a, b) => (a.data.priority ?? 99) - (b.data.priority ?? 99) || a.data.title.localeCompare(b.data.title, 'fr'));
-	const featured = posts.slice(0, 6);
-	if (featured.length) {
-		const lis = featured
-			.map((post) => {
-				const slug = post.id.replace(/\.mdx?$/, '');
-				const href = `/domotique/${slug}/`;
-				const desc = post.data.description ? `<p class="dom-hub-link-desc">${post.data.description}</p>` : '';
-				return `<li><a href="${href}">${post.data.title}</a>${desc}</li>`;
-			})
-			.join('');
-		latestGuidesAppend = `<h3 class="dom-hub-h3">Guides récemment mis en avant</h3><ul class="dom-hub-links">${lis}</ul>`;
-	}
-}
+const posts = (await getCollection('domotique')).filter((post) => !isDebuterGuideLoserContentId(post.id));
 
-const page = buildDomotiqueHubPage(lang, { latestGuidesAppend });
+const page = buildDomotiqueHubPage(lang);
+const occupied = new Set([
+	...page.extras.toolCards.map((c) => c.href),
+	...page.extras.rubricCards.map((c) => c.href),
+	...page.extras.guideCards.map((c) => c.href),
+]);
+/** Collection domotique = slugs FR ; titres traduits non disponibles dans le schéma — injection auto sur le hub FR uniquement. */
+const latestGuideCards =
+	lang === 'fr' ? latestDomotiqueHubGuideCards(posts, lang, occupied, 6) : [];
+const mergedGuideCards = mergeDomotiqueHubGuides(page.extras.guideCards, latestGuideCards, occupied);
+const extras = { ...page.extras, guideCards: mergedGuideCards };
 ---
 
 <DomotiqueHubLayout
 	guide={page.guide}
-	extras={page.extras}
+	extras={extras}
 	title={page.title}
 	description={page.description}
 	pubDate={page.pubDate}

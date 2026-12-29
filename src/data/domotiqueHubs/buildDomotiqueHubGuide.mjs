@@ -18,16 +18,17 @@ function toolPath(lang, key) {
 	return row[lang] || row.en || row.fr || '';
 }
 
-/** @param {Array<{href: string, label: string, desc?: string}>} items */
-function linkListHtml(items) {
-	const lis = items
-		.filter((i) => i.href)
-		.map((i) => {
-			const d = i.desc ? `<p class="dom-hub-link-desc">${i.desc}</p>` : '';
-			return `<li><a href="${i.href}">${i.label}</a>${d}</li>`;
-		})
-		.join('');
-	return `<ul class="dom-hub-links">${lis}</ul>`;
+/** @param {Array<{href: string, label: string, desc?: string, image?: string}>} items */
+function dedupeLinks(items) {
+	/** @type {Array<{href: string, label: string, desc?: string, image?: string}>} */
+	const out = [];
+	const seen = new Set();
+	for (const i of items) {
+		if (!i?.href || seen.has(i.href)) continue;
+		seen.add(i.href);
+		out.push(i);
+	}
+	return out;
 }
 
 /** @param {string} lang */
@@ -155,81 +156,123 @@ function toolsFor(lang) {
 		);
 	}
 
-	return linkListHtml(items);
+	return dedupeLinks(items);
 }
 
 /** @param {string} lang */
 function rubricsFor(lang) {
 	const rubPath = SECTION_INDEX_PATHS.rubrique[lang] || SECTION_INDEX_PATHS.rubrique.en;
 	const espPath = SECTION_INDEX_PATHS['esp32-projects'][lang] || SECTION_INDEX_PATHS['esp32-projects'].en;
-	const errPath = SECTION_INDEX_PATHS['code-error'][lang] || SECTION_INDEX_PATHS['code-error'].en;
-
 	const rubrics = {
 		fr: [
-			{ href: '/domotique/rubrique/debuter/', label: 'Débuter', desc: 'Protocoles, budget, premiers achats.' },
-			{ href: '/domotique/rubrique/home-assistant/', label: 'Home Assistant', desc: 'Installation, Zigbee, automatisations.' },
-			{ href: rubPath, label: 'Toutes les rubriques', desc: 'ESP32, guides d’achat, aspirateurs.' },
-			{ href: espPath, label: 'Projets ESP32', desc: 'ESPHome et intégration HA.' },
-			{ href: '/domotique/rubrique/robots-aspirateurs/', label: 'Robots aspirateurs', desc: 'Par budget et intégration HA.' },
-			{ href: errPath, label: 'Index codes erreur', desc: 'Accès rapide aux fiches symptôme.' },
+			{
+				href: '/domotique/rubrique/debuter/',
+				label: 'Débuter',
+				desc: 'Protocoles, budget et les premiers achats expliqués sans jargon.',
+			},
+			{
+				href: '/domotique/rubrique/home-assistant/',
+				label: 'Home Assistant',
+				desc: 'Installation, Zigbee et automatisations pour faire tourner votre box chez vous.',
+			},
+			{ href: rubPath, label: 'Toutes les rubriques', desc: 'ESP32, guides d’achat et robots aspirateurs en un seul endroit.' },
+			{ href: espPath, label: 'Projets ESP32', desc: 'Tutoriels ESPHome et branchement dans Home Assistant.' },
+			{
+				href: '/domotique/rubrique/robots-aspirateurs/',
+				label: 'Robots aspirateurs',
+				desc: 'Comparatifs par budget et compatibilité avec Home Assistant.',
+			},
 		],
 		en: [
-			{ href: '/en/smart-home/getting-started/', label: 'Getting started', desc: 'Protocols and a weekend plan.' },
-			{ href: '/en/smart-home/home-assistant/', label: 'Home Assistant', desc: 'Hub install and Zigbee.' },
-			{ href: rubPath, label: 'All topics', desc: 'Five editorial sections.' },
-			{ href: espPath, label: 'ESP32 projects', desc: 'ESPHome builds.' },
-			{ href: '/en/smart-home/buying-guides/', label: 'Buying guides', desc: 'Dongles, plugs, hubs.' },
-			{ href: errPath, label: 'Error index', desc: 'Quick access to fault sheets.' },
+			{
+				href: '/en/smart-home/getting-started/',
+				label: 'Getting started',
+				desc: 'Pick a protocol, plan a weekend install and avoid duplicate apps.',
+			},
+			{
+				href: '/en/smart-home/home-assistant/',
+				label: 'Home Assistant',
+				desc: 'Hub setup, Zigbee coordinators and automations that stay on your LAN.',
+			},
+			{ href: rubPath, label: 'All topics', desc: 'Browse every smart-home topic we publish.' },
+			{ href: espPath, label: 'ESP32 projects', desc: 'ESPHome builds wired into Home Assistant.' },
+			{ href: '/en/smart-home/buying-guides/', label: 'Buying guides', desc: 'Dongles, smart plugs and hubs compared.' },
 		],
 		de: [
-			{ href: '/de/smart-home/einstieg/', label: 'Einstieg', desc: 'Protokolle und Plan.' },
+			{
+				href: '/de/smart-home/einstieg/',
+				label: 'Einstieg',
+				desc: 'Protokolle wählen und einen realistischen Wochenend-Plan fahren.',
+			},
 			{
 				href: '/de/smart-home/home-assistant-raspberry-pi-5-installation/',
 				label: 'Home Assistant installieren',
-				desc: 'Pi 5 und Zigbee.',
+				desc: 'Schritt-für-Schritt auf dem Raspberry Pi 5 mit Zigbee.',
 			},
-			{ href: rubPath, label: 'Alle Themen', desc: 'Fünf Rubriken.' },
-			{ href: espPath, label: 'ESP32-Projekte', desc: 'ESPHome.' },
-			{ href: '/de/smart-home/bester-zigbee-stick-home-assistant/', label: 'Zigbee-Stick', desc: 'Vergleich der Sticks.' },
-			{ href: errPath, label: 'Fehler-Index', desc: 'Symptom-Fiches.' },
+			{ href: rubPath, label: 'Alle Themen', desc: 'Alle Smart-Home-Rubriken auf einen Blick.' },
+			{ href: espPath, label: 'ESP32-Projekte', desc: 'ESPHome-Sensoren und Aktoren einbinden.' },
+			{
+				href: '/de/smart-home/bester-zigbee-stick-home-assistant/',
+				label: 'Zigbee-Stick',
+				desc: 'Vergleich der USB-Koordinatoren für ZHA und Zigbee2MQTT.',
+			},
 		],
 		it: [
-			{ href: '/it/domotica/come-iniziare/', label: 'Principianti', desc: 'Protocolli e piano.' },
+			{
+				href: '/it/domotica/come-iniziare/',
+				label: 'Principianti',
+				desc: 'Protocollo, budget e un piano concreto per la prima stanza.',
+			},
 			{
 				href: '/it/domotica/installare-home-assistant-raspberry-pi-5/',
 				label: 'Installare Home Assistant',
-				desc: 'Su Raspberry Pi 5.',
+				desc: 'Guida sul Raspberry Pi 5 con coordinatore Zigbee.',
 			},
-			{ href: rubPath, label: 'Tutti i temi', desc: 'Cinque sezioni.' },
-			{ href: espPath, label: 'Progetti ESP32', desc: 'ESPHome.' },
-			{ href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/', label: 'Chiavetta Zigbee', desc: 'Confronto.' },
-			{ href: errPath, label: 'Indice errori', desc: 'Fiche rapide.' },
+			{ href: rubPath, label: 'Tutti i temi', desc: 'Tutte le rubriche domotica del sito.' },
+			{ href: espPath, label: 'Progetti ESP32', desc: 'Progetti ESPHome collegati a Home Assistant.' },
+			{
+				href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
+				label: 'Chiavetta Zigbee',
+				desc: 'Confronto tra stick USB per ZHA e Zigbee2MQTT.',
+			},
 		],
 		es: [
-			{ href: '/es/domotica/como-empezar/', label: 'Principiantes', desc: 'Protocolos y plan.' },
+			{
+				href: '/es/domotica/como-empezar/',
+				label: 'Principiantes',
+				desc: 'Protocolos, presupuesto y un plan de fin de semana realista.',
+			},
 			{
 				href: '/es/domotica/instalar-home-assistant-raspberry-pi-5/',
 				label: 'Instalar Home Assistant',
-				desc: 'En Raspberry Pi 5.',
+				desc: 'Instalación en Raspberry Pi 5 y dongle Zigbee.',
 			},
-			{ href: rubPath, label: 'Todos los temas', desc: 'Cinco secciones.' },
-			{ href: espPath, label: 'Proyectos ESP32', desc: 'ESPHome.' },
-			{ href: '/es/domotica/mejor-dongle-zigbee-home-assistant/', label: 'Dongle Zigbee', desc: 'Comparativa.' },
-			{ href: errPath, label: 'Índice de errores', desc: 'Fichas rápidas.' },
+			{ href: rubPath, label: 'Todos los temas', desc: 'Todas las rúbricas de domótica del sitio.' },
+			{ href: espPath, label: 'Proyectos ESP32', desc: 'Sensores ESPHome integrados en Home Assistant.' },
+			{
+				href: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
+				label: 'Dongle Zigbee',
+				desc: 'Comparativa de coordinadores USB.',
+			},
 		],
 		nl: [
-			{ href: rubPath, label: 'Thema’s', desc: 'Vijf secties smart home.' },
-			{ href: espPath, label: 'ESP32-projecten', desc: 'ESPHome-tutorials.' },
-			{ href: errPath, label: 'Foutcodes', desc: 'Snel naar storingsfiches.' },
-			{ href: '/en/smart-home/getting-started/', label: 'Getting started (EN)', desc: 'Uitgebreide startgids in het Engels.' },
+			{ href: rubPath, label: 'Thema’s', desc: 'Alle smart-home-onderwerpen op de site.' },
+			{ href: espPath, label: 'ESP32-projecten', desc: 'ESPHome-tutorials (Engels) met HA-koppeling.' },
+			{
+				href: '/en/smart-home/getting-started/',
+				label: 'Getting started (EN)',
+				desc: 'Uitgebreide startgids in het Engels voor type F-stekkers.',
+			},
 		],
 	};
 
-	return linkListHtml(rubrics[lang] || rubrics.en);
+	return dedupeLinks(rubrics[lang] || rubrics.en);
 }
 
+const PROTOCOL_COVER_NEUTRAL = '/images/blog-thumbnails/protocoles-domotique-zigbee-wifi-thread-matter.webp';
+
 /** @param {string} lang */
-function defaultGuidesFor(lang) {
+function staticGuideCardsFor(lang) {
 	/** @type {Record<string, Array<{title: string, sections: Array<{href: string, label: string}>}>>} */
 	const blocks = {
 		fr: [
@@ -394,12 +437,14 @@ function defaultGuidesFor(lang) {
 	};
 
 	const chosen = blocks[lang] || blocks.en;
-	return chosen
-		.map(
-			(b) =>
-				`<h3 class="dom-hub-h3">${b.title}</h3>${linkListHtml(b.sections.map((s) => ({ href: s.href, label: s.label })))}`,
-		)
-		.join('');
+	/** @type {Array<{href: string, label: string, desc?: string}>} */
+	const flat = [];
+	for (const block of chosen) {
+		for (const s of block.sections) {
+			flat.push({ href: s.href, label: s.label, desc: s.desc });
+		}
+	}
+	return dedupeLinks(flat);
 }
 
 function faqToGuide(faq) {
@@ -424,8 +469,8 @@ function readAlsoFor(lang) {
 			{
 				title: 'Protocoles 2027',
 				href: '/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/',
-				image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
-				text: 'Zigbee, Matter, Thread, Wi‑Fi.',
+				image: PROTOCOL_COVER_NEUTRAL,
+				text: 'Zigbee, Matter, Thread et Wi‑Fi : lequel choisir maintenant.',
 			},
 		],
 		en: [
@@ -444,8 +489,8 @@ function readAlsoFor(lang) {
 			{
 				title: 'Protocols 2027',
 				href: '/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/',
-				image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
-				text: 'Pick your radio.',
+				image: PROTOCOL_COVER_NEUTRAL,
+				text: 'Compare Zigbee, Matter, Thread and Wi‑Fi before you stock up.',
 			},
 		],
 	};
@@ -453,6 +498,7 @@ function readAlsoFor(lang) {
 	if (lang === 'de') {
 		return map.en.map((c) => ({
 			...c,
+			image: c.image?.includes('matter-thread-zigbee') ? PROTOCOL_COVER_NEUTRAL : c.image,
 			href: c.href
 				.replace('/en/smart-home/getting-started/', '/de/smart-home/einstieg/')
 				.replace('/en/smart-home/install-home-assistant-raspberry-pi-5/', '/de/smart-home/home-assistant-raspberry-pi-5-installation/')
@@ -463,6 +509,7 @@ function readAlsoFor(lang) {
 	if (lang === 'it') {
 		return map.en.map((c) => ({
 			...c,
+			image: c.image?.includes('matter-thread-zigbee') ? PROTOCOL_COVER_NEUTRAL : c.image,
 			href: c.href
 				.replace('/en/smart-home/getting-started/', '/it/domotica/come-iniziare/')
 				.replace('/en/smart-home/install-home-assistant-raspberry-pi-5/', '/it/domotica/installare-home-assistant-raspberry-pi-5/')
@@ -472,6 +519,7 @@ function readAlsoFor(lang) {
 	if (lang === 'es') {
 		return map.en.map((c) => ({
 			...c,
+			image: c.image?.includes('matter-thread-zigbee') ? PROTOCOL_COVER_NEUTRAL : c.image,
 			href: c.href
 				.replace('/en/smart-home/getting-started/', '/es/domotica/como-empezar/')
 				.replace('/en/smart-home/install-home-assistant-raspberry-pi-5/', '/es/domotica/instalar-home-assistant-raspberry-pi-5/')
@@ -481,11 +529,23 @@ function readAlsoFor(lang) {
 	return map.en;
 }
 
+/** Évite les doublons entre outils, rubriques et guides. */
+export function mergeDomotiqueHubGuides(staticGuides, latestGuides, occupiedHrefs) {
+	const seen = new Set(occupiedHrefs || []);
+	/** @type {Array<{href: string, label: string, desc?: string, image?: string}>} */
+	const out = [];
+	for (const c of [...staticGuides, ...latestGuides]) {
+		if (!c?.href || seen.has(c.href)) continue;
+		seen.add(c.href);
+		out.push(c);
+	}
+	return out;
+}
+
 /**
  * @param {string} lang
- * @param {{ latestGuidesAppend?: string }} [opts]
  */
-export function buildDomotiqueHubPage(lang, opts = {}) {
+export function buildDomotiqueHubPage(lang) {
 	const copy = copyFor(lang);
 	const articlePath = domotiqueHubPath(lang);
 	const market = marketFromPathname(articlePath);
@@ -530,20 +590,20 @@ export function buildDomotiqueHubPage(lang, opts = {}) {
 		hidePartnerShopsInPriceBlocks: true,
 	};
 
-	let guidesHtml = defaultGuidesFor(lang);
-	if (opts.latestGuidesAppend) {
-		guidesHtml += opts.latestGuidesAppend;
-	}
+	const toolCards = toolsFor(lang);
+	const rubricCards = rubricsFor(lang);
+	const occupied = new Set([...toolCards, ...rubricCards].map((c) => c.href));
+	const guideCards = staticGuideCardsFor(lang).filter((c) => !occupied.has(c.href));
 
 	const extras = {
 		methodologyTitle: copy.methodTitle,
 		methodologyHtml: copy.methodHtml,
 		toolsTitle: copy.toolsTitle,
-		toolsHtml: toolsFor(lang),
+		toolCards,
 		rubricsTitle: copy.rubricsTitle,
-		rubricsHtml: rubricsFor(lang),
+		rubricCards,
 		guidesTitle: copy.guidesTitle,
-		guidesHtml,
+		guideCards,
 		productCardsTitle: copy.productsTitle,
 		productCardIds: [...PRODUCT_IDS],
 		conclusionTitle: copy.conclusionTitle,

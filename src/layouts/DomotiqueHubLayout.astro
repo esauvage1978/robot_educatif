@@ -22,12 +22,16 @@ import ArticleEngagement from '../components/ArticleEngagement.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import GtReadAlsoRxm from '../components/guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../components/guide-rxm/RxmSectionTitle.astro';
 import ProductBox from '../components/ProductBox.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import GuideRxmPoints from '../components/guide-rxm/GuideRxmPoints.astro';
 import GuideRxmAnswer from '../components/guide-rxm/GuideRxmAnswer.astro';
+import DomotiqueHubCardGrid from '../components/domotique-hub/DomotiqueHubCardGrid.astro';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import type { DomotiqueHubExtras } from '../data/domotiqueHubs/types';
+import { domotiqueHubProductOverrides, domotiqueHubPriceMarket } from '../data/domotiqueHubs/productCopy.mjs';
+import { hubCatalogPrice } from '../data/domotiqueHubs/productPrices.mjs';
 import { withBase } from '../lib/siteUrl';
 
 interface Props {
@@ -89,6 +93,7 @@ const ogImage = guide.illustration.src;
 const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 const isFr = lang === 'fr';
 const aboutHref = isFr ? '/about/' : lang === 'de' ? '/de/ueber-uns/' : lang === 'it' ? '/it/chi-siamo/' : lang === 'es' ? '/es/quienes-somos/' : lang === 'nl' ? '/nl/over-ons/' : '/en/about/';
+const priceLookupMarket = domotiqueHubPriceMarket(lang, market);
 ---
 
 <html lang={htmlLang ?? lang}>
@@ -106,7 +111,7 @@ const aboutHref = isFr ? '/about/' : lang === 'de' ? '/de/ueber-uns/' : lang ===
 	</head>
 	<body class="rxm catalog-pilot rxm-gt guide-tpl-body article-refonte--on">
 		<Header />
-		<DomotiqueSubNav lang={lang === 'fr' ? undefined : lang} />
+		<DomotiqueSubNav lang={lang} />
 		<main class="guide-tpl dom-hub-tpl" data-guide-template="rxm-v1">
 			<div class="gt-wrap rxm-wrap">
 				<Breadcrumb items={guide.breadcrumb} ariaLabel={UI.crumbAria} />
@@ -158,38 +163,55 @@ const aboutHref = isFr ? '/about/' : lang === 'de' ? '/de/ueber-uns/' : lang ===
 							points={guide.points}
 						/>
 
-						<section id="dom-hub-tools" class="gt-prose prose rx-prose dom-hub-block" aria-labelledby="dom-hub-tools-title">
-							<h2 id="dom-hub-tools-title" class="gt-h2">{extras.toolsTitle}</h2>
-							<div set:html={extras.toolsHtml} />
-						</section>
-
-						<section class="gt-prose prose rx-prose dom-hub-block" aria-labelledby="dom-hub-rubrics-title">
-							<h2 id="dom-hub-rubrics-title" class="gt-h2">{extras.rubricsTitle}</h2>
-							<div set:html={extras.rubricsHtml} />
-						</section>
-
-						<section id="dom-hub-guides" class="gt-prose prose rx-prose dom-hub-block" aria-labelledby="dom-hub-guides-title">
-							<h2 id="dom-hub-guides-title" class="gt-h2">{extras.guidesTitle}</h2>
-							<div set:html={extras.guidesHtml} />
-						</section>
-
-						<section id="fiches-produits" class="dom-hub-cards" aria-labelledby="gt-cards-title">
-							<h2 id="gt-cards-title" class="gt-h2">{extras.productCardsTitle}</h2>
+						<section id="dom-hub-tools" class="dom-hub-block rxm-products" aria-labelledby="dom-hub-tools-title">
+							<RxmSectionTitle id="dom-hub-tools-title" title={extras.toolsTitle} icon="ti-tool" variant="y" />
 							<div class="rx">
-								{extras.productCardIds.map((pid) => (
-									<article class="cmp-c">
-										<ProductBox
-											id={pid}
-											productId={pid}
-											showProsCons={true}
-											lang={gscLocale}
-											layout="row"
-											preferLocalImage={true}
-											culturaUrl=""
-											partnerUrl=""
-										/>
-									</article>
-								))}
+								<DomotiqueHubCardGrid cards={extras.toolCards} />
+							</div>
+						</section>
+
+						<section class="dom-hub-block rxm-products" aria-labelledby="dom-hub-rubrics-title">
+							<RxmSectionTitle id="dom-hub-rubrics-title" title={extras.rubricsTitle} icon="ti-list" variant="y" />
+							<div class="rx">
+								<DomotiqueHubCardGrid cards={extras.rubricCards} />
+							</div>
+						</section>
+
+						<section id="dom-hub-guides" class="dom-hub-block rxm-products" aria-labelledby="dom-hub-guides-title">
+							<RxmSectionTitle id="dom-hub-guides-title" title={extras.guidesTitle} icon="ti-robot" variant="v" />
+							<div class="rx">
+								<DomotiqueHubCardGrid cards={extras.guideCards} withCovers={true} />
+							</div>
+						</section>
+
+						<section id="fiches-produits" class="dom-hub-cards rxm-products" aria-labelledby="gt-cards-title">
+							<RxmSectionTitle id="gt-cards-title" title={extras.productCardsTitle} icon="ti-cart" variant="v" />
+							<div class="rx rx-cq">
+								<div class="cmp rx-cmp5">
+									{extras.productCardIds.map((pid) => {
+										const copy = domotiqueHubProductOverrides(pid, lang);
+										const priced = hubCatalogPrice(pid, priceLookupMarket);
+										return (
+											<ProductBox
+												id={pid}
+												productId={pid}
+												showProsCons={true}
+												lang={gscLocale}
+												layout="stack"
+												preferLocalImage={true}
+												culturaUrl=""
+												partnerUrl=""
+												description={copy.description}
+												pros={copy.pros}
+												badge={copy.badge}
+												affiliateMarket={market}
+												priceLookupMarket={priceLookupMarket}
+												priceRange={priced?.label}
+												prixReleveLe={priced?.releveAffichage}
+											/>
+										);
+									})}
+								</div>
 							</div>
 						</section>
 
@@ -251,44 +273,6 @@ const aboutHref = isFr ? '/about/' : lang === 'de' ? '/de/ueber-uns/' : lang ===
 	}
 	.dom-hub-block {
 		margin: 2rem 0;
-	}
-	.dom-hub-tpl :global(.dom-hub-links) {
-		list-style: none;
-		margin: 0.75rem 0 0;
-		padding: 0;
-		display: grid;
-		gap: 0.65rem;
-	}
-	@media (min-width: 640px) {
-		.dom-hub-tpl :global(.dom-hub-links) {
-			grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-		}
-	}
-	.dom-hub-tpl :global(.dom-hub-links li) {
-		border: 1px solid var(--surface-border, #e2e8f0);
-		border-radius: 12px;
-		padding: 0.85rem 1rem;
-		background: var(--surface, #fff);
-	}
-	.dom-hub-tpl :global(.dom-hub-links a) {
-		font-weight: 700;
-		color: var(--accent, #0f766e);
-		text-decoration: none;
-	}
-	.dom-hub-tpl :global(.dom-hub-link-desc) {
-		margin: 0.35rem 0 0;
-		font-size: 0.92rem;
-		line-height: 1.45;
-		color: rgb(var(--gray-dark, 71 85 105));
-	}
-	.dom-hub-tpl :global(.dom-hub-h3) {
-		margin: 1.5rem 0 0.35rem;
-		font-size: 1.1rem;
-	}
-	.dom-hub-cards .rx {
-		display: flex;
-		flex-direction: column;
-		gap: 1.25rem;
 	}
 	.dom-hub-conclusion {
 		margin: 2rem 0;

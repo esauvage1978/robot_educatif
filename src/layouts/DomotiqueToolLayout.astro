@@ -231,7 +231,7 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 	</head>
 	<body class:list={['rxm', 'catalog-pilot', rxmGuideShell ? 'rxm-gt guide-tpl-body' : 'rxm-layout']}>
 		<Header />
-		{lang === 'fr' && <DomotiqueSubNav currentCategory="home-assistant" />}
+		<DomotiqueSubNav currentCategory="home-assistant" lang={formLang} />
 		{rxmGuideShell ? (
 			<main class="guide-tpl" data-guide-template="rxm-v1">
 				<div class="gt-wrap rxm-wrap">
