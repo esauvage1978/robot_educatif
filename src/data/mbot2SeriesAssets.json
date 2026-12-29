@@ -1,0 +1,328 @@
+{
+ "images": {
+  "hello-fr": [
+   1027,
+   522
+  ],
+  "hello-en": [
+   915,
+   522
+  ],
+  "hello-de": [
+   960,
+   522
+  ],
+  "hello-es": [
+   1010,
+   522
+  ],
+  "hello-it": [
+   954,
+   522
+  ],
+  "hello-nl": [
+   950,
+   522
+  ],
+  "buttons-fr": [
+   1362,
+   695
+  ],
+  "buttons-en": [
+   1317,
+   695
+  ],
+  "buttons-de": [
+   1310,
+   695
+  ],
+  "buttons-es": [
+   1383,
+   695
+  ],
+  "buttons-it": [
+   1371,
+   695
+  ],
+  "buttons-nl": [
+   1383,
+   695
+  ],
+  "joystick-fr": [
+   1077,
+   926
+  ],
+  "joystick-en": [
+   1080,
+   926
+  ],
+  "joystick-de": [
+   1080,
+   926
+  ],
+  "joystick-es": [
+   1085,
+   926
+  ],
+  "joystick-it": [
+   1081,
+   926
+  ],
+  "joystick-nl": [
+   1084,
+   926
+  ],
+  "distance-fr": [
+   1337,
+   652
+  ],
+  "distance-en": [
+   1207,
+   652
+  ],
+  "distance-de": [
+   1236,
+   567
+  ],
+  "distance-es": [
+   1350,
+   652
+  ],
+  "distance-it": [
+   1244,
+   652
+  ],
+  "distance-nl": [
+   1214,
+   652
+  ],
+  "dice-fr": [
+   1166,
+   945
+  ],
+  "dice-en": [
+   1076,
+   945
+  ],
+  "dice-de": [
+   1131,
+   945
+  ],
+  "dice-es": [
+   1168,
+   945
+  ],
+  "dice-it": [
+   1150,
+   945
+  ],
+  "dice-nl": [
+   1102,
+   945
+  ],
+  "light-fr": [
+   1198,
+   954
+  ],
+  "light-en": [
+   1127,
+   954
+  ],
+  "light-de": [
+   1217,
+   954
+  ],
+  "light-es": [
+   1201,
+   954
+  ],
+  "light-it": [
+   1196,
+   954
+  ],
+  "light-nl": [
+   1135,
+   954
+  ],
+  "tilt-fr": [
+   931,
+   952
+  ],
+  "tilt-en": [
+   913,
+   952
+  ],
+  "tilt-de": [
+   963,
+   952
+  ],
+  "tilt-es": [
+   983,
+   952
+  ],
+  "tilt-it": [
+   958,
+   952
+  ],
+  "tilt-nl": [
+   959,
+   952
+  ],
+  "melody-fr": [
+   1161,
+   926
+  ],
+  "melody-en": [
+   1108,
+   926
+  ],
+  "melody-de": [
+   1117,
+   926
+  ],
+  "melody-es": [
+   1197,
+   926
+  ],
+  "melody-it": [
+   1294,
+   926
+  ],
+  "melody-nl": [
+   1124,
+   926
+  ],
+  "square-fr": [
+   1329,
+   796
+  ],
+  "square-en": [
+   1398,
+   796
+  ],
+  "square-de": [
+   1451,
+   796
+  ],
+  "square-es": [
+   1205,
+   796
+  ],
+  "square-it": [
+   1376,
+   796
+  ],
+  "square-nl": [
+   1319,
+   796
+  ],
+  "line-fr": [
+   1355,
+   511
+  ],
+  "line-en": [
+   1334,
+   511
+  ],
+  "line-de": [
+   1380,
+   511
+  ],
+  "line-es": [
+   1357,
+   448
+  ],
+  "line-it": [
+   1432,
+   575
+  ],
+  "line-nl": [
+   1346,
+   511
+  ],
+  "ext-mbot2-shield-fr": [
+   476,
+   660
+  ],
+  "ext-mbot2-shield-en": [
+   476,
+   660
+  ],
+  "ext-mbot2-shield-de": [
+   476,
+   660
+  ],
+  "ext-mbot2-shield-es": [
+   476,
+   660
+  ],
+  "ext-mbot2-shield-it": [
+   476,
+   660
+  ],
+  "ext-mbot2-shield-nl": [
+   476,
+   660
+  ],
+  "ext-ultrasonic-sensor-2-fr": [
+   476,
+   660
+  ],
+  "ext-ultrasonic-sensor-2-en": [
+   476,
+   660
+  ],
+  "ext-ultrasonic-sensor-2-de": [
+   476,
+   660
+  ],
+  "ext-ultrasonic-sensor-2-es": [
+   476,
+   660
+  ],
+  "ext-ultrasonic-sensor-2-it": [
+   476,
+   660
+  ],
+  "ext-ultrasonic-sensor-2-nl": [
+   476,
+   660
+  ],
+  "ext-quad-rgb-sensor-fr": [
+   476,
+   660
+  ],
+  "ext-quad-rgb-sensor-en": [
+   476,
+   660
+  ],
+  "ext-quad-rgb-sensor-de": [
+   476,
+   660
+  ],
+  "ext-quad-rgb-sensor-es": [
+   476,
+   660
+  ],
+  "ext-quad-rgb-sensor-it": [
+   476,
+   660
+  ],
+  "ext-quad-rgb-sensor-nl": [
+   476,
+   660
+  ]
+ },
+ "python": {
+  "hello": "import event, time, cyberpi\n\n@event.start\ndef on_start():\n    cyberpi.console.clear()\n    cyberpi.console.print(\"Hello\")\n    cyberpi.audio.play_until('hi')\n    cyberpi.led.on(0, 255, 0, \"all\")\n    time.sleep(2)\n    cyberpi.led.on(0, 0, 0, \"all\")\n",
+  "buttons": "import event, time, cyberpi\nimport time\n\n@event.is_press('a')\ndef is_btn_press():\n    cyberpi.console.clear()\n    cyberpi.console.print(\"A\")\n    cyberpi.led.on(0, 255, 0, \"all\")\n    time.sleep(1)\n    cyberpi.console.clear()\n    cyberpi.led.off(\"all\")\n\n@event.is_press('b')\ndef is_btn_press1():\n    cyberpi.console.clear()\n    cyberpi.console.print(\"B\")\n    cyberpi.led.on(255, 0, 0, \"all\")\n    time.sleep(1)\n    cyberpi.console.clear()\n    cyberpi.led.off(\"all\")\n",
+  "joystick": "import event, time, cyberpi, mbot2\n\n@event.start\ndef on_start():\n    while True:\n      if cyberpi.controller.is_press('up'):\n        cyberpi.led.on(0, 255, 0, \"all\")\n        mbot2.straight(15)\n\n      if cyberpi.controller.is_press('down'):\n        cyberpi.led.on(255, 153, 0, \"all\")\n        mbot2.straight(-15)\n\n      if cyberpi.controller.is_press('left'):\n        cyberpi.led.on(255, 255, 0, \"all\")\n        mbot2.turn(-90)\n\n      if cyberpi.controller.is_press('right'):\n        cyberpi.led.on(153, 0, 255, \"all\")\n        mbot2.turn(90)\n",
+  "distance": "import event, time, cyberpi, mbuild\nimport time\n\n@event.start\ndef on_start():\n    while True:\n      cyberpi.console.clear()\n      cyberpi.console.println(\"cm\")\n      cyberpi.console.print(mbuild.ultrasonic2.get(1))\n      time.sleep(0.5)\n",
+  "dice": "import event, time, cyberpi, random\n# initialize variables\nn = 0\n\n@event.start\ndef on_start():\n    global n\n    cyberpi.console.clear()\n    cyberpi.console.print(\"1-6\")\n    while True:\n      while not cyberpi.is_shake():\n        # DO SOMETHING\n        pass\n\n      n = random.randint(1, 6)\n      cyberpi.console.clear()\n      cyberpi.console.print(n)\n      cyberpi.led.on(0, 255, 0, \"all\")\n      time.sleep(1)\n      cyberpi.led.on(0, 0, 0, \"all\")\n      while not not cyberpi.is_shake():\n        # DO SOMETHING\n        pass\n",
+  "light": "import event, time, cyberpi\nimport time\n\n@event.start\ndef on_start():\n    while True:\n      cyberpi.console.clear()\n      cyberpi.console.print(cyberpi.get_bri())\n      if cyberpi.get_bri() < 20:\n        cyberpi.led.on(255, 255, 255, \"all\")\n\n      else:\n        cyberpi.led.off(\"all\")\n\n      time.sleep(0.5)\n",
+  "tilt": "import event, time, cyberpi\nimport time\n\n@event.start\ndef on_start():\n    while True:\n      if cyberpi.is_tiltforward():\n        cyberpi.led.on(0, 0, 255, \"all\")\n\n      else:\n          if cyberpi.is_tiltback():\n            cyberpi.led.on(255, 255, 0, \"all\")\n\n          else:\n              if cyberpi.is_tiltleft():\n                cyberpi.led.on(0, 255, 0, \"all\")\n\n              else:\n                  if cyberpi.is_tiltright():\n                    cyberpi.led.on(255, 0, 0, \"all\")\n\n                  else:\n                      cyberpi.led.off(\"all\")\n\n      time.sleep(0.1)\n",
+  "melody": "import event, time, cyberpi\n\n@event.start\ndef on_start():\n    cyberpi.led.on(153, 0, 255, \"all\")\n    cyberpi.audio.play_music(60, 0.5)\n    cyberpi.audio.play_music(62, 0.5)\n    cyberpi.audio.play_music(64, 0.5)\n    cyberpi.audio.play_music(65, 0.5)\n    cyberpi.audio.play_music(67, 1)\n    cyberpi.led.play('rainbow')\n    cyberpi.led.off(\"all\")\n",
+  "square": "import event, time, cyberpi, mbot2\n\n@event.is_press('a')\ndef is_btn_press():\n    for count in range(4):\n      mbot2.straight(20)\n      mbot2.turn(90)\n",
+  "line": "import event, time, cyberpi, mbuild\nimport time\n\n@event.start\ndef on_start():\n    while True:\n      cyberpi.console.clear()\n      cyberpi.console.print(mbuild.quad_rgb_sensor.get_line_sta(\"all\", 1))\n      if (mbuild.quad_rgb_sensor.is_line(\"L1\",1)) and (mbuild.quad_rgb_sensor.is_line(\"R1\",1)):\n        cyberpi.led.on(0, 255, 0, \"all\")\n\n      else:\n        cyberpi.led.on(255, 0, 0, \"all\")\n\n      time.sleep(0.5)\n"
+ }
+}

@@ -117,6 +117,8 @@ Der Preis ändert sich je nach Angeboten und Sets: prüfe vor der Bestellung die
 
 *Affiliate-Links: Die Seite erhält eine kleine Provision, wenn du über diese Links kaufst, ohne Mehrkosten für dich. Prüfe vor der Bestellung, ob das Angebot die CyberPi-Platine allein ist oder ein Set mit mBot2.*
 
+Für den Einstieg mit Blöcken gibt es unsere [mBot2-Programme für Einsteiger](/de/mbot2-programme-mblock/).
+
 ## Tutorial: eine Nachricht anzeigen und auf Taste A reagieren (Python)
 
 Dieses kleine Programm zeigt einen Text auf dem Display an und schaltet dann, jedes Mal wenn du Taste A drückst, das Licht auf Grün, spielt einen Ton und zeigt „Super!“ an.

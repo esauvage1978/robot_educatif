@@ -206,7 +206,7 @@ Einige Links auf dieser Seite sind Partnerlinks. Prüfen Sie den aktuellen Preis
 
 <h2 id="gemeinsam">2. Gemeinsamkeiten</h2>
 
-- **Dieselbe Software**: mBlock, nah an Scratch, mit vielen Anleitungen. Installation: [mBlock 5 unter Windows installieren](/de/mblock-5-installieren-windows/).
+- **Dieselbe Software**: mBlock, nah an Scratch, mit vielen Anleitungen. Installation: [mBlock 5 unter Windows installieren](/de/mblock-5-installieren-windows/). Beispiele in Blöcken findest du in den [mBot2-Programmen für Einsteiger](/de/mbot2-programme-mblock/).
 - **Dieselbe Lernidee**: Chassis bauen, Sensoren anschließen, dann Parcours und Hindernisse meistern.
 - **Dasselbe Marken-Ökosystem**, aber Zubehör ist zwischen den Generationen **nicht immer kompatibel**.
 

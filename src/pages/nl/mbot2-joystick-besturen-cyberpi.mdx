@@ -1,0 +1,52 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "mBot2-joystick: de robot besturen met de CyberPi"
+description: "Bestuur de robot met de joystick van de mBot2: vier richtingen, stappen van 15 cm en bochten van 90°. Met mBlock-blokken, downloadbestand en Python."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+De joystick van de mBot2 werkt hier als bediening op de robot zelf. Elke duw geeft één vaste beweging en verandert de kleur van de leds. Zet de robot op de vloer met ruimte eromheen.
+
+<Mbot2Series part="answer" text="Een lus houdt de joystick van de CyberPi in de gaten. Omhoog of omlaag rijdt de mBot2 15 cm vooruit of achteruit. Links of rechts draait hij 90°." />
+
+## Wat je leert
+
+Vier als-voorwaarden staan onder elkaar in een eindeloze lus. Elke voorwaarde wordt op haar beurt gecontroleerd, los van de andere.
+
+## Het programma bouwen
+
+Zet mBlock klaar volgens [de gemeenschappelijke stappen](/nl/mbot2-programmas-mblock/) en voeg de extensie met de rijblokken toe.
+
+<Mbot2Series part="extension" />
+
+1. Zet `herhaal` onder `wanneer CyberPi opstart`.
+2. Plaats in de lus `als … dan` met de voorwaarde `joystick [gepulld↑] ?`. Zet daarin `LED [alle] toont [groen]` en `[ga vooruit] [15] [Cm] tot einde`.
+3. Doe eronder hetzelfde met `joystick [gepulld↓] ?`, oranje en `[beweegt achteruit] [15] [Cm] tot einde`.
+4. Gebruik voor `joystick [gepulld←] ?` geel en `[Draai naar links] [90] ° tot einde`.
+5. Gebruik voor `joystick [gepulld→] ?` paars en `[draai naar rechts] [90] ° tot einde`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+Met een negatieve afstand rijdt de robot achteruit. `mbot2.turn(-90)` draait naar links en `mbot2.turn(90)` naar rechts.
+
+## Instellingen en fouten
+
+- Tijdens het rijden negeert de robot de joystick. Volgens Makeblock wacht het volgende blok tot de beweging klaar is, dus pas daarna wordt de joystick opnieuw gelezen.
+- Eén richting reageert nooit: dat als-blok zit waarschijnlijk in een ander blok of onder de lus.
+- De leds houden de laatste kleur, omdat geen enkel blok ze uitzet.
+
+## Varianten
+
+- Verklein naar 5 cm en 45° voor krappe ruimtes.
+- Voeg een vijfde als-blok toe voor een druk op het midden van de joystick, met `schakel LED [alle] uit`.
+
+<Mbot2Series part="end" />

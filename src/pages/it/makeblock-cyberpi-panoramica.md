@@ -117,6 +117,8 @@ Il prezzo cambia secondo offerte e kit: consulta [CyberPi su Amazon](/go/az-it-6
 
 *Link di affiliazione: il sito riceve una piccola commissione se acquisti tramite questi link, senza costi aggiuntivi per te. Verifica se l’annuncio è la scheda sola o un kit con mBot2.*
 
+Per iniziare con i blocchi, prova i nostri [programmi mBot2 per principianti](/it/programmi-mbot2-mblock/).
+
 ## Tutorial: mostrare un messaggio e reagire al pulsante A in Python
 
 Questo piccolo programma mostra un testo sullo schermo, poi, ogni volta che premi il pulsante A, accende la luce in verde, riproduce un suono e mostra «Bravo!».

@@ -1,0 +1,69 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Programas mBot2: 10 ejemplos en mBlock para empezar"
+description: "Diez programas mBot2 para principiantes en mBlock, del primer mensaje en pantalla al sensor de línea. Cada uno incluye el archivo y el código Python."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+¿Buscas un programa mBot2 para reproducir? Empieza por el primero de la lista o ve directo al sensor que te interese. Todos usan solo el kit mBot2 estándar.
+
+<Mbot2Series part="answer" text="Un programa mBot2 se crea en mBlock 5 con el dispositivo CyberPi. Esta serie reúne diez programas para principiantes, cada uno con un concepto, el archivo .mblock y el código Python." />
+
+<Mbot2Series part="list" />
+
+## Preparar mBlock antes del primer programa
+
+Estos pasos sirven para toda la serie.
+
+1. Abre mBlock 5, instalado o en la web ide.mblock.cc. Si dudas, consulta [qué software mBlock elegir](/es/software-mblock-cual-elegir/).
+2. Conecta la CyberPi al ordenador con un cable USB-C de datos y enciende el robot.
+3. En la pestaña `Dispositivos`, añade el dispositivo CyberPi si no aparece.
+4. Inicia la conexión por cable, con el botón `Serie` en la versión web, y elige el puerto propuesto.
+5. En `Cambiar modo`, selecciona `Cargar`. El programa se guarda en la placa y sigue funcionando sin cable. El modo `En vivo`, en cambio, exige mantener la conexión.
+6. Envía el programa a la placa con el botón que aparece tras conectar.
+
+La interfaz se explica en [los primeros pasos con mBlock 5](/es/primeros-pasos-mblock-5/).
+
+### Añadir una extensión
+
+Los bloques de pantalla y LED vienen con la CyberPi. Para los motores y los sensores externos, pulsa `extension` debajo de las categorías y añade la extensión que indica el tutorial. Una vez añadida, su tarjeta muestra `Borrar`.
+
+### Abrir un archivo .mblock
+
+Descarga el archivo del tutorial y elige `Archivo` y después `Importar desde tu ordenador`. El proyecto se abre con el dispositivo y las extensiones necesarias.
+
+## Leer el código Python
+
+Cada tutorial muestra el Python que mBlock genera a partir de los bloques. No lo necesitas para seguir la serie. Sirve para ver cómo se escribe en texto un bucle o una condición. Se han quitado las dos líneas de comentario iniciales.
+
+Los programas se montaron en mBlock 5 y no se han probado en un robot real. Toma los umbrales y las distancias como valores iniciales que ajustar en casa.
+
+## Si no pasa nada
+
+- La placa no aparece: prueba otro cable USB, porque algunos solo cargan. Para la conexión inalámbrica, mira [la solución de problemas Bluetooth en mBlock](/es/mblock-bluetooth-solucion/).
+- Falta un bloque: comprueba que la CyberPi está seleccionada y la extensión añadida.
+- El robot no arranca solo: algunos programas esperan al botón A.
+
+Para conocer la placa, lee [el resumen de la CyberPi](/es/makeblock-cyberpi-resumen/).
+
+<Mbot2Series part="end" />
+
+## FAQ
+
+### ¿Funcionan estos programas en el primer mBot?
+
+No. El mBot original usa la placa mCore, con bloques distintos. Las diferencias están en [mBot frente a mBot2](/es/mbot-vs-mbot2/).
+
+### ¿Hay que seguir los tutoriales en orden?
+
+Es lo recomendable porque los conceptos se encadenan, aunque cada tutorial se puede usar por separado.
+
+### ¿Sirve una CyberPi sola?
+
+Los proyectos que solo usan pantalla, LED, sonido y sensores integrados valen para una CyberPi. El movimiento y los sensores externos requieren el robot o el módulo correspondiente.

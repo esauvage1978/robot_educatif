@@ -1,0 +1,56 @@
+---
+title: "Capteur Quad RGB du mBot2 : lire la ligne à l'écran"
+description: "Lisez le capteur Quad RGB du mBot2 dans mBlock : état de la ligne de 0 à 15 à l'écran et LED vertes quand les deux sondes centrales voient la ligne."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Avant de programmer un suiveur de ligne, mieux vaut observer ce que voit le capteur Quad RGB du mBot2. Ici le robot ne roule pas : vous le déplacez à la main au-dessus d'une ligne sombre sur fond clair.
+
+<Mbot2Series part="answer" text="L'écran affiche l'état de ligne du capteur Quad RGB, un nombre de 0 à 15. Les LED sont vertes si les sondes L1 et R1 détectent toutes les deux la ligne, rouges sinon." />
+
+## La notion apprise
+
+L'opérateur « et » n'est vrai que si ses deux conditions le sont. Le nombre affiché résume l'état des quatre sondes : chacune a deux états, ce qui donne 16 combinaisons.
+
+## Construire le programme
+
+Préparez le projet selon [les indications de la série](/programmes-mbot2-mblock/) et ajoutez l'extension du capteur.
+
+<Mbot2Series part="extension" />
+
+1. Sous `lorsque CyberPi démarre`, ouvrez `pour toujours` avec `effacer l'écran`.
+2. Ajoutez `afficher le texte` contenant `capteur quad RGB [1] statut [ligne] (0~15)`.
+3. Insérez un `si … alors` avec `sinon`. Placez `et` dans la condition.
+4. À gauche, mettez `capteur quad RGB [1] sonde [(3) L1] détecte [ligne] ?`. À droite, le même bloc réglé sur (2) R1.
+5. Mettez `mettre la LED [tous] en [vert]` dans la première branche et la même chose en rouge dans `sinon`.
+6. Terminez la boucle par `attendre [0.5] secs`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`get_line_sta("all", 1)` lit l'état global. `is_line("L1",1)` répond vrai ou faux pour une seule sonde.
+
+## Réglages et erreurs
+
+- Makeblock recommande d'étalonner le capteur avant de détecter une ligne. Posez les sondes sur le fond, appuyez deux fois sur le bouton du capteur, puis balayez la ligne et le fond jusqu'à l'arrêt du clignotement. Un clignotement lent signale un échec.
+- La distance de détection indiquée est de 5 à 15 mm.
+- Notez vous-même les nombres obtenus à gauche, au centre et à droite de la ligne. Ils vous serviront pour un futur suiveur.
+
+## Variantes
+
+- Remplacez `et` par l'opérateur « ou » : le vert s'allume dès qu'une des deux sondes voit la ligne.
+- Testez les sondes extérieures L2 et R2 pour voir la différence.
+
+<Mbot2Series part="end" />

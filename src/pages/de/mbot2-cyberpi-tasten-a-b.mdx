@@ -1,0 +1,47 @@
+---
+layout: ../../layouts/DePost.astro
+title: "CyberPi-Tasten A und B: ein mBot2-Programm"
+description: "Programmiere die Tasten A und B der CyberPi am mBot2: Jede zeigt ihren Buchstaben und eine Farbe für eine Sekunde. Mit mBlock-Datei und Python-Code."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Die Tasten A und B der CyberPi lösen hier jeweils eine eigene Reaktion aus. Solange niemand drückt, wartet das Programm.
+
+<Mbot2Series part="answer" text="Taste A zeigt A und lässt die LEDs grün leuchten, Taste B zeigt B in Rot. Nach einer Sekunde sind Bildschirm und LEDs wieder aus." />
+
+## Was du lernst
+
+Ein Ereignis ist ein Anstoß von außen, der ein Skript startet. In einem Projekt können zwei unabhängige Skripte mit eigenem Auslöser nebeneinander liegen.
+
+## Das Programm bauen
+
+Verbindung und Modus `Hochladen` erklärt [der Leitfaden der Reihe](/de/mbot2-programme-mblock/).
+
+1. Nimm `wenn Taste [A] gedrückt` und hänge `Bildschirminhalt löschen`, `schreibe [A]` und `LED [alle] zeigt [Grün]` an.
+2. Ergänze `warte [1] Sekunde(n)`, noch einmal `Bildschirminhalt löschen` und zum Schluss `LED ausschalten [alle]`.
+3. Dupliziere das Skript per Rechtsklick auf den obersten Block.
+4. Stelle in der Kopie Taste B ein, ändere den Text in B und die Farbe in Rot.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock legt pro Taste eine Funktion an. Die zweite heißt `is_btn_press1`, damit sich die Namen unterscheiden. Das doppelte `import time` stammt aus der automatischen Erzeugung und stört nicht.
+
+## Einstellungen und Fehler
+
+- Beide Skripte reagieren auf A: Die Kopie hat die alte Einstellung behalten. Ändere den Buchstaben im obersten Block.
+- Drückst du B, während A noch läuft, kann das Ende des ersten Skripts die Anzeige des zweiten löschen. Warte zwischen zwei Tastendrücken eine Sekunde.
+
+## Varianten
+
+- Setze statt der Wartezeit in jedes Skript einen anderen Ton.
+- Verlängere die Wartezeit bei B auf 3 Sekunden und vergleiche.
+
+<Mbot2Series part="end" />

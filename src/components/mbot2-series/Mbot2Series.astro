@@ -1,0 +1,226 @@
+---
+/**
+ * Blocs communs de la série mBot2. La page courante est déduite de l'URL ;
+ * ordre, liens, fichiers et libellés viennent de src/data/mbot2Series.mjs.
+ */
+import { Code } from 'astro:components';
+import ArticleFigure from '../article/ArticleFigure.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import ProductBox from '../ProductBox.astro';
+import ProductBoxGrid from '../ProductBoxGrid.astro';
+import { withBase } from '../../lib/siteUrl';
+import assets from '../../data/mbot2SeriesAssets.json';
+import {
+	MBOT2_SERIES_PROGRAMS,
+	MBOT2_SERIES_UI,
+	findMbot2SeriesPage,
+	mbot2HubPath,
+	mbot2ProgramFile,
+	mbot2ProgramFileHref,
+	mbot2ProgramPath,
+} from '../../data/mbot2Series.mjs';
+
+type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
+type Program = {
+	id: string;
+	extension?: { key: string; name: string };
+	pages: Record<Lang, { slug: string; title: string; summary: string }>;
+};
+
+interface Props {
+	part: 'answer' | 'list' | 'shot' | 'extension' | 'files' | 'end';
+	/** Texte du bloc réponse (part="answer"). */
+	text?: string;
+}
+
+const { part, text = '' } = Astro.props;
+const page = findMbot2SeriesPage(Astro.url.pathname);
+if (!page) throw new Error(`Mbot2Series : page absente de mbot2Series.mjs (${Astro.url.pathname})`);
+
+const lang = page.lang as Lang;
+const programs = MBOT2_SERIES_PROGRAMS as Program[];
+const ui = (MBOT2_SERIES_UI as Record<Lang, Record<string, string>>)[lang];
+const program = programs[page.index] as Program | undefined;
+const prev = page.index > 0 ? programs[page.index - 1] : undefined;
+const next = program ? programs[page.index + 1] : undefined;
+const hubHref = withBase(mbot2HubPath(lang));
+const hrefOf = (p: Program) => withBase(mbot2ProgramPath(p, lang));
+const fill = (s: string, v: string) => s.replace('%s', v);
+const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+if (['shot', 'extension', 'files'].includes(part) && !program) throw new Error(`Mbot2Series : "${part}" réservé aux tutoriels`);
+if (part === 'answer' && !text) throw new Error('Mbot2Series : texte du bloc réponse manquant');
+
+const images = assets.images as Record<string, number[]>;
+const shotKey = part === 'extension' ? `ext-${program?.extension?.key}-${lang}` : `${program?.id}-${lang}`;
+const shot = images[shotKey];
+if ((part === 'shot' || part === 'extension') && !shot) throw new Error(`Mbot2Series : capture manquante (${shotKey})`);
+const shotSubject = part === 'extension' ? (program?.extension?.name ?? '') : (program?.pages[lang].title ?? '');
+---
+
+{part === 'answer' && (
+	<GuideRxmAnswer
+		title={ui.answer}
+		titleId="cat-answer-title"
+		html={escapeHtml(text)}
+		ctaLabel={program ? ui.ctaFile : ui.ctaList}
+		ctaHref={program ? '#mbot2-files' : '#mbot2-list'}
+	/>
+)}
+
+{part === 'list' && (
+	<section class="mbot2-series" id="mbot2-list" aria-labelledby="mbot2-list-title">
+		<RxmSectionTitle id="mbot2-list-title" title={ui.listTitle} icon="ti-list" />
+		<ol class="mbot2-series__list">
+			{programs.map((p) => (
+				<li>
+					<a href={hrefOf(p)}>{p.pages[lang].title}</a>
+					<span>{p.pages[lang].summary}</span>
+				</li>
+			))}
+		</ol>
+	</section>
+)}
+
+{(part === 'shot' || part === 'extension') && (
+	<ArticleFigure
+		src={`/images/blog/mbot2-series/${shotKey}.webp`}
+		width={shot[0]}
+		height={shot[1]}
+		maxWidth={part === 'extension' ? 320 : undefined}
+		alt={fill(part === 'extension' ? ui.extAlt : ui.shotAlt, shotSubject)}
+		caption={fill(part === 'extension' ? ui.extCap : ui.shotCap, shotSubject)}
+	/>
+)}
+
+{part === 'files' && program && (
+	<section class="mbot2-series" id="mbot2-files" aria-labelledby="mbot2-files-title">
+		<RxmSectionTitle id="mbot2-files-title" title={ui.fileTitle} icon="ti-code" />
+		<div class="mbot2-series__file" data-pagefind-ignore="all">
+			<a class="mbot2-series__download" href={withBase(mbot2ProgramFileHref(program))} download>↓ {mbot2ProgramFile(program)}</a>
+			<p>{ui.fileHint}</p>
+		</div>
+		<Code code={(assets.python as Record<string, string>)[program.id]} lang="python" />
+	</section>
+)}
+
+{part === 'end' && (
+	<>
+		<section class="gt-products mbot2-series" aria-labelledby="gt-products-title">
+			<RxmSectionTitle id="gt-products-title" title={ui.product} icon="ti-robot" />
+			<ProductBoxGrid lang={lang} count={1} skipBuySeparately>
+				<ProductBox layout="pick" preferLocalImage productId="mbot2" />
+			</ProductBoxGrid>
+		</section>
+		{program && (
+			<nav class="mbot2-series mbot2-series__nav" aria-label={ui.navAria}>
+				<p class="mbot2-series__hub">
+					<span>{ui.step.replace('%n', String(page.index + 1)).replace('%t', String(programs.length))}</span>
+					<a href={hubHref}>{ui.all}</a>
+				</p>
+				<div class="mbot2-series__steps">
+					{prev && (
+						<a class="mbot2-series__step" href={hrefOf(prev)} rel="prev">
+							<span>← {ui.prev}</span>
+							{prev.pages[lang].title}
+						</a>
+					)}
+					{next && (
+						<a class="mbot2-series__step mbot2-series__step--next" href={hrefOf(next)} rel="next">
+							<span>{ui.next} →</span>
+							{next.pages[lang].title}
+						</a>
+					)}
+				</div>
+			</nav>
+		)}
+	</>
+)}
+
+<style>
+	.mbot2-series {
+		scroll-margin-top: 90px;
+		margin-bottom: 2rem;
+	}
+	.mbot2-series__list {
+		display: grid;
+		gap: 0.75rem;
+		max-width: 760px;
+	}
+	.mbot2-series__list a {
+		font-weight: 700;
+	}
+	.mbot2-series__list span {
+		display: block;
+		font-size: 0.95rem;
+		line-height: 1.5;
+		color: #5b6b82;
+	}
+	.mbot2-series__file {
+		max-width: 760px;
+		margin: 0 0 1.25rem;
+		padding: 1rem 1.15rem;
+		border: 1px solid #e2e8f0;
+		border-radius: 14px;
+		background: #f8fafc;
+	}
+	.mbot2-series__download {
+		display: inline-block;
+		padding: 0.6rem 1.1rem;
+		border-radius: 999px;
+		background: #0f766e;
+		color: #fff !important;
+		font-weight: 700;
+		text-decoration: none;
+		overflow-wrap: anywhere;
+	}
+	.mbot2-series__file p {
+		margin: 0.6rem 0 0;
+	}
+	.mbot2-series__nav {
+		max-width: 760px;
+	}
+	.mbot2-series__hub {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 0.5rem 1rem;
+		margin: 0 0 0.75rem;
+		font-weight: 700;
+	}
+	.mbot2-series__steps {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.75rem;
+	}
+	.mbot2-series__step {
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+		padding: 0.85rem 1rem;
+		border: 1px solid #cbd5e1;
+		border-radius: 12px;
+		background: #f8fafc;
+		font-weight: 700;
+		line-height: 1.35;
+		text-decoration: none;
+	}
+	.mbot2-series__step span {
+		font-size: 0.82rem;
+		font-weight: 600;
+		color: #5b6b82;
+	}
+	.mbot2-series__step--next {
+		grid-column: 2;
+		text-align: right;
+	}
+	@media (max-width: 600px) {
+		.mbot2-series__steps {
+			grid-template-columns: 1fr;
+		}
+		.mbot2-series__step--next {
+			grid-column: 1;
+		}
+	}
+</style>

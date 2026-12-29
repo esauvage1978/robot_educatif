@@ -1,0 +1,51 @@
+---
+layout: ../../layouts/ItPost.astro
+title: "Joystick mBot2: guidare il robot con la CyberPi"
+description: "Usa il joystick dell'mBot2 per guidare il robot: quattro direzioni, passi da 15 cm e rotazioni di 90°. Blocchi mBlock, file da scaricare e Python."
+pubDate: "2026-12-29"
+updated: "29 dicembre 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Il joystick dell'mBot2 fa da comando montato sul robot. Ogni spinta produce un movimento di lunghezza fissa e cambia il colore dei LED. Metti il robot a terra con spazio intorno.
+
+<Mbot2Series part="answer" text="Un ciclo controlla il joystick della CyberPi. Su o giù l'mBot2 avanza o indietreggia di 15 cm. A sinistra o a destra ruota di 90°." />
+
+## Cosa si impara
+
+Quattro condizioni «se» si susseguono in un ciclo infinito. Ognuna viene verificata a turno, indipendentemente dalle altre.
+
+## Costruire il programma
+
+Prepara mBlock con [i passaggi comuni](/it/programmi-mbot2-mblock/) e aggiungi l'estensione che fornisce i blocchi di movimento.
+
+<Mbot2Series part="extension" />
+
+1. Metti `per sempre` sotto `all'avvio di CyberPi`.
+2. Nel ciclo inserisci `se … allora` con la condizione `joystick [pulled↑] ?` e dentro `LED [all] display [verde]` e `[vai avanti] [15] [cm] fino al termine`.
+3. Subito sotto fai lo stesso con `joystick [pulled↓] ?`, arancione e `[vai indietro] [15] [cm] fino al termine`.
+4. Per `joystick [pulled←] ?` usa il giallo e `ruota a [sinistra] [90] ° fino al termine`.
+5. Per `joystick [pulled→] ?` usa il viola e `ruota a [destra] [90] ° fino al termine`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+Una distanza negativa fa indietreggiare. `mbot2.turn(-90)` ruota a sinistra e `mbot2.turn(90)` a destra.
+
+## Regolazioni ed errori
+
+- Il robot ignora il joystick mentre si muove. Secondo Makeblock il blocco successivo aspetta la fine del movimento, quindi il joystick viene riletto solo dopo.
+- Una direzione non risponde mai: il suo «se» è probabilmente dentro un altro o sotto il ciclo.
+- I LED mantengono l'ultimo colore perché nessun blocco li spegne.
+
+## Varianti
+
+- Riduci a 5 cm e 45° per muoverti in spazi stretti.
+- Aggiungi un quinto «se» per la pressione al centro del joystick, con `disattiva LED [all]`.
+
+<Mbot2Series part="end" />

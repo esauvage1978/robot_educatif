@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "First mBot2 Program: Message, Sound and LEDs"
+description: "Build your first mBot2 program in mBlock: the CyberPi shows a message, plays a sound and lights its LEDs green. Five blocks, plus the file and Python code."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+This first mBot2 program makes the robot greet you as soon as it starts. The motors stay still, so you can leave it on the table.
+
+<Mbot2Series part="answer" text="On startup the CyberPi clears the screen, prints Hello, plays a sound and then lights all its LEDs green for 2 seconds." />
+
+## What you learn
+
+The idea here is sequencing. Blocks run from top to bottom, one at a time, so the sound finishes before the LEDs come on.
+
+## Build the program
+
+Make sure the CyberPi is connected in `Upload` mode, as described in [the shared setup](/en/mbot2-programs-mblock/). No extension is needed.
+
+1. Drag out `when CyberPi starts up`.
+2. Attach `clear screen` so you begin with an empty screen.
+3. Add `print [Hello]`. Swap in your own word if you like.
+4. Add `play [hi] until done` and pick that sound from the list.
+5. Finish with `LED [all] displays [green] for [2] secs`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`@event.start` marks startup. The timed LED block turns into three lines: switch on, wait 2 seconds, then set the color to black, which turns the LEDs off.
+
+## Settings and mistakes
+
+- The message stays on screen at the end. That is expected, because nothing clears it afterwards.
+- Put the LEDs above the sound and the light comes first. Block order decides everything.
+- A block sitting next to the stack without being attached never runs.
+
+## Variations
+
+- Add a second `clear screen` at the bottom to wipe the message after the light.
+- Replace `when CyberPi starts up` with `when button [A] pressed` to replay the sequence without restarting the robot.
+
+<Mbot2Series part="end" />

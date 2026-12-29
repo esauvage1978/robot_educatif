@@ -1,0 +1,52 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "mBot2 Quad RGB Sensor: Read the Line on Screen"
+description: "Read the mBot2 Quad RGB sensor in mBlock: show the line status from 0 to 15 and turn the LEDs green when both middle probes detect the line."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Before coding a line follower, it helps to see what the mBot2 Quad RGB sensor detects. The robot does not drive here. You slide it by hand over a dark line on a light background.
+
+<Mbot2Series part="answer" text="The screen shows the Quad RGB sensor's line status, a number from 0 to 15. The LEDs are green when probes L1 and R1 both detect the line, and red otherwise." />
+
+## What you learn
+
+The and operator is true only when both of its conditions are. The number sums up all four probes: each has two states, giving 16 combinations.
+
+## Build the program
+
+Prepare the project as in [the series instructions](/en/mbot2-programs-mblock/) and add the sensor extension.
+
+<Mbot2Series part="extension" />
+
+1. Under `when CyberPi starts up`, open `forever` with `clear screen`.
+2. Add `print` holding `quad rgb sensor [1] [line] status (0~15)`.
+3. Insert an `if … then` with `else` and put `and` in the condition.
+4. On the left put `quad rgb sensor [1] probe [(3) L1] detects [line] ?`. On the right use the same block set to (2) R1.
+5. Put `LED [all] displays [green]` in the first branch and the same in red under `else`.
+6. Close the loop with `wait [0.5] seconds`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`get_line_sta("all", 1)` reads the overall status. `is_line("L1",1)` answers true or false for a single probe.
+
+## Settings and mistakes
+
+- Makeblock recommends calibrating before detecting lines. Place the probes on the background, double-press the sensor button, then sway over line and background until the blinking stops. Slow blinking means it failed.
+- The stated detection distance is 5 to 15 mm.
+- Write down the numbers you get left of, on and right of the line. They will help with a future line follower.
+
+## Variations
+
+- Swap `and` for the or operator so green appears when either probe sees the line.
+- Try the outer probes L2 and R2 to see the difference.
+
+<Mbot2Series part="end" />

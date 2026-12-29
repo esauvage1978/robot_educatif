@@ -1,0 +1,53 @@
+---
+title: "Premier programme mBot2 : message, son et LED"
+description: "Votre premier programme mBot2 dans mBlock : la CyberPi affiche un message, joue un son puis allume ses LED en vert. Cinq blocs, fichier et code Python."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Ce premier programme mBot2 fait dire bonjour au robot dès qu'il s'allume. Les moteurs ne bougent pas, vous pouvez donc le laisser sur la table.
+
+<Mbot2Series part="answer" text="Au démarrage, la CyberPi efface l'écran, affiche Hello, joue un son puis allume toutes ses LED en vert pendant 2 secondes." />
+
+## La notion apprise
+
+La notion travaillée est la séquence. Les blocs s'exécutent de haut en bas, un seul à la fois. Le son doit se terminer avant que les LED s'allument.
+
+## Construire le programme
+
+Vérifiez que la CyberPi est connectée en mode `Téléverser`, comme expliqué dans [la préparation commune](/programmes-mbot2-mblock/). Aucune extension n'est utile ici.
+
+1. Posez le bloc `lorsque CyberPi démarre`.
+2. Accrochez `effacer l'écran` pour repartir d'un écran vide.
+3. Ajoutez `afficher le texte [Hello]`. Vous pouvez remplacer ce mot par le vôtre.
+4. Placez `lire le son [salut] jusqu'à la fin` et choisissez ce son dans la liste.
+5. Terminez par `mettre la LED [tous] en [vert] pendant [2] secondes`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`@event.start` marque le démarrage. Le bloc de LED minuté devient trois lignes : allumer, patienter 2 secondes, puis passer la couleur au noir, ce qui éteint les LED.
+
+## Réglages et erreurs
+
+- Le message reste affiché à la fin. C'est voulu, puisque rien ne l'efface après.
+- Si vous placez les LED avant le son, la lumière arrive en premier. L'ordre des blocs décide de tout.
+- Un bloc posé à côté de la pile, sans y être accroché, n'est jamais exécuté.
+
+## Variantes
+
+- Ajoutez un second `effacer l'écran` tout en bas pour effacer le message après la lumière.
+- Remplacez `lorsque CyberPi démarre` par `lorsque le bouton [A] est pressé` afin de rejouer la séquence sans redémarrer le robot.
+
+<Mbot2Series part="end" />

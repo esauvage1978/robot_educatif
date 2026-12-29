@@ -4,6 +4,7 @@ import BlogPost from '../layouts/BlogPost.astro';
 import { articleSlugFromId } from '../lib/articleSlug';
 import GuideArticleLayout from '../layouts/GuideArticleLayout.astro';
 import { guideTemplateFor } from '../data/guideTemplates/index';
+import { findMbot2SeriesPage } from '../data/mbot2Series.mjs';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -52,7 +53,7 @@ const guideTemplate = guideTemplateFor(articleSlug);
 		articleSlug={articleSlug}
 		faqSchema={remarkPluginFrontmatter?.faqSchema}
 		minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}
-		hideHeroMedia={/\bclass=["'][^"']*gt-answer\b|id=["']cat-answer["']/.test(rawBody)}
+		hideHeroMedia={Boolean(findMbot2SeriesPage(Astro.url.pathname)) || /\bclass=["'][^"']*gt-answer\b|id=["']cat-answer["']/.test(rawBody)}
 	>
 		<Content />
 	</BlogPost>

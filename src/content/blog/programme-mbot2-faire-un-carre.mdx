@@ -1,0 +1,54 @@
+---
+title: "Faire un carré avec le mBot2 : la boucle répéter"
+description: "Faites parcourir un carré de 20 cm au mBot2 avec une boucle répéter 4 fois dans mBlock. Départ au bouton A, réglage des virages, fichier et code Python."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Le carré est l'exercice classique pour apprendre à faire rouler le mBot2. Le départ au bouton A vous laisse le temps de poser le robot au sol.
+
+<Mbot2Series part="answer" text="Un appui sur le bouton A lance le parcours : quatre fois de suite, le mBot2 avance de 20 cm puis tourne de 90° à droite." />
+
+## La notion apprise
+
+Une boucle comptée évite de recopier quatre fois les mêmes blocs. Pour agrandir le carré, une seule valeur change.
+
+## Construire le programme
+
+Reliez le robot en suivant [la mise en place](/programmes-mbot2-mblock/) et ajoutez l'extension des moteurs.
+
+<Mbot2Series part="extension" />
+
+1. Commencez par `lorsque le bouton [A] est pressé`.
+2. Accrochez `répéter [4]`.
+3. À l'intérieur, placez `[avancer] [20] [cm] jusqu'à la fin`.
+4. Juste dessous, toujours dans la boucle, ajoutez `tourner à [droite] [90] ° jusqu'à la fin`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`for count in range(4):` répète quatre fois les deux lignes décalées. La distance est en centimètres et l'angle en degrés.
+
+## Réglages et erreurs
+
+- Le robot avance de 80 cm puis pivote sur lui-même : le virage est resté hors de la boucle.
+- Si le carré ne se referme pas, essayez sur un sol lisse et dégagé. Vous pouvez ensuite corriger l'angle d'un ou deux degrés.
+- N'appuyez pas de nouveau sur A pendant le parcours.
+
+## Variantes
+
+- Pour un triangle, répétez 3 fois avec un virage de 120°.
+- Pour un hexagone, répétez 6 fois avec un virage de 60°. Dans les deux cas, l'angle vaut 360 divisé par le nombre de côtés.
+
+<Mbot2Series part="end" />

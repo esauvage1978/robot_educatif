@@ -1,0 +1,51 @@
+---
+layout: ../../layouts/DePost.astro
+title: "mBot2-Joystick: den Roboter mit der CyberPi steuern"
+description: "Steuere den Roboter mit dem mBot2-Joystick: vier Richtungen, Schritte von 15 cm und Drehungen um 90°. mBlock-Blöcke, Datei zum Herunterladen und Python."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Der mBot2-Joystick dient hier als Steuerung direkt am Roboter. Jeder Impuls löst eine feste Bewegung aus und ändert die LED-Farbe. Stell den Roboter mit genug Platz auf den Boden.
+
+<Mbot2Series part="answer" text="Eine Schleife überwacht den Joystick der CyberPi. Nach oben oder unten fährt der mBot2 15 cm vor oder zurück, nach links oder rechts dreht er sich um 90°." />
+
+## Was du lernst
+
+Vier Wenn-Bedingungen stehen untereinander in einer Endlosschleife. Jede wird unabhängig von den anderen geprüft.
+
+## Das Programm bauen
+
+Bereite mBlock nach [den gemeinsamen Schritten](/de/mbot2-programme-mblock/) vor und füge die Erweiterung für die Fahrblöcke hinzu.
+
+<Mbot2Series part="extension" />
+
+1. Setze `wiederhole fortlaufend` unter `wenn CyberPi gestartet wird`.
+2. Füge in die Schleife `wenn … , dann` mit der Bedingung `joystick [ziehen ↑] ?` ein. Hinein kommen `LED [alle] zeigt [Grün]` und `[vorwärts] bewegen [15] [cm] bis fertig`.
+3. Darunter genauso mit `joystick [ziehen↓] ?`, Orange und `[rückwärts] bewegen [15] [cm] bis fertig`.
+4. Für `joystick [ziehen←] ?` nimmst du Gelb und `nach [links] drehen [90] ° bis fertig`.
+5. Für `joystick [ziehen→] ?` nimmst du Violett und `nach [rechts] drehen [90] ° bis fertig`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+Eine negative Strecke bedeutet rückwärts. `mbot2.turn(-90)` dreht nach links, `mbot2.turn(90)` nach rechts.
+
+## Einstellungen und Fehler
+
+- Während der Fahrt ignoriert der Roboter den Joystick. Laut Makeblock wartet der nächste Block, bis die Bewegung fertig ist. Erst dann wird der Joystick wieder abgefragt.
+- Eine Richtung reagiert nie: Ihr Wenn-Block steckt vermutlich in einem anderen oder liegt unter der Schleife.
+- Die LEDs behalten die letzte Farbe, weil kein Block sie ausschaltet.
+
+## Varianten
+
+- Verkürze auf 5 cm und 45°, wenn wenig Platz ist.
+- Ergänze ein fünftes Wenn für den Druck auf die Mitte des Joysticks mit `LED ausschalten [alle]`.
+
+<Mbot2Series part="end" />

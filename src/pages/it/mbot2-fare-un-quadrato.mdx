@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/ItPost.astro
+title: "Fare un quadrato con l'mBot2 usando un ciclo"
+description: "Fai percorrere all'mBot2 un quadrato di 20 cm con un ciclo ripetuto 4 volte in mBlock. Partenza con il pulsante A, regolazione delle curve, file e Python."
+pubDate: "2026-12-29"
+updated: "29 dicembre 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Il quadrato è l'esercizio classico per imparare a muovere l'mBot2. La partenza con il pulsante A ti lascia il tempo di posare il robot a terra.
+
+<Mbot2Series part="answer" text="Premendo il pulsante A parte il percorso: per quattro volte l'mBot2 avanza di 20 cm e ruota di 90° a destra." />
+
+## Cosa si impara
+
+Un ciclo con contatore evita di copiare quattro volte gli stessi blocchi. Per ingrandire il quadrato cambi un solo valore.
+
+## Costruire il programma
+
+Collega il robot seguendo [la messa in funzione](/it/programmi-mbot2-mblock/) e aggiungi l'estensione dei motori.
+
+<Mbot2Series part="extension" />
+
+1. Inizia con `quando il pulsante [A] è premuto`.
+2. Aggancia `ripeti [4]`.
+3. Dentro metti `[vai avanti] [20] [cm] fino al termine`.
+4. Subito sotto, sempre nel ciclo, aggiungi `ruota a [destra] [90] ° fino al termine`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`for count in range(4):` ripete quattro volte le due righe rientrate. La distanza è in centimetri e l'angolo in gradi.
+
+## Regolazioni ed errori
+
+- Il robot avanza di 80 cm e poi gira su se stesso: la rotazione è rimasta fuori dal ciclo.
+- Se il quadrato non si chiude, prova su un pavimento liscio e libero. Poi puoi correggere l'angolo di uno o due gradi.
+- Non premere di nuovo A durante il percorso.
+
+## Varianti
+
+- Per un triangolo ripeti 3 volte con rotazioni di 120°.
+- Per un esagono ripeti 6 volte con rotazioni di 60°. L'angolo è sempre 360 diviso il numero dei lati.
+
+<Mbot2Series part="end" />

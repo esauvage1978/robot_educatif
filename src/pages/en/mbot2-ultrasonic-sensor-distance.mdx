@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "mBot2 Ultrasonic Sensor: Show the Distance"
+description: "Display the distance measured by the mBot2 ultrasonic sensor on screen. An mBlock loop refreshes the reading twice a second. File and Python included."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+This program turns the mBot2 ultrasonic sensor into a range finder. The robot stays put while you move an object toward or away from it.
+
+<Mbot2Series part="answer" text="Twice a second the program clears the screen, writes cm on the first line and shows the ultrasonic sensor's distance reading below it." />
+
+## What you learn
+
+An endless loop lets you follow a changing measurement. The rounded sensor block does nothing alone and has to go into another block's slot.
+
+## Build the program
+
+After [getting mBlock started](/en/mbot2-programs-mblock/), add the ultrasonic sensor extension.
+
+<Mbot2Series part="extension" />
+
+1. Attach `forever` under `when CyberPi starts up`.
+2. Inside the loop, put `clear screen` and then `print [cm] and move to a newline`.
+3. Add `print` and drop `ultrasonic 2 [1] distance to an object (cm)` into its slot.
+4. End the loop with `wait [0.5] seconds`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`println` moves to a new line after writing, unlike `print`. The 1 in `mbuild.ultrasonic2.get(1)` means the first sensor of this kind.
+
+## Settings and mistakes
+
+- The screen shows 300. Makeblock gives a range of 5 to 300 cm and says the sensor returns 300 outside it, so an object touching the sensor can also read 300.
+- The stated error is plus or minus 5%. Aim at a wide, flat surface facing the sensor.
+- Without `clear screen`, readings pile up on the screen.
+
+## Variations
+
+- Change the wait to 1 second for a calmer readout.
+- Add an if block that turns the LEDs red when the distance drops below 20 cm.
+
+<Mbot2Series part="end" />

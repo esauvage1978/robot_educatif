@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "LED del mBot2 y melodía: cinco notas y un arcoíris"
+description: "Anima los LED del mBot2 con una melodía corta: cinco notas numeradas del 60 al 67 y después la animación arcoíris. Tutorial mBlock con archivo y Python."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Este programa combina el altavoz con los LED del mBot2. La melodía sube de do a sol y la última nota dura el doble.
+
+<Mbot2Series part="answer" text="Los LED se ponen morados, la CyberPi toca las notas 60, 62, 64, 65 y 67 y lanza la animación arcoíris antes de apagar los LED." />
+
+## Qué se aprende
+
+Una nota se define con dos números, su altura y su duración. El bloque de animación detiene el resto del script hasta que acaba el efecto.
+
+## Construir el programa
+
+Arranca mBlock con [los ajustes comunes](/es/programas-mbot2-mblock/).
+
+1. Bajo `cuando CyberPi se inicia` coloca `LED [todos] encendido en [morado]`.
+2. Añade `toca nota [60] durante [0.5] tiempos`.
+3. Apila otros tres bloques iguales con 62, 64 y 65.
+4. Añade la nota 67 con duración 1.
+5. Pon `reproduce animación LED [arco iris] hasta terminar` y luego `apaga LED [todos]`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.audio.play_music(60, 0.5)` recibe la nota y después la duración. `cyberpi.led.play('rainbow')` es la animación.
+
+## Ajustes y errores
+
+- Los números siguen el estándar MIDI: 60 es un do y cada unidad suma un semitono. Por eso se salta de 60 a 62 pero se pasa de 64 a 65.
+- Según Makeblock, la altura va de 0 a 132 y un tiempo equivale a un segundo a velocidad normal.
+- Sin el último bloque nada asegura que los LED se apaguen tras la animación.
+
+## Variantes
+
+- Añade las mismas notas en orden inverso para bajar.
+- Suma 12 a cada nota para tocar una octava más arriba.
+
+<Mbot2Series part="end" />

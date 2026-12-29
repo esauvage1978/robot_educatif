@@ -1,0 +1,51 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "Gyroscoop mBot2: een kleur per kantelrichting"
+description: "Gebruik de gyroscoop van de mBot2 in mBlock: de leds veranderen van kleur als je de CyberPi kantelt. Geneste voorwaarden met bestand en Python-code."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Met de gyroscoop van de mBot2 bedoelt men vaak de bewegingssensor van de CyberPi. Dit programma gebruikt de kantelblokken zonder hoeken uit te lezen. Houd de robot in je handen.
+
+<Mbot2Series part="answer" text="Kantel je de CyberPi naar voren, dan worden de leds blauw, naar achteren geel, naar links groen en naar rechts rood. Anders blijven ze uit." />
+
+## Wat je leert
+
+Geneste voorwaarden vormen een keten. Zodra er één waar is, worden de volgende overgeslagen. De volgorde bepaalt dus de voorrang.
+
+## Het programma bouwen
+
+Begin met [de voorbereiding van de reeks](/nl/mbot2-programmas-mblock/).
+
+1. Zet `herhaal` onder `wanneer CyberPi opstart`.
+2. Voeg `als … dan` met tak `anders` toe, met de voorwaarde `[naar voren gekanteld] ?` en `LED [alle] toont [blauw]`.
+3. Nest in `anders` nog zo'n blok met `[naar achteren gekanteld] ?` en geel.
+4. Ga op dezelfde manier verder met `[naar links gekanteld] ?` in groen en `[naar rechts gekanteld] ?` in rood.
+5. Zet `schakel LED [alle] uit` in de laatste `anders`.
+6. Voeg onder de eerste voorwaarde `wacht [0.1] sec` toe.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock schrijft de keten als ingesprongen `if` onder elke `else`. Met de hand zou je eerder `elif` gebruiken.
+
+## Instellingen en fouten
+
+- Bij schuin kantelen telt alleen de eerste ware voorwaarde. Vooruit gaat voor de zijkanten.
+- De richtingen gelden ten opzichte van de CyberPi. Zoek ze op door het bord rustig elke kant op te kantelen.
+- Een wachttijd in één tak vertraagt alleen die tak. Houd hem onder de hele keten.
+
+## Varianten
+
+- Verander de volgorde zodat de zijkanten voorrang krijgen.
+- Koppel een kort geluid aan een van de richtingen.
+
+<Mbot2Series part="end" />

@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "CyberPi-lichtsensor: een nachtlampje met de mBot2"
+description: "Bouw een nachtlampje met de lichtsensor van de CyberPi: onder een drempel van 20 gaan de leds van de mBot2 aan. Afstellen, mBlock-bestand en Python."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+De lichtsensor van de CyberPi stuurt een klein nachtlampje aan. De gemeten waarde blijft zichtbaar, wat het kiezen van de drempel makkelijker maakt.
+
+<Mbot2Series part="answer" text="Het programma toont de lichtsterkte. Onder 20 branden de leds wit, vanaf 20 gaan ze uit. Elke halve seconde wordt opnieuw gemeten." />
+
+## Wat je leert
+
+Een als-anders-structuur voert altijd precies één van beide takken uit. De drempel is de waarde waarop wordt omgeschakeld.
+
+## Het programma bouwen
+
+Verbind het bord zoals in [de eerste stappen](/nl/mbot2-programmas-mblock/).
+
+1. Zet `wis scherm` onder `wanneer CyberPi opstart` en `herhaal`.
+2. Voeg `print` toe met `ambient licht intensiteit` in het vakje.
+3. Plaats een blok `als … dan` met een tak `anders`. Gebruik de vergelijking kleiner dan, met `ambient licht intensiteit` links en 20 rechts.
+4. Zet `LED [alle] toont [wit]` in de eerste tak en `schakel LED [alle] uit` in `anders`.
+5. Voeg onder de voorwaarde, nog in de lus, `wacht [0.5] sec` toe.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.get_bri()` wordt per ronde twee keer aangeroepen, voor de weergave en voor de vergelijking. Beide metingen kunnen iets verschillen.
+
+## Instellingen en fouten
+
+- Makeblock geeft een bereik van 0 tot 100. De 20 is maar een beginpunt: lees de waarde af in een verlichte en in een schemerige kamer en leg de drempel ertussen.
+- Leds en sensor zitten op hetzelfde bord. Mogelijk verhoogt het licht van de leds de meting, waardoor ze rond de drempel gaan knipperen. Probeer dan een andere drempel of een minder felle kleur.
+
+## Varianten
+
+- Draai de logica om met groter dan en een hoge drempel om te veel licht te melden.
+- Kies een warme kleur voor een zachter nachtlampje.
+
+<Mbot2Series part="end" />

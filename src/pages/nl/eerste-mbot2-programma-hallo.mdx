@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "Eerste mBot2-programma: bericht, geluid en leds"
+description: "Je eerste mBot2-programma in mBlock: de CyberPi toont een bericht, speelt een geluid en laat de leds groen branden. Vijf blokken, bestand en Python."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Met dit eerste mBot2-programma begroet de robot je zodra hij aangaat. De motoren blijven stil, dus hij kan op tafel blijven staan.
+
+<Mbot2Series part="answer" text="Bij het opstarten wist de CyberPi het scherm, toont Hello, speelt een geluid en laat daarna alle leds 2 seconden groen branden." />
+
+## Wat je leert
+
+Je leert hier wat een reeks is. Blokken worden één voor één van boven naar beneden uitgevoerd. Het geluid is dus klaar voordat de leds aangaan.
+
+## Het programma bouwen
+
+Zorg dat de CyberPi verbonden is in de modus `Uploaden`, zoals in [de gezamenlijke voorbereiding](/nl/mbot2-programmas-mblock/). Een extensie is niet nodig.
+
+1. Sleep `wanneer CyberPi opstart` naar het werkvlak.
+2. Klik `wis scherm` eraan vast voor een leeg scherm.
+3. Voeg `print [Hello]` toe. Je mag een eigen woord invullen.
+4. Plaats `speel [hi] tot einde` en kies dat geluid uit de lijst.
+5. Sluit af met `LED [alle] toon [groen] voor [2] seconden`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`@event.start` markeert het opstarten. Het ledblok met tijd wordt drie regels: aanzetten, 2 seconden wachten en de kleur op zwart zetten, waarmee de leds uitgaan.
+
+## Instellingen en fouten
+
+- Het bericht blijft aan het eind staan. Dat klopt, want daarna wist niets het.
+- Zet je de leds boven het geluid, dan komt het licht eerst. De volgorde bepaalt alles.
+- Een blok dat los naast de stapel ligt, wordt nooit uitgevoerd.
+
+## Varianten
+
+- Zet onderaan een tweede `wis scherm` om het bericht na het licht te wissen.
+- Vervang `wanneer CyberPi opstart` door `wanneer knop [A] wordt ingedrukt` om de reeks opnieuw af te spelen zonder herstart.
+
+<Mbot2Series part="end" />

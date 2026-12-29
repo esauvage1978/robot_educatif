@@ -1,0 +1,47 @@
+---
+layout: ../../layouts/ItPost.astro
+title: "Pulsanti A e B della CyberPi: un programma mBot2"
+description: "Programma i pulsanti A e B della CyberPi dell'mBot2: ognuno mostra la sua lettera e accende un colore per un secondo. Con file mBlock e codice Python."
+pubDate: "2026-12-29"
+updated: "29 dicembre 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Qui i pulsanti A e B della CyberPi provocano ciascuno la propria reazione. Finché nessuno preme, il programma aspetta.
+
+<Mbot2Series part="answer" text="Il pulsante A mostra A e accende i LED in verde. Il pulsante B mostra B e li accende in rosso. Dopo un secondo schermo e LED si spengono." />
+
+## Cosa si impara
+
+Un evento è un'azione esterna che avvia uno script. Due script indipendenti possono stare nello stesso progetto, ognuno con il suo innesco.
+
+## Costruire il programma
+
+Collegamento e modalità `Carica File` sono descritti nella [guida della serie](/it/programmi-mbot2-mblock/).
+
+1. Prendi `quando il pulsante [A] è premuto` e aggancia `pulisci schermo`, `stampa [A]` e `LED [all] display [verde]`.
+2. Aggiungi `attendi [1] secondi`, di nuovo `pulisci schermo` e infine `disattiva LED [all]`.
+3. Duplica lo script con il tasto destro sul primo blocco.
+4. Nella copia scegli il pulsante B, cambia il testo in B e il colore in rosso.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock crea una funzione per pulsante. La seconda si chiama `is_btn_press1` per distinguere i nomi. La riga `import time` ripetuta dipende dalla generazione automatica e non disturba.
+
+## Regolazioni ed errori
+
+- Entrambi gli script rispondono ad A: la copia ha mantenuto l'impostazione originale. Cambia la lettera nel primo blocco.
+- Se premi B mentre A è ancora attivo, la fine del primo script può cancellare ciò che mostra il secondo. Lascia passare un secondo tra due pressioni.
+
+## Varianti
+
+- Metti un suono diverso in ogni script al posto dell'attesa.
+- Porta l'attesa del pulsante B a 3 secondi e confronta.
+
+<Mbot2Series part="end" />

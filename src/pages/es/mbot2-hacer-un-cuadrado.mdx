@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Hacer un cuadrado con el mBot2 usando un bucle"
+description: "Haz que el mBot2 recorra un cuadrado de 20 cm con un bucle de 4 repeticiones en mBlock. Arranque con el botón A, ajuste de giros, archivo y Python."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+El cuadrado es el ejercicio clásico para aprender a mover el mBot2. Arrancar con el botón A te da tiempo para dejar el robot en el suelo.
+
+<Mbot2Series part="answer" text="Al pulsar el botón A empieza el recorrido: cuatro veces seguidas el mBot2 avanza 20 cm y gira 90° a la derecha." />
+
+## Qué se aprende
+
+Un bucle con contador evita copiar cuatro veces los mismos bloques. Para agrandar el cuadrado basta cambiar un valor.
+
+## Construir el programa
+
+Conecta el robot según [la puesta en marcha](/es/programas-mbot2-mblock/) y añade la extensión de los motores.
+
+<Mbot2Series part="extension" />
+
+1. Empieza con `al pulsar el botón [A]`.
+2. Engancha `repite [4]`.
+3. Dentro coloca `[cm] [avanza] [20]`.
+4. Justo debajo, todavía en el bucle, añade `girar a la [derecha] [90] °`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`for count in range(4):` repite cuatro veces las dos líneas sangradas. La distancia va en centímetros y el ángulo en grados.
+
+## Ajustes y errores
+
+- El robot avanza 80 cm y luego gira sobre sí mismo: el giro quedó fuera del bucle.
+- Si el cuadrado no cierra, prueba en un suelo liso y despejado. Después puedes corregir el ángulo uno o dos grados.
+- No vuelvas a pulsar A durante el recorrido.
+
+## Variantes
+
+- Para un triángulo repite 3 veces con giros de 120°.
+- Para un hexágono repite 6 veces con giros de 60°. El ángulo es siempre 360 dividido entre el número de lados.
+
+<Mbot2Series part="end" />

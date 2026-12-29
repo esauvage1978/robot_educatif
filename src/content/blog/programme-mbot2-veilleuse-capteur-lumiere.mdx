@@ -1,0 +1,52 @@
+---
+title: "Capteur de lumière CyberPi : une veilleuse mBot2"
+description: "Créez une veilleuse avec le capteur de lumière de la CyberPi : les LED du mBot2 s'allument sous un seuil de 20. Réglage du seuil, fichier mBlock et Python."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Le capteur de lumière de la CyberPi commande ici une petite veilleuse. La valeur mesurée reste visible à l'écran, ce qui aide à choisir le seuil.
+
+<Mbot2Series part="answer" text="Le programme affiche l'intensité lumineuse. Sous 20, les LED s'allument en blanc. À partir de 20, elles s'éteignent. La mesure est reprise toutes les demi-secondes." />
+
+## La notion apprise
+
+La structure « si… sinon » exécute toujours une seule des deux branches. Le seuil est la valeur qui fait basculer de l'une à l'autre.
+
+## Construire le programme
+
+Connectez la carte comme indiqué dans [les étapes de départ](/programmes-mbot2-mblock/).
+
+1. Sous `lorsque CyberPi démarre` et `pour toujours`, placez `effacer l'écran`.
+2. Ajoutez `afficher le texte` avec `intensité de la lumière ambiante` dans sa case.
+3. Insérez un bloc `si … alors` qui possède une branche `sinon`. Comme condition, utilisez la comparaison « inférieur à », avec `intensité de la lumière ambiante` à gauche et 20 à droite.
+4. Dans la première branche, mettez `mettre la LED [tous] en [blanc]`. Dans `sinon`, mettez `éteindre la LED [tous]`.
+5. Sous la condition, encore dans la boucle, ajoutez `attendre [0.5] secs`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.get_bri()` est appelé deux fois par tour, une fois pour l'affichage et une fois pour la comparaison. Les deux lectures peuvent différer légèrement.
+
+## Réglages et erreurs
+
+- Makeblock indique une plage de 0 à 100. Le seuil de 20 est un point de départ : relevez la valeur dans la pièce éclairée puis dans la pénombre, et placez le seuil entre les deux.
+- Les LED et le capteur sont sur la même carte. Il est possible que la lumière des LED fasse remonter la mesure et provoque un clignotement près du seuil. Si cela arrive, essayez un autre seuil ou une couleur moins lumineuse.
+
+## Variantes
+
+- Inversez la logique avec « supérieur à » et un seuil élevé pour signaler un excès de lumière.
+- Choisissez une couleur chaude, plus douce pour une veilleuse.
+
+<Mbot2Series part="end" />

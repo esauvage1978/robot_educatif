@@ -1,0 +1,52 @@
+---
+layout: ../../layouts/DePost.astro
+title: "mBot2 Quad-RGB-Sensor: die Linie auslesen"
+description: "Lies den Quad-RGB-Sensor des mBot2 in mBlock aus: Linienstatus von 0 bis 15 auf dem Bildschirm und grüne LEDs, wenn beide mittleren Sonden die Linie sehen."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Bevor du einen Linienfolger programmierst, lohnt ein Blick darauf, was der Quad-RGB-Sensor des mBot2 erkennt. Der Roboter fährt nicht. Du schiebst ihn von Hand über eine dunkle Linie auf hellem Grund.
+
+<Mbot2Series part="answer" text="Der Bildschirm zeigt den Linienstatus des Quad-RGB-Sensors, eine Zahl von 0 bis 15. Erkennen L1 und R1 beide die Linie, leuchten die LEDs grün, sonst rot." />
+
+## Was du lernst
+
+Die Und-Verknüpfung ist nur wahr, wenn beide Bedingungen wahr sind. Die Zahl fasst alle vier Sonden zusammen: Jede kennt zwei Zustände, das ergibt 16 Kombinationen.
+
+## Das Programm bauen
+
+Bereite das Projekt nach [den Hinweisen der Reihe](/de/mbot2-programme-mblock/) vor und füge die Sensorerweiterung hinzu.
+
+<Mbot2Series part="extension" />
+
+1. Öffne unter `wenn CyberPi gestartet wird` die Schleife `wiederhole fortlaufend` mit `Bildschirminhalt löschen`.
+2. Ergänze `schreibe` mit `quad rgb sensor [1] [linie] status (0~15)`.
+3. Füge `wenn … , dann` mit `sonst` ein und setze `und` in die Bedingung.
+4. Links kommt `Quad-RGB-Sensor [1] Sonde [(3) L1] erkennt [Linie] ?` hinein, rechts derselbe Block mit (2) R1.
+5. In den ersten Zweig kommt `LED [alle] zeigt [Grün]`, in `sonst` dasselbe in Rot.
+6. Schließe die Schleife mit `warte [0.5] Sekunde(n)`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`get_line_sta("all", 1)` liest den Gesamtstatus. `is_line("L1",1)` liefert wahr oder falsch für eine einzelne Sonde.
+
+## Einstellungen und Fehler
+
+- Makeblock empfiehlt vor der Linienerkennung eine Kalibrierung. Setze die Sonden auf den Hintergrund, drücke die Taste am Sensor zweimal und schwenke über Linie und Hintergrund, bis das Blinken endet. Langsames Blinken bedeutet einen Fehlschlag.
+- Der angegebene Erfassungsabstand liegt bei 5 bis 15 mm.
+- Notiere die Zahlen links, mittig und rechts der Linie. Sie helfen später bei einem Linienfolger.
+
+## Varianten
+
+- Tausche `und` gegen die Oder-Verknüpfung. Dann reicht eine Sonde auf der Linie für Grün.
+- Probiere die äußeren Sonden L2 und R2 aus.
+
+<Mbot2Series part="end" />

@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "mBot2-leds en melodie: vijf noten en een regenboog"
+description: "Laat de leds van de mBot2 oplichten bij een kort deuntje: vijf noten van 60 tot 67 en daarna de regenbooganimatie. mBlock-uitleg met bestand en Python."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Dit programma combineert de luidspreker met de leds van de mBot2. Het deuntje stijgt van C naar G en de laatste noot duurt twee keer zo lang.
+
+<Mbot2Series part="answer" text="De leds worden paars, de CyberPi speelt de noten 60, 62, 64, 65 en 67 en start de regenbooganimatie voordat de leds uitgaan." />
+
+## Wat je leert
+
+Een noot stel je in met twee getallen, toonhoogte en duur. Het animatieblok houdt de rest van het script op tot het effect voorbij is.
+
+## Het programma bouwen
+
+Start mBlock met [de gemeenschappelijke instellingen](/nl/mbot2-programmas-mblock/).
+
+1. Zet `LED [alle] toont [paars]` onder `wanneer CyberPi opstart`.
+2. Voeg `speel noot [60] gedurende [0.5] tellen` toe.
+3. Stapel nog drie dezelfde blokken met 62, 64 en 65.
+4. Voeg noot 67 toe met duur 1.
+5. Plaats `speel LED animatie [regenboog] tot einde` en daarna `schakel LED [alle] uit`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.audio.play_music(60, 0.5)` krijgt eerst de noot en dan de duur. `cyberpi.led.play('rainbow')` is de animatie.
+
+## Instellingen en fouten
+
+- De nummers volgen de MIDI-standaard: 60 is een C en elke stap is een halve toon. Daarom springt de reeks van 60 naar 62 maar gaat ze direct van 64 naar 65.
+- Volgens Makeblock loopt de toonhoogte van 0 tot 132 en duurt één tel bij normaal tempo een seconde.
+- Zonder het laatste blok staat niet vast dat de leds na de animatie uitgaan.
+
+## Varianten
+
+- Voeg dezelfde noten omgekeerd toe om weer te dalen.
+- Tel 12 op bij elke noot voor een octaaf hoger.
+
+<Mbot2Series part="end" />

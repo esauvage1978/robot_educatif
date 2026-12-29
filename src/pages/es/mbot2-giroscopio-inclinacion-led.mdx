@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Giroscopio mBot2: un color según la inclinación"
+description: "Aprovecha el giroscopio del mBot2 en mBlock: los LED cambian de color al inclinar la CyberPi. Condiciones anidadas explicadas, con archivo y Python."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Se suele llamar giroscopio del mBot2 al sensor de movimiento de la CyberPi. Este programa usa sus bloques de inclinación sin leer ángulos. Sujeta el robot con las manos.
+
+<Mbot2Series part="answer" text="Inclinar la CyberPi hacia delante enciende los LED en azul, hacia atrás en amarillo, a la izquierda en verde y a la derecha en rojo. Si no, quedan apagados." />
+
+## Qué se aprende
+
+Las condiciones anidadas forman una cascada. En cuanto una es cierta se ignoran las siguientes, así que el orden marca la prioridad.
+
+## Construir el programa
+
+Empieza por [la preparación de la serie](/es/programas-mbot2-mblock/).
+
+1. Pon `para siempre` bajo `cuando CyberPi se inicia`.
+2. Añade un `si … entonces` con rama `si no`, la condición `[inclinado hacia adelante] ?` y `LED [todos] encendido en [azul]`.
+3. Dentro de `si no` anida otro bloque igual con `[inclinado hacia atrás] ?` y amarillo.
+4. Continúa igual con `[inclinado a la izquierda] ?` en verde y `[inclinado a la derecha] ?` en rojo.
+5. En el último `si no` pon `apaga LED [todos]`.
+6. Debajo de la primera condición añade `espera [0.1] segundos`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock traduce la cascada con `if` sangrados bajo cada `else`. A mano se usaría más bien `elif`.
+
+## Ajustes y errores
+
+- En diagonal solo cuenta la primera condición cierta. Delante gana a los lados.
+- Las direcciones se definen respecto a la CyberPi. Identifícalas inclinando despacio la placa en cada sentido.
+- Una espera dentro de una rama solo frena esa rama. Déjala bajo toda la cascada.
+
+## Variantes
+
+- Reordena las condiciones para dar prioridad a los lados.
+- Asocia un sonido breve a una de las inclinaciones.
+
+<Mbot2Series part="end" />

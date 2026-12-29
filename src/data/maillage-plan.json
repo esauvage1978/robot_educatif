@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1307,
+  "pageCount": 1373,
   "outbound": {
     "/about/": [
       {
@@ -34,8 +34,8 @@
         "title": "Meilleure clé Zigbee pour Home Assistant 2026 : comparatif"
       },
       {
-        "href": "/domotique/pieces-detachees-capteurs-compatibles-moins-cher/",
-        "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
+        "href": "/programme-mbot2-lire-capteur-quad-rgb/",
+        "title": "Capteur Quad RGB du mBot2 : lire la ligne à l'écran"
       }
     ],
     "/baisses-de-prix/comment-nous-mesurons/": [
@@ -58,12 +58,12 @@
         "title": "Shelly Pro 3EM — puissance négative (CT)"
       },
       {
-        "href": "/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/",
-        "title": "Déballage Tale-Bot Pro Matatalab : photos et premiers pas"
+        "href": "/premier-programme-mbot2-bonjour/",
+        "title": "Premier programme mBot2 : message, son et LED"
       },
       {
-        "href": "/domotique/robot-aspirateur-laveur-serpilliere-station/",
-        "title": "Robot aspirateur laveur : choisir serpillière et station"
+        "href": "/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/",
+        "title": "Déballage Tale-Bot Pro Matatalab : photos et premiers pas"
       }
     ],
     "/belgique/": [
@@ -574,8 +574,8 @@
         "title": "Raspberry Pi 4 : quelle version RAM choisir ?"
       },
       {
-        "href": "/alternatives-lego-spike-comparatif-2026/",
-        "title": "Alternatives à LEGO Spike : comparatif robots éducatifs 2026"
+        "href": "/programme-mbot2-veilleuse-capteur-lumiere/",
+        "title": "Capteur de lumière CyberPi : une veilleuse mBot2"
       }
     ],
     "/codes-promo/soldes-noel-elegoo-2026/": [
@@ -626,12 +626,12 @@
         "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
       },
       {
-        "href": "/python-bataille-navale-4-tirs-et-marques/",
-        "title": "Bataille navale Python (4/6) : tirs et marques grilles"
+        "href": "/programmes-mbot2-mblock/",
+        "title": "Programme mBot2 : 10 exemples mBlock pour débuter"
       },
       {
-        "href": "/domotique/code-erreur/hue-bridge-rules-full/",
-        "title": "Hue Bridge — mémoire saturée (RulesFull / 50 lampes)"
+        "href": "/python-bataille-navale-4-tirs-et-marques/",
+        "title": "Bataille navale Python (4/6) : tirs et marques grilles"
       }
     ],
     "/de/10-kostenlose-mbot-klassenprojekte/": [
@@ -678,16 +678,16 @@
     ],
     "/de/angebote/elegoo-weihnachts-sale-2026/": [
       {
+        "href": "/de/mbot2-cyberpi-tasten-a-b/",
+        "title": "CyberPi-Tasten A und B: ein mBot2-Programm"
+      },
+      {
         "href": "/de/mbot-aktivitaet-entfernung-messen/",
         "title": "mBot-Aktivität: Entfernungen messen (Ultraschallsensor)"
       },
       {
         "href": "/de/joy-pi-note-2-raspberry-pi-5-auspacken/",
         "title": "Joy-Pi Note II ausgepackt: der Raspberry-Pi-5-Werkstattkoffer (8 GB) von Joy-IT, sehr vollständig und hervorragend verarbeitet"
-      },
-      {
-        "href": "/de/scratch-spiel-hintergrund-verschieben/",
-        "title": "Scratch: einen Hintergrund mit den Pfeiltasten verschieben"
       }
     ],
     "/de/anleitungen/": [
@@ -728,8 +728,8 @@
         "title": "mBot vs Codey Rocky: welcher Makeblock-Roboter?"
       },
       {
-        "href": "/de/raspberry-pi-5-welcher-ram/",
-        "title": "Raspberry Pi 5: 4, 8 oder 16 GB? Die richtige Wahl (2026)"
+        "href": "/de/bester-lernroboter-2026/",
+        "title": "Welchen Lernroboter wählen — 2026?"
       }
     ],
     "/de/arduino-c-datentypen-variablen/": [
@@ -748,16 +748,16 @@
     ],
     "/de/arduino-c-funktionen-best-practices/": [
       {
-        "href": "/de/scratch-spiel-hintergrund-verschieben/",
-        "title": "Scratch: einen Hintergrund mit den Pfeiltasten verschieben"
-      },
-      {
         "href": "/de/smart-home/esphome-home-assistant-installieren/",
         "title": "ESPHome in Home Assistant installieren"
       },
       {
-        "href": "/de/raspberry-pi-4-welcher-ram/",
-        "title": "Raspberry Pi 4: welche RAM-Version kaufen?"
+        "href": "/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/",
+        "title": "Fehlercodes Stoerungen Zigbee Home Assistant Shelly"
+      },
+      {
+        "href": "/de/smart-home/esp32-smart-home-projektideen/",
+        "title": "10 ESP32-Projekte fürs Smart Home mit ESPHome"
       }
     ],
     "/de/arduino-c-sketch-aufbau-serial/": [
@@ -812,8 +812,8 @@
         "title": "PIR-Bewegungsmelder am Raspberry Pi: Licht über Home Assistant"
       },
       {
-        "href": "/de/python-pathlib/",
-        "title": "Python pathlib: Pfade und Dateien (Path, UTF-8, glob)"
+        "href": "/de/mbot2-cyberpi-lichtsensor-nachtlicht/",
+        "title": "CyberPi-Lichtsensor: ein Nachtlicht mit dem mBot2"
       }
     ],
     "/de/bester-lernroboter-2026/": [
@@ -910,8 +910,8 @@
         "title": "Bildungsroboter 10 14 Jahre"
       },
       {
-        "href": "/de/smart-home/esp32-esphome-flashen/",
-        "title": "ESP32 mit ESPHome flashen (USB, Boot)"
+        "href": "/de/mbot2-quad-rgb-sensor-linie-lesen/",
+        "title": "mBot2 Quad-RGB-Sensor: die Linie auslesen"
       }
     ],
     "/de/bildungsroboter-8-12-jahre/": [
@@ -934,8 +934,8 @@
         "title": "Lernroboter 200–500 €: welche lohnen sich?"
       },
       {
-        "href": "/de/scratch-spiel-hintergrund-verschieben/",
-        "title": "Scratch: einen Hintergrund mit den Pfeiltasten verschieben"
+        "href": "/de/mbot2-quadrat-fahren/",
+        "title": "mBot2 Quadrat fahren lassen mit einer Schleife"
       },
       {
         "href": "/de/mbot-test-kaufen/",
@@ -970,6 +970,20 @@
         "title": "Raspberry Pi: unsere Einschätzung der Marke (Pi 3, 4, 5)"
       }
     ],
+    "/de/erstes-mbot2-programm-hallo/": [
+      {
+        "href": "/de/angebote/elegoo-weihnachts-sale-2026/",
+        "title": "Elegoo Weihnachts Sale 2026"
+      },
+      {
+        "href": "/de/esp32-esphome-homey-pro-erste-schritte/",
+        "title": "Erste Schritte mit einem ESP32 unter ESPHome: Plant Monitor anschließen und in den Homey Pro einbinden (Tutorial)"
+      },
+      {
+        "href": "/de/smart-home/esp32-smart-home-projektideen/",
+        "title": "10 ESP32-Projekte fürs Smart Home mit ESPHome"
+      }
+    ],
     "/de/esp32-esphome-homey-pro-erste-schritte/": [
       {
         "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
@@ -990,15 +1004,19 @@
         "title": "Smart-Home-Anfängerfehler (FAQ)"
       },
       {
-        "href": "/de/scratch-spiel-hintergrund-verschieben/",
-        "title": "Scratch: einen Hintergrund mit den Pfeiltasten verschieben"
-      },
-      {
         "href": "/de/bildungsroboter-8-12-jahre/",
         "title": "Bildungsroboter 8 12 Jahre"
+      },
+      {
+        "href": "/de/raspberry-pi-4-welcher-ram/",
+        "title": "Raspberry Pi 4: welche RAM-Version kaufen?"
       }
     ],
     "/de/": [
+      {
+        "href": "/de/lernroboter-unter-100-euro/",
+        "title": "Lernroboter unter 100 €: beste Kits 2026"
+      },
       {
         "href": "/de/osoyoo-sport-car-v1-auspacken/",
         "title": "OSOYOO Sport Car V1.0 ausgepackt: alles in der Box, Akku inklusive, 6 kostenlose Lektionen (WLAN, Hindernisse, Linienfolge)"
@@ -1006,10 +1024,6 @@
       {
         "href": "/de/smart-home/projekte/elektrisches-tor-vom-telefon/",
         "title": "Ein elektrisches Tor vom Telefon aus bedienen"
-      },
-      {
-        "href": "/de/bildungsroboter-8-12-jahre/",
-        "title": "Bildungsroboter 8 12 Jahre"
       }
     ],
     "/de/joy-pi-note-2-raspberry-pi-5-auspacken/": [
@@ -1018,12 +1032,12 @@
         "title": "Zigbee-3.0-Reichweiten-Tester für Homey Pro mit dem ESP32-C6 (Waveshare LCD 1,47)"
       },
       {
-        "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
-        "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
+        "href": "/de/raspberry-pi-3-erste-schritte/",
+        "title": "Raspberry Pi 3 Kit: Inbetriebnahme und Betriebssystem installieren"
       },
       {
-        "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
-        "title": "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
+        "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
+        "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
       }
     ],
     "/de/kaufberater/": [
@@ -1032,12 +1046,12 @@
         "title": "Türsensor am Raspberry Pi: Reed-Kontakt und Push-Benachrichtigung"
       },
       {
-        "href": "/de/arduino-c-datentypen-variablen/",
-        "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten (Tutorial)"
+        "href": "/de/sajuworlds-test-ki-spielemacher-kinder/",
+        "title": "SajuWorlds Test (2026): KI-Spielemacher für Kinder im Praxistest"
       },
       {
-        "href": "/de/mblock-software-welche-waehlen/",
-        "title": "mBlock 5, App oder Python: welche Software für den mBot?"
+        "href": "/de/arduino-c-datentypen-variablen/",
+        "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten (Tutorial)"
       }
     ],
     "/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/": [
@@ -1050,11 +1064,15 @@
         "title": "Raspberry Pi: unsere Einschätzung der Marke (Pi 3, 4, 5)"
       },
       {
-        "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
-        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
+        "href": "/de/mbot2-cyberpi-lichtsensor-nachtlicht/",
+        "title": "CyberPi-Lichtsensor: ein Nachtlicht mit dem mBot2"
       }
     ],
     "/de/lernroboter-10-jahre/": [
+      {
+        "href": "/de/mbot2-quad-rgb-sensor-linie-lesen/",
+        "title": "mBot2 Quad-RGB-Sensor: die Linie auslesen"
+      },
       {
         "href": "/de/smart-home/esp32-esphome-flashen/",
         "title": "ESP32 mit ESPHome flashen (USB, Boot)"
@@ -1062,10 +1080,6 @@
       {
         "href": "/de/vier-gewinnt-python-5-unentschieden/",
         "title": "Vier gewinnt in Python, Kapitel 5: Unentschieden"
-      },
-      {
-        "href": "/de/arduino-c-datentypen-variablen/",
-        "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten (Tutorial)"
       }
     ],
     "/de/lernroboter-12-jahre/": [
@@ -1078,8 +1092,8 @@
         "title": "Arduino Alvik (Teil 1): ausgepackt, genauer angesehen und ohne Bildschirm ausprobiert"
       },
       {
-        "href": "/de/mblock-online-ohne-installation/",
-        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
+        "href": "/de/erstes-mbot2-programm-hallo/",
+        "title": "Erstes mBot2-Programm: Text, Ton und LEDs"
       }
     ],
     "/de/lernroboter-14-jahre/": [
@@ -1134,8 +1148,8 @@
         "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots) (Tutorial)"
       },
       {
-        "href": "/de/lernroboter-12-jahre/",
-        "title": "Programmierroboter 12 Jahre: mBot2, ELEGOO oder Raspberry Pi 5"
+        "href": "/de/mbot2-cyberpi-lichtsensor-nachtlicht/",
+        "title": "CyberPi-Lichtsensor: ein Nachtlicht mit dem mBot2"
       }
     ],
     "/de/lernroboter-6-jahre/": [
@@ -1204,8 +1218,8 @@
         "title": "mBlock oder Scratch: was für Einsteiger wählen?"
       },
       {
-        "href": "/de/scratch-schule-zuhause-einstieg/",
-        "title": "Scratch in Schule oder Zuhause: wo anfangen (2026)?"
+        "href": "/de/",
+        "title": "Robot Éducatif: Ratgeber zu Programmierrobotern, Arduino und Raspberry Pi für Kinder"
       }
     ],
     "/de/lernroboter-weihnachtsgeschenke-2026/": [
@@ -1252,16 +1266,16 @@
     ],
     "/de/marke-lego-education/": [
       {
+        "href": "/de/erstes-mbot2-programm-hallo/",
+        "title": "Erstes mBot2-Programm: Text, Ton und LEDs"
+      },
+      {
         "href": "/de/marke-elegoo/",
         "title": "ELEGOO: unsere Einschätzung der Marke (Arduino-Roboter)"
       },
       {
         "href": "/de/matatalab-tale-bot-lernroboter/",
         "title": "Tale-Bot Pro von Matatalab: Test, Erfahrungen und Alter (5–9 Jahre)"
-      },
-      {
-        "href": "/de/vier-gewinnt-python/",
-        "title": "Vier gewinnt in Python: sechs Kapitel im Terminal"
       }
     ],
     "/de/marke-makeblock/": [
@@ -1274,8 +1288,8 @@
         "title": "mBlock oder Scratch: was für Einsteiger wählen?"
       },
       {
-        "href": "/de/robotik-geschenkideen-nach-alter/",
-        "title": "Robotik-Geschenke nach Alter: Weihnachten, Geburtstag, Schulstart"
+        "href": "/de/bildungsroboter-10-14-jahre/",
+        "title": "Bildungsroboter 10 14 Jahre"
       }
     ],
     "/de/marke-matatalab/": [
@@ -1294,16 +1308,16 @@
     ],
     "/de/marke-raspberry-pi/": [
       {
+        "href": "/de/raspberry-pi-5-welcher-ram/",
+        "title": "Raspberry Pi 5: 4, 8 oder 16 GB? Die richtige Wahl (2026)"
+      },
+      {
         "href": "/de/smart-home/garagentor-smartphone-esp32-esphome/",
         "title": "Garagentor per Smartphone: ESP32, ESPHome und Home Assistant"
       },
       {
         "href": "/de/erste-schritte-mblock-5/",
         "title": "Erste Schritte mit mBlock 5: die Umgebung verstehen"
-      },
-      {
-        "href": "/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/",
-        "title": "PIR-Bewegungsmelder am Raspberry Pi: Licht über Home Assistant"
       }
     ],
     "/de/marke-sonoff/": [
@@ -1316,8 +1330,8 @@
         "title": "Ersatzteile Sensoren Kompatible Guenstiger"
       },
       {
-        "href": "/de/raspberry-pi-3-erste-schritte/",
-        "title": "Raspberry Pi 3 Kit: Inbetriebnahme und Betriebssystem installieren"
+        "href": "/de/lernroboter-unter-100-euro/",
+        "title": "Lernroboter unter 100 €: beste Kits 2026"
       }
     ],
     "/de/marken/": [
@@ -1344,8 +1358,8 @@
         "title": "ESPHome-OTA-Updates ohne Kabel"
       },
       {
-        "href": "/de/vier-gewinnt-python/",
-        "title": "Vier gewinnt in Python: sechs Kapitel im Terminal"
+        "href": "/de/mbot2-programme-mblock/",
+        "title": "mBot2-Programme: 10 mBlock-Beispiele für Einsteiger"
       }
     ],
     "/de/mblock-5-installieren-windows/": [
@@ -1420,16 +1434,16 @@
     ],
     "/de/mblock-software-welche-waehlen/": [
       {
+        "href": "/de/mbot2-led-melodie-animation/",
+        "title": "mBot2-LEDs und Melodie: fünf Töne und Regenbogen"
+      },
+      {
         "href": "/de/monkmakes-plant-monitor-bodenfeuchtesensor/",
         "title": "Bodenfeuchtesensor MonkMakes Plant Monitor: echte Messwerte vor und nach dem Gießen"
       },
       {
         "href": "/de/lernroboter-10-jahre/",
         "title": "Lernroboter 10 Jahre: die 6 besten (2026)"
-      },
-      {
-        "href": "/de/bildungsroboter-6-9-jahre/",
-        "title": "Bildungsroboter 6 9 Jahre"
       }
     ],
     "/de/mblock-vs-scratch/": [
@@ -1438,12 +1452,12 @@
         "title": "Lernroboter unter 100 €: beste Kits 2026"
       },
       {
-        "href": "/de/lernroboter-10-jahre/",
-        "title": "Lernroboter 10 Jahre: die 6 besten (2026)"
+        "href": "/de/mbot2-cyberpi-lichtsensor-nachtlicht/",
+        "title": "CyberPi-Lichtsensor: ein Nachtlicht mit dem mBot2"
       },
       {
-        "href": "/de/mblock-bluetooth-probleme/",
-        "title": "mBlock: mBot verbindet sich nicht per Bluetooth? So gehen Sie vor"
+        "href": "/de/scratch-schule-zuhause-einstieg/",
+        "title": "Scratch in Schule oder Zuhause: wo anfangen (2026)?"
       }
     ],
     "/de/mbot-aktivitaet-einbruchmelder/": [
@@ -1456,8 +1470,8 @@
         "title": "Homey Pro mini: Auspacken und Einrichtung (Teil 1)"
       },
       {
-        "href": "/de/sajuworlds-test-ki-spielemacher-kinder/",
-        "title": "SajuWorlds Test (2026): KI-Spielemacher für Kinder im Praxistest"
+        "href": "/de/lernroboter-unter-100-euro/",
+        "title": "Lernroboter unter 100 €: beste Kits 2026"
       }
     ],
     "/de/mbot-aktivitaet-entfernung-messen/": [
@@ -1494,12 +1508,12 @@
         "title": "Saugroboter und Wischroboter unter 200 Euro mit LiDAR (2026)"
       },
       {
-        "href": "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/",
-        "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
+        "href": "/de/mbot2-programme-mblock/",
+        "title": "mBot2-Programme: 10 mBlock-Beispiele für Einsteiger"
       },
       {
-        "href": "/de/smart-home/solar-aussenkamera-iegeek/",
-        "title": "Solar-Außenkamera: Kaufberatung ieGeek (S7, ZY-C2, ZS-GX4S, ZY-G4)"
+        "href": "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/",
+        "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
       }
     ],
     "/de/mbot-bloecke-installieren/": [
@@ -1628,18 +1642,158 @@
         "title": "10 ESP32-Projekte fürs Smart Home mit ESPHome"
       }
     ],
+    "/de/mbot2-cyberpi-lichtsensor-nachtlicht/": [
+      {
+        "href": "/de/smart-home/esphome-ota-updates/",
+        "title": "ESPHome-OTA-Updates ohne Kabel"
+      },
+      {
+        "href": "/de/python-pathlib/",
+        "title": "Python pathlib: Pfade und Dateien (Path, UTF-8, glob)"
+      },
+      {
+        "href": "/de/sajuworlds-test-ki-spielemacher-kinder/",
+        "title": "SajuWorlds Test (2026): KI-Spielemacher für Kinder im Praxistest"
+      }
+    ],
+    "/de/mbot2-cyberpi-tasten-a-b/": [
+      {
+        "href": "/de/lernroboter-200-500-euro/",
+        "title": "Lernroboter 200–500 €: welche lohnen sich?"
+      },
+      {
+        "href": "/de/python-bedingungen-if-else/",
+        "title": "Python-Bedingungen: if, elif, else — Lektion 4 (20 Übungen)"
+      },
+      {
+        "href": "/de/smart-home/home-assistant-2026-10-matter-reolink-tuya-batterien/",
+        "title": "Home Assistant 2026.10 (7. Okt. 2026): Matter, Reolink, Tuya lokal, Batterien"
+      }
+    ],
+    "/de/mbot2-cyberpi-wuerfel-schuetteln/": [
+      {
+        "href": "/de/eilik-tischroboter/",
+        "title": "Eilik: ein Tischroboter, kein Programmierkasten"
+      },
+      {
+        "href": "/de/bildungsroboter-4-7-jahre/",
+        "title": "Bildungsroboter 4 7 Jahre"
+      },
+      {
+        "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
+      }
+    ],
+    "/de/mbot2-gyroskop-neigung-led-farbe/": [
+      {
+        "href": "/de/smart-home/protokolle-hubs-matrix-installationskosten/",
+        "title": "Protokolle Hubs Matrix Installationskosten"
+      },
+      {
+        "href": "/de/mblock-bluetooth-probleme/",
+        "title": "mBlock: mBot verbindet sich nicht per Bluetooth? So gehen Sie vor"
+      },
+      {
+        "href": "/de/smart-home/smart-home-anfaengerfehler-faq/",
+        "title": "Smart-Home-Anfängerfehler (FAQ)"
+      }
+    ],
+    "/de/mbot2-joystick-steuern-cyberpi/": [
+      {
+        "href": "/de/arduino-c-bedingungen-sensoren/",
+        "title": "Arduino C Lektion 3: if/else-Bedingungen für Sensoren und Aktoren"
+      },
+      {
+        "href": "/de/bester-programmierbarer-roboter-fuer-kinder/",
+        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (2026)"
+      },
+      {
+        "href": "/de/arduino-c/",
+        "title": "Arduino C lernen — Einsteigerkurs Robotik"
+      }
+    ],
+    "/de/mbot2-led-melodie-animation/": [
+      {
+        "href": "/de/",
+        "title": "Robot Éducatif: Ratgeber zu Programmierrobotern, Arduino und Raspberry Pi für Kinder"
+      },
+      {
+        "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
+        "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
+      },
+      {
+        "href": "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/",
+        "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
+      }
+    ],
+    "/de/mbot2-programme-mblock/": [
+      {
+        "href": "/de/preissenkungen/wie-wir-messen/",
+        "title": "WIE WIR Messen"
+      },
+      {
+        "href": "/de/mbot2-gyroskop-neigung-led-farbe/",
+        "title": "mBot2-Gyroskop: LED-Farbe durch Neigen ändern"
+      },
+      {
+        "href": "/de/smart-home/heatzy-pilote-installieren-steuerdraht-heizkoerper/",
+        "title": "Heatzy Pilote installieren: unter 6 Minuten laut Stoppuhr"
+      }
+    ],
+    "/de/mbot2-quad-rgb-sensor-linie-lesen/": [
+      {
+        "href": "/de/smart-home/zigbee-reichweiten-simulator/",
+        "title": "Zigbee Reichweiten Simulator"
+      },
+      {
+        "href": "/de/mbot2-gyroskop-neigung-led-farbe/",
+        "title": "mBot2-Gyroskop: LED-Farbe durch Neigen ändern"
+      },
+      {
+        "href": "/de/angebote/ecovacs-weihnachtsaktion-2026/",
+        "title": "Ecovacs Weihnachtsaktion 2026"
+      }
+    ],
+    "/de/mbot2-quadrat-fahren/": [
+      {
+        "href": "/de/eilik-tischroboter/",
+        "title": "Eilik: ein Tischroboter, kein Programmierkasten"
+      },
+      {
+        "href": "/de/smart-home/esphome-home-assistant-installieren/",
+        "title": "ESPHome in Home Assistant installieren"
+      },
+      {
+        "href": "/de/smart-home/garagentor-vernetzt/",
+        "title": "Garagentor Vernetzt"
+      }
+    ],
+    "/de/mbot2-ultraschallsensor-abstand/": [
+      {
+        "href": "/de/arduino-c-datentypen-variablen/",
+        "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten (Tutorial)"
+      },
+      {
+        "href": "/de/arduino-c/",
+        "title": "Arduino C lernen — Einsteigerkurs Robotik"
+      },
+      {
+        "href": "/de/osoyoo-sport-car-v1-inbetriebnahme/",
+        "title": "OSOYOO Sport Car V1.0: Inbetriebnahme, erstes Arduino-Programm und Lenkungstest"
+      }
+    ],
     "/de/mbot2-vs-sphero-bolt-plus/": [
       {
         "href": "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/",
         "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
       },
       {
-        "href": "/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/",
-        "title": "LEGO Education Computer Science & AI (2026): Preis und Spike-Alternativen"
+        "href": "/de/sajuworlds-test-ki-spielemacher-kinder/",
+        "title": "SajuWorlds Test (2026): KI-Spielemacher für Kinder im Praxistest"
       },
       {
-        "href": "/de/smart-home/saugroboter-home-assistant/",
-        "title": "Saugroboter mit Home Assistant: Marken, Integration und lokale Steuerung"
+        "href": "/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/",
+        "title": "LEGO Education Computer Science & AI (2026): Preis und Spike-Alternativen"
       }
     ],
     "/de/mbot3-erscheinungstermin-geruechte-mbot2-rover-alternativen/": [
@@ -1672,16 +1826,16 @@
     ],
     "/de/monkmakes-plant-monitor-bodenfeuchtesensor/": [
       {
-        "href": "/de/raspberry-pi-5-welcher-ram/",
-        "title": "Raspberry Pi 5: 4, 8 oder 16 GB? Die richtige Wahl (2026)"
-      },
-      {
         "href": "/de/osoyoo-sport-car-v1-inbetriebnahme/",
         "title": "OSOYOO Sport Car V1.0: Inbetriebnahme, erstes Arduino-Programm und Lenkungstest"
       },
       {
         "href": "/de/smart-home/smart-home-glossar/",
         "title": "Smart-Home-Glossar: wichtige Begriffe"
+      },
+      {
+        "href": "/de/smart-home/esp32-projekt-stueckliste-generator/",
+        "title": "Esp32 Projekt Stueckliste Generator"
       }
     ],
     "/de/osoyoo-sport-car-v1-auspacken/": [
@@ -1694,8 +1848,8 @@
         "title": "Saugroboter-Navigation: LiDAR, Kamera oder Gyro"
       },
       {
-        "href": "/de/mbot-bloecke-installieren/",
-        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots) (Tutorial)"
+        "href": "/de/mbot2-led-melodie-animation/",
+        "title": "mBot2-LEDs und Melodie: fünf Töne und Regenbogen"
       }
     ],
     "/de/osoyoo-sport-car-v1-inbetriebnahme/": [
@@ -1708,8 +1862,8 @@
         "title": "Smart Home"
       },
       {
-        "href": "/de/lernroboter-unter-100-euro/",
-        "title": "Lernroboter unter 100 €: beste Kits 2026"
+        "href": "/de/raspberry-pi-3-vs-4-vs-5/",
+        "title": "Raspberry Pi 3 vs 4 vs 5: welchen 2026 kaufen?"
       }
     ],
     "/de/osoyoo-sport-car-v1-zusammenbau-anschluss/": [
@@ -1820,8 +1974,8 @@
         "title": "Bildungsroboter 8 12 Jahre"
       },
       {
-        "href": "/de/lernroboter-12-jahre/",
-        "title": "Programmierroboter 12 Jahre: mBot2, ELEGOO oder Raspberry Pi 5"
+        "href": "/de/mbot2-joystick-steuern-cyberpi/",
+        "title": "mBot2-Joystick: den Roboter mit der CyberPi steuern"
       }
     ],
     "/de/python-packaging-pyproject/": [
@@ -1840,12 +1994,12 @@
     ],
     "/de/python-pathlib/": [
       {
-        "href": "/de/robotik-geschenkideen-nach-alter/",
-        "title": "Robotik-Geschenke nach Alter: Weihnachten, Geburtstag, Schulstart"
-      },
-      {
         "href": "/de/anleitungen/",
         "title": "Anleitungen: mBlock, mBot und Smart Home Schritt für Schritt"
+      },
+      {
+        "href": "/de/mbot2-joystick-steuern-cyberpi/",
+        "title": "mBot2-Joystick: den Roboter mit der CyberPi steuern"
       },
       {
         "href": "/de/bester-lernroboter-2026/",
@@ -1932,8 +2086,8 @@
         "title": "Vier gewinnt in Python, Kapitel 6: die ganze Partie"
       },
       {
-        "href": "/de/smart-home/bester-zigbee-stick-home-assistant/",
-        "title": "Bester Zigbee-Stick für Home Assistant (2026) im Vergleich"
+        "href": "/de/lernroboter-6-jahre/",
+        "title": "Lernroboter mit 6 Jahren: Botley oder Codey Rocky?"
       }
     ],
     "/de/robotik-ausruestung-fuer-mieter/": [
@@ -1988,14 +2142,14 @@
         "title": "mBlock oder Scratch: was für Einsteiger wählen?"
       },
       {
-        "href": "/de/smart-home/esp32-esphome-flashen/",
-        "title": "ESP32 mit ESPHome flashen (USB, Boot)"
+        "href": "/de/mbot2-quad-rgb-sensor-linie-lesen/",
+        "title": "mBot2 Quad-RGB-Sensor: die Linie auslesen"
       }
     ],
     "/de/scratch-schule-zuhause-einstieg/": [
       {
-        "href": "/de/lernroboter-unter-100-euro/",
-        "title": "Lernroboter unter 100 €: beste Kits 2026"
+        "href": "/de/sphero-blueprint-robotics-test-modularer-roboter/",
+        "title": "Sphero Blueprint Robotics (2026): Test des modularen Schulroboters"
       },
       {
         "href": "/de/vergleiche/",
@@ -2008,16 +2162,16 @@
     ],
     "/de/scratch-spiel-hintergrund-verschieben/": [
       {
-        "href": "/de/eilik-tischroboter/",
-        "title": "Eilik: ein Tischroboter, kein Programmierkasten"
-      },
-      {
         "href": "/de/smart-home/erste-smart-home-geraete-kaufen/",
         "title": "Erste Smart-Home-Geräte kaufen"
       },
       {
-        "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
-        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Smart Home"
+        "href": "/de/robotik-ausruestung-fuer-mieter/",
+        "title": "Robotik-Ausrüstung für Mieter, ohne Werkstatt"
+      },
+      {
+        "href": "/de/mbot2-cyberpi-wuerfel-schuetteln/",
+        "title": "CyberPi-Würfel: den mBot2 schütteln und würfeln"
       }
     ],
     "/de/smart-home/bester-zigbee-stick-home-assistant/": [
@@ -2386,16 +2540,16 @@
     ],
     "/de/smart-home/home-assistant-raspberry-pi-5-installation/": [
       {
-        "href": "/de/sphero-blueprint-robotics-test-modularer-roboter/",
-        "title": "Sphero Blueprint Robotics (2026): Test des modularen Schulroboters"
-      },
-      {
         "href": "/de/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs. Heatzy Pilote Pro: welches Steuerdraht-Modul wählen?"
       },
       {
         "href": "/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/",
         "title": "Fehlercodes Stoerungen Zigbee Home Assistant Shelly"
+      },
+      {
+        "href": "/de/smart-home/projekte/elektrisches-tor-vom-telefon/",
+        "title": "Ein elektrisches Tor vom Telefon aus bedienen"
       }
     ],
     "/de/smart-home/home-assistant-vs-homey-pro/": [
@@ -2884,8 +3038,8 @@
         "title": "mBot vs LEGO-Roboter: welcher ist besser?"
       },
       {
-        "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
-        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
+        "href": "/de/scratch-schule-zuhause-einstieg/",
+        "title": "Scratch in Schule oder Zuhause: wo anfangen (2026)?"
       }
     ],
     "/de/thymio-3-test-preis-vs-mbot2/": [
@@ -2904,16 +3058,16 @@
     ],
     "/de/thymio-vs-mbot/": [
       {
+        "href": "/de/robotik-ausruestung-fuer-mieter/",
+        "title": "Robotik-Ausrüstung für Mieter, ohne Werkstatt"
+      },
+      {
+        "href": "/de/mbot2-cyberpi-wuerfel-schuetteln/",
+        "title": "CyberPi-Würfel: den mBot2 schütteln und würfeln"
+      },
+      {
         "href": "/de/eilik-tischroboter/",
         "title": "Eilik: ein Tischroboter, kein Programmierkasten"
-      },
-      {
-        "href": "/de/vier-gewinnt-python-3-zuege/",
-        "title": "Vier gewinnt in Python, Kapitel 3: Spalten und Züge"
-      },
-      {
-        "href": "/de/mblock-online-ohne-installation/",
-        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
       }
     ],
     "/de/vergleiche/": [
@@ -2936,12 +3090,12 @@
         "title": "Vier gewinnt in Python (1/6) — Gitter 6×7 und Datenmodell"
       },
       {
-        "href": "/de/smart-home/home-assistant-green-vs-raspberry-pi-5/",
-        "title": "Home Assistant Green vs Raspberry Pi 5: was wählen (2026)?"
+        "href": "/de/erstes-mbot2-programm-hallo/",
+        "title": "Erstes mBot2-Programm: Text, Ton und LEDs"
       },
       {
-        "href": "/de/raspberry-pi-4-welcher-ram/",
-        "title": "Raspberry Pi 4: welche RAM-Version kaufen?"
+        "href": "/de/smart-home/home-assistant-green-vs-raspberry-pi-5/",
+        "title": "Home Assistant Green vs Raspberry Pi 5: was wählen (2026)?"
       }
     ],
     "/de/vier-gewinnt-python-2-anzeige/": [
@@ -3030,16 +3184,16 @@
     ],
     "/de/werben/": [
       {
+        "href": "/de/robotik-ausruestung-fuer-mieter/",
+        "title": "Robotik-Ausrüstung für Mieter, ohne Werkstatt"
+      },
+      {
         "href": "/de/bildungsroboter-10-14-jahre/",
         "title": "Bildungsroboter 10 14 Jahre"
       },
       {
-        "href": "/de/mbot-vs-lego-roboter/",
-        "title": "mBot vs LEGO-Roboter: welcher ist besser?"
-      },
-      {
-        "href": "/de/mbot-aktivitaet-leds-blinken/",
-        "title": "mBot-Programm: LEDs blinken lassen (mBlock)"
+        "href": "/de/mbot2-cyberpi-wuerfel-schuetteln/",
+        "title": "CyberPi-Würfel: den mBot2 schütteln und würfeln"
       }
     ],
     "/de/zubehoer/": [
@@ -3334,8 +3488,8 @@
         "title": "Connected garage door: NodOn relay and Homey Pro"
       },
       {
-        "href": "/en/python-battleship-2-grid-display/",
-        "title": "Python Battleship (2/6): grid and display"
+        "href": "/en/mbot2-joystick-control-cyberpi/",
+        "title": "mBot2 Joystick: Drive the Robot with the CyberPi"
       }
     ],
     "/en/about/": [
@@ -3426,8 +3580,8 @@
         "title": "Home Assistant: installation, Zigbee and Raspberry Pi projects"
       },
       {
-        "href": "/en/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini — LED rouge fixe, bootloop (alimentation USB-C)"
+        "href": "/en/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
       }
     ],
     "/en/arduino-c-loops-and-timing/": [
@@ -3464,12 +3618,12 @@
         "title": "Educational Robot Christmas Gifts 2026"
       },
       {
-        "href": "/en/smart-home/projects/electric-gate-from-phone/",
-        "title": "Operate an electric gate from your phone"
+        "href": "/en/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
       },
       {
-        "href": "/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "LEGO Education Computer Science & AI (2026): price and Spike alternatives"
+        "href": "/en/smart-home/projects/electric-gate-from-phone/",
+        "title": "Operate an electric gate from your phone"
       }
     ],
     "/en/arduino-c/": [
@@ -3730,12 +3884,12 @@
         "title": "SajuWorlds review (2026): hands-on test of the AI 3D game maker for kids"
       },
       {
-        "href": "/en/smart-home/error/hue-bridge-rules-full/",
-        "title": "Hue Bridge — mémoire saturée (RulesFull / 50 lampes)"
+        "href": "/en/mbot2-quad-rgb-sensor-read-line/",
+        "title": "mBot2 Quad RGB Sensor: Read the Line on Screen"
       },
       {
-        "href": "/en/arduino-c/",
-        "title": "Learn Arduino C — beginner robotics course hub"
+        "href": "/en/smart-home/error/hue-bridge-rules-full/",
+        "title": "Hue Bridge — mémoire saturée (RulesFull / 50 lampes)"
       }
     ],
     "/en/codey-rocky-makeblock/": [
@@ -3828,12 +3982,12 @@
         "title": "Matatalab Tale-Bot: questions and answers (FAQ)"
       },
       {
-        "href": "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026.10 (7 Oct 2026): Matter, Reolink, Tuya local and batteries"
+        "href": "/en/mbot2-drive-a-square/",
+        "title": "Make the mBot2 Drive a Square with a Repeat Loop"
       },
       {
-        "href": "/en/scratch-activity-square/",
-        "title": "How to draw a square in Scratch (easy activity)"
+        "href": "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
+        "title": "Home Assistant 2026.10 (7 Oct 2026): Matter, Reolink, Tuya local and batteries"
       }
     ],
     "/en/connect-four-python/": [
@@ -3888,8 +4042,8 @@
         "title": "Intermediate Python: classes and OOP"
       },
       {
-        "href": "/en/scratch-activity-square/",
-        "title": "How to draw a square in Scratch (easy activity)"
+        "href": "/en/mbot2-cyberpi-light-sensor-night-light/",
+        "title": "CyberPi Light Sensor: an mBot2 Night Light"
       }
     ],
     "/en/download-mblock-5-free/": [
@@ -3992,16 +4146,16 @@
     ],
     "/en/educational-robot-over-1000/": [
       {
+        "href": "/en/mbot2-makeblock-what-it-teaches/",
+        "title": "Makeblock mBot2: price and what it teaches (2026)"
+      },
+      {
         "href": "/en/smart-home/robot-vacuums/",
         "title": "Robot Vacuums"
       },
       {
         "href": "/en/smart-home/error/roborock-error-1-lds/",
         "title": "Roborock / Dreame — Error 1 (LDS / lidar bloqué)"
-      },
-      {
-        "href": "/en/smart-home/raspberry-pi-co2-scd41-home-assistant/",
-        "title": "Raspberry Pi CO₂ sensor (SCD41) with Home Assistant and MQTT"
       }
     ],
     "/en/educational-robot-under-100/": [
@@ -4042,8 +4196,8 @@
         "title": "Homey Pro : recovery eMMC (anneau rouge)"
       },
       {
-        "href": "/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2MQTT or ZHA for Home Assistant: which to choose"
+        "href": "/en/mbot2-gyroscope-tilt-led-colors/",
+        "title": "mBot2 Gyroscope: Change LED Color by Tilting"
       }
     ],
     "/en/educational-robots-ages-10-14/": [
@@ -4170,6 +4324,20 @@
       {
         "href": "/en/smart-home/error/shelly-plus-2pm-cover-calibration/",
         "title": "Shelly Plus 2PM — erreur calibration volet (fins de course)"
+      }
+    ],
+    "/en/first-mbot2-program-hello/": [
+      {
+        "href": "/en/mblock-bluetooth-troubleshooting/",
+        "title": "mBlock Bluetooth not connecting? A step-by-step fix for mBot"
+      },
+      {
+        "href": "/en/smart-home/error/ha-usb-probe-yellow/",
+        "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
+      },
+      {
+        "href": "/en/esp32-esphome-homey-pro-getting-started/",
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       }
     ],
     "/en/first-steps-mblock-5/": [
@@ -4304,12 +4472,12 @@
         "title": "Homey PRO Unboxing Setup"
       },
       {
-        "href": "/en/smart-home/error/ha-recorder-malformed/",
-        "title": "Home Assistant Recorder — « database disk image is malformed »"
+        "href": "/en/mbot2-led-melody-animation/",
+        "title": "mBot2 LEDs and Melody: Five Notes and a Rainbow"
       },
       {
-        "href": "/en/codey-rocky-makeblock/",
-        "title": "Codey Rocky (Makeblock): a Scratch and Python educational robot"
+        "href": "/en/smart-home/error/ha-recorder-malformed/",
+        "title": "Home Assistant Recorder — « database disk image is malformed »"
       }
     ],
     "/en/makeblock-cyberpi-overview/": [
@@ -4486,12 +4654,12 @@
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       },
       {
-        "href": "/en/educational-robot-under-50/",
-        "title": "Educational robot under $55: 2026 shortlist"
+        "href": "/en/mbot2-drive-a-square/",
+        "title": "Make the mBot2 Drive a Square with a Repeat Loop"
       },
       {
-        "href": "/en/python-loops-for-while/",
-        "title": "Python loops: for and while"
+        "href": "/en/educational-robot-under-50/",
+        "title": "Educational robot under $55: 2026 shortlist"
       }
     ],
     "/en/mbot-activity-intrusion-detector/": [
@@ -4644,8 +4812,8 @@
         "title": "SONOFF: our take on the brand (Zigbee for Home Assistant)"
       },
       {
-        "href": "/en/mbot2-makeblock-what-it-teaches/",
-        "title": "Makeblock mBot2: price and what it teaches (2026)"
+        "href": "/en/mbot2-cyberpi-buttons-a-b/",
+        "title": "CyberPi Buttons A and B: an mBot2 Program"
       }
     ],
     "/en/mbot-vs-codey-rocky/": [
@@ -4690,6 +4858,104 @@
         "title": "Homey — Cloud Bridge disconnected / ETIMEDOUT"
       }
     ],
+    "/en/mbot2-cyberpi-buttons-a-b/": [
+      {
+        "href": "/en/robotics-equipment-for-renters/",
+        "title": "Robotics equipment for renters, without a workshop"
+      },
+      {
+        "href": "/en/python-conditions-if-else/",
+        "title": "Python conditions: if, elif, else — lesson 4 (20 exercises)"
+      },
+      {
+        "href": "/en/python-advanced-context-managers/",
+        "title": "Advanced Python: context managers and contextlib"
+      }
+    ],
+    "/en/mbot2-cyberpi-light-sensor-night-light/": [
+      {
+        "href": "/en/makeblock-cyberpi-overview/",
+        "title": "Makeblock CyberPi: review and Python tutorial for beginners"
+      },
+      {
+        "href": "/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/",
+        "title": "Robot vacuum navigation: LiDAR, camera or gyro—what actually changes"
+      },
+      {
+        "href": "/en/smart-home/error/sonoff-dongle-ezsp-ember/",
+        "title": "SONOFF Dongle-P ou E — mauvais pilote EZSP / Ember"
+      }
+    ],
+    "/en/mbot2-cyberpi-shake-dice/": [
+      {
+        "href": "/en/smart-home/topics/",
+        "title": "Topics"
+      },
+      {
+        "href": "/en/smart-home/error/homey-mini-thread-br-unavailable/",
+        "title": "Homey Mini — ERR_THREAD_BR_UNAVAILABLE (Thread / Matter indisponible)"
+      },
+      {
+        "href": "/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
+      }
+    ],
+    "/en/mbot2-drive-a-square/": [
+      {
+        "href": "/en/best-robot-for-a-7-year-old/",
+        "title": "Best robot for a 7-year-old (2026)"
+      },
+      {
+        "href": "/en/price-drops/",
+        "title": "Price Drops"
+      },
+      {
+        "href": "/en/python-intermediate-modules/",
+        "title": "Intermediate Python: modules, packages, and imports"
+      }
+    ],
+    "/en/mbot2-gyroscope-tilt-led-colors/": [
+      {
+        "href": "/en/python-hangman-2-word-list/",
+        "title": "Hangman in Python (2/6): words from a file"
+      },
+      {
+        "href": "/en/mblock-online-no-install/",
+        "title": "mBlock online free: open ide.mblock.cc (no install, browser) (tutorial)"
+      },
+      {
+        "href": "/en/educational-robot-under-100/",
+        "title": "Educational robot under $110: best kits in 2026"
+      }
+    ],
+    "/en/mbot2-joystick-control-cyberpi/": [
+      {
+        "href": "/en/mbot-ultrasonic-3-parking-sensor/",
+        "title": "mBot ultrasonic sensor (3/4): a better parking radar"
+      },
+      {
+        "href": "/en/python-todo-notebook-3-data-model/",
+        "title": "Python todo notebook (3/6): the data model"
+      },
+      {
+        "href": "/en/best-robot-for-a-6-year-old/",
+        "title": "Best coding robot for a 6-year-old (2026)"
+      }
+    ],
+    "/en/mbot2-led-melody-animation/": [
+      {
+        "href": "/en/python-advanced-context-managers/",
+        "title": "Advanced Python: context managers and contextlib"
+      },
+      {
+        "href": "/en/mbot2-makeblock-what-it-teaches/",
+        "title": "Makeblock mBot2: price and what it teaches (2026)"
+      },
+      {
+        "href": "/en/arduino/",
+        "title": "Arduino: kits and a C programming course"
+      }
+    ],
     "/en/mbot2-makeblock-what-it-teaches/": [
       {
         "href": "/en/smart-home/error/zha-probe-failed/",
@@ -4702,6 +4968,48 @@
       {
         "href": "/en/smart-home/esp32-esphome-temperature-sensor/",
         "title": "ESP32 + ESPHome: room temperature sensor for Home Assistant (tutorial)"
+      }
+    ],
+    "/en/mbot2-programs-mblock/": [
+      {
+        "href": "/en/best-robot-for-a-14-year-old/",
+        "title": "Best coding robot for a 14-year-old (2026)"
+      },
+      {
+        "href": "/en/smart-home/matter-1-6-new-features-nfc-setup/",
+        "title": "Matter 1.6 (17 June 2026): NFC pairing, multi-admin and your smart home"
+      },
+      {
+        "href": "/en/install-mblock-5-windows/",
+        "title": "How to install mBlock 5 on Windows 10 and 11 (step by step) (tutorial)"
+      }
+    ],
+    "/en/mbot2-quad-rgb-sensor-read-line/": [
+      {
+        "href": "/en/best-educational-robot-2026/",
+        "title": "Best educational robot for kids in 2026 — compare by age & budget"
+      },
+      {
+        "href": "/en/robotics-equipment-for-renters/",
+        "title": "Robotics equipment for renters, without a workshop"
+      },
+      {
+        "href": "/en/best-educational-robot-2027/",
+        "title": "Best Educational Robot 2027: Comparison by Age"
+      }
+    ],
+    "/en/mbot2-ultrasonic-sensor-distance/": [
+      {
+        "href": "/en/connect-four-python-6-full-game/",
+        "title": "Connect Four in Python, chapter 6: the full game"
+      },
+      {
+        "href": "/en/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "WS2812 LED lighting on ESP32 with ESPHome"
+      },
+      {
+        "href": "/en/price-drops/",
+        "title": "Price Drops"
       }
     ],
     "/en/mbot2-vs-cyberpi/": [
@@ -4818,16 +5126,16 @@
     ],
     "/en/partners/": [
       {
+        "href": "/en/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
+      },
+      {
+        "href": "/en/mbot2-vs-cyberpi/",
+        "title": "mBot2 vs CyberPi: a rolling robot or a programmable board?"
+      },
+      {
         "href": "/en/robot-gift-for-a-10-year-old/",
         "title": "Robot gift for a 10-year-old: Christmas 2026 shortlist"
-      },
-      {
-        "href": "/en/elegoo-brand/",
-        "title": "ELEGOO: our take on the brand (Arduino robot kits)"
-      },
-      {
-        "href": "/en/programming-gifts-for-teens/",
-        "title": "Programming gifts for teens: Christmas 2026 shortlist"
       }
     ],
     "/en/partnership/": [
@@ -5028,16 +5336,16 @@
     ],
     "/en/python-battleship-5-sunk-and-win/": [
       {
+        "href": "/en/mbot2-ultrasonic-sensor-distance/",
+        "title": "mBot2 Ultrasonic Sensor: Show the Distance"
+      },
+      {
         "href": "/en/first-mbot-program/",
         "title": "Your first mBot program in mBlock 5 (step by step)"
       },
       {
         "href": "/en/smart-home/error/hue-motion-red-led-zigbee/",
         "title": "Hue Motion — LED rouge au passage (Zigbee / pile)"
-      },
-      {
-        "href": "/en/smart-home/which-smart-home-hub-for-beginners/",
-        "title": "Which smart home hub for beginners?"
       }
     ],
     "/en/python-battleship-6-complete-game/": [
@@ -5046,12 +5354,12 @@
         "title": "CLI journal project (3/6): decorators and metrics"
       },
       {
-        "href": "/en/python-todo-course/",
-        "title": "A todo notebook in Python, six chapters"
+        "href": "/en/mbot2-drive-a-square/",
+        "title": "Make the mBot2 Drive a Square with a Repeat Loop"
       },
       {
-        "href": "/en/smart-home/error/esphome-api-noise-handshake/",
-        "title": "ESPHome — API noise handshake failed"
+        "href": "/en/python-todo-course/",
+        "title": "A todo notebook in Python, six chapters"
       }
     ],
     "/en/python-battleship-course/": [
@@ -5078,8 +5386,8 @@
         "title": "Home Assistant — eMMC faible durée de vie / Recorder SQLite verrouillée"
       },
       {
-        "href": "/en/smart-home/error/aqara-hub-m3-matter-migration/",
-        "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
+        "href": "/en/mbot2-cyberpi-buttons-a-b/",
+        "title": "CyberPi Buttons A and B: an mBot2 Program"
       }
     ],
     "/en/python-connect-four-1-grid-setup/": [
@@ -5190,8 +5498,8 @@
         "title": "Educational robot at age 6: what to choose in 2026"
       },
       {
-        "href": "/en/arduino-c/",
-        "title": "Learn Arduino C — beginner robotics course hub"
+        "href": "/en/mbot2-cyberpi-light-sensor-night-light/",
+        "title": "CyberPi Light Sensor: an mBot2 Night Light"
       }
     ],
     "/en/python-hangman-4-game-loop/": [
@@ -5302,8 +5610,8 @@
         "title": "Homey PRO Unboxing Setup"
       },
       {
-        "href": "/en/mbot2-makeblock-what-it-teaches/",
-        "title": "Makeblock mBot2: price and what it teaches (2026)"
+        "href": "/en/arduino-c-conditions-sensors/",
+        "title": "Arduino C lesson 3: if/else conditions for sensors and actuators"
       }
     ],
     "/en/python-intermediate-tests/": [
@@ -5386,8 +5694,8 @@
         "title": "Roborock / Dreame — Error 4 (bac poussière / filtre)"
       },
       {
-        "href": "/en/python-errors-and-debugging/",
-        "title": "Python: errors, exceptions and debugging"
+        "href": "/en/mbot2-ultrasonic-sensor-distance/",
+        "title": "mBot2 Ultrasonic Sensor: Show the Distance"
       }
     ],
     "/en/python-journal-cli-5-typing-mypy/": [
@@ -5554,8 +5862,8 @@
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       },
       {
-        "href": "/en/smart-home/error/z2m-nwk-table-full/",
-        "title": "Zigbee2MQTT — NWK_TABLE_FULL (table réseau saturée)"
+        "href": "/en/mbot2-joystick-control-cyberpi/",
+        "title": "mBot2 Joystick: Drive the Robot with the CyberPi"
       }
     ],
     "/en/python-planner-cli-5-argparse/": [
@@ -5736,8 +6044,8 @@
         "title": "Raspberry Pi: our take on the brand (Pi 3, 4, 5)"
       },
       {
-        "href": "/en/raspberry-pi-5-which-ram/",
-        "title": "Raspberry Pi 5: 2GB, 4GB, 8GB or 16GB? Which RAM to buy"
+        "href": "/en/mbot2-drive-a-square/",
+        "title": "Make the mBot2 Drive a Square with a Repeat Loop"
       }
     ],
     "/en/raspberry-pi-3-getting-started/": [
@@ -5778,8 +6086,8 @@
         "title": "Educational Robot Christmas Gifts 2026"
       },
       {
-        "href": "/en/python-journal-course/",
-        "title": "A log journal CLI in Python, six chapters"
+        "href": "/en/mbot2-gyroscope-tilt-led-colors/",
+        "title": "mBot2 Gyroscope: Change LED Color by Tilting"
       }
     ],
     "/en/raspberry-pi-5-complete-kit/": [
@@ -6996,16 +7304,16 @@
     ],
     "/en/stem-lab-3d-printer-2026-2027/": [
       {
+        "href": "/en/mbot2-vs-cyberpi/",
+        "title": "mBot2 vs CyberPi: a rolling robot or a programmable board?"
+      },
+      {
         "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
         "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
         "href": "/en/smart-home/error/linky-tic-historique-standard/",
         "title": "Linky — TIC Mode Historique (1200 bauds) vs Standard (9600)"
-      },
-      {
-        "href": "/en/best-python-programmable-robot/",
-        "title": "Best Python programmable robot: a complete 2026 guide"
       }
     ],
     "/en/thymio-3-review-price-vs-mbot2/": [
@@ -7070,12 +7378,12 @@
         "title": "Connect Four in Python, chapter 2: display and gravity"
       },
       {
-        "href": "/en/about/",
-        "title": "About"
+        "href": "/en/mbot2-vs-cyberpi/",
+        "title": "mBot2 vs CyberPi: a rolling robot or a programmable board?"
       },
       {
-        "href": "/en/matatalab-brand/",
-        "title": "Matatalab: our take on the brand (Tale-Bot Pro tested)"
+        "href": "/en/about/",
+        "title": "About"
       }
     ],
     "/es/10-proyectos-mbot-gratis-clase/": [
@@ -7108,16 +7416,16 @@
     ],
     "/es/accesorios-mbot-por-donde-empezar/": [
       {
+        "href": "/es/mbot2-sensor-luz-cyberpi-lampara/",
+        "title": "Sensor de luz CyberPi: una luz nocturna con mBot2"
+      },
+      {
         "href": "/es/marca-makeblock/",
         "title": "Makeblock: nuestra opinión sobre la marca (mBot, mBot2)"
       },
       {
         "href": "/es/robots-educativos-8-12-anos/",
         "title": "Robots Educativos 8 12 Anos"
-      },
-      {
-        "href": "/es/robots-educativos-10-14-anos/",
-        "title": "Robots Educativos 10 14 Anos"
       }
     ],
     "/es/accesorios/": [
@@ -7134,12 +7442,12 @@
         "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       },
       {
-        "href": "/es/primeros-pasos-esp32-esphome-homey-pro/",
-        "title": "Primeros pasos con un ESP32 en ESPHome: conectar el Plant Monitor y añadirlo al Homey Pro (tutorial)"
+        "href": "/es/mbot2-led-melodia-animacion/",
+        "title": "LED del mBot2 y melodía: cinco notas y un arcoíris"
       },
       {
-        "href": "/es/domotica/instalar-heatzy-pilote-radiador-hilo-piloto/",
-        "title": "Instalar el Heatzy Pilote: menos de 6 minutos con cronómetro"
+        "href": "/es/primeros-pasos-esp32-esphome-homey-pro/",
+        "title": "Primeros pasos con un ESP32 en ESPHome: conectar el Plant Monitor y añadirlo al Homey Pro (tutorial)"
       }
     ],
     "/es/actividad-mbot-desfilar-texto/": [
@@ -7194,8 +7502,8 @@
         "title": "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini y sensores (producto cedido)"
       },
       {
-        "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
-        "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
+        "href": "/es/primer-programa-mbot2-hola/",
+        "title": "Primer programa mBot2: mensaje, sonido y LED"
       }
     ],
     "/es/actividad-scratch-el-cuadrado/": [
@@ -7278,8 +7586,8 @@
         "title": "Qué box domótica elegir: guía para principiantes"
       },
       {
-        "href": "/es/bajadas-de-precio/",
-        "title": "Bajadas DE Precio"
+        "href": "/es/primer-programa-mbot2-hola/",
+        "title": "Primer programa mBot2: mensaje, sonido y LED"
       }
     ],
     "/es/bajadas-de-precio/": [
@@ -7348,8 +7656,8 @@
         "title": "Kit Raspberry Pi 3: puesta en marcha e instalación del sistema"
       },
       {
-        "href": "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/",
-        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar conectado"
+        "href": "/es/mbot2-sensor-quad-rgb-leer-linea/",
+        "title": "Sensor Quad RGB del mBot2: leer la línea"
       }
     ],
     "/es/conecta-4-python-3-turnos/": [
@@ -7390,8 +7698,8 @@
         "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       },
       {
-        "href": "/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/",
-        "title": "GMKtec M6 Ultra como servidor de domótica: Home Assistant, Homey y asistente de voz local"
+        "href": "/es/programas-mbot2-mblock/",
+        "title": "Programas mBot2: 10 ejemplos en mBlock para empezar"
       }
     ],
     "/es/conecta-4-python-6-partida-completa/": [
@@ -8376,23 +8684,33 @@
     ],
     "/es/instalar-mblock-5-windows/": [
       {
+        "href": "/es/mbot2-sensor-ultrasonidos-distancia/",
+        "title": "Sensor de ultrasonidos mBot2: mostrar la distancia"
+      },
+      {
         "href": "/es/domotica/proyectos-esp32-domotica/",
         "title": "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
       },
       {
         "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
         "title": "Sensor de temperatura ESP32 + ESPHome para Home Assistant: tutorial completo"
+      }
+    ],
+    "/es/joystick-mbot2-conducir-cyberpi/": [
+      {
+        "href": "/es/10-proyectos-mbot-gratis-clase/",
+        "title": "10 proyectos mBot gratis para el aula (fichas PDF + soluciones)"
       },
       {
-        "href": "/es/thymio-vs-mbot/",
-        "title": "Thymio vs mBot: comparativa"
+        "href": "/es/ideas-regalo-robotica-por-edad/",
+        "title": "Ideas de regalo de robótica por edad: Navidad, cumpleaños, vuelta al cole"
+      },
+      {
+        "href": "/es/domotica/sensor-temperatura-zigbee/",
+        "title": "Sensor temperatura Zigbee Home Assistant: comparativa 2026"
       }
     ],
     "/es/kit-robot-arduino-para-ninos/": [
-      {
-        "href": "/es/python-conecta-4-1-cuadricula/",
-        "title": "Conecta 4 en Python (1/6) — cuadrícula 6×7 y modelo de datos"
-      },
       {
         "href": "/es/equipo-robotica-para-inquilinos/",
         "title": "Equipo de robótica para inquilinos: qué elegir sin taller"
@@ -8400,6 +8718,10 @@
       {
         "href": "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/",
         "title": "Tendencias domótica 2027: CES, mmWave, IA local y energía sin suscripción"
+      },
+      {
+        "href": "/es/mbot2-sensor-quad-rgb-leer-linea/",
+        "title": "Sensor Quad RGB del mBot2: leer la línea"
       }
     ],
     "/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/": [
@@ -8408,12 +8730,12 @@
         "title": "mBot ultrasonidos (4/4): ralentizar ante obstáculo"
       },
       {
-        "href": "/es/scratch-escuela-casa-empezar/",
-        "title": "Scratch en la escuela o en casa: por dónde empezar (2026)"
+        "href": "/es/marca-raspberry-pi/",
+        "title": "Raspberry Pi: nuestra opinión sobre la marca (Pi 3, 4, 5)"
       },
       {
-        "href": "/es/accesorios/",
-        "title": "Accesorios de los robots y placas ya presentados"
+        "href": "/es/scratch-escuela-casa-empezar/",
+        "title": "Scratch en la escuela o en casa: por dónde empezar (2026)"
       }
     ],
     "/es/makeblock-cyberpi-resumen/": [
@@ -8440,8 +8762,8 @@
         "title": "Como Medimos"
       },
       {
-        "href": "/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/",
-        "title": "Codigos Error Solucion Zigbee Home Assistant Shelly"
+        "href": "/es/mbot2-dado-cyberpi-agitar/",
+        "title": "Dado con CyberPi: agita el mBot2 para tirar"
       }
     ],
     "/es/marca-lego-education/": [
@@ -8502,16 +8824,16 @@
     ],
     "/es/marcas/": [
       {
+        "href": "/es/mbot2-dado-cyberpi-agitar/",
+        "title": "Dado con CyberPi: agita el mBot2 para tirar"
+      },
+      {
         "href": "/es/primeros-pasos-mblock-5/",
         "title": "Primeros pasos con mBlock 5: entender el entorno"
       },
       {
         "href": "/es/domotica/primeros-dispositivos-domotica-comprar/",
         "title": "Primeros dispositivos de domótica a comprar"
-      },
-      {
-        "href": "/es/aviso-legal/",
-        "title": "Aviso legal"
       }
     ],
     "/es/matatalab-tale-bot-robot-educativo/": [
@@ -8558,16 +8880,16 @@
     ],
     "/es/mblock-vs-scratch/": [
       {
+        "href": "/es/mbot2-hacer-un-cuadrado/",
+        "title": "Hacer un cuadrado con el mBot2 usando un bucle"
+      },
+      {
         "href": "/es/robot-programable-8-anos/",
         "title": "Robot programable para 8 años: guía 2026"
       },
       {
         "href": "/es/domotica/agente-ia-homey-clave-api-advanced-flow/",
         "title": "Un agente de IA crea mis Advanced Flows de Homey con una clave API"
-      },
-      {
-        "href": "/es/domotica/raspberry-pi-sensor-movimiento-luces/",
-        "title": "PIR en Raspberry Pi: luces con Home Assistant"
       }
     ],
     "/es/mbot-mi-primer-robot-educativo/": [
@@ -8586,16 +8908,16 @@
     ],
     "/es/mbot-opinion-vale-la-pena/": [
       {
+        "href": "/es/mbot2-sensor-ultrasonidos-distancia/",
+        "title": "Sensor de ultrasonidos mBot2: mostrar la distancia"
+      },
+      {
         "href": "/es/domotica/camara-vigilancia-exterior-solar-iegeek/",
         "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       },
       {
         "href": "/es/domotica/primeras-automatizaciones-domotica/",
         "title": "Primeras automatizaciones domóticas útiles"
-      },
-      {
-        "href": "/es/actividad-mbot-medir-distancias/",
-        "title": "Actividad mBot: medir distancias (sensor ultrasónico)"
       }
     ],
     "/es/mbot-ultrasonidos-4-ralentizar-obstaculo/": [
@@ -8638,6 +8960,118 @@
       {
         "href": "/es/actividad-mbot-hacer-parpadear-leds/",
         "title": "Programa mBot: hacer parpadear los LED (mBlock)"
+      }
+    ],
+    "/es/mbot2-botones-a-b-cyberpi/": [
+      {
+        "href": "/es/unboxing-monkmakes-plant-monitor/",
+        "title": "Unboxing MonkMakes Plant Monitor: el sensor para plantas y dos altavoces MonkMakes en fotos"
+      },
+      {
+        "href": "/es/domotica/error/",
+        "title": "Error"
+      },
+      {
+        "href": "/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/",
+        "title": "Probador de cobertura Zigbee 3.0 para Homey Pro con el ESP32-C6 (Waveshare LCD 1,47)"
+      }
+    ],
+    "/es/mbot2-dado-cyberpi-agitar/": [
+      {
+        "href": "/es/ofertas/rebajas-navidad-elegoo-2026/",
+        "title": "Rebajas Navidad Elegoo 2026"
+      },
+      {
+        "href": "/es/mbot2-led-melodia-animacion/",
+        "title": "LED del mBot2 y melodía: cinco notas y un arcoíris"
+      },
+      {
+        "href": "/es/arduino-c-funciones-buenas-practicas/",
+        "title": "Funciones Arduino en C: crear, llamar y buenas prácticas"
+      }
+    ],
+    "/es/mbot2-giroscopio-inclinacion-led/": [
+      {
+        "href": "/es/scratch-escuela-casa-empezar/",
+        "title": "Scratch en la escuela o en casa: por dónde empezar (2026)"
+      },
+      {
+        "href": "/es/instalar-mblock-5-windows/",
+        "title": "Instalar mBlock 5 en Windows 10/11 (controlador CH340) (tutorial)"
+      },
+      {
+        "href": "/es/domotica/generador-proyecto-esp32-bom/",
+        "title": "Generador Proyecto Esp32 BOM"
+      }
+    ],
+    "/es/mbot2-hacer-un-cuadrado/": [
+      {
+        "href": "/es/conecta-4-python-1-tablero/",
+        "title": "Conecta 4 en Python, capítulo 1: el tablero 6×7"
+      },
+      {
+        "href": "/es/",
+        "title": "Robots programables para niños — guías en español"
+      },
+      {
+        "href": "/es/domotica/errores-principiante-domotica-faq/",
+        "title": "Errores de principiante en domótica (FAQ)"
+      }
+    ],
+    "/es/mbot2-led-melodia-animacion/": [
+      {
+        "href": "/es/domotica/raspberry-pi-co2-scd41-home-assistant/",
+        "title": "Sensor CO2 SCD41 en Raspberry Pi y Home Assistant"
+      },
+      {
+        "href": "/es/robot-programable-5-anos/",
+        "title": "Robot programable para 5 años: guía 2026"
+      },
+      {
+        "href": "/es/actividad-mbot-hacer-parpadear-leds/",
+        "title": "Programa mBot: hacer parpadear los LED (mBlock)"
+      }
+    ],
+    "/es/mbot2-sensor-luz-cyberpi-lampara/": [
+      {
+        "href": "/es/domotica/error/",
+        "title": "Error"
+      },
+      {
+        "href": "/es/domotica/actualizaciones-ota-esphome/",
+        "title": "Actualizaciones OTA ESPHome sin cable"
+      },
+      {
+        "href": "/es/domotica/puerta-garaje-smartphone-esp32-esphome/",
+        "title": "Puerta de garaje con ESP32, ESPHome y Home Assistant"
+      }
+    ],
+    "/es/mbot2-sensor-quad-rgb-leer-linea/": [
+      {
+        "href": "/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/",
+        "title": "Codigos Error Solucion Zigbee Home Assistant Shelly"
+      },
+      {
+        "href": "/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/",
+        "title": "mBot3: fecha de lanzamiento, rumores y alternativas (mBot2 Rover, 2026)"
+      },
+      {
+        "href": "/es/domotica/error/",
+        "title": "Error"
+      }
+    ],
+    "/es/mbot2-sensor-ultrasonidos-distancia/": [
+      {
+        "href": "/es/python-conecta-4-1-cuadricula/",
+        "title": "Conecta 4 en Python (1/6) — cuadrícula 6×7 y modelo de datos"
+      },
+      {
+        "href": "/es/regalo-navidad-robot-educativo-2026/",
+        "title": "Regalo Navidad Robot Educativo 2026"
+      },
+      {
+        "href": "/es/unboxing-osoyoo-sport-car-v1/",
+        "title": "Unboxing OSOYOO Sport Car V1.0: todo en la caja, batería recargable incluida, 6 lecciones gratis (Wi-Fi, obstáculos, seguimiento de línea)"
       }
     ],
     "/es/mbot2-vs-sphero-bolt-plus/": [
@@ -8766,6 +9200,20 @@
         "title": "Domótica en alquiler: ¿qué se puede instalar sin obras?"
       }
     ],
+    "/es/primer-programa-mbot2-hola/": [
+      {
+        "href": "/es/domotica/primeras-automatizaciones-domotica/",
+        "title": "Primeras automatizaciones domóticas útiles"
+      },
+      {
+        "href": "/es/joystick-mbot2-conducir-cyberpi/",
+        "title": "Joystick del mBot2: conducir el robot con la CyberPi"
+      },
+      {
+        "href": "/es/domotica/enchufes-inteligentes/",
+        "title": "Enchufes inteligentes para Home Assistant en España: guía 2026"
+      }
+    ],
     "/es/primeros-pasos-esp32-esphome-homey-pro/": [
       {
         "href": "/es/sajuworlds-prueba-creador-juegos-ia-ninos/",
@@ -8790,8 +9238,22 @@
         "title": "Qué placa ESP32 elegir para domótica: ESP32, S3, C3, C6 o H2"
       },
       {
-        "href": "/es/conecta-4-python/",
-        "title": "Conecta 4 en Python: seis capítulos en la terminal"
+        "href": "/es/mbot2-dado-cyberpi-agitar/",
+        "title": "Dado con CyberPi: agita el mBot2 para tirar"
+      }
+    ],
+    "/es/programas-mbot2-mblock/": [
+      {
+        "href": "/es/python-packaging-pyproject/",
+        "title": "pyproject.toml: empaquetado moderno en Python"
+      },
+      {
+        "href": "/es/domotica/raspberry-pi-co2-scd41-home-assistant/",
+        "title": "Sensor CO2 SCD41 en Raspberry Pi y Home Assistant"
+      },
+      {
+        "href": "/es/ofertas/rebajas-navidad-elegoo-2026/",
+        "title": "Rebajas Navidad Elegoo 2026"
       }
     ],
     "/es/proyectos-mbot-una-hora/": [
@@ -8810,16 +9272,16 @@
     ],
     "/es/python-condiciones-if-else/": [
       {
+        "href": "/es/mbot2-sensor-quad-rgb-leer-linea/",
+        "title": "Sensor Quad RGB del mBot2: leer la línea"
+      },
+      {
         "href": "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/",
         "title": "Tendencias domótica 2027: CES, mmWave, IA local y energía sin suscripción"
       },
       {
         "href": "/es/domotica/proyectos/",
         "title": "Proyectos"
-      },
-      {
-        "href": "/es/conecta-4-python-4-cuatro-en-linea/",
-        "title": "Conecta 4 en Python, capítulo 4: cuatro en línea"
       }
     ],
     "/es/python-conecta-4-1-cuadricula/": [
@@ -8832,8 +9294,8 @@
         "title": "mBot2 vs Sphero BOLT+: comparativa 2026"
       },
       {
-        "href": "/es/kit-robot-arduino-para-ninos/",
-        "title": "Kit de robot Arduino para niños: cómo elegirlo (2026)"
+        "href": "/es/mbot2-sensor-ultrasonidos-distancia/",
+        "title": "Sensor de ultrasonidos mBot2: mostrar la distancia"
       }
     ],
     "/es/python-conecta-4-6-juego-completo/": [
@@ -8852,16 +9314,16 @@
     ],
     "/es/python-mini-juego-terminal/": [
       {
+        "href": "/es/programas-mbot2-mblock/",
+        "title": "Programas mBot2: 10 ejemplos en mBlock para empezar"
+      },
+      {
         "href": "/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/",
         "title": "Probador de cobertura Zigbee 3.0 para Homey Pro con el ESP32-C6 (Waveshare LCD 1,47)"
       },
       {
-        "href": "/es/mblock-bluetooth-solucion/",
-        "title": "mBlock Bluetooth: el mBot no se conecta (solución)"
-      },
-      {
-        "href": "/es/robot-programable-10-anos/",
-        "title": "Robot programable para niños de 10 años: mejores opciones (2026)"
+        "href": "/es/mbot2-sensor-ultrasonidos-distancia/",
+        "title": "Sensor de ultrasonidos mBot2: mostrar la distancia"
       }
     ],
     "/es/python-packaging-pyproject/": [
@@ -9006,19 +9468,23 @@
     ],
     "/es/robot-programable-10-anos/": [
       {
+        "href": "/es/mbot2-sensor-luz-cyberpi-lampara/",
+        "title": "Sensor de luz CyberPi: una luz nocturna con mBot2"
+      },
+      {
         "href": "/es/robot-educativo-200-500-euros/",
         "title": "Robots educativos 200–500 €: ¿cuáles merecen la pena?"
       },
       {
         "href": "/es/domotica/temas/",
         "title": "Temas"
-      },
-      {
-        "href": "/es/conecta-4-python-1-tablero/",
-        "title": "Conecta 4 en Python, capítulo 1: el tablero 6×7"
       }
     ],
     "/es/robot-programable-12-anos/": [
+      {
+        "href": "/es/primer-programa-mbot2-hola/",
+        "title": "Primer programa mBot2: mensaje, sonido y LED"
+      },
       {
         "href": "/es/domotica/puerta-garaje-rele-nodon-homey/",
         "title": "Puerta de garaje conectada: relé NodOn y Homey Pro"
@@ -9026,10 +9492,6 @@
       {
         "href": "/es/domotica/temas/",
         "title": "Temas"
-      },
-      {
-        "href": "/es/bajadas-de-precio/",
-        "title": "Bajadas DE Precio"
       }
     ],
     "/es/robot-programable-14-anos/": [
@@ -9112,8 +9574,8 @@
         "title": "Zigbee, Wi-Fi, Thread o Matter: qué protocolo elegir"
       },
       {
-        "href": "/es/crear-cuenta-mblock/",
-        "title": "Crear una cuenta de mBlock 5"
+        "href": "/es/mbot2-led-melodia-animacion/",
+        "title": "LED del mBot2 y melodía: cinco notas y un arcoíris"
       }
     ],
     "/es/robots-educativos-10-14-anos/": [
@@ -9146,12 +9608,12 @@
     ],
     "/es/robots-educativos-4-7-anos/": [
       {
-        "href": "/es/marca-matatalab/",
-        "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
-      },
-      {
         "href": "/es/ofertas/promocion-navidad-ecovacs-2026/",
         "title": "Promocion Navidad Ecovacs 2026"
+      },
+      {
+        "href": "/es/mbot2-dado-cyberpi-agitar/",
+        "title": "Dado con CyberPi: agita el mBot2 para tirar"
       },
       {
         "href": "/es/domotica/sensor-temperatura-zigbee/",
@@ -9182,8 +9644,8 @@
         "title": "Programar mBot en 1 hora: ideas de retos y método"
       },
       {
-        "href": "/es/actividad-mbot-desfilar-texto/",
-        "title": "Actividad mBot: hacer desfilar un texto en la matriz LED"
+        "href": "/es/mbot2-giroscopio-inclinacion-led/",
+        "title": "Giroscopio mBot2: un color según la inclinación"
       }
     ],
     "/es/sajuworlds-prueba-creador-juegos-ia-ninos/": [
@@ -9224,8 +9686,8 @@
         "title": "Robot programable para 7 años (2026)"
       },
       {
-        "href": "/es/marca-matatalab/",
-        "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
+        "href": "/es/mbot2-led-melodia-animacion/",
+        "title": "LED del mBot2 y melodía: cinco notas y un arcoíris"
       }
     ],
     "/es/sensor-humedad-suelo-monkmakes-plant-monitor/": [
@@ -9234,12 +9696,12 @@
         "title": "Raspberry Pi 3 vs 4 vs 5: cuál comprar en 2026"
       },
       {
-        "href": "/es/domotica/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: ¿qué módulo hilo piloto elegir?"
+        "href": "/es/primer-programa-mbot2-hola/",
+        "title": "Primer programa mBot2: mensaje, sonido y LED"
       },
       {
-        "href": "/es/shelly-gen4-que-modulo-elegir/",
-        "title": "Shelly Gen4: qué módulo elegir para domótica (1, 1PM, 2PM, i4, 1L)"
+        "href": "/es/domotica/heatzy-pilote-vs-heatzy-pilote-pro/",
+        "title": "Heatzy Pilote vs Heatzy Pilote Pro: ¿qué módulo hilo piloto elegir?"
       }
     ],
     "/es/shelly-gen4-que-modulo-elegir/": [
@@ -9314,16 +9776,16 @@
     ],
     "/es/thymio-vs-mbot/": [
       {
+        "href": "/es/mbot2-dado-cyberpi-agitar/",
+        "title": "Dado con CyberPi: agita el mBot2 para tirar"
+      },
+      {
         "href": "/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/",
         "title": "Matter, Thread, Zigbee o Wi-Fi en 2027: diferencias y qué protocolo elegir"
       },
       {
         "href": "/es/domotica/puerta-garaje-conectada/",
         "title": "Puerta Garaje Conectada"
-      },
-      {
-        "href": "/es/domotica/proyectos/porton-electrico-desde-el-telefono/",
-        "title": "Abrir un portón eléctrico desde el teléfono"
       }
     ],
     "/es/unboxing-arduino-alvik-puesta-en-marcha/": [
@@ -9356,16 +9818,16 @@
     ],
     "/es/unboxing-monkmakes-plant-monitor/": [
       {
-        "href": "/es/marca-matatalab/",
-        "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
-      },
-      {
         "href": "/es/domotica/mejor-dongle-zigbee-home-assistant/",
         "title": "Mejor dongle Zigbee para Home Assistant (2026): comparativa"
       },
       {
         "href": "/es/marcas/",
         "title": "Nuestras páginas de marca: Makeblock, Matatalab, ELEGOO, Raspberry Pi"
+      },
+      {
+        "href": "/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/",
+        "title": "Hogar inteligente 2027: comparativa Home Assistant, Homey, Jeedom y Alexa"
       }
     ],
     "/es/unboxing-osoyoo-sport-car-v1/": [
@@ -9378,8 +9840,8 @@
         "title": "Kit Raspberry Pi 3: puesta en marcha e instalación del sistema"
       },
       {
-        "href": "/es/robot-programable-14-anos/",
-        "title": "Robot programable para 14 años (2026)"
+        "href": "/es/primer-programa-mbot2-hola/",
+        "title": "Primer programa mBot2: mensaje, sonido y LED"
       }
     ],
     "/es/uso-osoyoo-sport-car-v1/": [
@@ -10534,8 +10996,8 @@
         "title": "Generatore Progetto Esp32 BOM"
       },
       {
-        "href": "/it/robot-programmabile-12-anni/",
-        "title": "Robot programmabile 12 anni: mBot2, ELEGOO o Raspberry Pi 5"
+        "href": "/it/mbot2-giroscopio-inclinazione-led/",
+        "title": "Giroscopio mBot2: un colore per ogni inclinazione"
       }
     ],
     "/it/forza-quattro-python-4-quattro-in-fila/": [
@@ -10624,16 +11086,16 @@
     ],
     "/it/installare-blocchi-mbot/": [
       {
+        "href": "/it/mbot2-sensore-ultrasuoni-distanza/",
+        "title": "Sensore a ultrasuoni mBot2: mostrare la distanza"
+      },
+      {
         "href": "/it/scratch-gioco-scorrere-lo-sfondo/",
         "title": "Scratch: far scorrere uno sfondo con le frecce"
       },
       {
         "href": "/it/offerte/saldi-natale-elegoo-2026/",
         "title": "Saldi Natale Elegoo 2026"
-      },
-      {
-        "href": "/it/domotica/prese-smart/",
-        "title": "Prese smart per Home Assistant in Italia: guida 2026"
       }
     ],
     "/it/installare-mblock-5-windows/": [
@@ -10648,6 +11110,20 @@
       {
         "href": "/it/domotica/prese-smart/",
         "title": "Prese smart per Home Assistant in Italia: guida 2026"
+      }
+    ],
+    "/it/joystick-mbot2-guidare-cyberpi/": [
+      {
+        "href": "/it/shelly-gen4-quale-modulo-scegliere/",
+        "title": "Shelly Gen4: quale modulo scegliere per la domotica (1, 1PM, 2PM, i4, 1L)"
+      },
+      {
+        "href": "/it/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: confronto 2026"
+      },
+      {
+        "href": "/it/robot-educativi-6-9-anni/",
+        "title": "Robot Educativi 6 9 Anni"
       }
     ],
     "/it/kit-robot-arduino-per-bambini/": [
@@ -10670,15 +11146,19 @@
         "title": "Robot educativo sotto 100 €: guida 2026"
       },
       {
-        "href": "/it/raspberry-pi-5-quale-ram/",
-        "title": "Raspberry Pi 5: 4, 8 o 16 GB? La scelta giusta (2026)"
+        "href": "/it/programmi-mbot2-mblock/",
+        "title": "Programmi mBot2: 10 esempi mBlock per principianti"
       },
       {
-        "href": "/it/robot-educativi-10-14-anni/",
-        "title": "Robot Educativi 10 14 Anni"
+        "href": "/it/raspberry-pi-5-quale-ram/",
+        "title": "Raspberry Pi 5: 4, 8 o 16 GB? La scelta giusta (2026)"
       }
     ],
     "/it/makeblock-cyberpi-panoramica/": [
+      {
+        "href": "/it/primo-programma-mbot2-ciao/",
+        "title": "Primo programma mBot2: messaggio, suono e LED"
+      },
       {
         "href": "/it/mbot-ultrasuoni-4-rallentare-ostacolo/",
         "title": "mBot ultrasuoni (4/4): rallentare davanti ostacolo"
@@ -10686,10 +11166,6 @@
       {
         "href": "/it/partnership/",
         "title": "Partnership"
-      },
-      {
-        "href": "/it/accessori/",
-        "title": "Accessori per i robot e le schede già presentati"
       }
     ],
     "/it/marchi/": [
@@ -10698,12 +11174,12 @@
         "title": "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
       },
       {
-        "href": "/it/accessori-mbot-da-dove-iniziare/",
-        "title": "Accessori mBot: sensori mBuild, pack ed estensioni (guida 2026)"
+        "href": "/it/programmi-mbot2-mblock/",
+        "title": "Programmi mBot2: 10 esempi mBlock per principianti"
       },
       {
-        "href": "/it/python-pathlib/",
-        "title": "Python pathlib: percorsi e file (Path, UTF-8, glob)"
+        "href": "/it/accessori-mbot-da-dove-iniziare/",
+        "title": "Accessori mBot: sensori mBuild, pack ed estensioni (guida 2026)"
       }
     ],
     "/it/marchio-elegoo/": [
@@ -10758,8 +11234,8 @@
         "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e smart home"
       },
       {
-        "href": "/it/domotica/test-homey-pro-unboxing-installazione/",
-        "title": "Prova Homey Pro: unboxing e installazione (parte 1)"
+        "href": "/it/mbot2-sensore-luce-cyberpi-luce-notturna/",
+        "title": "Sensore di luce CyberPi: una luce notturna mBot2"
       }
     ],
     "/it/marchio-raspberry-pi/": [
@@ -10814,8 +11290,8 @@
         "title": "Le nostre pagine marchio: Makeblock, Matatalab, ELEGOO, Raspberry Pi"
       },
       {
-        "href": "/it/mbot-il-mio-primo-robot-educativo/",
-        "title": "Robot mBot Makeblock: il mio primo robot educativo"
+        "href": "/it/idee-regalo-robotica-per-eta/",
+        "title": "Idee regalo di robotica per età: Natale, compleanno, rientro"
       }
     ],
     "/it/mblock-vs-scratch/": [
@@ -10890,16 +11366,128 @@
     ],
     "/it/mbot-vs-mbot2/": [
       {
+        "href": "/it/mbot2-fare-un-quadrato/",
+        "title": "Fare un quadrato con l'mBot2 usando un ciclo"
+      },
+      {
         "href": "/it/python-forza-4-6-gioco-completo/",
         "title": "Forza 4 in Python (6/6) — gioco completo e IA casuale"
       },
       {
         "href": "/it/domotica/raspberry-pi-sensore-movimento-luci/",
         "title": "Sensore PIR su Raspberry Pi per accendere le luci con Home Assistant"
+      }
+    ],
+    "/it/mbot2-dado-cyberpi-scuotere/": [
+      {
+        "href": "/it/raspberry-pi-3-vs-4-vs-5/",
+        "title": "Raspberry Pi 3 vs 4 vs 5: quale comprare nel 2026?"
       },
+      {
+        "href": "/it/unboxing-arduino-alvik-messa-in-servizio/",
+        "title": "Arduino Alvik (parte 1): apriamo la confezione, scopriamo l'hardware e lo proviamo senza schermo"
+      },
+      {
+        "href": "/it/robot-educativi-10-14-anni/",
+        "title": "Robot Educativi 10 14 Anni"
+      }
+    ],
+    "/it/mbot2-fare-un-quadrato/": [
+      {
+        "href": "/it/sphero-blueprint-robotics-recensione-robot-modulare/",
+        "title": "Sphero Blueprint Robotics (2026): recensione del robot modulare"
+      },
+      {
+        "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
+      },
+      {
+        "href": "/it/domotica/installare-esphome-home-assistant/",
+        "title": "Installare ESPHome in Home Assistant"
+      }
+    ],
+    "/it/mbot2-giroscopio-inclinazione-led/": [
       {
         "href": "/it/domotica/tendenze-domotica-2027-ces-mmwave-ia-locale-energia/",
         "title": "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
+      },
+      {
+        "href": "/it/attrezzatura-robotica-per-inquilini/",
+        "title": "Attrezzatura robotica per inquilini, senza laboratorio"
+      },
+      {
+        "href": "/it/creare-account-mblock/",
+        "title": "Creare un account mBlock 5"
+      }
+    ],
+    "/it/mbot2-led-melodia-animazione/": [
+      {
+        "href": "/it/miglior-robot-educativo-2027/",
+        "title": "Miglior robot educativo 2027: confronto per età"
+      },
+      {
+        "href": "/it/regalo-natale-robot-educativo-2026/",
+        "title": "Regalo Natale Robot Educativo 2026"
+      },
+      {
+        "href": "/it/domotica/prime-automazioni-domotica/",
+        "title": "Prime automazioni domotica utili"
+      }
+    ],
+    "/it/mbot2-pulsanti-a-b-cyberpi/": [
+      {
+        "href": "/it/partnership/",
+        "title": "Partnership"
+      },
+      {
+        "href": "/it/programmi-mbot2-mblock/",
+        "title": "Programmi mBot2: 10 esempi mBlock per principianti"
+      },
+      {
+        "href": "/it/regalo-natale-robot-educativo-2026/",
+        "title": "Regalo Natale Robot Educativo 2026"
+      }
+    ],
+    "/it/mbot2-sensore-luce-cyberpi-luce-notturna/": [
+      {
+        "href": "/it/forza-quattro-python-3-turni/",
+        "title": "Forza Quattro in Python, capitolo 3: colonne e turni"
+      },
+      {
+        "href": "/it/robot-programmabile-12-anni/",
+        "title": "Robot programmabile 12 anni: mBot2, ELEGOO o Raspberry Pi 5"
+      },
+      {
+        "href": "/it/primo-programma-mbot2-ciao/",
+        "title": "Primo programma mBot2: messaggio, suono e LED"
+      }
+    ],
+    "/it/mbot2-sensore-quad-rgb-leggere-linea/": [
+      {
+        "href": "/it/domotica/generatore-progetto-esp32-bom/",
+        "title": "Generatore Progetto Esp32 BOM"
+      },
+      {
+        "href": "/it/attivita-mbot-misurare-distanze/",
+        "title": "Attività mBot: misurare le distanze (sensore a ultrasuoni)"
+      },
+      {
+        "href": "/it/arduino-c-funzioni-buone-pratiche/",
+        "title": "Funzioni Arduino: creare e chiamare funzioni in C"
+      }
+    ],
+    "/it/mbot2-sensore-ultrasuoni-distanza/": [
+      {
+        "href": "/it/primi-passi-mblock-5/",
+        "title": "Primi passi con mBlock 5: guida all’interfaccia (mBot, Scratch)"
+      },
+      {
+        "href": "/it/domotica/porta-garage-connessa/",
+        "title": "Porta Garage Connessa"
+      },
+      {
+        "href": "/it/raspberry-pi-4-quale-ram/",
+        "title": "Raspberry Pi 4: quale versione di RAM comprare?"
       }
     ],
     "/it/mbot2-vs-sphero-bolt-plus/": [
@@ -11062,12 +11650,12 @@
         "title": "Miglior chiavetta Zigbee per Home Assistant (2026): confronto"
       },
       {
-        "href": "/it/robot-programmabile-10-anni/",
-        "title": "Robot per bambini 10 anni: i 6 migliori (2026)"
+        "href": "/it/programmi-mbot2-mblock/",
+        "title": "Programmi mBot2: 10 esempi mBlock per principianti"
       },
       {
-        "href": "/it/python-forza-4-1-griglia/",
-        "title": "Forza 4 in Python (1/6) — griglia 6×7 e modello dati"
+        "href": "/it/robot-programmabile-10-anni/",
+        "title": "Robot per bambini 10 anni: i 6 migliori (2026)"
       }
     ],
     "/it/primo-programma-mbot/": [
@@ -11084,6 +11672,20 @@
         "title": "Domotica"
       }
     ],
+    "/it/primo-programma-mbot2-ciao/": [
+      {
+        "href": "/it/domotica/porta-garage-connessa/",
+        "title": "Porta Garage Connessa"
+      },
+      {
+        "href": "/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa/",
+        "title": "Casa intelligente 2027: confronto Home Assistant, Homey, Jeedom e Alexa"
+      },
+      {
+        "href": "/it/mbot2-pulsanti-a-b-cyberpi/",
+        "title": "Pulsanti A e B della CyberPi: un programma mBot2"
+      }
+    ],
     "/it/progetti-mbot-un-ora/": [
       {
         "href": "/it/robot-programmabile-6-anni/",
@@ -11096,6 +11698,20 @@
       {
         "href": "/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/",
         "title": "Matrice Compatibilita Home Assistant Homey Zigbee Matter"
+      }
+    ],
+    "/it/programmi-mbot2-mblock/": [
+      {
+        "href": "/it/python-packaging-pyproject/",
+        "title": "pyproject.toml: packaging Python moderno (guida)"
+      },
+      {
+        "href": "/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/",
+        "title": "Zigbee, Wi-Fi, Thread o Matter: quale protocollo scegliere?"
+      },
+      {
+        "href": "/it/domotica/miglior-chiavetta-zigbee-home-assistant/",
+        "title": "Miglior chiavetta Zigbee per Home Assistant (2026): confronto"
       }
     ],
     "/it/pubblicita/": [
@@ -11114,16 +11730,16 @@
     ],
     "/it/python-condizioni-if-else/": [
       {
+        "href": "/it/mbot2-pulsanti-a-b-cyberpi/",
+        "title": "Pulsanti A e B della CyberPi: un programma mBot2"
+      },
+      {
         "href": "/it/makeblock-cyberpi-panoramica/",
         "title": "CyberPi Makeblock: recensione e tutorial Python per iniziare"
       },
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
         "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
-      },
-      {
-        "href": "/it/domotica/installare-esphome-home-assistant/",
-        "title": "Installare ESPHome in Home Assistant"
       }
     ],
     "/it/python-forza-4-1-griglia/": [
@@ -11216,26 +11832,26 @@
         "title": "Attività mBot: misurare le distanze (sensore a ultrasuoni)"
       },
       {
-        "href": "/it/utilizzo-osoyoo-sport-car-v1/",
-        "title": "OSOYOO Sport Car V1.0: presa in mano, primo programma Arduino e test dello sterzo"
+        "href": "/it/mbot2-led-melodia-animazione/",
+        "title": "LED mBot2 e melodia: cinque note e un arcobaleno"
       },
       {
-        "href": "/it/10-progetti-mbot-gratis-classe/",
-        "title": "10 progetti mBot gratis per la classe (schede PDF + soluzioni)"
+        "href": "/it/utilizzo-osoyoo-sport-car-v1/",
+        "title": "OSOYOO Sport Car V1.0: presa in mano, primo programma Arduino e test dello sterzo"
       }
     ],
     "/it/raspberry-pi-3-vs-4-vs-5/": [
       {
+        "href": "/it/mbot2-led-melodia-animazione/",
+        "title": "LED mBot2 e melodia: cinque note e un arcobaleno"
+      },
+      {
         "href": "/it/utilizzo-osoyoo-sport-car-v1/",
         "title": "OSOYOO Sport Car V1.0: presa in mano, primo programma Arduino e test dello sterzo"
       },
       {
         "href": "/it/10-progetti-mbot-gratis-classe/",
         "title": "10 progetti mBot gratis per la classe (schede PDF + soluzioni)"
-      },
-      {
-        "href": "/it/marchio-matatalab/",
-        "title": "Matatalab: il nostro parere sul marchio (Tale-Bot Pro testato)"
       }
     ],
     "/it/raspberry-pi-4-quale-ram/": [
@@ -11258,12 +11874,12 @@
         "title": "Backup elettrico per Home Assistant: UPS o power station"
       },
       {
-        "href": "/it/attivita-mbot-far-scorrere-testo/",
-        "title": "Attività mBot: far scorrere un testo sulla matrice LED"
+        "href": "/it/mbot2-pulsanti-a-b-cyberpi/",
+        "title": "Pulsanti A e B della CyberPi: un programma mBot2"
       },
       {
-        "href": "/it/unboxing-joy-pi-note-2-raspberry-pi-5/",
-        "title": "Unboxing Joy-Pi Note II: la valigetta-laboratorio Raspberry Pi 5 da 8 GB di Joy-IT, molto completa e di ottima fattura"
+        "href": "/it/attivita-mbot-far-scorrere-testo/",
+        "title": "Attività mBot: far scorrere un testo sulla matrice LED"
       }
     ],
     "/it/regalo-natale-robot-educativo-2026/": [
@@ -11276,8 +11892,8 @@
         "title": "Prese smart per Home Assistant in Italia: guida 2026"
       },
       {
-        "href": "/it/domotica/raspberry-pi-sensore-movimento-luci/",
-        "title": "Sensore PIR su Raspberry Pi per accendere le luci con Home Assistant"
+        "href": "/it/mblock-vs-scratch/",
+        "title": "mBlock o Scratch: quale scegliere per iniziare?"
       }
     ],
     "/it/ribassi-prezzo/come-misuriamo/": [
@@ -11374,8 +11990,8 @@
         "title": "Robot aspirapolvere compatibile con Home Assistant: marche e integrazione"
       },
       {
-        "href": "/it/domotica/porta-garage-rele-nodon-homey/",
-        "title": "Porta del garage connessa: relè NodOn e Homey Pro"
+        "href": "/it/mblock-vs-scratch/",
+        "title": "mBlock o Scratch: quale scegliere per iniziare?"
       }
     ],
     "/it/robot-educativo-200-500-euro/": [
@@ -11478,16 +12094,16 @@
     ],
     "/it/robot-programmabile-6-anni/": [
       {
+        "href": "/it/mbot2-dado-cyberpi-scuotere/",
+        "title": "Dado con CyberPi: scuoti l'mBot2 per lanciare"
+      },
+      {
         "href": "/it/robot-programmabile-14-anni/",
         "title": "Robot programmabile a 14 anni (2026)"
       },
       {
         "href": "/it/software-mblock-quale-scegliere/",
         "title": "mBlock 5, app o Python: quale software per mBot?"
-      },
-      {
-        "href": "/it/domotica/quale-scheda-esp32-domotica/",
-        "title": "Quale scheda ESP32 per la domotica? Confronto chip 2026"
       }
     ],
     "/it/robot-programmabile-7-anni/": [
@@ -11692,12 +12308,12 @@
         "title": "Robot programmabile a 7 anni (2026)"
       },
       {
-        "href": "/it/robot-educativi-2026-2027-calendario-guida-acquisto/",
-        "title": "Robot educativi 2026–2027: calendario novità e guida all'acquisto"
+        "href": "/it/mbot2-sensore-ultrasuoni-distanza/",
+        "title": "Sensore a ultrasuoni mBot2: mostrare la distanza"
       },
       {
-        "href": "/it/attivita-mbot-far-lampeggiare-led/",
-        "title": "Programma mBot: far lampeggiare i LED (mBlock)"
+        "href": "/it/robot-educativi-2026-2027-calendario-guida-acquisto/",
+        "title": "Robot educativi 2026–2027: calendario novità e guida all'acquisto"
       }
     ],
     "/it/unboxing-monkmakes-plant-monitor/": [
@@ -11738,8 +12354,8 @@
         "title": "Casa intelligente 2027: confronto Home Assistant, Homey, Jeedom e Alexa"
       },
       {
-        "href": "/it/domotica/home-assistant-vs-homey-pro/",
-        "title": "Home Assistant Green vs Homey Pro 2026"
+        "href": "/it/mbot2-sensore-quad-rgb-leggere-linea/",
+        "title": "Sensore Quad RGB dell'mBot2: leggere la linea"
       }
     ],
     "/luxembourg/": [
@@ -11816,16 +12432,16 @@
     ],
     "/nl/adverteren/": [
       {
+        "href": "/nl/mbot2-cyberpi-dobbelsteen-schudden/",
+        "title": "CyberPi-dobbelsteen: schud de mBot2 om te gooien"
+      },
+      {
+        "href": "/nl/mbot2-cyberpi-knoppen-a-b/",
+        "title": "CyberPi-knoppen A en B: een mBot2-programma"
+      },
+      {
         "href": "/nl/monkmakes-plant-monitor-bodemvochtsensor/",
         "title": "Bodemvochtsensor MonkMakes Plant Monitor: echte metingen voor en na het water geven"
-      },
-      {
-        "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
-      },
-      {
-        "href": "/nl/thymio-vs-mbot/",
-        "title": "Thymio vs mBot: vergelijking"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11842,12 +12458,12 @@
         "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
       },
       {
-        "href": "/nl/partners/",
-        "title": "Partners — samenwerkingen per markt"
+        "href": "/nl/mbot2-ultrasone-sensor-afstand/",
+        "title": "Ultrasone sensor mBot2: de afstand tonen"
       },
       {
-        "href": "/nl/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra als domoticaserver: Home Assistant, Homey en lokale spraakassistent"
+        "href": "/nl/partners/",
+        "title": "Partners — samenwerkingen per markt"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11886,12 +12502,12 @@
         "title": "Zigbee Bereik Simulator"
       },
       {
-        "href": "/nl/smart-home/",
-        "title": "Smart Home"
+        "href": "/nl/mbot2-cyberpi-lichtsensor-nachtlampje/",
+        "title": "CyberPi-lichtsensor: een nachtlampje met de mBot2"
       },
       {
-        "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
+        "href": "/nl/smart-home/",
+        "title": "Smart Home"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11926,16 +12542,16 @@
     ],
     "/nl/beste-programmeerbare-robot-voor-kinderen/": [
       {
+        "href": "/nl/mbot2-ultrasone-sensor-afstand/",
+        "title": "Ultrasone sensor mBot2: de afstand tonen"
+      },
+      {
+        "href": "/nl/mbot2-cyberpi-dobbelsteen-schudden/",
+        "title": "CyberPi-dobbelsteen: schud de mBot2 om te gooien"
+      },
+      {
         "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
         "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
-      },
-      {
-        "href": "/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/",
-        "title": "Foutcodes Zigbee Home Assistant Shelly"
-      },
-      {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11970,16 +12586,16 @@
     ],
     "/nl/domotica/zigbee-bereik-simulator/": [
       {
+        "href": "/nl/mbot2-joystick-besturen-cyberpi/",
+        "title": "mBot2-joystick: de robot besturen met de CyberPi"
+      },
+      {
         "href": "/nl/unboxing-monkmakes-plant-monitor/",
         "title": "Unboxing Monkmakes Plant Monitor"
       },
       {
         "href": "/nl/domotica/esp32-project-bom-generator/",
         "title": "Esp32 Project BOM Generator"
-      },
-      {
-        "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11992,16 +12608,16 @@
     ],
     "/nl/educatieve-robot-kiezer/": [
       {
+        "href": "/nl/mbot2-programmas-mblock/",
+        "title": "mBot2-programma's: 10 mBlock-voorbeelden voor beginners"
+      },
+      {
         "href": "/nl/smart-home/heatzy-pilote-installeren-stuurdraad-radiator/",
         "title": "Heatzy Pilote installeren: onder de 6 minuten op de stopwatch"
       },
       {
         "href": "/nl/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra als domoticaserver: Home Assistant, Homey en lokale spraakassistent"
-      },
-      {
-        "href": "/nl/prijsdalingen/",
-        "title": "Prijsdalingen bij partners"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12100,6 +12716,28 @@
         "title": "Adverteren"
       }
     ],
+    "/nl/eerste-mbot2-programma-hallo/": [
+      {
+        "href": "/nl/mbot-vs-lego-robot/",
+        "title": "mBot vs LEGO-robot: welke is beter?"
+      },
+      {
+        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
+        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+      },
+      {
+        "href": "/nl/smart-home/heatzy-pilote-installeren-stuurdraad-radiator/",
+        "title": "Heatzy Pilote installeren: onder de 6 minuten op de stopwatch"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
     "/nl/eerste-stappen-esp32-esphome-homey-pro/": [
       {
         "href": "/nl/unboxing-kit-electrohobby-esp32/",
@@ -12110,8 +12748,8 @@
         "title": "mBlock 5, app of Python: welke software voor de mBot?"
       },
       {
-        "href": "/nl/educatieve-robots-6-9-jaar/",
-        "title": "Educatieve Robots 6 9 Jaar"
+        "href": "/nl/mbot2-ultrasone-sensor-afstand/",
+        "title": "Ultrasone sensor mBot2: de afstand tonen"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12132,8 +12770,8 @@
         "title": "Zigbee Bereik Simulator"
       },
       {
-        "href": "/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/",
-        "title": "Foutcodes Zigbee Home Assistant Shelly"
+        "href": "/nl/mbot2-cyberpi-knoppen-a-b/",
+        "title": "CyberPi-knoppen A en B: een mBot2-programma"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12154,8 +12792,8 @@
         "title": "Ecovacs Kerstactie 2026"
       },
       {
-        "href": "/nl/educatieve-robots-8-12-jaar/",
-        "title": "Educatieve Robots 8 12 Jaar"
+        "href": "/nl/eerste-mbot2-programma-hallo/",
+        "title": "Eerste mBot2-programma: bericht, geluid en leds"
       },
       {
         "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
@@ -12172,12 +12810,12 @@
         "title": "Educatieve Robots 4 7 Jaar"
       },
       {
-        "href": "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
-        "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
+        "href": "/nl/mbot2-joystick-besturen-cyberpi/",
+        "title": "mBot2-joystick: de robot besturen met de CyberPi"
       },
       {
-        "href": "/nl/adverteren/",
-        "title": "Adverteren"
+        "href": "/nl/mbot2-gyroscoop-kantelen-led/",
+        "title": "Gyroscoop mBot2: een kleur per kantelrichting"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12212,16 +12850,16 @@
     ],
     "/nl/homey-pro-vs-homey-pro-mini/": [
       {
+        "href": "/nl/mbot2-gyroscoop-kantelen-led/",
+        "title": "Gyroscoop mBot2: een kleur per kantelrichting"
+      },
+      {
         "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
         "title": "Elegoo Kerst Sale 2026"
       },
       {
         "href": "/nl/smart-home/esp32-projects/",
         "title": "Esp32 Projects"
-      },
-      {
-        "href": "/nl/smart-home/error/",
-        "title": "Error"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12260,12 +12898,12 @@
         "title": "Smart Home"
       },
       {
-        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
-        "title": "Beste Programmeerbare Robot Voor Kinderen"
+        "href": "/nl/mbot2-cyberpi-lichtsensor-nachtlampje/",
+        "title": "CyberPi-lichtsensor: een nachtlampje met de mBot2"
       },
       {
-        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
-        "title": "Protocollen Hubs Matrix Installatiekosten"
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12282,12 +12920,12 @@
         "title": "Educatieve robots — gidsen, robots en programmeren"
       },
       {
-        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
-        "title": "Elegoo Kerst Sale 2026"
+        "href": "/nl/mbot2-cyberpi-knoppen-a-b/",
+        "title": "CyberPi-knoppen A en B: een mBot2-programma"
       },
       {
-        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
-        "title": "Protocollen Hubs Matrix Installatiekosten"
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12300,16 +12938,16 @@
     ],
     "/nl/mblock-software-welke-kiezen/": [
       {
+        "href": "/nl/mbot2-cyberpi-knoppen-a-b/",
+        "title": "CyberPi-knoppen A en B: een mBot2-programma"
+      },
+      {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
         "href": "/nl/domotica/zigbee-bereik-simulator/",
         "title": "Zigbee Bereik Simulator"
-      },
-      {
-        "href": "/nl/prijsdalingen/",
-        "title": "Prijsdalingen bij partners"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12322,6 +12960,10 @@
     ],
     "/nl/mbot-vs-lego-robot/": [
       {
+        "href": "/nl/mbot2-quad-rgb-sensor-lijn-lezen/",
+        "title": "Quad RGB-sensor mBot2: de lijn uitlezen"
+      },
+      {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
@@ -12330,8 +12972,224 @@
         "title": "Hoe prijsdalingen worden gemeten"
       },
       {
-        "href": "/nl/unboxing-monkmakes-plant-monitor/",
-        "title": "Unboxing Monkmakes Plant Monitor"
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-cyberpi-dobbelsteen-schudden/": [
+      {
+        "href": "/nl/arduino-alvik-uitpakken-opstarten/",
+        "title": "Arduino Alvik (deel 1): uitpakken, de hardware bekijken en uitproberen zonder scherm"
+      },
+      {
+        "href": "/nl/prijsdalingen/hoe-we-meten/",
+        "title": "Hoe prijsdalingen worden gemeten"
+      },
+      {
+        "href": "/nl/mbot2-led-melodie-animatie/",
+        "title": "mBot2-leds en melodie: vijf noten en een regenboog"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-cyberpi-knoppen-a-b/": [
+      {
+        "href": "/nl/lego-education-merk/",
+        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
+      },
+      {
+        "href": "/nl/mbot2-joystick-besturen-cyberpi/",
+        "title": "mBot2-joystick: de robot besturen met de CyberPi"
+      },
+      {
+        "href": "/nl/educatieve-robots-10-14-jaar/",
+        "title": "Educatieve Robots 10 14 Jaar"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-cyberpi-lichtsensor-nachtlampje/": [
+      {
+        "href": "/nl/partnership/",
+        "title": "Partnership"
+      },
+      {
+        "href": "/nl/home-assistant-vs-homey-pro/",
+        "title": "Home Assistant Green vs Homey Pro 2026"
+      },
+      {
+        "href": "/nl/homey-pro-vs-homey-pro-mini/",
+        "title": "Homey Pro 2026 vs Homey Pro mini"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-gyroscoop-kantelen-led/": [
+      {
+        "href": "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
+        "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
+      },
+      {
+        "href": "/nl/mbot2-quad-rgb-sensor-lijn-lezen/",
+        "title": "Quad RGB-sensor mBot2: de lijn uitlezen"
+      },
+      {
+        "href": "/nl/partnership/",
+        "title": "Partnership"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-joystick-besturen-cyberpi/": [
+      {
+        "href": "/nl/mbot2-led-melodie-animatie/",
+        "title": "mBot2-leds en melodie: vijf noten en een regenboog"
+      },
+      {
+        "href": "/nl/unboxing-kit-electrohobby-esp32/",
+        "title": "Unboxing van de ElectroHobby.es-kit: 2 ESP32 DevKit, ESP32-C3 Super Mini en sensors (cadeau van het merk)"
+      },
+      {
+        "href": "/nl/mbot2-ultrasone-sensor-afstand/",
+        "title": "Ultrasone sensor mBot2: de afstand tonen"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-led-melodie-animatie/": [
+      {
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
+      },
+      {
+        "href": "/nl/educatieve-robots-6-9-jaar/",
+        "title": "Educatieve Robots 6 9 Jaar"
+      },
+      {
+        "href": "/nl/beste-educatieve-robot-5-jaar/",
+        "title": "Beste leerrobot voor 5 jaar (2026)"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-programmas-mblock/": [
+      {
+        "href": "/nl/kerstcadeau-leerrobot-2026/",
+        "title": "Kerstcadeau Leerrobot 2026"
+      },
+      {
+        "href": "/nl/mbot-vs-lego-robot/",
+        "title": "mBot vs LEGO-robot: welke is beter?"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      },
+      {
+        "href": "/nl/adverteren/",
+        "title": "Adverteren"
+      }
+    ],
+    "/nl/mbot2-quad-rgb-sensor-lijn-lezen/": [
+      {
+        "href": "/nl/mbot2-gyroscoop-kantelen-led/",
+        "title": "Gyroscoop mBot2: een kleur per kantelrichting"
+      },
+      {
+        "href": "/nl/domotica/zigbee-bereik-simulator/",
+        "title": "Zigbee Bereik Simulator"
+      },
+      {
+        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-ultrasone-sensor-afstand/": [
+      {
+        "href": "/nl/prijsdalingen/",
+        "title": "Prijsdalingen bij partners"
+      },
+      {
+        "href": "/nl/kerstcadeau-leerrobot-2026/",
+        "title": "Kerstcadeau Leerrobot 2026"
+      },
+      {
+        "href": "/nl/lego-education-merk/",
+        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/mbot2-vierkant-rijden/": [
+      {
+        "href": "/nl/beste-educatieve-robot-2027/",
+        "title": "Beste educatieve robot 2027: vergelijking per leeftijd"
+      },
+      {
+        "href": "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
+        "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
+      },
+      {
+        "href": "/nl/partnership/",
+        "title": "Partnership"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12352,8 +13210,8 @@
         "title": "Educatieve Robots 4 7 Jaar"
       },
       {
-        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
-        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
+        "href": "/nl/mbot2-vierkant-rijden/",
+        "title": "Een vierkant rijden met de mBot2 in een lus"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12388,16 +13246,16 @@
     ],
     "/nl/partners/": [
       {
+        "href": "/nl/mbot2-cyberpi-lichtsensor-nachtlampje/",
+        "title": "CyberPi-lichtsensor: een nachtlampje met de mBot2"
+      },
+      {
         "href": "/nl/smart-home/error/",
         "title": "Error"
       },
       {
         "href": "/nl/domotica/zigbee-bereik-simulator/",
         "title": "Zigbee Bereik Simulator"
-      },
-      {
-        "href": "/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/",
-        "title": "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12436,12 +13294,12 @@
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
-        "href": "/nl/educatieve-robots-4-7-jaar/",
-        "title": "Educatieve Robots 4 7 Jaar"
+        "href": "/nl/mbot2-cyberpi-dobbelsteen-schudden/",
+        "title": "CyberPi-dobbelsteen: schud de mBot2 om te gooien"
       },
       {
-        "href": "/nl/arduino-alvik-uitpakken-opstarten/",
-        "title": "Arduino Alvik (deel 1): uitpakken, de hardware bekijken en uitproberen zonder scherm"
+        "href": "/nl/educatieve-robots-4-7-jaar/",
+        "title": "Educatieve Robots 4 7 Jaar"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12484,8 +13342,8 @@
         "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+        "href": "/nl/mbot2-programmas-mblock/",
+        "title": "mBot2-programma's: 10 mBlock-voorbeelden voor beginners"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12630,16 +13488,16 @@
     ],
     "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/": [
       {
-        "href": "/nl/lego-education-merk/",
-        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
-      },
-      {
         "href": "/nl/smart-home/error/",
         "title": "Error"
       },
       {
         "href": "/nl/smart-home/topics/",
         "title": "Topics"
+      },
+      {
+        "href": "/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12700,12 +13558,12 @@
         "title": "Unboxing Monkmakes Plant Monitor"
       },
       {
-        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
-        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
+        "href": "/nl/mbot2-vierkant-rijden/",
+        "title": "Een vierkant rijden met de mBot2 in een lus"
       },
       {
-        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
-        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12718,16 +13576,16 @@
     ],
     "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/": [
       {
+        "href": "/nl/mbot2-programmas-mblock/",
+        "title": "mBot2-programma's: 10 mBlock-voorbeelden voor beginners"
+      },
+      {
         "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
         "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
       },
       {
         "href": "/nl/mbot-vs-lego-robot/",
         "title": "mBot vs LEGO-robot: welke is beter?"
-      },
-      {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12834,8 +13692,8 @@
         "title": "Robot aspirateur compatible Home Assistant : quelles marques s'intègrent, et comment"
       },
       {
-        "href": "/domotique/matter-1-6-nouveautes-nfc-maison-connectee/",
-        "title": "Matter 1.6 (17 juin 2026) : NFC, multi-admin et impact sur votre maison connectée"
+        "href": "/marques/",
+        "title": "Nos pages Marque : Makeblock, Matatalab, ELEGOO, LEGO, Raspberry Pi, SONOFF"
       }
     ],
     "/programmation/arduino-c/": [
@@ -13026,12 +13884,12 @@
         "title": "Programmation enfant : à quel âge commencer ?"
       },
       {
-        "href": "/sinscrire-sur-mblock/",
-        "title": "Créer un compte mBlock 5 : inscription, e-mail et connexion"
+        "href": "/joystick-mbot2-piloter-cyberpi/",
+        "title": "Joystick mBot2 : piloter le robot avec la CyberPi"
       },
       {
-        "href": "/domotique/code-erreur/mqtt-lwt-unavailable/",
-        "title": "Home Assistant — entités MQTT « unavailable » (LWT)"
+        "href": "/sinscrire-sur-mblock/",
+        "title": "Créer un compte mBlock 5 : inscription, e-mail et connexion"
       }
     ],
     "/robots-educatifs-10-14-ans/": [
@@ -13556,8 +14414,8 @@
         "title": "Le pendu en Python (2/6) — mots depuis un fichier"
       },
       {
-        "href": "/domotique/code-erreur/aqara-interview-sleep/",
-        "title": "Aqara — interview failed (capteur endormi)"
+        "href": "/programme-mbot2-boutons-a-b-cyberpi/",
+        "title": "Boutons A et B de la CyberPi : un programme mBot2"
       }
     ],
     "/activite-mbot-detecteur-dintrusion/": [
@@ -13668,8 +14526,8 @@
         "title": "Carnet Todo en Python (4/6) — menu en ligne de commande"
       },
       {
-        "href": "/marques/",
-        "title": "Nos pages Marque : Makeblock, Matatalab, ELEGOO, LEGO, Raspberry Pi, SONOFF"
+        "href": "/quel-robot-acheter-enfant-5-ans-guide-achat/",
+        "title": "Robot enfant 5 ans sans écran : Botley, Bee-Bot ou Code & Go"
       }
     ],
     "/c-arduino-boucles-timing/": [
@@ -13692,12 +14550,12 @@
         "title": "Codey Rocky (Makeblock) : robot éducatif Scratch et Python"
       },
       {
-        "href": "/domotique/unboxing-kit-electrohobby-esp32/",
-        "title": "Unboxing du kit ElectroHobby.es : 2 ESP32 DevKit, ESP32-C3 Super Mini et capteurs (produit offert)"
+        "href": "/programme-mbot2-faire-un-carre/",
+        "title": "Faire un carré avec le mBot2 : la boucle répéter"
       },
       {
-        "href": "/raspberry-pi-5-quelle-version-memoire-acheter/",
-        "title": "Raspberry Pi 5 : 4 Go, 8 Go ou 16 Go, lequel choisir en 2026 ?"
+        "href": "/domotique/unboxing-kit-electrohobby-esp32/",
+        "title": "Unboxing du kit ElectroHobby.es : 2 ESP32 DevKit, ESP32-C3 Super Mini et capteurs (produit offert)"
       }
     ],
     "/c-arduino-environnement-structure-sketch/": [
@@ -13924,6 +14782,20 @@
         "title": "Carnet Todo"
       }
     ],
+    "/joystick-mbot2-piloter-cyberpi/": [
+      {
+        "href": "/codes-promo/",
+        "title": "Codes promo Noël 2026 — robots & domotique"
+      },
+      {
+        "href": "/robots-educatifs-8-12-ans/",
+        "title": "Robots Educatifs 8 12 ANS"
+      },
+      {
+        "href": "/raspberry-pi-5-quelle-version-memoire-acheter/",
+        "title": "Raspberry Pi 5 : 4 Go, 8 Go ou 16 Go, lequel choisir en 2026 ?"
+      }
+    ],
     "/kit-raspberry-pi-5-complet/": [
       {
         "href": "/python-carnet-todo-6-projet-complet/",
@@ -13934,8 +14806,8 @@
         "title": "ESPHome — API noise handshake failed"
       },
       {
-        "href": "/outil-quel-robot-enfant/",
-        "title": "Outil Quel Robot Enfant"
+        "href": "/marques/",
+        "title": "Nos pages Marque : Makeblock, Matatalab, ELEGOO, LEGO, Raspberry Pi, SONOFF"
       }
     ],
     "/kit-robotique-adulte-debutant/": [
@@ -13996,16 +14868,16 @@
     ],
     "/logiciel-mblock-makeblock-mbot-quel-choisir/": [
       {
+        "href": "/programmes-mbot2-mblock/",
+        "title": "Programme mBot2 : 10 exemples mBlock pour débuter"
+      },
+      {
         "href": "/domotique/projets-esp32-domotique/",
         "title": "Projets ESP32 pour la domotique avec ESPHome (2026)"
       },
       {
         "href": "/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/",
         "title": "Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local"
-      },
-      {
-        "href": "/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives/",
-        "title": "mBot3 : date de sortie, rumeurs et alternatives (mBot2 Rover, 2026)"
       }
     ],
     "/marque-elegoo/": [
@@ -14168,12 +15040,12 @@
         "title": "Caméra de surveillance extérieure solaire : bien choisir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       },
       {
-        "href": "/marque-sonoff/",
-        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
-      },
-      {
         "href": "/activite-scratch-le-carre/",
         "title": "Activité Scratch : dessiner un carré, première leçon"
+      },
+      {
+        "href": "/domotique/code-erreur/arduino-uno-r3-getsync/",
+        "title": "Arduino Uno R3 — avrdude stk500_getsync(): not in sync"
       }
     ],
     "/mbot-avis-faut-il-acheter-pour-un-enfant/": [
@@ -14248,16 +15120,16 @@
     ],
     "/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/": [
       {
+        "href": "/programmes-mbot2-mblock/",
+        "title": "Programme mBot2 : 10 exemples mBlock pour débuter"
+      },
+      {
         "href": "/domotique/home-assistant-green-vs-raspberry-pi-5/",
         "title": "Home Assistant Green vs Raspberry Pi 5 : lequel choisir en 2026 ?"
       },
       {
         "href": "/meilleur-robot-educatif-arduino-kit-choisir/",
         "title": "Kit robot Arduino : lequel choisir pour débuter ? Comparatif 2026"
-      },
-      {
-        "href": "/domotique/mises-a-jour-ota-esphome/",
-        "title": "Mises à jour OTA ESPHome sans câble"
       }
     ],
     "/mbot2-vs-cyberpi-comparatif/": [
@@ -14386,6 +15258,20 @@
         "title": "Python intermédiaire — environnements virtuels et pip"
       }
     ],
+    "/premier-programme-mbot2-bonjour/": [
+      {
+        "href": "/domotique/rubrique/debuter/",
+        "title": "Débuter en domotique : nos guides pour bien démarrer"
+      },
+      {
+        "href": "/domotique/code-erreur/aqara-p2-matter-pase-timeout/",
+        "title": "Aqara P2 — échec Matter (timeout PASE / Thread)"
+      },
+      {
+        "href": "/blog/",
+        "title": "Blog — guides robots et programmation"
+      }
+    ],
     "/premiers-pas-esp32-esphome-homey-pro/": [
       {
         "href": "/telecharger-mblock-5-gratuit-guide-2026/",
@@ -14428,6 +15314,132 @@
         "title": "Shelly Pro 3EM — puissance négative (CT)"
       }
     ],
+    "/programme-mbot2-afficher-distance-ultrason/": [
+      {
+        "href": "/idees-cadeaux-robotique-noel-rentree-anniversaire/",
+        "title": "Idées cadeaux robotique : Noël, anniversaire (par âge)"
+      },
+      {
+        "href": "/mbot2-vs-cyberpi-comparatif/",
+        "title": "mBot2 vs CyberPi : robot ou carte programmable Makeblock ?"
+      },
+      {
+        "href": "/domotique/capteur-temperature-zigbee/",
+        "title": "Capteur température Zigbee Home Assistant : comparatif SNZB-02D, Aqara"
+      }
+    ],
+    "/programme-mbot2-boutons-a-b-cyberpi/": [
+      {
+        "href": "/raspberry-pi-5-quelle-version-memoire-acheter/",
+        "title": "Raspberry Pi 5 : 4 Go, 8 Go ou 16 Go, lequel choisir en 2026 ?"
+      },
+      {
+        "href": "/domotique/code-erreur/sonoff-zigbee-bridge-pro-offline/",
+        "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
+      },
+      {
+        "href": "/domotique/prise-connectee-zigbee-home-assistant/",
+        "title": "Prise connectée Zigbee Home Assistant : comparatif 2026 et guide"
+      }
+    ],
+    "/programme-mbot2-de-cyberpi-secouer/": [
+      {
+        "href": "/domotique/code-erreur/z2m-205/",
+        "title": "Zigbee2MQTT — Error 205 (AREQ / ZDO response after 10000ms)"
+      },
+      {
+        "href": "/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/",
+        "title": "Robot éducatif +1000 € : guide expert (2026)"
+      },
+      {
+        "href": "/domotique/robot-aspirateur-compatible-home-assistant/",
+        "title": "Robot aspirateur compatible Home Assistant : quelles marques s'intègrent, et comment"
+      }
+    ],
+    "/programme-mbot2-faire-un-carre/": [
+      {
+        "href": "/utilisation-osoyoo-sport-car-v1-arduino/",
+        "title": "OSOYOO Sport Car V1.0 : prise en main, premier programme Arduino et test de la direction"
+      },
+      {
+        "href": "/domotique/code-erreur/homey-mini-bootloop-usb/",
+        "title": "Homey Mini — LED rouge fixe, bootloop (alimentation USB-C)"
+      },
+      {
+        "href": "/serie-capteur-ultrason-mbot-1-mesurer-distance/",
+        "title": "Capteur ultrason mBot (1/4) : mesurer une distance"
+      }
+    ],
+    "/programme-mbot2-inclinaison-couleur-led/": [
+      {
+        "href": "/domotique/code-erreur/switchbot-curtain3-slip/",
+        "title": "SwitchBot Curtain 3 — calibration perdue / patinage rail"
+      },
+      {
+        "href": "/programme-mbot2-boutons-a-b-cyberpi/",
+        "title": "Boutons A et B de la CyberPi : un programme mBot2"
+      },
+      {
+        "href": "/domotique/code-erreur/z2m-205/",
+        "title": "Zigbee2MQTT — Error 205 (AREQ / ZDO response after 10000ms)"
+      }
+    ],
+    "/programme-mbot2-lire-capteur-quad-rgb/": [
+      {
+        "href": "/raspberry-pi-4-quelle-version-memoire-acheter/",
+        "title": "Raspberry Pi 4 : quelle version RAM choisir ?"
+      },
+      {
+        "href": "/domotique/code-erreur/ha-supervisor-502-unhealthy/",
+        "title": "Home Assistant OS — 502 Bad Gateway / Supervisor unhealthy"
+      },
+      {
+        "href": "/projet-av-journal-1-architecture/",
+        "title": "Projet Journal CLI (1/6) — architecture et périmètre"
+      }
+    ],
+    "/programme-mbot2-melodie-animation-led/": [
+      {
+        "href": "/python-fonctions/",
+        "title": "Python — fonctions (def, return, paramètres)"
+      },
+      {
+        "href": "/python-puissance-4-2-affichage-gravite/",
+        "title": "Puissance 4 en Python (2/6) — affichage et gravité"
+      },
+      {
+        "href": "/domotique/diagnostic-par-symptome/",
+        "title": "Diagnostic PAR Symptome"
+      }
+    ],
+    "/programme-mbot2-veilleuse-capteur-lumiere/": [
+      {
+        "href": "/domotique/raspberry-pi-detecteur-presence-pir-eclairage/",
+        "title": "Capteur PIR HC-SR501 sur Raspberry Pi : éclairage via MQTT"
+      },
+      {
+        "href": "/domotique/code-erreur/homey-mini-thread-br-unavailable/",
+        "title": "Homey Mini — ERR_THREAD_BR_UNAVAILABLE (Thread / Matter indisponible)"
+      },
+      {
+        "href": "/raspberry-pi-ou-kit-robot-ado-guide/",
+        "title": "Raspberry Pi ou kit robot pour ado : comment trancher ?"
+      }
+    ],
+    "/programmes-mbot2-mblock/": [
+      {
+        "href": "/marque-elegoo/",
+        "title": "ELEGOO : notre avis sur la marque (kits robots Arduino)"
+      },
+      {
+        "href": "/domotique/unboxing-kit-electrohobby-esp32/",
+        "title": "Unboxing du kit ElectroHobby.es : 2 ESP32 DevKit, ESP32-C3 Super Mini et capteurs (produit offert)"
+      },
+      {
+        "href": "/domotique/diagnostic-par-symptome/",
+        "title": "Diagnostic PAR Symptome"
+      }
+    ],
     "/projet-av-journal-1-architecture/": [
       {
         "href": "/domotique/code-erreur/hue-bridge-unreachable/",
@@ -14466,8 +15478,8 @@
         "title": "Carnet Todo"
       },
       {
-        "href": "/robot-programmable-python/",
-        "title": "Meilleur robot programmable Python : guide complet 2026"
+        "href": "/programme-mbot2-de-cyberpi-secouer/",
+        "title": "Dé CyberPi : lancer un dé en secouant le mBot2"
       }
     ],
     "/projet-av-journal-4-asyncio-batch/": [
@@ -14756,12 +15768,12 @@
         "title": "Robot programmable avec Scratch : lequel choisir en 2026 ? (tutoriel)"
       },
       {
-        "href": "/domotique/debuter-domotique-par-ou-commencer/",
-        "title": "Débuter en domotique : par où commencer en 2026 ?"
+        "href": "/joystick-mbot2-piloter-cyberpi/",
+        "title": "Joystick mBot2 : piloter le robot avec la CyberPi"
       },
       {
-        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
-        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       }
     ],
     "/python-boucles-for-while/": [
@@ -14858,8 +15870,8 @@
         "title": "Philips Hue Bridge — pont injoignable"
       },
       {
-        "href": "/mbot-vs-codey-rocky-comparatif/",
-        "title": "mBot vs Codey Rocky : quel robot Makeblock choisir ?"
+        "href": "/programme-mbot2-lire-capteur-quad-rgb/",
+        "title": "Capteur Quad RGB du mBot2 : lire la ligne à l'écran"
       }
     ],
     "/python-conditions-if-else/": [
@@ -15022,12 +16034,12 @@
         "title": "Home Assistant Yellow — échec de détection (/dev/ttyAMA1)"
       },
       {
-        "href": "/test-avis-sajuworlds-createur-jeux-ia-enfants/",
-        "title": "Test et avis SajuWorlds (2026) : créateur de jeux 3D par IA pour enfants"
+        "href": "/programme-mbot2-afficher-distance-ultrason/",
+        "title": "Capteur ultrason mBot2 : afficher la distance"
       },
       {
-        "href": "/thymio-3-nouveautes-prix-avis-comparatif-mbot2/",
-        "title": "Thymio 3 : nouveautés, prix, avis et comparaison avec mBot2 (2026)"
+        "href": "/test-avis-sajuworlds-createur-jeux-ia-enfants/",
+        "title": "Test et avis SajuWorlds (2026) : créateur de jeux 3D par IA pour enfants"
       }
     ],
     "/python-mini-jeu-terminal/": [
@@ -15064,12 +16076,12 @@
         "title": "Python — variables et affichage (print)"
       },
       {
-        "href": "/marque-sonoff/",
-        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
-      },
-      {
         "href": "/domotique/code-erreur/homey-mini-cloud-bridge-timeout/",
         "title": "Homey — Cloud Bridge disconnected / ETIMEDOUT"
+      },
+      {
+        "href": "/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/",
+        "title": "Matrice Compatibilite Home Assistant Homey Zigbee Matter"
       }
     ],
     "/python-pendu-3-affichage-lettres/": [
@@ -15092,12 +16104,12 @@
         "title": "Compatibilite Makeblock"
       },
       {
-        "href": "/prix-mbot-mbot2-ranger-comparatif-2026/",
-        "title": "Prix mBot, mBot2, Ranger 2026 : quel kit acheter ?"
+        "href": "/programme-mbot2-inclinaison-couleur-led/",
+        "title": "Gyroscope mBot2 : une couleur selon l'inclinaison"
       },
       {
-        "href": "/blog/",
-        "title": "Blog — guides robots et programmation"
+        "href": "/prix-mbot-mbot2-ranger-comparatif-2026/",
+        "title": "Prix mBot, mBot2, Ranger 2026 : quel kit acheter ?"
       }
     ],
     "/python-pendu-5-victoire-defaite/": [
@@ -15124,8 +16136,8 @@
         "title": "Déballage Arduino Alvik (partie 1) : boîte, tour du propriétaire et premiers pas sans écran"
       },
       {
-        "href": "/marque-sonoff/",
-        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
+        "href": "/domotique/code-erreur/homey-matter-failed/",
+        "title": "Homey — « Matter pairing failed »"
       }
     ],
     "/python-puissance-4-1-cahier-grille/": [
@@ -15208,11 +16220,15 @@
         "title": "Hue Motion — LED rouge au passage (Zigbee / pile)"
       },
       {
-        "href": "/utilisation-osoyoo-sport-car-v1-arduino/",
-        "title": "OSOYOO Sport Car V1.0 : prise en main, premier programme Arduino et test de la direction"
+        "href": "/programme-mbot2-melodie-animation-led/",
+        "title": "LED mBot2 et mélodie : cinq notes puis un arc-en-ciel"
       }
     ],
     "/python-types-et-saisie/": [
+      {
+        "href": "/programmes-mbot2-mblock/",
+        "title": "Programme mBot2 : 10 exemples mBlock pour débuter"
+      },
       {
         "href": "/domotique/premieres-automatisations-domotique/",
         "title": "Premières automatisations domotique utiles"
@@ -15220,10 +16236,6 @@
       {
         "href": "/domotique/quelle-carte-esp32-choisir-domotique/",
         "title": "Quelle carte ESP32 choisir pour la domotique : ESP32, S3, C3, C6 ou H2 ?"
-      },
-      {
-        "href": "/python-inter-tests-qualite/",
-        "title": "Python intermédiaire — tests automatisés et qualité de code"
       }
     ],
     "/python-variables-affichage/": [
@@ -15484,15 +16496,19 @@
         "title": "Installer ESPHome dans Home Assistant : projet ESPHome pas à pas"
       },
       {
-        "href": "/domotique/code-erreur/homey-pro-red-ring-recovery/",
-        "title": "Homey Pro : recovery eMMC (anneau rouge)"
+        "href": "/programme-mbot2-veilleuse-capteur-lumiere/",
+        "title": "Capteur de lumière CyberPi : une veilleuse mBot2"
       },
       {
-        "href": "/domotique/code-erreur/tapo-c220-rtsp-401/",
-        "title": "Tapo C220 — flux RTSP/ONVIF coupé (Error 401)"
+        "href": "/domotique/code-erreur/homey-pro-red-ring-recovery/",
+        "title": "Homey Pro : recovery eMMC (anneau rouge)"
       }
     ],
     "/robot-educatif-pas-cher-compromis/": [
+      {
+        "href": "/joystick-mbot2-piloter-cyberpi/",
+        "title": "Joystick mBot2 : piloter le robot avec la CyberPi"
+      },
       {
         "href": "/python-puissance-4-1-cahier-grille/",
         "title": "Puissance 4 en Python (1/6) — cahier des charges et grille"
@@ -15500,10 +16516,6 @@
       {
         "href": "/domotique/code-erreur/shelly-overpower/",
         "title": "Shelly — ERR_OVERPOWER / max power protection"
-      },
-      {
-        "href": "/mblock-en-ligne-programmer-sans-installer/",
-        "title": "mBlock en ligne gratuit : ide.mblock.cc sans installation (mBot, Scratch)"
       }
     ],
     "/robot-educatif-sans-ecran-guide/": [
@@ -15652,12 +16664,12 @@
         "title": "Installer les blocs mBot dans mBlock 5 : guide pas à pas"
       },
       {
-        "href": "/python-puissance-4-4-quatre-alignes/",
-        "title": "Puissance 4 en Python (4/6) — détecter quatre alignés"
+        "href": "/joystick-mbot2-piloter-cyberpi/",
+        "title": "Joystick mBot2 : piloter le robot avec la CyberPi"
       },
       {
-        "href": "/domotique/robot-aspirateur-compatible-home-assistant/",
-        "title": "Robot aspirateur compatible Home Assistant : quelles marques s'intègrent, et comment"
+        "href": "/python-puissance-4-4-quatre-alignes/",
+        "title": "Puissance 4 en Python (4/6) — détecter quatre alignés"
       }
     ],
     "/scratch-ecole-maison-par-ou-commencer/": [
@@ -15736,12 +16748,12 @@
         "title": "Codey Rocky (Makeblock) : robot éducatif Scratch et Python"
       },
       {
-        "href": "/domotique/code-erreur/aqara-hub-m3-matter-migration/",
-        "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
+        "href": "/programme-mbot2-de-cyberpi-secouer/",
+        "title": "Dé CyberPi : lancer un dé en secouant le mBot2"
       },
       {
-        "href": "/robot-educatif-sans-ecran-guide/",
-        "title": "Robot éducatif sans écran : lesquels choisir par âge ?"
+        "href": "/domotique/code-erreur/aqara-hub-m3-matter-migration/",
+        "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
       }
     ],
     "/sphero-blueprint-robotics-presentation-avis-robot-modulaire/": [
@@ -15778,12 +16790,12 @@
         "title": "Puissance 4 en Python (6/6) — jeu complet et IA aléatoire"
       },
       {
-        "href": "/robots-educatifs-6-9-ans/",
-        "title": "Robots Educatifs 6 9 ANS"
+        "href": "/programme-mbot2-de-cyberpi-secouer/",
+        "title": "Dé CyberPi : lancer un dé en secouant le mBot2"
       },
       {
-        "href": "/python-inter-venv-pip/",
-        "title": "Python intermédiaire — environnements virtuels et pip"
+        "href": "/robots-educatifs-6-9-ans/",
+        "title": "Robots Educatifs 6 9 ANS"
       }
     ],
     "/thymio-3-nouveautes-prix-avis-comparatif-mbot2/": [
@@ -19812,8 +20824,8 @@
         "title": "Garage Door Nodon Relay Homey"
       },
       {
-        "href": "/uk/python-battleship-2-grid-display/",
-        "title": "Python Battleship 2 Grid Display"
+        "href": "/uk/mbot2-joystick-control-cyberpi/",
+        "title": "Mbot2 Joystick Control Cyberpi"
       }
     ],
     "/ca/10-free-mbot-classroom-projects/": [
@@ -19826,8 +20838,8 @@
         "title": "Garage Door Nodon Relay Homey"
       },
       {
-        "href": "/ca/python-battleship-2-grid-display/",
-        "title": "Python Battleship 2 Grid Display"
+        "href": "/ca/mbot2-joystick-control-cyberpi/",
+        "title": "Mbot2 Joystick Control Cyberpi"
       }
     ],
     "/uk/about/": [
@@ -19952,8 +20964,8 @@
         "title": "Home Assistant"
       },
       {
-        "href": "/uk/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini Bootloop USB"
+        "href": "/uk/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
       }
     ],
     "/ca/arduino-c-functions-best-practices/": [
@@ -19966,8 +20978,8 @@
         "title": "Home Assistant"
       },
       {
-        "href": "/ca/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini Bootloop USB"
+        "href": "/ca/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
       }
     ],
     "/uk/arduino-c-loops-and-timing/": [
@@ -20032,12 +21044,12 @@
         "title": "Educational Robot Christmas Gifts 2026"
       },
       {
-        "href": "/uk/smart-home/projects/electric-gate-from-phone/",
-        "title": "Electric Gate From Phone"
+        "href": "/uk/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
       },
       {
-        "href": "/uk/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+        "href": "/uk/smart-home/projects/electric-gate-from-phone/",
+        "title": "Electric Gate From Phone"
       }
     ],
     "/ca/arduino-c-types-variables/": [
@@ -20046,12 +21058,12 @@
         "title": "Educational Robot Christmas Gifts 2026"
       },
       {
-        "href": "/ca/smart-home/projects/electric-gate-from-phone/",
-        "title": "Electric Gate From Phone"
+        "href": "/ca/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
       },
       {
-        "href": "/ca/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+        "href": "/ca/smart-home/projects/electric-gate-from-phone/",
+        "title": "Electric Gate From Phone"
       }
     ],
     "/uk/arduino-c/": [
@@ -20536,12 +21548,12 @@
         "title": "Sajuworlds Review AI Game Maker Kids"
       },
       {
-        "href": "/uk/smart-home/error/hue-bridge-rules-full/",
-        "title": "HUE Bridge Rules Full"
+        "href": "/uk/mbot2-quad-rgb-sensor-read-line/",
+        "title": "Mbot2 Quad RGB Sensor Read Line"
       },
       {
-        "href": "/uk/arduino-c/",
-        "title": "Arduino C"
+        "href": "/uk/smart-home/error/hue-bridge-rules-full/",
+        "title": "HUE Bridge Rules Full"
       }
     ],
     "/ca/class-robot-budget-calculator/": [
@@ -20550,12 +21562,12 @@
         "title": "Sajuworlds Review AI Game Maker Kids"
       },
       {
-        "href": "/ca/smart-home/error/hue-bridge-rules-full/",
-        "title": "HUE Bridge Rules Full"
+        "href": "/ca/mbot2-quad-rgb-sensor-read-line/",
+        "title": "Mbot2 Quad RGB Sensor Read Line"
       },
       {
-        "href": "/ca/arduino-c/",
-        "title": "Arduino C"
+        "href": "/ca/smart-home/error/hue-bridge-rules-full/",
+        "title": "HUE Bridge Rules Full"
       }
     ],
     "/uk/codey-rocky-makeblock/": [
@@ -20732,12 +21744,12 @@
         "title": "Matatalab Tale BOT FAQ"
       },
       {
-        "href": "/uk/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+        "href": "/uk/mbot2-drive-a-square/",
+        "title": "Mbot2 Drive A Square"
       },
       {
-        "href": "/uk/scratch-activity-square/",
-        "title": "Scratch Activity Square"
+        "href": "/uk/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
+        "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
       }
     ],
     "/ca/connect-four-python-6-full-game/": [
@@ -20746,12 +21758,12 @@
         "title": "Matatalab Tale BOT FAQ"
       },
       {
-        "href": "/ca/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+        "href": "/ca/mbot2-drive-a-square/",
+        "title": "Mbot2 Drive A Square"
       },
       {
-        "href": "/ca/scratch-activity-square/",
-        "title": "Scratch Activity Square"
+        "href": "/ca/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
+        "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
       }
     ],
     "/uk/connect-four-python/": [
@@ -20848,8 +21860,8 @@
         "title": "Python Intermediate Classes"
       },
       {
-        "href": "/uk/scratch-activity-square/",
-        "title": "Scratch Activity Square"
+        "href": "/uk/mbot2-cyberpi-light-sensor-night-light/",
+        "title": "Mbot2 Cyberpi Light Sensor Night Light"
       }
     ],
     "/ca/deals/elegoo-christmas-sale-2026/": [
@@ -20862,8 +21874,8 @@
         "title": "Python Intermediate Classes"
       },
       {
-        "href": "/ca/scratch-activity-square/",
-        "title": "Scratch Activity Square"
+        "href": "/ca/mbot2-cyberpi-light-sensor-night-light/",
+        "title": "Mbot2 Cyberpi Light Sensor Night Light"
       }
     ],
     "/uk/download-mblock-5-free/": [
@@ -21008,19 +22020,23 @@
     ],
     "/uk/educational-robot-over-1000/": [
       {
+        "href": "/uk/mbot2-makeblock-what-it-teaches/",
+        "title": "Mbot2 Makeblock What IT Teaches"
+      },
+      {
         "href": "/uk/smart-home/robot-vacuums/",
         "title": "Robot Vacuums"
       },
       {
         "href": "/uk/smart-home/error/roborock-error-1-lds/",
         "title": "Roborock Error 1 LDS"
-      },
-      {
-        "href": "/uk/smart-home/raspberry-pi-co2-scd41-home-assistant/",
-        "title": "Raspberry PI CO2 Scd41 Home Assistant"
       }
     ],
     "/ca/educational-robot-over-1000/": [
+      {
+        "href": "/ca/mbot2-makeblock-what-it-teaches/",
+        "title": "Mbot2 Makeblock What IT Teaches"
+      },
       {
         "href": "/ca/smart-home/robot-vacuums/",
         "title": "Robot Vacuums"
@@ -21028,10 +22044,6 @@
       {
         "href": "/ca/smart-home/error/roborock-error-1-lds/",
         "title": "Roborock Error 1 LDS"
-      },
-      {
-        "href": "/ca/smart-home/raspberry-pi-co2-scd41-home-assistant/",
-        "title": "Raspberry PI CO2 Scd41 Home Assistant"
       }
     ],
     "/uk/educational-robot-under-100/": [
@@ -21100,8 +22112,8 @@
         "title": "Homey PRO RED Ring Recovery"
       },
       {
-        "href": "/uk/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2mqtt VS ZHA Home Assistant"
+        "href": "/uk/mbot2-gyroscope-tilt-led-colors/",
+        "title": "Mbot2 Gyroscope Tilt LED Colors"
       }
     ],
     "/ca/educational-robots-2026-2027-calendar-buying-guide/": [
@@ -21114,8 +22126,8 @@
         "title": "Homey PRO RED Ring Recovery"
       },
       {
-        "href": "/ca/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2mqtt VS ZHA Home Assistant"
+        "href": "/ca/mbot2-gyroscope-tilt-led-colors/",
+        "title": "Mbot2 Gyroscope Tilt LED Colors"
       }
     ],
     "/uk/eilik-desktop-companion/": [
@@ -21228,6 +22240,34 @@
       {
         "href": "/ca/smart-home/error/shelly-plus-2pm-cover-calibration/",
         "title": "Shelly Plus 2PM Cover Calibration"
+      }
+    ],
+    "/uk/first-mbot2-program-hello/": [
+      {
+        "href": "/uk/mblock-bluetooth-troubleshooting/",
+        "title": "Mblock Bluetooth Troubleshooting"
+      },
+      {
+        "href": "/uk/smart-home/error/ha-usb-probe-yellow/",
+        "title": "HA USB Probe Yellow"
+      },
+      {
+        "href": "/uk/esp32-esphome-homey-pro-getting-started/",
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
+      }
+    ],
+    "/ca/first-mbot2-program-hello/": [
+      {
+        "href": "/ca/mblock-bluetooth-troubleshooting/",
+        "title": "Mblock Bluetooth Troubleshooting"
+      },
+      {
+        "href": "/ca/smart-home/error/ha-usb-probe-yellow/",
+        "title": "HA USB Probe Yellow"
+      },
+      {
+        "href": "/ca/esp32-esphome-homey-pro-getting-started/",
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       }
     ],
     "/uk/first-steps-mblock-5/": [
@@ -21432,12 +22472,12 @@
         "title": "Homey PRO Unboxing Setup"
       },
       {
-        "href": "/uk/smart-home/error/ha-recorder-malformed/",
-        "title": "HA Recorder Malformed"
+        "href": "/uk/mbot2-led-melody-animation/",
+        "title": "Mbot2 LED Melody Animation"
       },
       {
-        "href": "/uk/codey-rocky-makeblock/",
-        "title": "Codey Rocky Makeblock"
+        "href": "/uk/smart-home/error/ha-recorder-malformed/",
+        "title": "HA Recorder Malformed"
       }
     ],
     "/ca/makeblock-brand/": [
@@ -21446,12 +22486,12 @@
         "title": "Homey PRO Unboxing Setup"
       },
       {
-        "href": "/ca/smart-home/error/ha-recorder-malformed/",
-        "title": "HA Recorder Malformed"
+        "href": "/ca/mbot2-led-melody-animation/",
+        "title": "Mbot2 LED Melody Animation"
       },
       {
-        "href": "/ca/codey-rocky-makeblock/",
-        "title": "Codey Rocky Makeblock"
+        "href": "/ca/smart-home/error/ha-recorder-malformed/",
+        "title": "HA Recorder Malformed"
       }
     ],
     "/uk/makeblock-cyberpi-overview/": [
@@ -21782,12 +22822,12 @@
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       },
       {
-        "href": "/uk/educational-robot-under-50/",
-        "title": "Educational Robot Under 50"
+        "href": "/uk/mbot2-drive-a-square/",
+        "title": "Mbot2 Drive A Square"
       },
       {
-        "href": "/uk/python-loops-for-while/",
-        "title": "Python Loops FOR While"
+        "href": "/uk/educational-robot-under-50/",
+        "title": "Educational Robot Under 50"
       }
     ],
     "/ca/mbot-activity-blink-leds/": [
@@ -21796,12 +22836,12 @@
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       },
       {
-        "href": "/ca/educational-robot-under-50/",
-        "title": "Educational Robot Under 50"
+        "href": "/ca/mbot2-drive-a-square/",
+        "title": "Mbot2 Drive A Square"
       },
       {
-        "href": "/ca/python-loops-for-while/",
-        "title": "Python Loops FOR While"
+        "href": "/ca/educational-robot-under-50/",
+        "title": "Educational Robot Under 50"
       }
     ],
     "/uk/mbot-activity-intrusion-detector/": [
@@ -22094,8 +23134,8 @@
         "title": "Sonoff Brand"
       },
       {
-        "href": "/uk/mbot2-makeblock-what-it-teaches/",
-        "title": "Mbot2 Makeblock What IT Teaches"
+        "href": "/uk/mbot2-cyberpi-buttons-a-b/",
+        "title": "Mbot2 Cyberpi Buttons A B"
       }
     ],
     "/ca/mbot-ultrasonic-4-slow-stop-obstacle/": [
@@ -22108,8 +23148,8 @@
         "title": "Sonoff Brand"
       },
       {
-        "href": "/ca/mbot2-makeblock-what-it-teaches/",
-        "title": "Mbot2 Makeblock What IT Teaches"
+        "href": "/ca/mbot2-cyberpi-buttons-a-b/",
+        "title": "Mbot2 Cyberpi Buttons A B"
       }
     ],
     "/uk/mbot-vs-codey-rocky/": [
@@ -22196,6 +23236,202 @@
         "title": "Homey Mini Cloud Bridge Timeout"
       }
     ],
+    "/uk/mbot2-cyberpi-buttons-a-b/": [
+      {
+        "href": "/uk/robotics-equipment-for-renters/",
+        "title": "Robotics Equipment FOR Renters"
+      },
+      {
+        "href": "/uk/python-conditions-if-else/",
+        "title": "Python Conditions IF Else"
+      },
+      {
+        "href": "/uk/python-advanced-context-managers/",
+        "title": "Python Advanced Context Managers"
+      }
+    ],
+    "/ca/mbot2-cyberpi-buttons-a-b/": [
+      {
+        "href": "/ca/robotics-equipment-for-renters/",
+        "title": "Robotics Equipment FOR Renters"
+      },
+      {
+        "href": "/ca/python-conditions-if-else/",
+        "title": "Python Conditions IF Else"
+      },
+      {
+        "href": "/ca/python-advanced-context-managers/",
+        "title": "Python Advanced Context Managers"
+      }
+    ],
+    "/uk/mbot2-cyberpi-light-sensor-night-light/": [
+      {
+        "href": "/uk/makeblock-cyberpi-overview/",
+        "title": "Makeblock Cyberpi Overview"
+      },
+      {
+        "href": "/uk/smart-home/robot-vacuum-navigation-lidar-camera-gyro/",
+        "title": "Robot Vacuum Navigation Lidar Camera Gyro"
+      },
+      {
+        "href": "/uk/smart-home/error/sonoff-dongle-ezsp-ember/",
+        "title": "Sonoff Dongle Ezsp Ember"
+      }
+    ],
+    "/ca/mbot2-cyberpi-light-sensor-night-light/": [
+      {
+        "href": "/ca/makeblock-cyberpi-overview/",
+        "title": "Makeblock Cyberpi Overview"
+      },
+      {
+        "href": "/ca/smart-home/robot-vacuum-navigation-lidar-camera-gyro/",
+        "title": "Robot Vacuum Navigation Lidar Camera Gyro"
+      },
+      {
+        "href": "/ca/smart-home/error/sonoff-dongle-ezsp-ember/",
+        "title": "Sonoff Dongle Ezsp Ember"
+      }
+    ],
+    "/uk/mbot2-cyberpi-shake-dice/": [
+      {
+        "href": "/uk/smart-home/topics/",
+        "title": "Topics"
+      },
+      {
+        "href": "/uk/smart-home/error/homey-mini-thread-br-unavailable/",
+        "title": "Homey Mini Thread BR Unavailable"
+      },
+      {
+        "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
+      }
+    ],
+    "/ca/mbot2-cyberpi-shake-dice/": [
+      {
+        "href": "/ca/smart-home/topics/",
+        "title": "Topics"
+      },
+      {
+        "href": "/ca/smart-home/error/homey-mini-thread-br-unavailable/",
+        "title": "Homey Mini Thread BR Unavailable"
+      },
+      {
+        "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
+      }
+    ],
+    "/uk/mbot2-drive-a-square/": [
+      {
+        "href": "/uk/best-robot-for-a-7-year-old/",
+        "title": "Best Robot FOR A 7 Year OLD"
+      },
+      {
+        "href": "/uk/price-drops/",
+        "title": "Price Drops"
+      },
+      {
+        "href": "/uk/python-intermediate-modules/",
+        "title": "Python Intermediate Modules"
+      }
+    ],
+    "/ca/mbot2-drive-a-square/": [
+      {
+        "href": "/ca/best-robot-for-a-7-year-old/",
+        "title": "Best Robot FOR A 7 Year OLD"
+      },
+      {
+        "href": "/ca/price-drops/",
+        "title": "Price Drops"
+      },
+      {
+        "href": "/ca/python-intermediate-modules/",
+        "title": "Python Intermediate Modules"
+      }
+    ],
+    "/uk/mbot2-gyroscope-tilt-led-colors/": [
+      {
+        "href": "/uk/python-hangman-2-word-list/",
+        "title": "Python Hangman 2 Word List"
+      },
+      {
+        "href": "/uk/mblock-online-no-install/",
+        "title": "Mblock Online NO Install"
+      },
+      {
+        "href": "/uk/educational-robot-under-100/",
+        "title": "Educational Robot Under 100"
+      }
+    ],
+    "/ca/mbot2-gyroscope-tilt-led-colors/": [
+      {
+        "href": "/ca/python-hangman-2-word-list/",
+        "title": "Python Hangman 2 Word List"
+      },
+      {
+        "href": "/ca/mblock-online-no-install/",
+        "title": "mBlock online free (Canada): ide.mblock.cc — no download"
+      },
+      {
+        "href": "/ca/educational-robot-under-100/",
+        "title": "Educational Robot Under 100"
+      }
+    ],
+    "/uk/mbot2-joystick-control-cyberpi/": [
+      {
+        "href": "/uk/mbot-ultrasonic-3-parking-sensor/",
+        "title": "Mbot Ultrasonic 3 Parking Sensor"
+      },
+      {
+        "href": "/uk/python-todo-notebook-3-data-model/",
+        "title": "Python Todo Notebook 3 Data Model"
+      },
+      {
+        "href": "/uk/best-robot-for-a-6-year-old/",
+        "title": "Best Robot FOR A 6 Year OLD"
+      }
+    ],
+    "/ca/mbot2-joystick-control-cyberpi/": [
+      {
+        "href": "/ca/mbot-ultrasonic-3-parking-sensor/",
+        "title": "Mbot Ultrasonic 3 Parking Sensor"
+      },
+      {
+        "href": "/ca/python-todo-notebook-3-data-model/",
+        "title": "Python Todo Notebook 3 Data Model"
+      },
+      {
+        "href": "/ca/best-robot-for-a-6-year-old/",
+        "title": "Best Robot FOR A 6 Year OLD"
+      }
+    ],
+    "/uk/mbot2-led-melody-animation/": [
+      {
+        "href": "/uk/python-advanced-context-managers/",
+        "title": "Python Advanced Context Managers"
+      },
+      {
+        "href": "/uk/mbot2-makeblock-what-it-teaches/",
+        "title": "Mbot2 Makeblock What IT Teaches"
+      },
+      {
+        "href": "/uk/arduino/",
+        "title": "Arduino"
+      }
+    ],
+    "/ca/mbot2-led-melody-animation/": [
+      {
+        "href": "/ca/python-advanced-context-managers/",
+        "title": "Python Advanced Context Managers"
+      },
+      {
+        "href": "/ca/mbot2-makeblock-what-it-teaches/",
+        "title": "Mbot2 Makeblock What IT Teaches"
+      },
+      {
+        "href": "/ca/arduino/",
+        "title": "Arduino"
+      }
+    ],
     "/uk/mbot2-makeblock-what-it-teaches/": [
       {
         "href": "/uk/smart-home/error/zha-probe-failed/",
@@ -22222,6 +23458,90 @@
       {
         "href": "/ca/smart-home/esp32-esphome-temperature-sensor/",
         "title": "Esp32 Esphome Temperature Sensor"
+      }
+    ],
+    "/uk/mbot2-programs-mblock/": [
+      {
+        "href": "/uk/best-robot-for-a-14-year-old/",
+        "title": "Best Robot FOR A 14 Year OLD"
+      },
+      {
+        "href": "/uk/smart-home/matter-1-6-new-features-nfc-setup/",
+        "title": "Matter 1 6 NEW Features NFC Setup"
+      },
+      {
+        "href": "/uk/install-mblock-5-windows/",
+        "title": "Install Mblock 5 Windows"
+      }
+    ],
+    "/ca/mbot2-programs-mblock/": [
+      {
+        "href": "/ca/best-robot-for-a-14-year-old/",
+        "title": "Best Robot FOR A 14 Year OLD"
+      },
+      {
+        "href": "/ca/smart-home/matter-1-6-new-features-nfc-setup/",
+        "title": "Matter 1 6 NEW Features NFC Setup"
+      },
+      {
+        "href": "/ca/install-mblock-5-windows/",
+        "title": "Install Mblock 5 Windows"
+      }
+    ],
+    "/uk/mbot2-quad-rgb-sensor-read-line/": [
+      {
+        "href": "/uk/best-educational-robot-2026/",
+        "title": "Best Educational Robot 2026"
+      },
+      {
+        "href": "/uk/robotics-equipment-for-renters/",
+        "title": "Robotics Equipment FOR Renters"
+      },
+      {
+        "href": "/uk/best-educational-robot-2027/",
+        "title": "Best Educational Robot 2027"
+      }
+    ],
+    "/ca/mbot2-quad-rgb-sensor-read-line/": [
+      {
+        "href": "/ca/best-educational-robot-2026/",
+        "title": "Best Educational Robot 2026"
+      },
+      {
+        "href": "/ca/robotics-equipment-for-renters/",
+        "title": "Robotics Equipment FOR Renters"
+      },
+      {
+        "href": "/ca/best-educational-robot-2027/",
+        "title": "Best Educational Robot 2027"
+      }
+    ],
+    "/uk/mbot2-ultrasonic-sensor-distance/": [
+      {
+        "href": "/uk/connect-four-python-6-full-game/",
+        "title": "Connect Four Python 6 Full Game"
+      },
+      {
+        "href": "/uk/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "Ws2812 LED Lighting"
+      },
+      {
+        "href": "/uk/price-drops/",
+        "title": "Price Drops"
+      }
+    ],
+    "/ca/mbot2-ultrasonic-sensor-distance/": [
+      {
+        "href": "/ca/connect-four-python-6-full-game/",
+        "title": "Connect Four Python 6 Full Game"
+      },
+      {
+        "href": "/ca/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "Ws2812 LED Lighting"
+      },
+      {
+        "href": "/ca/price-drops/",
+        "title": "Price Drops"
       }
     ],
     "/uk/mbot2-vs-cyberpi/": [
@@ -22702,19 +24022,23 @@
     ],
     "/uk/python-battleship-5-sunk-and-win/": [
       {
+        "href": "/uk/mbot2-ultrasonic-sensor-distance/",
+        "title": "Mbot2 Ultrasonic Sensor Distance"
+      },
+      {
         "href": "/uk/first-mbot-program/",
         "title": "First Mbot Program"
       },
       {
         "href": "/uk/smart-home/error/hue-motion-red-led-zigbee/",
         "title": "HUE Motion RED LED Zigbee"
-      },
-      {
-        "href": "/uk/smart-home/which-smart-home-hub-for-beginners/",
-        "title": "Which Smart Home HUB FOR Beginners"
       }
     ],
     "/ca/python-battleship-5-sunk-and-win/": [
+      {
+        "href": "/ca/mbot2-ultrasonic-sensor-distance/",
+        "title": "Mbot2 Ultrasonic Sensor Distance"
+      },
       {
         "href": "/ca/first-mbot-program/",
         "title": "First Mbot Program"
@@ -22722,10 +24046,6 @@
       {
         "href": "/ca/smart-home/error/hue-motion-red-led-zigbee/",
         "title": "HUE Motion RED LED Zigbee"
-      },
-      {
-        "href": "/ca/smart-home/which-smart-home-hub-for-beginners/",
-        "title": "Which Smart Home HUB FOR Beginners"
       }
     ],
     "/uk/python-battleship-6-complete-game/": [
@@ -22734,12 +24054,12 @@
         "title": "Python Journal CLI 3 Decorators"
       },
       {
-        "href": "/uk/python-todo-course/",
-        "title": "Python Todo Course"
+        "href": "/uk/mbot2-drive-a-square/",
+        "title": "Mbot2 Drive A Square"
       },
       {
-        "href": "/uk/smart-home/error/esphome-api-noise-handshake/",
-        "title": "Esphome API Noise Handshake"
+        "href": "/uk/python-todo-course/",
+        "title": "Python Todo Course"
       }
     ],
     "/ca/python-battleship-6-complete-game/": [
@@ -22748,12 +24068,12 @@
         "title": "Python Journal CLI 3 Decorators"
       },
       {
-        "href": "/ca/python-todo-course/",
-        "title": "Python Todo Course"
+        "href": "/ca/mbot2-drive-a-square/",
+        "title": "Mbot2 Drive A Square"
       },
       {
-        "href": "/ca/smart-home/error/esphome-api-noise-handshake/",
-        "title": "Esphome API Noise Handshake"
+        "href": "/ca/python-todo-course/",
+        "title": "Python Todo Course"
       }
     ],
     "/uk/python-battleship-course/": [
@@ -22794,8 +24114,8 @@
         "title": "HA Supervisor Emmc Recorder"
       },
       {
-        "href": "/uk/smart-home/error/aqara-hub-m3-matter-migration/",
-        "title": "Aqara HUB M3 Matter Migration"
+        "href": "/uk/mbot2-cyberpi-buttons-a-b/",
+        "title": "Mbot2 Cyberpi Buttons A B"
       }
     ],
     "/ca/python-conditions-if-else/": [
@@ -22808,8 +24128,8 @@
         "title": "HA Supervisor Emmc Recorder"
       },
       {
-        "href": "/ca/smart-home/error/aqara-hub-m3-matter-migration/",
-        "title": "Aqara HUB M3 Matter Migration"
+        "href": "/ca/mbot2-cyberpi-buttons-a-b/",
+        "title": "Mbot2 Cyberpi Buttons A B"
       }
     ],
     "/uk/python-connect-four-1-grid-setup/": [
@@ -23018,8 +24338,8 @@
         "title": "Educational Robot AGE 6"
       },
       {
-        "href": "/uk/arduino-c/",
-        "title": "Arduino C"
+        "href": "/uk/mbot2-cyberpi-light-sensor-night-light/",
+        "title": "Mbot2 Cyberpi Light Sensor Night Light"
       }
     ],
     "/ca/python-hangman-3-display/": [
@@ -23032,8 +24352,8 @@
         "title": "Educational Robot AGE 6"
       },
       {
-        "href": "/ca/arduino-c/",
-        "title": "Arduino C"
+        "href": "/ca/mbot2-cyberpi-light-sensor-night-light/",
+        "title": "Mbot2 Cyberpi Light Sensor Night Light"
       }
     ],
     "/uk/python-hangman-4-game-loop/": [
@@ -23242,8 +24562,8 @@
         "title": "Homey PRO Unboxing Setup"
       },
       {
-        "href": "/uk/mbot2-makeblock-what-it-teaches/",
-        "title": "Mbot2 Makeblock What IT Teaches"
+        "href": "/uk/arduino-c-conditions-sensors/",
+        "title": "Arduino C Conditions Sensors"
       }
     ],
     "/ca/python-intermediate-regex/": [
@@ -23256,8 +24576,8 @@
         "title": "Homey PRO Unboxing Setup"
       },
       {
-        "href": "/ca/mbot2-makeblock-what-it-teaches/",
-        "title": "Mbot2 Makeblock What IT Teaches"
+        "href": "/ca/arduino-c-conditions-sensors/",
+        "title": "Arduino C Conditions Sensors"
       }
     ],
     "/uk/python-intermediate-tests/": [
@@ -23410,8 +24730,8 @@
         "title": "Roborock Error 4 Dust"
       },
       {
-        "href": "/uk/python-errors-and-debugging/",
-        "title": "Python Errors AND Debugging"
+        "href": "/uk/mbot2-ultrasonic-sensor-distance/",
+        "title": "Mbot2 Ultrasonic Sensor Distance"
       }
     ],
     "/ca/python-journal-cli-4-asyncio/": [
@@ -23424,8 +24744,8 @@
         "title": "Roborock Error 4 Dust"
       },
       {
-        "href": "/ca/python-errors-and-debugging/",
-        "title": "Python Errors AND Debugging"
+        "href": "/ca/mbot2-ultrasonic-sensor-distance/",
+        "title": "Mbot2 Ultrasonic Sensor Distance"
       }
     ],
     "/uk/python-journal-cli-5-typing-mypy/": [
@@ -23746,8 +25066,8 @@
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       },
       {
-        "href": "/uk/smart-home/error/z2m-nwk-table-full/",
-        "title": "Z2M NWK Table Full"
+        "href": "/uk/mbot2-joystick-control-cyberpi/",
+        "title": "Mbot2 Joystick Control Cyberpi"
       }
     ],
     "/ca/python-planner-cli-4-pytest/": [
@@ -23760,8 +25080,8 @@
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       },
       {
-        "href": "/ca/smart-home/error/z2m-nwk-table-full/",
-        "title": "Z2M NWK Table Full"
+        "href": "/ca/mbot2-joystick-control-cyberpi/",
+        "title": "Mbot2 Joystick Control Cyberpi"
       }
     ],
     "/uk/python-planner-cli-5-argparse/": [
@@ -24110,8 +25430,8 @@
         "title": "Raspberry PI Brand"
       },
       {
-        "href": "/uk/raspberry-pi-5-which-ram/",
-        "title": "Raspberry PI 5 Which RAM"
+        "href": "/uk/mbot2-drive-a-square/",
+        "title": "Mbot2 Drive A Square"
       }
     ],
     "/ca/python-variables-and-print/": [
@@ -24124,8 +25444,8 @@
         "title": "Raspberry PI Brand"
       },
       {
-        "href": "/ca/raspberry-pi-5-which-ram/",
-        "title": "Raspberry PI 5 Which RAM"
+        "href": "/ca/mbot2-drive-a-square/",
+        "title": "Mbot2 Drive A Square"
       }
     ],
     "/uk/raspberry-pi-3-getting-started/": [
@@ -24194,8 +25514,8 @@
         "title": "Educational Robot Christmas Gifts 2026"
       },
       {
-        "href": "/uk/python-journal-course/",
-        "title": "Python Journal Course"
+        "href": "/uk/mbot2-gyroscope-tilt-led-colors/",
+        "title": "Mbot2 Gyroscope Tilt LED Colors"
       }
     ],
     "/ca/raspberry-pi-4-which-ram/": [
@@ -24208,8 +25528,8 @@
         "title": "Educational Robot Christmas Gifts 2026"
       },
       {
-        "href": "/ca/python-journal-course/",
-        "title": "Python Journal Course"
+        "href": "/ca/mbot2-gyroscope-tilt-led-colors/",
+        "title": "Mbot2 Gyroscope Tilt LED Colors"
       }
     ],
     "/uk/raspberry-pi-5-complete-kit/": [
@@ -26328,19 +27648,23 @@
     ],
     "/uk/stem-lab-3d-printer-2026-2027/": [
       {
+        "href": "/uk/mbot2-vs-cyberpi/",
+        "title": "Mbot2 VS Cyberpi"
+      },
+      {
         "href": "/uk/monkmakes-plant-monitor-soil-moisture-sensor/",
         "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
         "href": "/uk/smart-home/error/linky-tic-historique-standard/",
         "title": "Linky TIC Historique Standard"
-      },
-      {
-        "href": "/uk/best-python-programmable-robot/",
-        "title": "Best Python Programmable Robot"
       }
     ],
     "/ca/stem-lab-3d-printer-2026-2027/": [
+      {
+        "href": "/ca/mbot2-vs-cyberpi/",
+        "title": "Mbot2 VS Cyberpi"
+      },
       {
         "href": "/ca/monkmakes-plant-monitor-soil-moisture-sensor/",
         "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
@@ -26348,10 +27672,6 @@
       {
         "href": "/ca/smart-home/error/linky-tic-historique-standard/",
         "title": "Linky TIC Historique Standard"
-      },
-      {
-        "href": "/ca/best-python-programmable-robot/",
-        "title": "Best Python Programmable Robot"
       }
     ],
     "/uk/thymio-3-review-price-vs-mbot2/": [
@@ -29564,7 +30884,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1916,
+    "pagesWithSupplement": 2004,
     "b09InKnown": 72
   }
 }

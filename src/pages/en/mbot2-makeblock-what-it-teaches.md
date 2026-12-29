@@ -88,6 +88,7 @@ Check compatibility before ordering.
 <ul>
 <li><a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a></li>
 <li><a href="/en/mblock-software-which-to-choose/">Which mBlock?</a></li>
+<li><a href="/en/mbot2-programs-mblock/">mBot2 programs for beginners</a></li>
 <li><a href="/en/robots-for-middle-school-technology/">Middle school technology</a></li>
 </ul>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">

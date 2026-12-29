@@ -1,0 +1,52 @@
+---
+layout: ../../layouts/ItPost.astro
+title: "Sensore Quad RGB dell'mBot2: leggere la linea"
+description: "Leggi il sensore Quad RGB dell'mBot2 in mBlock: stato della linea da 0 a 15 sullo schermo e LED verdi quando le due sonde centrali vedono la linea."
+pubDate: "2026-12-29"
+updated: "29 dicembre 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Prima di programmare un inseguitore di linea conviene osservare cosa vede il sensore Quad RGB dell'mBot2. Il robot non si muove da solo: lo sposti a mano sopra una linea scura su fondo chiaro.
+
+<Mbot2Series part="answer" text="Lo schermo mostra lo stato di linea del sensore Quad RGB, un numero da 0 a 15. I LED sono verdi se L1 e R1 rilevano entrambe la linea, altrimenti rossi." />
+
+## Cosa si impara
+
+L'operatore «e» è vero solo se lo sono entrambe le condizioni. Il numero riassume le quattro sonde: ognuna ha due stati, per un totale di 16 combinazioni.
+
+## Costruire il programma
+
+Prepara il progetto secondo [le indicazioni della serie](/it/programmi-mbot2-mblock/) e aggiungi l'estensione del sensore.
+
+<Mbot2Series part="extension" />
+
+1. Sotto `all'avvio di CyberPi` apri `per sempre` con `pulisci schermo`.
+2. Aggiungi `stampa` con `sensore quad rgb [1] [linea] stato (0~15)`.
+3. Inserisci un `se … allora` con `altrimenti` e metti `e` nella condizione.
+4. A sinistra metti `quad rgb sensor [1] probe [(3) L1] rileva [linea] ?`, a destra lo stesso blocco su (2) R1.
+5. Metti `LED [all] display [verde]` nel primo ramo e lo stesso in rosso in `altrimenti`.
+6. Chiudi il ciclo con `attendi [0.5] secondi`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`get_line_sta("all", 1)` legge lo stato complessivo. `is_line("L1",1)` risponde vero o falso per una sola sonda.
+
+## Regolazioni ed errori
+
+- Makeblock consiglia di calibrare prima di rilevare linee. Appoggia le sonde sul fondo, premi due volte il pulsante del sensore e muovilo lateralmente su linea e fondo finché il lampeggio si ferma. Un lampeggio lento indica un errore.
+- La distanza di rilevamento dichiarata è da 5 a 15 mm.
+- Annota i numeri ottenuti a sinistra, al centro e a destra della linea. Ti serviranno per un futuro inseguitore.
+
+## Varianti
+
+- Sostituisci `e` con l'operatore «o»: il verde si accende appena una sonda vede la linea.
+- Prova le sonde esterne L2 e R2.
+
+<Mbot2Series part="end" />

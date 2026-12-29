@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "CyberPi Dice: Shake the mBot2 to Roll"
+description: "Make an electronic die with the mBot2 CyberPi: a shake rolls a number from 1 to 6. Learn variables, randomness and waiting for a condition in mBlock."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+The CyberPi becomes a six-sided die. The screen first shows 1-6 and then the result of each roll. Hold the robot firmly and shake it gently.
+
+<Mbot2Series part="answer" text="When you shake the CyberPi, the program picks a number from 1 to 6, stores it in the variable n and displays it. The LEDs glow green for one second." />
+
+## What you learn
+
+A variable is a named box that holds a value. The wait-until block pauses the script for as long as its condition is false.
+
+## Build the program
+
+Open a CyberPi project following [the mBlock setup](/en/mbot2-programs-mblock/).
+
+1. In the `Variables` category, create a variable called n.
+2. Under `when CyberPi starts up`, add `clear screen` and `print [1-6]`, then `forever`.
+3. Inside the loop, put `wait until` with the condition `[shaken] detected?`.
+4. Add `set [n] to` and drop `pick random [1] to [6]` into it.
+5. Follow with `clear screen`, `print [n]` using the variable block, and `LED [all] displays [green] for [1] secs`.
+6. Finish with a second `wait until` holding `not` around the same shake condition.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+Waiting becomes an empty loop that spins until the condition is met. The doubled `not not` in the last wait is exactly what mBlock produces: the program holds while the shaking continues.
+
+## Settings and mistakes
+
+- The screen shows the letter n: you typed n instead of dragging in the variable block.
+- The final block stops one shake from immediately triggering another roll. Without it, several numbers may flash by.
+
+## Variations
+
+- Replace 6 with 2 to flip a coin.
+- Add a short sound right after the result appears.
+
+<Mbot2Series part="end" />

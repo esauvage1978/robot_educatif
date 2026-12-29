@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "mBot2 Gyroscope: Change LED Color by Tilting"
+description: "Use the mBot2 gyroscope in mBlock so the LEDs change color when you tilt the CyberPi. Nested conditions explained, with the file and the Python code."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+People often say mBot2 gyroscope when they mean the CyberPi motion sensor. This program uses its tilt blocks without reading any angle. Hold the robot in your hands.
+
+<Mbot2Series part="answer" text="Tilting the CyberPi forward lights the LEDs blue, backward yellow, left green and right red. Otherwise they stay off." />
+
+## What you learn
+
+Nested conditions form a chain. As soon as one is true, the rest are skipped, so the order sets the priority.
+
+## Build the program
+
+Begin with [the series setup](/en/mbot2-programs-mblock/).
+
+1. Put `forever` under `when CyberPi starts up`.
+2. Add an `if … then` with an `else` branch, the condition `[tilted forward] ?` and `LED [all] displays [blue]`.
+3. Inside `else`, nest another block of the same kind with `[tilted backward] ?` and yellow.
+4. Carry on the same way with `[tilted left] ?` in green, then `[tilted right] ?` in red.
+5. Put `turn off LED [all]` in the last `else`.
+6. Below the first condition, add `wait [0.1] seconds`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock writes the chain as `if` statements indented under each `else`. Writing by hand, you would more likely use `elif`.
+
+## Settings and mistakes
+
+- On a diagonal tilt only the first true condition counts, so forward wins over the sides.
+- Directions are defined relative to the CyberPi. Find them by gently tilting the board each way.
+- A wait placed inside one branch only slows that branch. Keep it below the whole chain.
+
+## Variations
+
+- Reorder the conditions to give the sides priority.
+- Add a brief sound to one of the tilts.
+
+<Mbot2Series part="end" />

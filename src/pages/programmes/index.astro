@@ -6,8 +6,9 @@ import { withBase } from '../../lib/siteUrl';
 import { SITE_TITLE } from '../../consts';
 import PageColumns from '../../components/PageColumns.astro';
 import StructuredDataFaq from '../../components/StructuredDataFaq.astro';
+import { MBOT2_SERIES_PROGRAMS, mbot2HubPath, mbot2ProgramFile, mbot2ProgramFileHref, mbot2ProgramPath } from '../../data/mbot2Series.mjs';
 
-const pageUpdated = new Date('2026-11-17T12:00:00+01:00');
+const pageUpdated = new Date('2026-12-29T12:00:00+01:00');
 
 const faqSchema = [
 	{
@@ -23,7 +24,7 @@ const faqSchema = [
 	{
 		question: 'Quels robots sont concernés par ces programmes ?',
 		answer:
-			'Surtout Makeblock mBot et activités Scratch liées ; voir aussi le hub programmation et les guides mBlock du site.',
+			'Surtout Makeblock mBot, mBot2 et activités Scratch liées ; voir aussi le hub programmation et les guides mBlock du site.',
 	},
 ];
 ---
@@ -54,13 +55,14 @@ const faqSchema = [
 					height="600"
 				/>
 			</figure>
-			<p class="chapo"><strong>En bref</strong> — {SITE_TITLE}, mis à jour le 17 novembre 2026 : la plupart des tutoriels se suivent en <strong>recopiant les blocs</strong> des captures. Quand un <strong>.mblock</strong> existe, il est listé ci-dessous avec l’article. Kit : <a href={withBase('/go/az-fr-02bdae0a15/')} rel="sponsored nofollow noopener">recherche robot ESP32 / mBot — Amazon.fr</a> (vérifier la fiche vendeur).</p>
+			<p class="chapo"><strong>En bref</strong> — {SITE_TITLE}, mis à jour le 29 décembre 2026 : la plupart des tutoriels se suivent en <strong>recopiant les blocs</strong> des captures. Quand un <strong>.mblock</strong> existe, il est listé ci-dessous avec l’article. Kit : <a href={withBase('/go/az-fr-02bdae0a15/')} rel="sponsored nofollow noopener">recherche robot ESP32 / mBot — Amazon.fr</a> (vérifier la fiche vendeur).</p>
 			<p>
 				Parcours pédagogique : hub <a href={withBase('/programmation/python/')}>Python</a>, cours{' '}
 				<a href={withBase('/programmation/')}>programmation</a>,{' '}
 				<a href={withBase('/premier-pas-avec-mblock-5/')}>premiers pas mBlock 5</a>,{' '}
 				<a href={withBase('/installer-mblock-5-sous-windows-10/')}>installation mBlock</a>,{' '}
-				<a href={withBase('/telecharger-mblock-5-gratuit-guide-2026/')}>télécharger mBlock</a>.
+				<a href={withBase('/telecharger-mblock-5-gratuit-guide-2026/')}>télécharger mBlock</a>,{' '}
+				<a href={withBase(mbot2HubPath('fr'))}>programmes mBot2</a>.
 			</p>
 
 			<h2>Index des fichiers .mblock</h2>
@@ -73,6 +75,13 @@ const faqSchema = [
 					</tr>
 				</thead>
 				<tbody>
+					{MBOT2_SERIES_PROGRAMS.map((program) => (
+						<tr>
+							<td><a href={withBase(mbot2ProgramFileHref(program))}>{mbot2ProgramFile(program)}</a></td>
+							<td><a href={withBase(mbot2ProgramPath(program, 'fr'))}>{program.pages.fr.title}</a></td>
+							<td>{program.pages.fr.summary}</td>
+						</tr>
+					))}
 					<tr>
 						<td><a href={withBase('/programmes/premier_programme.mblock')}>premier_programme.mblock</a></td>
 						<td><a href={withBase('/mon-premier-programme-mbot/')}>Mon premier programme mBot</a></td>
@@ -152,7 +161,7 @@ const faqSchema = [
 			</details>
 			<details class="gt-fold gt-fold--faq">
 				<summary>Quels robots sont concernés ?</summary>
-				<div class="gt-fold__answer"><p>Surtout <a href={withBase('/mbot-avis-faut-il-acheter-pour-un-enfant/')}>mBot</a> et activités Makeblock ; hub <a href={withBase('/programmation/')}>programmation</a> et <a href={withBase('/premier-pas-avec-mblock-5/')}>premiers pas mBlock</a>.</p></div>
+				<div class="gt-fold__answer"><p>Surtout <a href={withBase('/mbot-avis-faut-il-acheter-pour-un-enfant/')}>mBot</a>, <a href={withBase(mbot2HubPath('fr'))}>mBot2</a> et activités Makeblock ; hub <a href={withBase('/programmation/')}>programmation</a> et <a href={withBase('/premier-pas-avec-mblock-5/')}>premiers pas mBlock</a>.</p></div>
 			</details>
 		</PageColumns>
 </main>

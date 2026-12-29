@@ -1,0 +1,53 @@
+---
+title: "Dé CyberPi : lancer un dé en secouant le mBot2"
+description: "Fabriquez un dé électronique avec la CyberPi du mBot2 : une secousse tire un nombre de 1 à 6. Variable, hasard et attente d'une condition dans mBlock."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+La CyberPi devient un dé à six faces. L'écran affiche d'abord 1-6, puis le résultat de chaque lancer. Tenez fermement le robot et secouez-le sans brusquerie.
+
+<Mbot2Series part="answer" text="Quand on secoue la CyberPi, le programme tire un nombre entre 1 et 6, le range dans la variable n et l'affiche. Les LED s'allument en vert pendant une seconde." />
+
+## La notion apprise
+
+Une variable est une case nommée qui garde une valeur. Le bloc d'attente met le script en pause tant que sa condition est fausse.
+
+## Construire le programme
+
+Ouvrez un projet CyberPi en suivant [la préparation de mBlock](/programmes-mbot2-mblock/).
+
+1. Dans la catégorie `Variables`, créez une variable nommée n.
+2. Sous `lorsque CyberPi démarre`, placez `effacer l'écran` et `afficher le texte [1-6]`, puis `pour toujours`.
+3. Dans la boucle, mettez `attendre jusqu'à` avec la condition `[secoué] détecté ?`.
+4. Ajoutez `définir [n] à` et glissez-y `choisir au hasard entre [1] et [6]`.
+5. Enchaînez `effacer l'écran`, `afficher le texte [n]` en y glissant la variable, puis `mettre la LED [tous] en [vert] pendant [1] secondes`.
+6. Terminez par un second `attendre jusqu'à` contenant `pas` et la même condition de secousse.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+L'attente devient une boucle vide qui tourne tant que la condition n'est pas remplie. Le double `not not` de la dernière attente est produit tel quel par mBlock : le programme patiente tant que la secousse dure.
+
+## Réglages et erreurs
+
+- L'écran affiche la lettre n : vous avez tapé n au clavier au lieu de glisser le bloc de la variable.
+- Le dernier bloc évite qu'une même secousse relance aussitôt un tirage. Sans lui, plusieurs nombres peuvent défiler.
+
+## Variantes
+
+- Remplacez 6 par 2 pour jouer à pile ou face.
+- Ajoutez un son court juste après l'affichage du résultat.
+
+<Mbot2Series part="end" />

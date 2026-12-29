@@ -1,0 +1,51 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "Een vierkant rijden met de mBot2 in een lus"
+description: "Laat de mBot2 een vierkant van 20 cm rijden met een herhaallus in mBlock. Start met knop A, tips voor de bochten, het bestand en de Python-code."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Het vierkant is de klassieke oefening om de mBot2 te leren laten rijden. Doordat je met knop A start, heb je tijd om de robot op de vloer te zetten.
+
+<Mbot2Series part="answer" text="Een druk op knop A start de route: vier keer achter elkaar rijdt de mBot2 20 cm vooruit en draait 90° naar rechts." />
+
+## Wat je leert
+
+Met een tellus hoef je dezelfde blokken niet vier keer te kopiëren. Voor een groter vierkant pas je één waarde aan.
+
+## Het programma bouwen
+
+Verbind de robot volgens [de installatie](/nl/mbot2-programmas-mblock/) en voeg de extensie voor de motoren toe.
+
+<Mbot2Series part="extension" />
+
+1. Begin met `wanneer knop [A] wordt ingedrukt`.
+2. Klik `herhaal [4]` eraan vast.
+3. Zet `[ga vooruit] [20] [Cm] tot einde` erin.
+4. Voeg er direct onder, nog in de lus, `[draai naar rechts] [90] ° tot einde` toe.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`for count in range(4):` herhaalt de twee ingesprongen regels vier keer. De afstand is in centimeters en de hoek in graden.
+
+## Instellingen en fouten
+
+- De robot rijdt 80 cm en draait dan rond op zijn plek: de draai staat buiten de lus.
+- Sluit het vierkant niet, probeer dan een gladde, lege vloer. Daarna kun je de hoek een of twee graden bijstellen.
+- Druk tijdens de rit niet opnieuw op A.
+
+## Varianten
+
+- Voor een driehoek herhaal je 3 keer met een draai van 120°.
+- Voor een zeshoek herhaal je 6 keer met 60°. De hoek is steeds 360 gedeeld door het aantal zijden.
+
+<Mbot2Series part="end" />

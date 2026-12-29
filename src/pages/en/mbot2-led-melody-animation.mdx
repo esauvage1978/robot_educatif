@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "mBot2 LEDs and Melody: Five Notes and a Rainbow"
+description: "Light up the mBot2 LEDs with a short tune: five notes numbered 60 to 67 followed by the rainbow animation. An mBlock tutorial with file and Python code."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+This program pairs the speaker with the mBot2 LEDs. The tune climbs from C to G, and the last note lasts twice as long.
+
+<Mbot2Series part="answer" text="The LEDs turn purple, the CyberPi plays notes 60, 62, 64, 65 and 67, then runs the rainbow animation before switching the LEDs off." />
+
+## What you learn
+
+A note takes two numbers, its pitch and its length. The animation block holds up the rest of the script until the effect ends.
+
+## Build the program
+
+Start mBlock using [the common settings](/en/mbot2-programs-mblock/).
+
+1. Under `when CyberPi starts up`, place `LED [all] displays [purple]`.
+2. Add `play note [60] for [0.5] beat`.
+3. Stack three more of the same block with notes 62, 64 and 65.
+4. Add note 67 with a length of 1.
+5. Add `play LED animation [rainbow] until done` and then `turn off LED [all]`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.audio.play_music(60, 0.5)` takes the note and then the length. `cyberpi.led.play('rainbow')` is the animation.
+
+## Settings and mistakes
+
+- The numbers follow the MIDI standard: 60 is middle C and each step is a semitone. That is why the tune jumps from 60 to 62 but goes straight from 64 to 65.
+- According to Makeblock, pitch ranges from 0 to 132 and one beat lasts one second at normal speed.
+- Without the final block, nothing ensures the LEDs go off after the animation.
+
+## Variations
+
+- Append the same notes in reverse to come back down.
+- Add 12 to every note to play an octave higher.
+
+<Mbot2Series part="end" />

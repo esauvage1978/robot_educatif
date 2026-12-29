@@ -35,6 +35,7 @@ import { gscIntentForPath, gscIntentForSlug } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import EditorialProductRail from '../components/EditorialProductRail.astro';
+import { findMbot2SeriesPage } from '../data/mbot2Series.mjs';
 import { editorialMonetizationProductIds } from '../lib/editorialMonetization.mjs';
 
 type Props = CollectionEntry<'blog'>['data'] & {
@@ -193,6 +194,8 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 	tutorialProducts = ['raspberry-pi-5-8gb', 'raspberry-pi-5-4gb'];
 	tutorialGuide = { url: '/kit-raspberry-pi-5-complet/', title: 'Guide : kit Raspberry Pi 5 complet' };
 }
+// Série mBot2 : la carte produit est rendue dans l'article.
+if (findMbot2SeriesPage(Astro.url.pathname)) tutorialProducts = null;
 ---
 
 <html lang="fr">
