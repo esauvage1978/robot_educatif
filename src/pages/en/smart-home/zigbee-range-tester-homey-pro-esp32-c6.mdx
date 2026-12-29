@@ -13,9 +13,8 @@ faqSchema:
     answer: "The merged binary erases Zigbee data; use flash.ps1 -KeepPairing for an update without pairing again."
 ---
 
-import ProductBox from '../../../components/ProductBox.astro';
-import ProductBoxGrid from '../../../components/ProductBoxGrid.astro';
 import GtReadAlsoRxm from '../../../components/guide-rxm/GtReadAlsoRxm.astro';
+import ZigbeeTesterHardware from '../../../components/domotique/ZigbeeTesterHardware.astro';
 
 export const IMG = '/images/domotique/zigbee-tester-homey/';
 export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
@@ -107,45 +106,7 @@ The screen is initialised with `init(172, 320)`, then `setRotation(1)` switches 
 
 ### Recommended hardware
 
-<ProductBoxGrid lang="en">
-  <ProductBox
-    lang="en"
-    layout="pick"
-    productId="esp32-c6-devkitc"
-    asin="B0F18J6G4C"
-    name="Waveshare ESP32-C6-LCD-1.47"
-    searchQuery="Waveshare ESP32-C6-LCD-1.47"
-    image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
-    description="Board used in this tutorial: ESP32-C6, 1.47″ ST7789 screen, RGB LED, and USB-C."
-    pros={['Built-in screen and RGB LED', 'Zigbee end device on Arduino 3.3.12', 'Portable on a power bank']}
-    cons={['Arduino firmware required (not ESPHome)', 'Display required for this project']}
-    badge="Project board"
-  />
-  <ProductBox
-    lang="en"
-    layout="pick"
-    productId="homey-pro-2026-agent"
-    name="Homey Pro (2026)"
-    asin="B0G1ZJHG9Y"
-    image="/images/domotique/homey/homey-pro-appareil-dans-boite.webp"
-    description="Zigbee 3.0 coordinator used for the field measurements in this article."
-    pros={['Zigbee, Matter, and Thread built in', 'Zigbee developer tools', 'Local Flows']}
-    cons={['Hub budget is separate', 'No RJ45 socket without an adapter']}
-    officialUrl="https://homey.app/en-us/homey-pro/"
-  />
-  <ProductBox
-    lang="en"
-    layout="pick"
-    productId="nous-a1z"
-    name="NOUS A1Z (Zigbee router plug)"
-    asin="B0CP9Q8V7G"
-    searchQuery="NOUS A1Z Zigbee"
-    image="/images/products/nous-a1z.webp"
-    description="Example of an always-on Zigbee plug to extend the mesh if a room stays FAIBLE."
-    pros={['Zigbee router function', 'W/kWh measurement', 'Compact']}
-    cons={['Check the Schuko format', 'Not tested on this exact walk']}
-  />
-</ProductBoxGrid>
+<ZigbeeTesterHardware lang="en" />
 
 ## 3. Modular software architecture
 

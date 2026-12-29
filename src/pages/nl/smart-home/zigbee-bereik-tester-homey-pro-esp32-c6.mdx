@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/EnPost.astro
+layout: ../../../layouts/EnPost.astro
 lang: nl
 title: "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
 description: "Volledige tutorial: Arduino Zigbee ED-firmware op Waveshare ESP32-C6-LCD-1.47, koppelen met Homey Pro, RSSI/LQI-metingen in huis en downloadbaar bronarchief."
@@ -14,9 +14,8 @@ faqSchema:
     answer: "Het samengevoegde binaire bestand wist de Zigbee-gegevens; gebruik flash.ps1 -KeepPairing voor een update zonder opnieuw te koppelen."
 ---
 
-import ProductBox from '../../components/ProductBox.astro';
-import ProductBoxGrid from '../../components/ProductBoxGrid.astro';
-import GtReadAlsoRxm from '../../components/guide-rxm/GtReadAlsoRxm.astro';
+import GtReadAlsoRxm from '../../../components/guide-rxm/GtReadAlsoRxm.astro';
+import ZigbeeTesterHardware from '../../../components/domotique/ZigbeeTesterHardware.astro';
 
 export const IMG = '/images/domotique/zigbee-tester-homey/';
 export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
@@ -106,45 +105,7 @@ Het scherm wordt geïnitialiseerd met `init(172, 320)`, daarna zet `setRotation(
 
 ### Aanbevolen materiaal
 
-<ProductBoxGrid lang="nl">
-  <ProductBox
-    lang="nl"
-    layout="pick"
-    productId="esp32-c6-devkitc"
-    asin="B0F18J6G4C"
-    name="Waveshare ESP32-C6-LCD-1.47"
-    searchQuery="Waveshare ESP32-C6-LCD-1.47"
-    image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
-    description="Bord van de tutorial: ESP32-C6, ST7789-scherm 1,47″, RGB-led en USB-C."
-    pros={['Scherm en RGB-led geïntegreerd', 'Zigbee End Device onder Arduino 3.3.12', 'Draagbaar op de powerbank']}
-    cons={['Arduino-firmware vereist (geen ESPHome)', 'Scherm onmisbaar voor dit project']}
-    badge="Bord van het project"
-  />
-  <ProductBox
-    lang="nl"
-    layout="pick"
-    productId="homey-pro-2026-agent"
-    name="Homey Pro (2026)"
-    asin="B0G1ZJHG9Y"
-    image="/images/domotique/homey/homey-pro-appareil-dans-boite.webp"
-    description="Zigbee 3.0-coördinator gebruikt voor de veldmetingen van dit artikel."
-    pros={['Zigbee, Matter, Thread ingebouwd', 'Zigbee-ontwikkelaarstools', 'Lokale Flows']}
-    cons={['Hubbudget apart', 'Geen RJ45-aansluiting zonder adapter']}
-    officialUrl="https://homey.app/nl-nl/homey-pro/"
-  />
-  <ProductBox
-    lang="nl"
-    layout="pick"
-    productId="nous-a1z"
-    name="NOUS A1Z (Zigbee-routerstekker)"
-    asin="B0CP9Q8V7G"
-    searchQuery="NOUS A1Z Zigbee"
-    image="/images/products/nous-a1z.webp"
-    description="Voorbeeld van een always-on Zigbee-stekker om de mesh uit te breiden als een kamer op FAIBLE blijft."
-    pros={['Zigbee-routerfunctie', 'Meting W/kWh', 'Compact']}
-    cons={['Schuko-formaat controleren', 'Niet getest op dit precieze parcours']}
-  />
-</ProductBoxGrid>
+<ZigbeeTesterHardware lang="nl" />
 
 ## 3. Modulaire softwarearchitectuur
 

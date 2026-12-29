@@ -393,7 +393,7 @@ function defaultGuidesFor(lang) {
 					{ href: '/en/smart-home/getting-started/', label: 'Getting started' },
 					{ href: '/en/smart-home/home-assistant-green-vs-raspberry-pi-5/', label: 'Green vs Pi 5' },
 					{ href: '/en/smart-home/best-zigbee-dongle-home-assistant/', label: 'Zigbee dongle' },
-					{ href: '/nl/zigbee-bereik-tester-homey-pro-esp32-c6/', label: 'Zigbee-bereiktester (ESP32-C6)' },
+					{ href: '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/', label: 'Zigbee-bereiktester (ESP32-C6)' },
 				],
 			},
 		],

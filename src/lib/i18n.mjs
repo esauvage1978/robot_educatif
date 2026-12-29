@@ -585,7 +585,7 @@ const EN_RATTACHEES = [
 		de: '/de/smart-home/zigbee-reichweiten-tester-homey-pro-esp32-c6/',
 		it: '/it/domotica/tester-portata-zigbee-homey-pro-esp32-c6/',
 		es: '/es/domotica/probador-cobertura-zigbee-homey-pro-esp32-c6/',
-		nl: '/nl/zigbee-bereik-tester-homey-pro-esp32-c6/',
+		nl: '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/',
 	},
 	{ fr: '/partenariat/', en: '/about/' },
 	{ fr: '/categorie/', en: '/en/buying-guides/' },

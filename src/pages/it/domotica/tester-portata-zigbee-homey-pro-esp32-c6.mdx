@@ -13,9 +13,8 @@ faqSchema:
     answer: "Il binario unito cancella i dati Zigbee; usate flash.ps1 -KeepPairing per un aggiornamento senza riassociare."
 ---
 
-import ProductBox from '../../../components/ProductBox.astro';
-import ProductBoxGrid from '../../../components/ProductBoxGrid.astro';
 import GtReadAlsoRxm from '../../../components/guide-rxm/GtReadAlsoRxm.astro';
+import ZigbeeTesterHardware from '../../../components/domotique/ZigbeeTesterHardware.astro';
 
 export const IMG = '/images/domotique/zigbee-tester-homey/';
 export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
@@ -105,45 +104,7 @@ Lo schermo viene inizializzato con `init(172, 320)`, poi `setRotation(1)` lo pas
 
 ### Materiale consigliato
 
-<ProductBoxGrid lang="it">
-  <ProductBox
-    lang="it"
-    layout="pick"
-    productId="esp32-c6-devkitc"
-    asin="B0F18J6G4C"
-    name="Waveshare ESP32-C6-LCD-1.47"
-    searchQuery="Waveshare ESP32-C6-LCD-1.47"
-    image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
-    description="Scheda del tutorial: ESP32-C6, schermo ST7789 1,47″, LED RGB e USB-C."
-    pros={['Schermo e LED RGB integrati', 'Zigbee End Device con Arduino 3.3.12', 'Portatile con powerbank']}
-    cons={['Firmware Arduino richiesto (non ESPHome)', 'Schermo indispensabile per questo progetto']}
-    badge="Scheda del progetto"
-  />
-  <ProductBox
-    lang="it"
-    layout="pick"
-    productId="homey-pro-2026-agent"
-    name="Homey Pro (2026)"
-    asin="B0G1ZJHG9Y"
-    image="/images/domotique/homey/homey-pro-appareil-dans-boite.webp"
-    description="Coordinatore Zigbee 3.0 usato per le misure sul campo di questo articolo."
-    pros={['Zigbee, Matter, Thread integrati', 'Strumenti sviluppatore Zigbee', 'Flow locali']}
-    cons={['Budget hub a parte', 'Nessuna presa RJ45 senza adattatore']}
-    officialUrl="https://homey.app/it-it/homey-pro/"
-  />
-  <ProductBox
-    lang="it"
-    layout="pick"
-    productId="nous-a1z"
-    name="NOUS A1Z (presa router Zigbee)"
-    asin="B0CP9Q8V7G"
-    searchQuery="NOUS A1Z Zigbee"
-    image="/images/products/nous-a1z.webp"
-    description="Esempio di presa Zigbee always-on per estendere la mesh se una stanza resta in FAIBLE."
-    pros={['Funzione router Zigbee', 'Misura W/kWh', 'Compatta']}
-    cons={['Formato Schuko da verificare', 'Non testata in questo percorso preciso']}
-  />
-</ProductBoxGrid>
+<ZigbeeTesterHardware lang="it" />
 
 ## 3. Architettura software modulare
 

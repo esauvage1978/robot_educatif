@@ -1,7 +1,7 @@
 {
   "summary": {
     "dist": "/agent/repos/robot_educatif/dist",
-    "totalEditorial": 3172,
+    "totalEditorial": 3173,
     "editorialReadAlso": {
       "blocksRendered": 0,
       "blocksUnder3Links": 0,
@@ -11,7 +11,7 @@
       "deadInternalLinks": 0
     },
     "b08": {
-      "below3": 596,
+      "below3": 597,
       "atLeast3": 2576
     },
     "b09": {
@@ -1209,6 +1209,7 @@
     "/nl/thymio-vs-mbot/",
     "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
     "/nl/unboxing-kit-electrohobby-esp32/",
+    "/nl/zigbee-bereik-tester-homey-pro-esp32-c6/",
     "/outils/quel-robot-educatif-choisir/",
     "/partenaires/",
     "/projet-av-journal-1-architecture/",

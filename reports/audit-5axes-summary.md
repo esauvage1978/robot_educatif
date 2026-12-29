@@ -1,6 +1,6 @@
 # Audit site 5 axes
 
-Généré : 2026-12-29T09:39:13.076Z
+Généré : 2026-12-29T10:02:47.900Z
 
 | Axe | Statut | Détail |
 |-----|--------|--------|
@@ -9,6 +9,6 @@ Généré : 2026-12-29T09:39:13.076Z
 | Contenu | PASS | 3153/3153 pages OK |
 | Liens & partenaires | PASS | 3153/3153 pages OK |
 
-Pages contenu : 3153 (ignorées : 206)
+Pages contenu : 3153 (ignorées : 207)
 
 Rapport JSON : `dist/audit-5axes-report.json`

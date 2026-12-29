@@ -4,7 +4,7 @@ description: "Tutoriel complet : firmware Arduino Zigbee ED sur Waveshare ESP32-
 pubDate: 2026-12-28T00:00:00Z
 updatedDate: 2026-12-28T00:00:00Z
 category: "esp32"
-products: ["esp32-c6-devkitc", "homey-pro-2026", "nous-a1z"]
+products: ["waveshare-esp32-c6-lcd-147", "homey-pro-2026-agent", "nous-a1z"]
 priority: 6
 heroImage: "/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
 faqSchema:
@@ -16,9 +16,8 @@ faqSchema:
     answer: "Le binaire fusionné efface les données Zigbee ; utilisez flash.ps1 -KeepPairing pour une mise à jour sans réappairer."
 ---
 
-import ProductBox from '../../components/ProductBox.astro';
-import ProductBoxGrid from '../../components/ProductBoxGrid.astro';
 import GtReadAlsoRxm from '../../components/guide-rxm/GtReadAlsoRxm.astro';
+import ZigbeeTesterHardware from '../../components/domotique/ZigbeeTesterHardware.astro';
 
 export const IMG = '/images/domotique/zigbee-tester-homey/';
 export const ZIP = '/downloads/esp32c6_homey_zigbee_tester_src.zip';
@@ -107,42 +106,7 @@ L'écran est initialisé avec `init(172, 320)`, puis `setRotation(1)` le passe e
 
 ### Matériel recommandé
 
-<ProductBoxGrid lang="fr">
-  <ProductBox
-    layout="pick"
-    productId="esp32-c6-devkitc"
-    asin="B0F18J6G4C"
-    name="Waveshare ESP32-C6-LCD-1.47"
-    searchQuery="Waveshare ESP32-C6-LCD-1.47"
-    image="/images/domotique/zigbee-tester-homey/05-signal-excellent-gros-plan.webp"
-    description="Carte du tutoriel : ESP32-C6, écran ST7789 1,47″, LED RGB et USB-C."
-    pros={['Écran et LED RGB intégrés', 'Zigbee End Device sous Arduino 3.3.12', 'Portable à la powerbank']}
-    cons={['Firmware Arduino requis (pas ESPHome)', 'Écran indispensable pour ce projet']}
-    badge="Carte du projet"
-  />
-  <ProductBox
-    layout="pick"
-    productId="homey-pro-2026-agent"
-    name="Homey Pro (2026)"
-    asin="B0G1ZJHG9Y"
-    image="/images/domotique/homey/homey-pro-appareil-dans-boite.webp"
-    description="Coordinateur Zigbee 3.0 utilisé pour les mesures terrain de cet article."
-    pros={['Zigbee, Matter, Thread intégrés', 'Outils développeur Zigbee', 'Flows locaux']}
-    cons={['Budget hub à part', 'Pas de prise RJ45 sans adaptateur']}
-    officialUrl="https://homey.app/fr-fr/homey-pro/"
-  />
-  <ProductBox
-    layout="pick"
-    productId="nous-a1z"
-    name="NOUS A1Z (prise routeur Zigbee)"
-    asin="B0CP9Q8V7G"
-    searchQuery="NOUS A1Z Zigbee"
-    image="/images/products/nous-a1z.webp"
-    description="Exemple de prise Zigbee always-on pour étendre le maillage si une pièce reste en FAIBLE."
-    pros={['Fonction routeur Zigbee', 'Mesure W/kWh', 'Compacte']}
-    cons={['Format Schuko à vérifier', 'Non testée dans ce parcours précis']}
-  />
-</ProductBoxGrid>
+<ZigbeeTesterHardware lang="fr" />
 
 ## 3. Architecture logicielle modulaire
 

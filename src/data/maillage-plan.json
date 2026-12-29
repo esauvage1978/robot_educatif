@@ -12146,16 +12146,16 @@
     ],
     "/nl/gmktec-m6-ultra-home-assistant-server/": [
       {
+        "href": "/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
         "title": "Ecovacs Kerstactie 2026"
       },
       {
         "href": "/nl/educatieve-robots-8-12-jaar/",
         "title": "Educatieve Robots 8 12 Jaar"
-      },
-      {
-        "href": "/nl/monkmakes-plant-monitor-bodemvochtsensor/",
-        "title": "Bodemvochtsensor MonkMakes Plant Monitor: echte metingen voor en na het water geven"
       },
       {
         "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
@@ -12300,16 +12300,16 @@
     ],
     "/nl/mblock-software-welke-kiezen/": [
       {
-        "href": "/nl/zigbee-bereik-tester-homey-pro-esp32-c6/",
-        "title": "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
-      },
-      {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
         "href": "/nl/domotica/zigbee-bereik-simulator/",
         "title": "Zigbee Bereik Simulator"
+      },
+      {
+        "href": "/nl/prijsdalingen/",
+        "title": "Prijsdalingen bij partners"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12396,8 +12396,8 @@
         "title": "Zigbee Bereik Simulator"
       },
       {
-        "href": "/nl/mblock-software-welke-kiezen/",
-        "title": "mBlock 5, app of Python: welke software voor de mBot?"
+        "href": "/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12498,16 +12498,16 @@
     ],
     "/nl/smart-home/error/": [
       {
+        "href": "/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/nl/smart-home/topics/",
         "title": "Topics"
       },
       {
         "href": "/nl/smart-home/heatzy-pilote-installeren-stuurdraad-radiator/",
         "title": "Heatzy Pilote installeren: onder de 6 minuten op de stopwatch"
-      },
-      {
-        "href": "/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/",
-        "title": "Foutcodes Zigbee Home Assistant Shelly"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12608,16 +12608,16 @@
     ],
     "/nl/smart-home/": [
       {
+        "href": "/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/",
+        "title": "Zigbee 3.0-bereiktester voor Homey Pro met de ESP32-C6 (Waveshare LCD 1,47)"
+      },
+      {
         "href": "/nl/smart-home/heatzy-pilote-installeren-stuurdraad-radiator/",
         "title": "Heatzy Pilote installeren: onder de 6 minuten op de stopwatch"
       },
       {
         "href": "/nl/smart-home/esp32-projects/",
         "title": "Esp32 Projects"
-      },
-      {
-        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
-        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12662,6 +12662,28 @@
       {
         "href": "/nl/smart-home/",
         "title": "Smart Home"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/": [
+      {
+        "href": "/nl/smart-home/error/",
+        "title": "Error"
+      },
+      {
+        "href": "/nl/smart-home/esp32-projects/",
+        "title": "Esp32 Projects"
+      },
+      {
+        "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
+        "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12750,28 +12772,6 @@
       {
         "href": "/nl/smart-home/esp32-projects/",
         "title": "Esp32 Projects"
-      },
-      {
-        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
-        "title": "Ecovacs Kerstactie 2026"
-      },
-      {
-        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
-        "title": "Elegoo Kerst Sale 2026"
-      }
-    ],
-    "/nl/zigbee-bereik-tester-homey-pro-esp32-c6/": [
-      {
-        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
-        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
-      },
-      {
-        "href": "/nl/thymio-vs-mbot/",
-        "title": "Thymio vs mBot: vergelijking"
-      },
-      {
-        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
-        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",

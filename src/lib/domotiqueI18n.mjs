@@ -239,6 +239,7 @@ export const DOMOTIQUE_SLUGS = {
 		de: 'zigbee-reichweiten-tester-homey-pro-esp32-c6',
 		it: 'tester-portata-zigbee-homey-pro-esp32-c6',
 		es: 'probador-cobertura-zigbee-homey-pro-esp32-c6',
+		nl: 'zigbee-bereik-tester-homey-pro-esp32-c6',
 	},
 };
 
@@ -247,6 +248,7 @@ export const DOMOTIQUE_BASE = {
 	de: '/de/smart-home/',
 	it: '/it/domotica/',
 	es: '/es/domotica/',
+	nl: '/nl/smart-home/',
 };
 
 export function domotiquePath(lang, frSlug) {
