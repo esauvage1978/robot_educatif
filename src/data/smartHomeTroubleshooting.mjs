@@ -224,7 +224,7 @@ export const TROUBLE_ENTRIES = [
 			nl: 'Shelly werkt **uitsluitend op 2,4 GHz**. Schakel 5 GHz tijdelijk uit of maak een aparte 2,4GHz-SSID aan. Gebruik WPA2-PSK en vermijd een netwerk met uitsluitend WPA3. Kies voor de eerste poging een SSID zonder ongebruikelijke speciale tekens.',
 		},
 		answer30: {
-			nl: '**Snelle diagnose:** het Shelly-configuratiepunt blijft terugkomen nadat u de SSID hebt ingevoerd. **Eerste stap:** stuur het apparaat naar een 2,4GHz-netwerk met WPA2-PSK (geen WPA3-only). (omgeving: Shelly / Wi-Fi).',
+			nl: '**Snelle diagnose:** het configuratiepunt van de Shelly blijft terugkomen nadat u de SSID hebt ingevoerd. **Eerste stap:** verbind het apparaat met een 2,4GHz-netwerk met WPA2-PSK, niet met een netwerk dat alleen WPA3 gebruikt.',
 		},
 	},
 	{

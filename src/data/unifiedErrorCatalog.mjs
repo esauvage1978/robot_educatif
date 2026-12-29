@@ -1572,8 +1572,18 @@ export function buildErrorPageModel(entry, lang, ctx) {
 	const context = { ...ctx, code, brandName: ctx.brandName, productLabel: ctx.productLabel };
 	const sub =
 		pickEntryField(entry, 'subheadline', lang).trim() || autoSubheadline(entry, lang, context);
-	const answer30 =
-		pickEntryField(entry, 'answer30', lang).trim() || autoAnswer30(entry, lang, context);
+	const answer30Pack = entry.answer30;
+	let answer30;
+	if (answer30Pack != null && typeof answer30Pack === 'object') {
+		const answerLang = lang === 'uk' || lang === 'ca' ? 'en' : lang;
+		const custom = answer30Pack[answerLang];
+		answer30 =
+			custom != null && String(custom).trim()
+				? String(custom).trim()
+				: autoAnswer30(entry, lang, context);
+	} else {
+		answer30 = autoAnswer30(entry, lang, context);
+	}
 	const fixText = pickEntryField(entry, 'fix', lang);
 	const steps = splitFixSteps(fixText);
 	const sections = [
