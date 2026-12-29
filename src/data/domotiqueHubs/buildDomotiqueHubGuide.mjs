@@ -46,12 +46,12 @@ function toolsFor(lang) {
 			es: 'Códigos de error y solución',
 			nl: 'Foutcodes & troubleshooting',
 			desc: {
-				fr: 'Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey — fiches filtrables.',
-				en: 'Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey — filterable sheets.',
-				de: 'Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey.',
-				it: 'Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey.',
-				es: 'Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey.',
-				nl: 'Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey.',
+				fr: 'Fiches pratiques pour diagnostiquer Zigbee2MQTT, ZHA, Shelly, Sonoff ou Homey, avec filtres par symptôme.',
+				en: 'Step-by-step sheets for Zigbee2MQTT, ZHA, Shelly, Sonoff and Homey, filterable by symptom.',
+				de: 'Schritt-für-Schritt-Hilfen zu Zigbee2MQTT, ZHA, Shelly, Sonoff und Homey — nach Symptom filtern.',
+				it: 'Schede passo passo per Zigbee2MQTT, ZHA, Shelly, Sonoff e Homey, filtrabili per sintomo.',
+				es: 'Fichas paso a paso para Zigbee2MQTT, ZHA, Shelly, Sonoff y Homey, con filtros por síntoma.',
+				nl: 'Stap-voor-stap-hulp bij Zigbee2MQTT, ZHA, Shelly, Sonoff en Homey — filter op symptoom.',
 			},
 		}),
 		pick('compatMatrix', {
@@ -62,12 +62,12 @@ function toolsFor(lang) {
 			es: 'Matriz de compatibilidad',
 			nl: 'Compatibiliteitsmatrix',
 			desc: {
-				fr: 'Protocole × box × module : statuts natif, plugin ou non supporté.',
-				en: 'Protocol × hub × device: native, plugin or unsupported.',
-				de: 'Protokoll × Zentrale × Gerät.',
-				it: 'Protocollo × centralina × modulo.',
-				es: 'Protocolo × central × módulo.',
-				nl: 'Protocol × hub × apparaat.',
+				fr: 'Voyez d’un coup d’œil ce qui marche nativement, avec un module complémentaire ou pas du tout sur votre box.',
+				en: 'See at a glance what works out of the box, needs an add-on, or is not supported on your hub.',
+				de: 'Auf einen Blick: native Unterstützung, Nur mit Zusatzmodul oder kein Support — je nach Zentrale.',
+				it: 'In un colpo d’occhio: supporto nativo, solo con modulo aggiuntivo o non compatibile sulla centralina.',
+				es: 'De un vistazo: compatible de serie, con módulo extra o sin soporte según tu central.',
+				nl: 'In één oogopslag: native ondersteuning, alleen met module of geen support op jouw hub.',
 			},
 		}),
 		pick('protocolHub', {
@@ -259,9 +259,9 @@ function rubricsFor(lang) {
 			{ href: rubPath, label: 'Thema’s', desc: 'Alle smart-home-onderwerpen op de site.' },
 			{ href: espPath, label: 'ESP32-projecten', desc: 'ESPHome-tutorials (Engels) met HA-koppeling.' },
 			{
-				href: '/en/smart-home/getting-started/',
-				label: 'Getting started (EN)',
-				desc: 'Uitgebreide startgids in het Engels voor type F-stekkers.',
+				href: '/nl/smart-home/topics/',
+				label: 'Onderwerpen smart home',
+				desc: 'Themagidsen en vergelijkingen voor Nederland en België.',
 			},
 		],
 	};
@@ -271,7 +271,7 @@ function rubricsFor(lang) {
 
 const PROTOCOL_COVER_NEUTRAL = '/images/blog-thumbnails/protocoles-domotique-zigbee-wifi-thread-matter.webp';
 
-/** @param {string} lang */
+/** @deprecated Guides fournis par hubGuides.mjs dans DomotiqueHubPage. */
 function staticGuideCardsFor(lang) {
 	/** @type {Record<string, Array<{title: string, sections: Array<{href: string, label: string}>}>>} */
 	const blocks = {
@@ -452,6 +452,7 @@ function faqToGuide(faq) {
 }
 
 function readAlsoFor(lang) {
+	/** @type {Record<string, Array<{title: string, href: string, image: string, text: string}>>} */
 	const map = {
 		fr: [
 			{
@@ -475,58 +476,106 @@ function readAlsoFor(lang) {
 		],
 		en: [
 			{
-				title: 'Getting started',
+				title: 'Smart home for beginners',
 				href: '/en/smart-home/getting-started/',
 				image: '/images/products/home-assistant-green.webp',
-				text: 'Weekend plan for beginners.',
+				text: 'A realistic weekend plan for your first room.',
 			},
 			{
-				title: 'Install HA on Pi 5',
+				title: 'Install Home Assistant on Pi 5',
 				href: '/en/smart-home/install-home-assistant-raspberry-pi-5/',
 				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
-				text: 'Condensed walkthrough.',
+				text: 'Short walkthrough with SD card and first add-ons.',
 			},
 			{
-				title: 'Protocols 2027',
+				title: 'Protocols in 2027',
 				href: '/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/',
 				image: PROTOCOL_COVER_NEUTRAL,
-				text: 'Compare Zigbee, Matter, Thread and Wi‑Fi before you stock up.',
+				text: 'Compare Zigbee, Matter, Thread and Wi‑Fi before you buy in bulk.',
+			},
+		],
+		de: [
+			{
+				title: 'Smart Home für Einsteiger',
+				href: '/de/smart-home/einstieg/',
+				image: '/images/products/home-assistant-green.webp',
+				text: 'Konkreter Wochenendplan für das erste Zimmer.',
+			},
+			{
+				title: 'Home Assistant auf dem Pi 5',
+				href: '/de/smart-home/home-assistant-raspberry-pi-5-installation/',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+				text: 'Kurzanleitung mit SD-Karte und ersten Erweiterungen.',
+			},
+			{
+				title: 'Protokolle 2027',
+				href: '/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/',
+				image: PROTOCOL_COVER_NEUTRAL,
+				text: 'Zigbee, Matter, Thread und WLAN vor dem Einkauf vergleichen.',
+			},
+		],
+		it: [
+			{
+				title: 'Domotica per principianti',
+				href: '/it/domotica/come-iniziare/',
+				image: '/images/products/home-assistant-green.webp',
+				text: 'Piano concreto per il primo weekend in una stanza.',
+			},
+			{
+				title: 'Home Assistant su Raspberry Pi 5',
+				href: '/it/domotica/installare-home-assistant-raspberry-pi-5/',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+				text: 'Guida breve con scheda SD e primi componenti.',
+			},
+			{
+				title: 'Protocolli nel 2027',
+				href: '/it/domotica/matter-thread-zigbee-wifi-quale-protocollo-2027/',
+				image: PROTOCOL_COVER_NEUTRAL,
+				text: 'Confronta Zigbee, Matter, Thread e Wi‑Fi prima di acquistare.',
+			},
+		],
+		es: [
+			{
+				title: 'Domótica para principiantes',
+				href: '/es/domotica/como-empezar/',
+				image: '/images/products/home-assistant-green.webp',
+				text: 'Plan realista de fin de semana para una habitación.',
+			},
+			{
+				title: 'Instalar Home Assistant en Pi 5',
+				href: '/es/domotica/instalar-home-assistant-raspberry-pi-5/',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+				text: 'Recorrido corto con tarjeta SD y primeros complementos.',
+			},
+			{
+				title: 'Protocolos en 2027',
+				href: '/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/',
+				image: PROTOCOL_COVER_NEUTRAL,
+				text: 'Compara Zigbee, Matter, Thread y Wi‑Fi antes de comprar.',
+			},
+		],
+		nl: [
+			{
+				title: 'Startgids smart home (Engels)',
+				href: '/en/smart-home/getting-started/',
+				image: '/images/products/home-assistant-green.webp',
+				text: 'Uitgebreid stappenplan voor je eerste kamer — Engelse gids, type F-stekkers.',
+			},
+			{
+				title: 'Home Assistant op Pi 5 (Engels)',
+				href: '/en/smart-home/install-home-assistant-raspberry-pi-5/',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+				text: 'Korte installatiegids in het Engels.',
+			},
+			{
+				title: 'Protocollen 2027 (Engels)',
+				href: '/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/',
+				image: PROTOCOL_COVER_NEUTRAL,
+				text: 'Vergelijk Zigbee, Matter, Thread en Wi‑Fi voordat je in bulk koopt.',
 			},
 		],
 	};
-	if (map[lang]) return map[lang];
-	if (lang === 'de') {
-		return map.en.map((c) => ({
-			...c,
-			image: c.image?.includes('matter-thread-zigbee') ? PROTOCOL_COVER_NEUTRAL : c.image,
-			href: c.href
-				.replace('/en/smart-home/getting-started/', '/de/smart-home/einstieg/')
-				.replace('/en/smart-home/install-home-assistant-raspberry-pi-5/', '/de/smart-home/home-assistant-raspberry-pi-5-installation/')
-				.replace('/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/', '/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/'),
-			title: c.title.replace('Getting started', 'Einstieg').replace('Install HA on Pi 5', 'HA auf Pi 5').replace('Protocols 2027', 'Protokolle 2027'),
-		}));
-	}
-	if (lang === 'it') {
-		return map.en.map((c) => ({
-			...c,
-			image: c.image?.includes('matter-thread-zigbee') ? PROTOCOL_COVER_NEUTRAL : c.image,
-			href: c.href
-				.replace('/en/smart-home/getting-started/', '/it/domotica/come-iniziare/')
-				.replace('/en/smart-home/install-home-assistant-raspberry-pi-5/', '/it/domotica/installare-home-assistant-raspberry-pi-5/')
-				.replace('/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/', '/it/domotica/matter-thread-zigbee-wifi-quale-protocollo-2027/'),
-		}));
-	}
-	if (lang === 'es') {
-		return map.en.map((c) => ({
-			...c,
-			image: c.image?.includes('matter-thread-zigbee') ? PROTOCOL_COVER_NEUTRAL : c.image,
-			href: c.href
-				.replace('/en/smart-home/getting-started/', '/es/domotica/como-empezar/')
-				.replace('/en/smart-home/install-home-assistant-raspberry-pi-5/', '/es/domotica/instalar-home-assistant-raspberry-pi-5/')
-				.replace('/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/', '/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/'),
-		}));
-	}
-	return map.en;
+	return map[lang] || map.en;
 }
 
 /** Évite les doublons entre outils, rubriques et guides. */
@@ -592,8 +641,7 @@ export function buildDomotiqueHubPage(lang) {
 
 	const toolCards = toolsFor(lang);
 	const rubricCards = rubricsFor(lang);
-	const occupied = new Set([...toolCards, ...rubricCards].map((c) => c.href));
-	const guideCards = staticGuideCardsFor(lang).filter((c) => !occupied.has(c.href));
+	const guideCards = [];
 
 	const extras = {
 		methodologyTitle: copy.methodTitle,

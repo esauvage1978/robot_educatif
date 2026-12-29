@@ -129,10 +129,3 @@ export const DOMOTIQUE_HUB_PRODUCT_COPY = {
 export function domotiqueHubProductOverrides(productId, lang) {
 	return DOMOTIQUE_HUB_PRODUCT_COPY[productId]?.[lang] || DOMOTIQUE_HUB_PRODUCT_COPY[productId]?.en || {};
 }
-
-/** Marché Amazon pour les prix affichés (NL → DE, EN hub → UK pour £/€ cohérents). */
-export function domotiqueHubPriceMarket(lang, articleMarket) {
-	if (lang === 'nl') return 'de';
-	if (lang === 'en') return 'uk';
-	return articleMarket;
-}

@@ -27,10 +27,10 @@ import ProductBox from '../components/ProductBox.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import GuideRxmPoints from '../components/guide-rxm/GuideRxmPoints.astro';
 import GuideRxmAnswer from '../components/guide-rxm/GuideRxmAnswer.astro';
-import DomotiqueHubCardGrid from '../components/domotique-hub/DomotiqueHubCardGrid.astro';
+import CategoryPostGrid from '../components/categorie/CategoryPostGrid.astro';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import type { DomotiqueHubExtras } from '../data/domotiqueHubs/types';
-import { domotiqueHubProductOverrides, domotiqueHubPriceMarket } from '../data/domotiqueHubs/productCopy.mjs';
+import { domotiqueHubProductOverrides } from '../data/domotiqueHubs/productCopy.mjs';
 import { withBase } from '../lib/siteUrl';
 
 interface Props {
@@ -92,7 +92,10 @@ const ogImage = guide.illustration.src;
 const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 const isFr = lang === 'fr';
 const aboutHref = isFr ? '/about/' : lang === 'de' ? '/de/ueber-uns/' : lang === 'it' ? '/it/chi-siamo/' : lang === 'es' ? '/es/quienes-somos/' : lang === 'nl' ? '/nl/over-ons/' : '/en/about/';
-const priceLookupMarket = domotiqueHubPriceMarket(lang, market);
+/** Cartes hub → grille d’articles partagée */
+function hubCardsToPosts(cards: DomotiqueHubExtras['toolCards']) {
+	return cards.map((c) => ({ href: c.href, title: c.label, blurb: c.desc }));
+}
 ---
 
 <html lang={htmlLang ?? lang}>
@@ -165,23 +168,25 @@ const priceLookupMarket = domotiqueHubPriceMarket(lang, market);
 						<section id="dom-hub-tools" class="dom-hub-block rxm-products" aria-labelledby="dom-hub-tools-title">
 							<RxmSectionTitle id="dom-hub-tools-title" title={extras.toolsTitle} icon="ti-tool" variant="y" />
 							<div class="rx">
-								<DomotiqueHubCardGrid cards={extras.toolCards} />
+								<CategoryPostGrid posts={hubCardsToPosts(extras.toolCards)} showCovers={false} showDates={false} />
 							</div>
 						</section>
 
 						<section class="dom-hub-block rxm-products" aria-labelledby="dom-hub-rubrics-title">
 							<RxmSectionTitle id="dom-hub-rubrics-title" title={extras.rubricsTitle} icon="ti-list" variant="y" />
 							<div class="rx">
-								<DomotiqueHubCardGrid cards={extras.rubricCards} />
+								<CategoryPostGrid posts={hubCardsToPosts(extras.rubricCards)} showCovers={false} showDates={false} />
 							</div>
 						</section>
 
-						<section id="dom-hub-guides" class="dom-hub-block rxm-products" aria-labelledby="dom-hub-guides-title">
-							<RxmSectionTitle id="dom-hub-guides-title" title={extras.guidesTitle} icon="ti-robot" variant="v" />
-							<div class="rx">
-								<DomotiqueHubCardGrid cards={extras.guideCards} withCovers={true} />
-							</div>
-						</section>
+						{extras.guideCards.length > 0 && (
+							<section id="dom-hub-guides" class="dom-hub-block rxm-products" aria-labelledby="dom-hub-guides-title">
+								<RxmSectionTitle id="dom-hub-guides-title" title={extras.guidesTitle} icon="ti-robot" variant="v" />
+								<div class="rx">
+									<CategoryPostGrid posts={hubCardsToPosts(extras.guideCards)} showCovers={true} showDates={false} />
+								</div>
+							</section>
+						)}
 
 						<section id="fiches-produits" class="dom-hub-cards rxm-products" aria-labelledby="gt-cards-title">
 							<RxmSectionTitle id="gt-cards-title" title={extras.productCardsTitle} icon="ti-cart" variant="v" />
@@ -189,6 +194,7 @@ const priceLookupMarket = domotiqueHubPriceMarket(lang, market);
 								<div class="cmp rx-cmp5">
 									{extras.productCardIds.map((pid) => {
 										const copy = domotiqueHubProductOverrides(pid, lang);
+										const hideStemMeta = pid === 'raspberry-pi-5-4gb';
 										return (
 											<ProductBox
 												id={pid}
@@ -199,11 +205,11 @@ const priceLookupMarket = domotiqueHubPriceMarket(lang, market);
 												preferLocalImage={true}
 												culturaUrl=""
 												partnerUrl=""
+												ages={hideStemMeta ? '' : undefined}
+												languages={hideStemMeta ? [] : undefined}
 												description={copy.description}
 												pros={copy.pros}
 												badge={copy.badge}
-												affiliateMarket={market}
-												priceLookupMarket={priceLookupMarket}
 											/>
 										);
 									})}

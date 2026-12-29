@@ -1,9 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
 import DomotiqueHubLayout from '../../layouts/DomotiqueHubLayout.astro';
-import { buildDomotiqueHubPage, mergeDomotiqueHubGuides } from '../../data/domotiqueHubs/buildDomotiqueHubGuide.mjs';
+import { buildDomotiqueHubPage } from '../../data/domotiqueHubs/buildDomotiqueHubGuide.mjs';
 import { isDebuterGuideLoserContentId } from '../../lib/debuterGuideRedirectPaths.mjs';
-import { latestDomotiqueHubGuideCards } from '../../data/domotiqueHubs/collectionGuides.mjs';
+import { hubGuideCardsForLang, fallbackHubGuideCards } from '../../data/domotiqueHubs/hubGuides.mjs';
 
 interface Props {
 	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -14,20 +14,33 @@ const { lang } = Astro.props;
 const posts = (await getCollection('domotique')).filter((post) => !isDebuterGuideLoserContentId(post.id));
 
 const page = buildDomotiqueHubPage(lang);
+
+function normHref(h: string) {
+	let s = h.trim();
+	if (!s.startsWith('/')) s = `/${s}`;
+	if (!s.endsWith('/')) s = `${s}/`;
+	return s;
+}
+
 const occupied = new Set([
-	...page.extras.toolCards.map((c) => c.href),
-	...page.extras.rubricCards.map((c) => c.href),
-	...page.extras.guideCards.map((c) => c.href),
+	...page.extras.toolCards.map((c) => normHref(c.href)),
+	...page.extras.rubricCards.map((c) => normHref(c.href)),
 ]);
-/** Collection domotique = slugs FR ; titres traduits non disponibles dans le schéma — injection auto sur le hub FR uniquement. */
-const latestGuideCards =
-	lang === 'fr' ? latestDomotiqueHubGuideCards(posts, lang, occupied, 6) : [];
-const mergedGuideCards = mergeDomotiqueHubGuides(page.extras.guideCards, latestGuideCards, occupied);
-const extras = { ...page.extras, guideCards: mergedGuideCards };
+
+let guideCards = hubGuideCardsForLang(posts, lang, occupied, 12);
+if (!guideCards.length) {
+	guideCards = fallbackHubGuideCards(lang).filter((c) => !occupied.has(normHref(c.href)));
+}
+
+const linked = new Set([...occupied, ...guideCards.map((c) => normHref(c.href))]);
+const readAlso = page.guide.readAlso.filter((r) => !linked.has(normHref(r.href)));
+
+const extras = { ...page.extras, guideCards };
+const guide = { ...page.guide, readAlso };
 ---
 
 <DomotiqueHubLayout
-	guide={page.guide}
+	guide={guide}
 	extras={extras}
 	title={page.title}
 	description={page.description}

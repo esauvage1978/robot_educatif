@@ -136,7 +136,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Commencez par <strong>une pièce</strong>, installez <strong>une centrale locale</strong> (Home Assistant Green ou Raspberry Pi 5) et choisissez <strong>un protocole radio</strong> — souvent Zigbee — avant d’équiper tout le logement. Vous trouverez ici nos outils interactifs et l’ensemble de nos guides domotique.',
 		methodHtml:
-			'Nous testons le matériel chez nous, mettons à jour les prix Amazon de notre catalogue et les liens marchands passent uniquement par <code>/go/</code>. Les travaux sur le tableau électrique restent du ressort d’un professionnel.',
+			'Nous essayons le matériel chez nous, indiquons les prix Amazon quand notre suivi les a mis à jour, et les liens d’achat sont tracés de façon transparente. Tout ce qui touche au tableau électrique doit être fait par un professionnel qualifié.',
 		points: [
 			{
 				icon: 'age',
@@ -191,7 +191,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Pick <strong>one room</strong>, set up <strong>one local hub</strong> (Home Assistant Green or Raspberry Pi 5) and <strong>one radio stack</strong> (often Zigbee) before filling the house with gadgets. Here you will find our interactive tools and every smart-home guide we publish.',
 		methodHtml:
-			'We test hardware at home, store Amazon prices in our catalogue, and merchant links use <code>/go/</code> only. Mains wiring stays for a qualified electrician.',
+			'We try gear at home, show Amazon prices when our price feed has a fresh figure, and label affiliate purchase links clearly. Anything on your mains wiring belongs to a qualified electrician.',
 		points: [
 			{
 				icon: 'age',
@@ -246,7 +246,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Ein Raum</strong>, <strong>eine lokale Zentrale</strong> (Home Assistant Green oder Raspberry Pi 5) und <strong>ein Funkprotokoll</strong> (oft Zigbee) reichen zum Start. Hier finden Sie Tools und alle Ratgeber.',
 		methodHtml:
-			'Wir testen Hardware selbst, speichern Amazon-Preise im Katalog und verlinken Händler nur über <code>/go/</code>. Festinstallation: Elektrofachkraft.',
+			'Wir testen Geräte selbst zu Hause, zeigen Amazon-Preise wenn unsere Aktualisierung einen frischen Wert liefert, und kennzeichnen Kauflinks als Affiliate. Arbeiten an der festen Elektroinstallation gehören in Meisterhand.',
 		points: [
 			{
 				icon: 'age',
@@ -301,7 +301,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Una stanza</strong>, <strong>una centralina locale</strong> (Home Assistant Green o Raspberry Pi 5) e <strong>un protocollo radio</strong> (spesso Zigbee) bastano all’inizio. Qui trovate strumenti e tutte le guide.',
 		methodHtml:
-			'Testiamo il materiale in casa, i prezzi Amazon nel catalogo, link affiliati solo via <code>/go/</code>. Impianto fisso: elettricista abilitato.',
+			'Proviamo il materiale a casa, mostriamo i prezzi Amazon quando l’aggiornamento è recente e segnaliamo chiaramente i link di acquisto affiliati. L’impianto fisso spetta a un elettricista abilitato.',
 		points: [
 			{
 				icon: 'age',
@@ -356,7 +356,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'<strong>Una habitación</strong>, <strong>una central local</strong> (Home Assistant Green o Raspberry Pi 5) y <strong>un protocolo</strong> (a menudo Zigbee) bastan al principio. Aquí están las herramientas y todas las guías.',
 		methodHtml:
-			'Probamos el hardware en casa, precios Amazon en catálogo, enlaces de afiliación solo por <code>/go/</code>. Instalación fija: electricista autorizado.',
+			'Probamos el material en casa, mostramos precios de Amazon cuando la actualización es reciente y marcamos los enlaces de compra afiliados. La instalación fija la debe hacer un electricista autorizado.',
 		points: [
 			{
 				icon: 'age',
@@ -411,7 +411,7 @@ export const COPY_BY_LANG = {
 		answerHtml:
 			'Begin met <strong>één kamer</strong>, <strong>één lokale hub</strong> (Home Assistant Green of Raspberry Pi 5) en <strong>één protocol</strong> (vaak Zigbee). Deze hub bundelt tools en gidsen.',
 		methodHtml:
-			'We testen hardware thuis, prijzen in ons catalogusbestand, affiliatielinks alleen via <code>/go/</code>. Vaste installatie: erkende installateur.',
+			'We testen apparatuur thuis, tonen Amazon-prijzen wanneer onze prijsfeed recent is, en labelen affiliatielinks duidelijk. Vaste elektrische installatie hoort bij een erkende installateur.',
 		points: [
 			{
 				icon: 'age',
