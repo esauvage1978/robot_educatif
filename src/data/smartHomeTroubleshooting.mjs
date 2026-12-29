@@ -16,7 +16,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Zigbee2MQTT — Fehler 205 (AREQ / ZDO Timeout)',
 			it: 'Zigbee2MQTT — Errore 205 (timeout risposta ZDO)',
 			es: 'Zigbee2MQTT — Error 205 (timeout respuesta ZDO)',
-			nl: 'Zigbee2MQTT — Error 205 (ZDO-timeout / AREQ)',
+			nl: 'Zigbee2MQTT — Error 205 (AREQ / ZDO response after 10000ms)',
 		},
 		symptoms: {
 			fr: 'Journal Zigbee2MQTT : « Error 205 » ou « ZDO response after 10000ms » / AREQ timeout pendant l’interview ; l’appareil reste sur « Interviewing » puis disparaît.',
@@ -24,7 +24,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Kopplung hängt; « Error 205 » oder ZDO-Timeout in den Zigbee2MQTT-Logs.',
 			it: 'Associazione bloccata; « Error 205 » o timeout ZDO nei log.',
 			es: 'Emparejamiento bloqueado; « Error 205 » o timeout ZDO en los logs.',
-			nl: 'Zigbee2MQTT-log: « Error 205 » of « ZDO response after 10000ms » tijdens interview; apparaat blijft op « Interviewing » en verdwijnt.',
+			nl: 'In het Zigbee2MQTT-logboek verschijnt tijdens het interview ‘Error 205’, ‘ZDO response after 10000ms’ of een AREQ-time-out; het apparaat blijft op ‘Interviewing’ staan en verdwijnt daarna.',
 		},
 		fix: {
 			fr: 'Rapprochez le capteur à moins d’1 m du coordinateur, activez le mode appairage sur l’appareil, puis relancez l’interview. Si l’erreur persiste : canal Zigbee fixe (évitez le 11 si Wi-Fi 2,4 GHz saturé), coupez un routeur Zigbee douteux, redémarrez Zigbee2MQTT. Dongle Sonoff-E : firmware Ember à jour.',
@@ -32,7 +32,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Gerät < 1 m zum Coordinator, Kopplung am Gerät starten, Interview erneut. Bei Dauerfehler: festen Zigbee-Kanal wählen (Kanal 11 meiden bei vollem 2,4-GHz-WLAN), wackeligen Router entfernen, Zigbee2MQTT neu starten. Sonoff-E: Ember-Firmware aktualisieren.',
 			it: 'Avvicinate il sensore al coordinatore (< 1 m), avviate l’associazione sul dispositivo, ripetete l’interview. Se persiste: canale Zigbee fisso, rimuovete un router instabile, riavviate Zigbee2MQTT. Su Sonoff-E: firmware Ember aggiornato.',
 			es: 'Acercad el sensor al coordinador (< 1 m), iniciad el emparejamiento en el dispositivo y repetid la entrevista. Si continúa: canal Zigbee fijo, quitad un router inestable, reiniciad Zigbee2MQTT. En Sonoff-E: firmware Ember actualizado.',
-			nl: 'Zet het apparaat binnen 1 m van de coordinator, start koppelen op het apparaat en herhaal het interview. Blijft het? Vast Zigbee-kanaal (vermijd kanaal 11 bij druk 2,4 GHz Wi-Fi), verwijder een wankele router, herstart Zigbee2MQTT. Sonoff-E: Ember-firmware bijwerken.',
+			nl: 'Houd de sensor op minder dan 1 m van de coördinator, zet het apparaat in de koppelmodus en start het interview opnieuw. Blijft de fout terugkomen, stel dan een vast Zigbee-kanaal in (vermijd kanaal 11 als 2,4GHz-Wi-Fi overbelast is), schakel een verdachte Zigbee-router uit en herstart Zigbee2MQTT. Zorg bij een Sonoff-E-stick dat de Ember-firmware up-to-date is.',
 		},
 	},
 	{
@@ -49,7 +49,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Zigbee2MQTT — « No network route » / Gerät nicht erreichbar',
 			it: 'Zigbee2MQTT — « No network route » / dispositivo irraggiungibile',
 			es: 'Zigbee2MQTT — « No network route » / dispositivo inalcanzable',
-			nl: 'Zigbee2MQTT — « No network route » / apparaat onbereikbaar',
+			nl: 'Zigbee2MQTT — ‘No network route’ / apparaat onbereikbaar',
 		},
 		symptoms: {
 			fr: 'Entités « unavailable », commandes ignorées, LQI faible sur la carte réseau.',
@@ -57,7 +57,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Entitäten « unavailable », Befehle ohne Wirkung, niedrige LQI in der Karte.',
 			it: 'Entità « unavailable », comandi ignorati, LQI basso sulla mappa.',
 			es: 'Entidades « unavailable », órdenes ignoradas, LQI bajo en el mapa.',
-			nl: 'Entiteiten « unavailable », commando’s genegeerd, lage LQI op de netwerkkaart.',
+			nl: 'Entiteiten staan op ‘unavailable’, opdrachten worden genegeerd en de LQI op de netwerkkaart is laag.',
 		},
 		fix: {
 			fr: 'Ajoutez une **prise Zigbee alimentée** (routeur) entre le coordinateur et le capteur. Évitez les capteurs sur pile comme seul relais. Sur la carte Z2M, vérifiez le parent LQI. En dernier recours : réappairer l’appareil près d’un routeur stable.',
@@ -65,7 +65,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Einen **strombetriebenen Zigbee-Router** (Steckdose) zwischen Coordinator und Sensor platzieren. Batteriegeräte sind keine Router. Parent-LQI prüfen. Notfall: neu koppeln am Router.',
 			it: 'Aggiungete un **router Zigbee su presa** tra coordinatore e sensore. I sensori a batteria non fanno da router. Controllate LQI del parent. Ultima risorsa: riassociare vicino a un router.',
 			es: 'Añadid un **router Zigbee enchufado** entre coordinador y sensor. Los sensores a pilas no enrutan. Revisad el LQI del padre. Último recurso: reemparejar junto a un router.',
-			nl: 'Plaats een **netgevoede Zigbee-router** (slimme stekker) tussen coordinator en sensor. Gebruik geen batterijapparaten als router. Controleer parent-LQI op de Z2M-kaart. Laatste redmiddel: opnieuw koppelen bij een stabiele router.',
+			nl: 'Plaats een **Zigbee-stekker op netstroom** (router) tussen de coördinator en de sensor. Vertrouw niet op batterijsensoren als enige tussenstation. Controleer op de Z2M-kaart de LQI van de bovenliggende node. Koppel het apparaat als laatste redmiddel opnieuw in de buurt van een stabiele router.',
 		},
 	},
 	{
@@ -90,7 +90,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Gerät sichtbar, aber Entitäten fehlen oder « unsupported ».',
 			it: 'Dispositivo visibile ma entità mancanti o « unsupported ».',
 			es: 'Dispositivo visible pero entidades faltantes o « unsupported ».',
-			nl: 'Apparaat zichtbaar maar entiteiten ontbreken of « unsupported ».',
+			nl: 'Het apparaat is zichtbaar, maar er ontbreken entiteiten of het staat als ‘unsupported’ vermeld.',
 		},
 		fix: {
 			fr: 'Mettez Zigbee2MQTT à jour (converters). Supprimez l’appareil, réinitialisez-le (procédure fabricant), réappairez à 50 cm du dongle. Tuya « sans passerelle » : maintenez le bouton d’appairage jusqu’au clignotement rapide.',
@@ -98,7 +98,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Zigbee2MQTT aktualisieren. Gerät löschen, Werksreset, neu koppeln in 50 cm zum Stick. Tuya ohne Gateway: Pairing-Taste bis schnelles Blinken.',
 			it: 'Aggiornate Zigbee2MQTT. Rimuovete il dispositivo, reset di fabbrica, riassociate a 50 cm dal dongle.',
 			es: 'Actualizad Zigbee2MQTT. Eliminad el dispositivo, reset de fábrica, reemparejad a 50 cm del dongle.',
-			nl: 'Werk Zigbee2MQTT bij (converters). Verwijder het apparaat, fabrieksreset volgens fabrikant, koppel opnieuw binnen 50 cm van de dongle. Tuya zonder hub: houd de koppelknop ingedrukt tot snel knipperen.',
+			nl: 'Werk Zigbee2MQTT bij, inclusief de converters. Verwijder het apparaat, reset het volgens de procedure van de fabrikant en koppel het opnieuw op 50 cm van de stick. Houd bij een Tuya-apparaat ‘zonder gateway’ de koppelknop ingedrukt tot het lampje snel knippert.',
 		},
 		savNote: {
 			fr: 'Capteur toujours « unsupported » après mise à jour : vérifiez la garantie constructeur (Aqara, Sonoff, etc.) avant d’ouvrir le boîtier.',
@@ -106,7 +106,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Bleibt « unsupported »: Garantie prüfen, Gehäuse nicht öffnen.',
 			it: 'Resta « unsupported »: verificate la garanzia prima di aprire il sensore.',
 			es: 'Sigue « unsupported »: compruebe la garantía antes de abrir el sensor.',
-			nl: 'Blijft « unsupported » na updates: controleer garantie vóór u het apparaat opent.',
+			nl: 'Blijft de sensor na een update ‘unsupported’, controleer dan de fabrieksgarantie (Aqara, Sonoff enzovoort) voordat u de behuizing opent.',
 		},
 	},
 	{
@@ -123,7 +123,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'ZHA — « Failed to probe » / Kopplung scheitert',
 			it: 'ZHA — « Failed to probe » / associazione fallita',
 			es: 'ZHA — « Failed to probe » / emparejamiento fallido',
-			nl: 'ZHA — « Failed to probe » / koppelen lukt niet',
+			nl: 'ZHA — ‘Failed to probe’ / koppelen lukt niet',
 		},
 		symptoms: {
 			fr: 'Message dans les journaux ZHA au moment de l’appairage, appareil non créé.',
@@ -131,7 +131,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'ZHA-Fehler beim Koppeln; kein Gerät angelegt.',
 			it: 'Errore ZHA durante l’associazione; nessun dispositivo creato.',
 			es: 'Error ZHA al emparejar; no se crea el dispositivo.',
-			nl: 'ZHA-fout in de logs tijdens koppelen; geen apparaat aangemaakt.',
+			nl: 'Tijdens het koppelen verschijnt de melding in het ZHA-logboek en wordt het apparaat niet aangemaakt.',
 		},
 		fix: {
 			fr: 'Un seul coordinateur actif : désactivez Zigbee2MQTT si la même clé USB est utilisée. Rallongez USB courte (interférences). Réinitialisez l’appareil, rapprochez-le, réessayez. Vérifiez que le modèle est supporté (quirk/converter).',
@@ -139,7 +139,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Nur ein Coordinator: Zigbee2MQTT stoppen bei gleichem USB-Stick. Kurzes USB-Verlängerungskabel. Werksreset, näher ran, erneut versuchen.',
 			it: 'Un solo coordinatore: fermate Zigbee2MQTT se usate lo stesso dongle. Reset e riavvicinate il dispositivo.',
 			es: 'Un solo coordinador: detened Zigbee2MQTT si compartís el mismo dongle. Reset y acercad el dispositivo.',
-			nl: 'Slechts één coordinator: stop Zigbee2MQTT als dezelfde USB-stick wordt gedeeld. Korte USB-verlengkabel. Fabrieksreset, dichterbij, opnieuw proberen. Controleer modelondersteuning (quirk).',
+			nl: 'Gebruik maar één actieve coördinator: schakel Zigbee2MQTT uit als die dezelfde USB-stick gebruikt. Sluit de stick aan via een korte USB-verlengkabel om storing te beperken. Reset het apparaat, houd het dichterbij en probeer het opnieuw. Controleer of het model wordt ondersteund (quirk/converter).',
 		},
 	},
 	{
@@ -156,7 +156,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Shelly — « Device offline » / nicht erreichbar',
 			it: 'Shelly — « Device offline » / non raggiungibile',
 			es: 'Shelly — « Device offline » / inalcanzable',
-			nl: 'Shelly — « Device offline » / onbereikbaar',
+			nl: 'Shelly — ‘Device offline’ / onbereikbaar',
 		},
 		symptoms: {
 			fr: 'Relais ne répond plus dans l’app Shelly ou Home Assistant, LED éteinte ou rouge.',
@@ -164,7 +164,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Relais antwortet nicht mehr; LED aus oder rot.',
 			it: 'Il relè non risponde; LED spento o rosso.',
 			es: 'El relé no responde; LED apagado o rojo.',
-			nl: 'Relais reageert niet meer in Shelly-app of Home Assistant; LED uit of rood.',
+			nl: 'Het relais reageert niet meer in de Shelly-app of in Home Assistant en de LED is uit of rood.',
 		},
 		fix: {
 			fr: 'Vérifiez l’alimentation (neutre présent sur modèles qui l’exigent). Contrôlez que le Wi-Fi 2,4 GHz est actif (pas d’isolement AP). IP fixe ou réservation DHCP. Dernier recours : reset 5 s sur le bouton, reconfiguration Wi-Fi.',
@@ -172,7 +172,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Stromversorgung prüfen (N-Leiter). 2,4-GHz-WLAN ohne AP-Isolation. DHCP-Reservierung. Notfall: Reset-Taste 5 s.',
 			it: 'Verificate alimentazione e Wi-Fi 2,4 GHz. Reset 5 s se necessario.',
 			es: 'Comprobad alimentación y Wi-Fi 2,4 GHz. Reset 5 s si hace falta.',
-			nl: 'Controleer voeding (nul vereist op sommige modellen). Zorg dat 2,4 GHz Wi-Fi actief is (geen AP-isolatie). DHCP-reservatie. Laatste redmiddel: 5 s resetknop, Wi-Fi opnieuw instellen.',
+			nl: 'Controleer de voeding (bij modellen die een nul nodig hebben, moet die aanwezig zijn). Controleer of 2,4GHz-Wi-Fi actief is en AP-isolatie uitstaat. Gebruik een vast IP-adres of een DHCP-reservering. Voer als laatste redmiddel een reset uit door de knop 5 seconden ingedrukt te houden en stel Wi-Fi opnieuw in.',
 		},
 		caution: {
 			fr: 'Micromodule Shelly/Sonoff sur secteur 230 V : coupez impérativement le disjoncteur au tableau avant toute manipulation du bornier ou du boîtier encastré. Ne travaillez jamais sous tension.',
@@ -180,7 +180,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Shelly/Sonoff an 230 V: Sicherung im Verteiler ausschalten, bevor Sie Klemmen berühren. Niemals unter Spannung arbeiten.',
 			it: 'Micromoduli Shelly/Sonoff a 230 V: interrompete il magnetotermico al quadro prima di toccare i morsetti. Mai sotto tensione.',
 			es: 'Micromódulos Shelly/Sonoff a 230 V: desconecte el magnetotérmico del cuadro antes de tocar bornes. Nunca bajo tensión.',
-			nl: 'Shelly/Sonoff-modules op 230 V: schakel de automaat uit vóór u klemmen aanraakt of een inbouwunit opent. Nooit onder spanning werken.',
+			nl: 'Inbouwmodule van Shelly/Sonoff op 230 V: schakel altijd eerst de groep in de meterkast uit voordat u aan de klemmen of de inbouwdoos werkt. Werk nooit onder spanning.',
 		},
 		savNote: {
 			fr: 'Relais ou carte Shelly défectueuse sous garantie : portail support.shelly.cloud — ne remplacez pas un module encastré vous-même si vous n’êtes pas électricien.',
@@ -188,7 +188,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Defektes Shelly-Relais in Garantie: support.shelly.cloud — kein Tausch in der Wand ohne Elektriker.',
 			it: 'Relè Shelly difettoso in garanzia: support.shelly.cloud — sostituzione a incasso solo da elettricista.',
 			es: 'Relé Shelly defectuoso en garantía: support.shelly.cloud — no sustituya empotrados sin electricista.',
-			nl: 'Defect Shelly-relais op garantie: support.shelly.cloud — vervang geen inbouwm module zelf tenzij u elektricien bent.',
+			nl: 'Is een relais of printplaat van Shelly defect en valt die onder de garantie, ga dan naar support.shelly.cloud. Vervang een inbouwmodule niet zelf als u geen elektricien bent.',
 		},
 	},
 	{
@@ -205,7 +205,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Shelly — verbindet nicht mit WLAN (5 GHz / Passwort)',
 			it: 'Shelly — non si connette al Wi-Fi (5 GHz)',
 			es: 'Shelly — no conecta al Wi-Fi (5 GHz)',
-			nl: 'Shelly — verbindt niet met Wi-Fi (5 GHz / wachtwoord)',
+			nl: 'Shelly — maakt geen verbinding met Wi-Fi (5 GHz / wachtwoord)',
 		},
 		symptoms: {
 			fr: 'Configuration AP Shelly-XXXXXX visible en boucle, échec après saisie SSID.',
@@ -213,7 +213,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Shelly-AP-Setup-Schleife; scheitert nach SSID.',
 			it: 'Loop di configurazione AP Shelly.',
 			es: 'Bucle de configuración AP Shelly.',
-			nl: 'Shelly-AP-configuratielus; mislukt na SSID-invoer.',
+			nl: 'Het toegangspunt Shelly-XXXXXX voor de configuratie blijft steeds terugkomen en het instellen mislukt na het invoeren van de SSID.',
 		},
 		fix: {
 			fr: 'Shelly = **2,4 GHz uniquement**. Désactivez temporairement le 5 GHz ou créez un SSID 2,4 GHz dédié. WPA2-PSK (évitez WPA3-only). SSID sans caractères spéciaux exotiques pour le premier essai.',
@@ -221,7 +221,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Nur **2,4 GHz**. WPA2-PSK, kein WPA3-only.',
 			it: 'Solo **2,4 GHz**, WPA2-PSK.',
 			es: 'Solo **2,4 GHz**, WPA2-PSK.',
-			nl: 'Shelly werkt alleen op **2,4 GHz**. Zet 5 GHz tijdelijk uit of gebruik een 2,4 GHz-SSID. WPA2-PSK; vermijd alleen WPA3.',
+			nl: 'Shelly werkt **uitsluitend op 2,4 GHz**. Schakel 5 GHz tijdelijk uit of maak een aparte 2,4GHz-SSID aan. Gebruik WPA2-PSK en vermijd een netwerk met uitsluitend WPA3. Kies voor de eerste poging een SSID zonder ongebruikelijke speciale tekens.',
 		},
 	},
 	{
@@ -238,7 +238,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember Treiber',
 			it: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember',
 			es: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember',
-			nl: 'Sonoff Dongle-P vs Dongle-E — EZSP / Ember-driver komt niet overeen',
+			nl: 'SONOFF Dongle-P of Dongle-E — verkeerde EZSP- of Ember-driver',
 		},
 		symptoms: {
 			fr: 'Zigbee2MQTT affiche « failed to start adapter », ou ZHA (Zigbee Home Automation, intégration Zigbee native de Home Assistant) ne détecte pas la clé USB après branchement.',
@@ -246,7 +246,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Zigbee2MQTT startet Adapter nicht; ZHA erkennt Stick nicht.',
 			it: 'Zigbee2MQTT non avvia l’adattatore.',
 			es: 'Zigbee2MQTT no inicia el adaptador.',
-			nl: 'Zigbee2MQTT start de adapter niet; ZHA herkent de stick niet.',
+			nl: 'Zigbee2MQTT meldt ‘failed to start adapter’, of ZHA (Zigbee Home Automation, de ingebouwde Zigbee-integratie van Home Assistant) herkent de USB-stick niet nadat u die hebt aangesloten.',
 		},
 		fix: {
 			fr: 'Identifiez le modèle gravé sur la clé : Dongle-P (CC2652P) → pilote zStack ou EZSP selon firmware ; Dongle-E (EFR32) → pilote ember sous Zigbee2MQTT 2.x et port série correct dans ZHA. Ne copiez pas une config P sur un dongle E. Mettez à jour le firmware Sonoff via la procédure officielle avant la prod.',
@@ -254,7 +254,7 @@ export const TROUBLE_ENTRIES = [
 			de: '**Dongle-P**: zStack; **Dongle-E**: **ember**. Firmware laut Dokumentation flashen.',
 			it: '**Dongle-P**: zStack; **Dongle-E**: **ember**.',
 			es: '**Dongle-P**: zStack; **Dongle-E**: **ember**.',
-			nl: '**Dongle-P**: zStack/EZSP volgens firmware. **Dongle-E**: **ember**-driver in Z2M 2.x. Flash aanbevolen firmware vóór productie.',
+			nl: 'Kijk welk model op de stick staat: voor de Dongle-P (CC2652P) gebruikt u afhankelijk van de firmware de driver zStack of EZSP; voor de Dongle-E (EFR32) de driver ember onder Zigbee2MQTT 2.x en de juiste seriële poort in ZHA. Neem de configuratie van een P-stick niet over voor een E-stick. Werk de Sonoff-firmware volgens de officiële procedure bij voordat u de stick in gebruik neemt.',
 		},
 		caution: {
 			fr: 'Flash firmware sur dongle Sonoff : suivez strictement la procédure officielle ; une coupure ou un mauvais fichier peut rendre la clé inutilisable (brick) et annuler la garantie.',
@@ -262,7 +262,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Firmware-Flash am Sonoff-Stick: nur offizielle Anleitung; Fehl-Flash kann den Stick bricken und die Garantie erlöschen lassen.',
 			it: 'Flash firmware sul dongle Sonoff: solo procedura ufficiale; un errore può brickare la chiavetta e invalidare la garanzia.',
 			es: 'Flashear firmware del dongle Sonoff: solo procedimiento oficial; un fallo puede dejarlo inutilizable y anular la garantía.',
-			nl: 'Firmware flashen op Sonoff-dongle: alleen officiële procedure; fout flash kan de stick bricken en garantie vervallen.',
+			nl: 'Firmware flashen op een Sonoff-stick: volg strikt de officiële procedure. Een onderbreking of een verkeerd bestand kan de stick onbruikbaar maken en de garantie laten vervallen.',
 		},
 		savNote: {
 			fr: 'Dongle Sonoff HS ou sous garantie après flash : contactez support@itead.cc avant toute réparation maison.',
@@ -270,7 +270,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Defekter Sonoff-Stick: support@itead.cc vor Eigenreparatur.',
 			it: 'Dongle Sonoff guasto: support@itead.cc prima di riparazioni fai-da-te.',
 			es: 'Dongle Sonoff averiado: support@itead.cc antes de reparar por su cuenta.',
-			nl: 'Defecte Sonoff-dongle: contacteer support@itead.cc vóór eigen reparatie.',
+			nl: 'Is de Sonoff-stick na het flashen defect of valt die onder de garantie, neem dan contact op met support@itead.cc voordat u zelf iets probeert te repareren.',
 		},
 	},
 	{
@@ -295,7 +295,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Kein neues Zigbee-Gerät hinzufügbar.',
 			it: 'Impossibile aggiungere nuovi dispositivi Zigbee.',
 			es: 'No se pueden añadir nuevos Zigbee.',
-			nl: 'Kan geen nieuwe Zigbee-apparaten toevoegen.',
+			nl: 'Het lukt niet om een nieuwe Zigbee-sensor toe te voegen.',
 		},
 		fix: {
 			fr: 'Supprimez les appareils fantômes, ajoutez des **routeurs** (prises Zigbee alimentées). Évitez les doublons d’intégration (même capteur sur Homey + autre coordinateur). Redémarrez Homey après nettoyage.',
@@ -303,7 +303,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Geistergeräte löschen; strombetriebene Router hinzufügen. Homey neu starten.',
 			it: 'Rimuovete dispositivi fantasma; aggiungete router su presa.',
 			es: 'Eliminad dispositivos fantasma; añadid routers enchufados.',
-			nl: 'Verwijder spookapparaten; voeg **netgevoede routers** toe. Vermijd dubbele coordinators. Herstart Homey na opschoning.',
+			nl: 'Verwijder spookapparaten en voeg **routers** toe (Zigbee-stekkers op netstroom). Vermijd dubbele integraties, waarbij dezelfde sensor zowel aan Homey als aan een andere coördinator hangt. Herstart Homey na het opruimen.',
 		},
 		savNote: {
 			fr: 'Homey Pro / Mini défectueux ou sous garantie : centre support.homey.app — pas d’ouverture du boîtier.',
@@ -311,7 +311,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Defekter Homey in Garantie: support.homey.app — Gehäuse nicht öffnen.',
 			it: 'Homey difettoso in garanzia: support.homey.app — non aprite il case.',
 			es: 'Homey defectuoso en garantía: support.homey.app — no abra la carcasa.',
-			nl: 'Defecte Homey op garantie: support.homey.app — open de behuizing niet.',
+			nl: 'Is uw Homey Pro of Mini defect of valt die onder de garantie, ga dan naar support.homey.app en open de behuizing niet.',
 		},
 	},
 	{
@@ -336,7 +336,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Matter-QR gescannt, Commissioning scheitert.',
 			it: 'QR Matter scansionato ma commissioning fallisce.',
 			es: 'QR Matter escaneado pero falla el commissioning.',
-			nl: 'Matter-QR gescand maar commissioning faalt aan het einde.',
+			nl: 'De Matter-QR-code is gescand, maar het inrichten mislukt aan het einde.',
 		},
 		fix: {
 			fr: 'Réinitialisez l’appareil Matter (pas déjà lié à Apple/Google). Homey à jour, Thread border router activé si requis. Désactivez VPN sur le téléphone. Rapprochez l’appareil du Homey pour le premier appairage.',
@@ -344,7 +344,7 @@ export const TROUBLE_ENTRIES = [
 			de: 'Matter-Gerät zurücksetzen. Homey aktualisieren. VPN am Handy aus.',
 			it: 'Reset del dispositivo Matter. Homey aggiornato.',
 			es: 'Reset del dispositivo Matter. Homey actualizado.',
-			nl: 'Fabrieksreset Matter-apparaat (niet elders gekoppeld). Werk Homey bij; schakel Thread in indien nodig. Zet VPN op telefoon uit; koppel dicht bij Homey.',
+			nl: 'Reset het Matter-apparaat en zorg dat het niet al aan Apple of Google is gekoppeld. Werk Homey bij en schakel zo nodig de Thread border router in. Schakel de VPN op uw telefoon uit. Houd het apparaat bij de eerste koppeling dicht bij de Homey.',
 		},
 	},
 ];

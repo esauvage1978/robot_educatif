@@ -4,8 +4,8 @@ const TOOL_LOCALES = {
 	'Zigbee2MQTT logs': {
 		en: 'Zigbee2MQTT logs',
 		de: 'Zigbee2MQTT-Protokolle',
-		it: 'log Zigbee2MQTT',
-		es: 'registros Zigbee2MQTT',
+		it: 'log di Zigbee2MQTT',
+		es: 'registros de Zigbee2MQTT',
 		nl: 'Zigbee2MQTT-logboek',
 	},
 	'Zigbee2MQTT + backup': {
@@ -17,10 +17,10 @@ const TOOL_LOCALES = {
 	},
 	'Carte réseau Z2M': {
 		en: 'Z2M network map',
-		de: 'Z2M-Netzwerkkarte',
+		de: 'Z2M-Netzwerkübersicht',
 		it: 'mappa di rete Z2M',
 		es: 'mapa de red Z2M',
-		nl: 'Zigbee2MQTT-netwerkkaart',
+		nl: 'Netwerkoverzicht van Zigbee2MQTT',
 	},
 	Zigbee2MQTT: {
 		en: 'Zigbee2MQTT',
@@ -31,10 +31,10 @@ const TOOL_LOCALES = {
 	},
 	'Analyseur Wi-Fi / box': {
 		en: 'Wi-Fi analyser / router',
-		de: 'WLAN-Analyser / Router',
+		de: 'WLAN-Analyse-Tool / Router',
 		it: 'analizzatore Wi-Fi / router',
-		es: 'analizador Wi-Fi / router',
-		nl: 'WiFi-analyzer / router',
+		es: 'analizador de Wi-Fi / router',
+		nl: 'Wi-Fi-analysetool / router',
 	},
 	'Home Assistant logs': {
 		en: 'Home Assistant logs',
@@ -47,7 +47,7 @@ const TOOL_LOCALES = {
 		en: 'SSH / HA backup',
 		de: 'SSH / HA-Sicherung',
 		it: 'SSH / backup HA',
-		es: 'SSH / copia de seguridad HA',
+		es: 'SSH / copia de seguridad de HA',
 		nl: 'SSH / HA-back-up',
 	},
 	'Broker MQTT / Mosquitto': {
@@ -67,16 +67,16 @@ const TOOL_LOCALES = {
 	'Alimentation USB 5 V': {
 		en: '5 V USB power supply',
 		de: '5-V-USB-Netzteil',
-		it: 'alimentatore USB 5 V',
-		es: 'alimentación USB 5 V',
-		nl: 'USB-voeding 5 V',
+		it: 'alimentatore USB da 5 V',
+		es: 'fuente de alimentación USB de 5 V',
+		nl: 'USB-voeding van 5 V',
 	},
 	'USB + ESPHome CLI': {
 		en: 'USB + ESPHome CLI',
 		de: 'USB + ESPHome-CLI',
-		it: 'USB + ESPHome CLI',
-		es: 'USB + ESPHome CLI',
-		nl: 'USB + ESPHome-cli',
+		it: 'USB + CLI di ESPHome',
+		es: 'USB + CLI di ESPHome',
+		nl: 'USB + ESPHome CLI',
 	},
 	'ESPHome + HA': {
 		en: 'ESPHome + HA',
@@ -103,14 +103,14 @@ const TOOL_LOCALES = {
 		en: 'Matter app',
 		de: 'Matter-App',
 		it: 'app Matter',
-		es: 'app Matter',
+		es: 'app de Matter',
 		nl: 'Matter-app',
 	},
 	'App Shelly / LAN': {
 		en: 'Shelly app / LAN',
 		de: 'Shelly-App / LAN',
 		it: 'app Shelly / LAN',
-		es: 'app Shelly / LAN',
+		es: 'app de Shelly / LAN',
 		nl: 'Shelly-app / LAN',
 	},
 	'Tuya Local / HA': {
@@ -124,7 +124,7 @@ const TOOL_LOCALES = {
 		en: 'multimeter / Heatzy app',
 		de: 'Multimeter / Heatzy-App',
 		it: 'multimetro / app Heatzy',
-		es: 'multímetro / app Heatzy',
+		es: 'multímetro / app de Heatzy',
 		nl: 'multimeter / Heatzy-app',
 	},
 	'Module TIC homologué': {
@@ -159,7 +159,7 @@ const TOOL_LOCALES = {
 		en: 'Homey app',
 		de: 'Homey-App',
 		it: 'app Homey',
-		es: 'app Homey',
+		es: 'app de Homey',
 		nl: 'Homey-app',
 	},
 	'PC + Z2M': {

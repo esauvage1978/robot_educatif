@@ -32,7 +32,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Zigbee/Thread-Coordinators & Sticks',
 		name_it: 'Coordinatori e chiavette Zigbee/Thread',
 		name_es: 'Coordinadores y dongles Zigbee/Thread',
-		name_nl: 'Zigbee/Thread-coördinatoren & sticks',
+		name_nl: 'Zigbee/Thread-coördinatoren & -sticks',
 	},
 	{
 		slug: 'box-passerelles',
@@ -42,7 +42,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Smart-Home-Boxen & Gateways',
 		name_it: 'Box e gateway domotici',
 		name_es: 'Centrales y pasarelas domóticas',
-		name_nl: 'Smart-home hubs & gateways',
+		name_nl: 'Domoticahubs & gateways',
 	},
 	{
 		slug: 'capteurs-detecteurs',
@@ -62,7 +62,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Thermostatköpfe & Heizung',
 		name_it: 'Teste termostatiche e riscaldamento',
 		name_es: 'Cabezales termostáticos y calefacción',
-		name_nl: 'Thermostatische koppen & verwarming',
+		name_nl: 'Thermostaatknoppen & verwarming',
 	},
 	{
 		slug: 'robots-educatifs',
@@ -72,7 +72,7 @@ export const DEVICE_CATEGORIES = [
 		name_de: 'Lernroboter & mBot/Arduino-Karten',
 		name_it: 'Robot educativi e schede mBot/Arduino',
 		name_es: 'Robots educativos y placas mBot/Arduino',
-		name_nl: 'Educatierobots & mBot/Arduino-borden',
+		name_nl: 'Leerrobots & mBot/Arduino-boards',
 	},
 ];
 
@@ -395,10 +395,10 @@ const TOOLS_FR_EN = {
 
 const TOOLS_FR_NL = {
 	'Navigateur web': 'Webbrowser',
-	'Carte réseau Z2M': 'Zigbee2MQTT-netwerkkaart',
+	'Carte réseau Z2M': 'Netwerkoverzicht van Zigbee2MQTT',
 	'Home Assistant': 'Home Assistant',
 	'Appli Shelly / navigateur': 'Shelly-app / webbrowser',
-	'Box internet': 'Thuisrouter',
+	'Box internet': 'Internetrouter',
 	'PC + câble USB': 'Pc + USB-kabel',
 	'App Homey': 'Homey-app',
 	'Câble USB': 'USB-kabel',
@@ -411,7 +411,7 @@ const TOOLS_FR_NL = {
 	Thermomètre: 'Thermometer',
 	'Appli SwitchBot': 'SwitchBot-app',
 	'Chargeur USB-C 5 V 2 A': 'USB-C-oplader 5 V 2 A',
-	'PC + USB Recovery Tool': 'Pc + USB-recoverytool',
+	'PC + USB Recovery Tool': 'Pc + USB Recovery Tool',
 	'Appli Shelly': 'Shelly-app',
 	'Aqara Home': 'Aqara Home-app',
 	'App Hue': 'Hue-app',
@@ -452,13 +452,13 @@ const COST_FR_EURO_IT = {
 
 const COST_FR_EURO_NL = {
 	'0 €': 'Geen extra kosten',
-	'0–8 €': 'ca. 0–10 €',
-	'0–12 €': 'ca. 0–15 €',
-	'0–15 €': 'ca. 0–20 €',
-	'0–25 €': 'ca. 0–30 €',
-	'0–40 €': 'ca. 0–45 €',
-	'0–25 € (prise routeur)': 'ca. 0–30 € (Zigbee-stekker als router)',
-	'0–5 €': 'ca. 0–8 €',
+	'0–8 €': 'ca. 0–8 €',
+	'0–12 €': 'ca. 0–12 €',
+	'0–15 €': 'ca. 0–15 €',
+	'0–25 €': 'ca. 0–25 €',
+	'0–40 €': 'ca. 0–40 €',
+	'0–25 € (prise routeur)': 'ca. 0–25 € (stekker als router)',
+	'0–5 €': 'ca. 0–5 €',
 };
 
 const COST_FR_EURO_ES = {
@@ -487,20 +487,20 @@ const ERROR_CODE_FR_EN = {
 };
 
 const ERROR_CODE_FR_NL = {
-	'LED rouge fixe / bootloop': 'Vaste rode LED / opstartlus',
+	'LED rouge fixe / bootloop': 'Continu brandende rode LED / herstartlus',
 	'Port COM invisible': 'COM-poort niet zichtbaar',
 };
 
 const ERROR_CODE_FR_DE = {
-	'LED rouge fixe / bootloop': 'Feste rote LED / Boot-Schleife',
+	'LED rouge fixe / bootloop': 'Dauerhaft rote LED / Bootloop',
 };
 
 const ERROR_CODE_FR_IT = {
-	'LED rouge fixe / bootloop': 'LED rossa fissa / riavvio in loop',
+	'LED rouge fixe / bootloop': 'LED rosso fisso / riavvio continuo',
 };
 
 const ERROR_CODE_FR_ES = {
-	'LED rouge fixe / bootloop': 'LED rojo fijo / bucle de arranque',
+	'LED rouge fixe / bootloop': 'LED rojo fijo / reinicio en bucle',
 };
 
 export function pickLocalized(value, lang) {
@@ -587,7 +587,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBlock / Arduino — stk500_getsync(): not in sync',
 			it: 'mBlock / Arduino — stk500_getsync(): not in sync',
 			es: 'mBlock / Arduino — stk500_getsync(): not in sync',
-			nl: 'mBlock / Arduino — stk500_getsync(): niet gesynchroniseerd',
+			nl: 'mBlock / Arduino — stk500_getsync(): not in sync',
 		},
 		symptoms: {
 			fr: 'À la fin du téléversement : avrdude stk500_getsync() ou « programmer not responding ».',
@@ -595,7 +595,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Upload endet mit stk500_getsync() oder « programmer not responding ».',
 			it: 'Upload con stk500_getsync() o « programmer not responding ».',
 			es: 'Carga termina con stk500_getsync() o « programmer not responding ».',
-			nl: 'Het uploaden eindigt met avrdude stk500_getsync() of de melding dat de programmeur niet reageert.',
+			nl: 'Aan het einde van het uploaden verschijnt avrdude stk500_getsync() of ‘programmer not responding’.',
 		},
 		fix: {
 			fr: 'Branchez en USB direct, choisissez le bon port COM dans mBlock, fermez le moniteur série, redémarrez le mBot. Testez un autre câble données (pas charge seule).',
@@ -603,7 +603,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Direktes USB, richtigen COM-Port wählen, Serial Monitor schließen, mBot neu starten, Datenkabel testen.',
 			it: 'USB diretto, porta COM corretta, chiudere monitor seriale, riavviare mBot, cavo dati.',
 			es: 'USB directo, puerto COM correcto, cerrar monitor serie, reiniciar mBot, cable de datos.',
-			nl: 'Sluit rechtstreeks via USB aan, kies in mBlock de juiste COM-poort, sluit de seriële monitor en start de mBot opnieuw op. Gebruik een USB-kabel die ook data doorgeeft, geen lader.',
+			nl: 'Sluit de robot rechtstreeks via USB aan, kies in mBlock de juiste COM-poort, sluit de seriële monitor en herstart de mBot. Probeer een andere datakabel (geen kabel die alleen oplaadt).',
 		},
 		caution: {
 			fr: "Carte mCore endommagée sous garantie : SAV Makeblock — n'ouvrez pas le châssis.",
@@ -611,7 +611,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Defekte mCore in Garantie: Makeblock-Support — Gehäuse nicht öffnen.',
 			it: 'mCore danneggiata in garanzia: supporto Makeblock — non aprite il telaio.',
 			es: 'mCore dañada en garantía: soporte Makeblock — no abra el chasis.',
-			nl: 'Beschadigde mCore op garantie: Makeblock-support — open het chassis niet.',
+			nl: 'Is het mCore-board beschadigd en valt het onder de garantie, neem dan contact op met de klantenservice van Makeblock en open het chassis niet.',
 		},
 	},
 	{
@@ -632,7 +632,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBlock — COM-Port fehlt',
 			it: 'mBlock — porta COM assente',
 			es: 'mBlock — puerto COM no visible',
-			nl: 'mBlock — COM-poort ontbreekt (Windows / macOS)',
+			nl: 'mBlock — COM-poort niet zichtbaar (Windows / macOS)',
 		},
 		symptoms: {
 			fr: 'Aucun port série dans mBlock quand le robot est branché.',
@@ -640,7 +640,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Kein serieller Port in mBlock sichtbar.',
 			it: 'Nessuna porta seriale in mBlock.',
 			es: 'Sin puerto serie en mBlock.',
-			nl: 'Geen seriële poort in mBlock wanneer de robot is aangesloten.',
+			nl: 'In mBlock verschijnt geen seriële poort terwijl de robot is aangesloten.',
 		},
 		fix: {
 			fr: 'Installez le pilote CH340/CP2102, port USB arrière PC, autorisez USB sur macOS pour mBlock Web.',
@@ -648,7 +648,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'CH340/CP2102-Treiber installieren, USB hinten am PC.',
 			it: 'Driver CH340/CP2102, porta USB posteriore.',
 			es: 'Driver CH340/CP2102, puerto USB trasero.',
-			nl: 'Installeer CH340/CP2102-driver, USB-poort achterop de pc, geef USB-toegang op macOS voor mBlock Web.',
+			nl: 'Installeer het stuurprogramma voor CH340/CP2102, gebruik een USB-poort aan de achterkant van de pc en geef op macOS USB-toegang voor mBlock Web.',
 		},
 	},
 	{
@@ -668,7 +668,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBot — Motor dreht rückwärts',
 			it: 'mBot — motore al contrario',
 			es: 'mBot — motor al revés',
-			nl: 'mBot — motor draait achteruit',
+			nl: 'mBot — motor draait de verkeerde kant op',
 		},
 		symptoms: {
 			fr: 'Le robot recule quand le programme demande d’avancer, ou tourne dans le mauvais sens en classe.',
@@ -676,7 +676,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Roboter fährt rückwärts bei Vorwärts-Befehl.',
 			it: 'Il robot va indietro invece che avanti.',
 			es: 'El robot retrocede al pedir avance.',
-			nl: 'Robot rijdt achteruit terwijl de code vooruit vraagt.',
+			nl: 'De robot rijdt achteruit als het programma vooruit vraagt, of draait in de klas de verkeerde kant op.',
 		},
 		fix: {
 			fr: 'Dans mBlock, inversez le signe de la vitesse moteur (bloc « moteur M1/M2 » en négatif) ou permutez les connecteurs RJ25 sur la carte mCore. Vérifiez aussi que le bloc « avancer » cible bien M1 et M2 avec la même polarité.',
@@ -684,7 +684,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Geschwindigkeit negieren oder M1/M2 tauschen.',
 			it: 'Velocità negativa o invertire M1/M2.',
 			es: 'Velocidad negativa o intercambiar M1/M2.',
-			nl: 'Keer motorsnelheid om of wissel M1/M2-connectoren.',
+			nl: 'Keer in mBlock het teken van de motorsnelheid om (negatieve waarde in het blok ‘motor M1/M2’) of verwissel de RJ25-stekkers op het mCore-board. Controleer ook of het blok ‘vooruit’ M1 en M2 met dezelfde polariteit aanstuurt.',
 		},
 	},
 	{
@@ -704,7 +704,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'mBot — Ultraschall bleibt bei 0 oder 400 cm',
 			it: 'mBot — ultrasuoni fissi a 0 o 400 cm',
 			es: 'mBot — ultrasonido fijo en 0 o 400 cm',
-			nl: 'mBot — ultrasoon blijft op 0 of 400 cm',
+			nl: 'mBot — ultrasone sensor blijft hangen op 0 of 400 cm',
 		},
 		symptoms: {
 			fr: 'La variable distance ne change plus.',
@@ -712,7 +712,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Distanzwert ändert sich nicht.',
 			it: 'La distanza non cambia.',
 			es: 'La distancia no cambia.',
-			nl: 'Afstandsvariabele verandert niet meer.',
+			nl: 'De afstandsvariabele verandert niet meer.',
 		},
 		fix: {
 			fr: 'Vérifiez le câble RJ25, éloignez du mur (<2 cm), mettez à jour le firmware mBot.',
@@ -720,7 +720,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'RJ25 prüfen, Abstand zur Wand, Firmware aktualisieren.',
 			it: 'Cavo RJ25, distanza dal muro, firmware.',
 			es: 'Cable RJ25, distancia a la pared, firmware.',
-			nl: 'Controleer RJ25-kabel, houd afstand van muur, werk mBot-firmware bij.',
+			nl: 'Controleer de RJ25-kabel, zet de robot verder van de muur (<2 cm) en werk de firmware van de mBot bij.',
 		},
 		caution: {
 			fr: 'Moteur ou mCore défectueux : SAV Makeblock uniquement.',
@@ -728,7 +728,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Defekter Motor/mCore: nur Makeblock-SAV.',
 			it: 'Motore o mCore guasti: solo SAV Makeblock.',
 			es: 'Motor o mCore defectuosos: solo SAV Makeblock.',
-			nl: 'Defecte motor of mCore: alleen officiële Makeblock-garantie.',
+			nl: 'Is de motor of het mCore-board defect, wend u dan uitsluitend tot de klantenservice van Makeblock.',
 		},
 	},
 	{
@@ -748,7 +748,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Arduino — permission denied (Linux)',
 			it: 'Arduino — permission denied (Linux)',
 			es: 'Arduino — permission denied (Linux)',
-			nl: 'Arduino / mBlock — permission denied op seriële poort (Linux)',
+			nl: 'Arduino / mBlock — permission denied op de seriële poort (Linux)',
 		},
 		symptoms: {
 			fr: 'Téléversement refusé : accès au port /dev/ttyUSB0 refusé.',
@@ -756,7 +756,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Upload scheitert: kein Zugriff auf /dev/ttyUSB0.',
 			it: 'Upload fallito: accesso negato a /dev/ttyUSB0.',
 			es: 'Carga fallida: acceso denegado a /dev/ttyUSB0.',
-			nl: 'Upload mislukt: geen toegang tot /dev/ttyUSB0.',
+			nl: 'Uploaden wordt geweigerd: geen toegang tot de poort /dev/ttyUSB0.',
 		},
 		fix: {
 			fr: 'Ajoutez l’utilisateur au groupe dialout (`sudo usermod -aG dialout $USER`), déconnectez-vous complètement de la session Linux, reconnectez le câble USB, choisissez le bon port série dans Arduino IDE ou mBlock. Ne lancez jamais l’IDE en root.',
@@ -764,7 +764,7 @@ export const MBLOCK_ERROR_ENTRIES = [
 			de: 'Benutzer zu dialout hinzufügen, Session neu anmelden, USB-Port wählen, nicht als root starten.',
 			it: 'Aggiungere utente a dialout, nuovo login, porta seriale corretta, non avviare come root.',
 			es: 'Añadir usuario a dialout, cerrar sesión, puerto serie correcto, no ejecutar como root.',
-			nl: 'Voeg gebruiker toe aan dialout (`sudo usermod -aG dialout $USER`), log volledig uit, sluit USB opnieuw aan, kies juiste poort. Start IDE nooit als root.',
+			nl: 'Voeg de gebruiker toe aan de groep dialout (`sudo usermod -aG dialout $USER`), meld u volledig af bij Linux, sluit de USB-kabel opnieuw aan en kies de juiste seriële poort in de Arduino IDE of mBlock. Start de IDE nooit als root.',
 		},
 	},
 ];
@@ -797,7 +797,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Entität unavailable trotz Ping.',
 			it: 'Entità unavailable.',
 			es: 'Entidad unavailable.',
-			nl: 'Entiteit « unavailable » terwijl de stekker in de Tapo-app reageert.',
+			nl: 'De entiteit staat in Home Assistant op ‘unavailable’, terwijl de stekker wel reageert op een ping of in de Tapo-app. Automatiseringen schakelen de stekker niet meer.',
 		},
 		fix: {
 			fr: 'Étape 1 : ouvrez l’app Tapo sur le téléphone — la prise doit être en ligne. Étape 2 : notez l’IP locale (routeur ou app) et réservez-la en DHCP statique. Étape 3 : dans Home Assistant, Paramètres → Appareils → intégration Tapo → Recharger. Étape 4 : sur le routeur Wi-Fi, désactivez l’isolement AP / « client isolation » pour le VLAN IoT. Étape 5 : si le compte cloud Tapo a changé de mot de passe, reconnectez l’intégration avec le nouveau compte.',
@@ -805,7 +805,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Tapo-Konto, feste IP, Integration neu laden.',
 			it: 'Account Tapo, IP fissa, integrazione ricaricata.',
 			es: 'Cuenta Tapo, IP fija, recargar integración.',
-			nl: 'Controleer Tapo-app, reserveer vast IP, herlaad Tapo-integratie in Home Assistant, schakel AP-isolatie uit op de router.',
+			nl: 'Stap 1: open de Tapo-app op uw telefoon; de stekker moet online zijn. Stap 2: noteer het lokale IP-adres (via de router of de app) en leg het vast met een DHCP-reservering. Stap 3: ga in Home Assistant naar Instellingen → Apparaten → Tapo-integratie → Opnieuw laden. Stap 4: schakel op de Wi-Fi-router AP-isolatie of ‘client isolation’ uit voor het IoT-VLAN. Stap 5: is het wachtwoord van het Tapo-cloudaccount gewijzigd, koppel de integratie dan opnieuw met het nieuwe account.',
 		},
 	},
 	{
@@ -825,7 +825,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Hue Bridge — nicht erreichbar',
 			it: 'Hue Bridge — non raggiungibile',
 			es: 'Hue Bridge — inalcanzable',
-			nl: 'Philips Hue Bridge — bridge onbereikbaar',
+			nl: 'Philips Hue Bridge — bridge niet bereikbaar',
 		},
 		symptoms: {
 			fr: 'Home Assistant ou Z2M ne découvre plus le Bridge.',
@@ -841,7 +841,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Ethernet direkt, gleiches Subnetz, Link-Taste.',
 			it: 'Ethernet diretto, stessa subnet.',
 			es: 'Ethernet directo, misma subred.',
-			nl: 'Ethernet direct, zelfde subnet, druk op koppelknop op Bridge, herstart router.',
+			nl: 'Sluit de Bridge rechtstreeks met een ethernetkabel aan, zorg dat alles in hetzelfde subnet zit, druk op de koppelknop van de Bridge en herstart de router.',
 		},
 	},
 	{
@@ -861,7 +861,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Aqara T1 — Temperaturabweichung',
 			it: 'Aqara T1 — scostamento temperatura',
 			es: 'Aqara T1 — desviación de temperatura',
-			nl: 'Aqara T1 — temperatuuroffset / klep tikt',
+			nl: 'Aqara T1 — temperatuurafwijking / tikkende klep',
 		},
 		symptoms: {
 			fr: 'Pièce trop chaude ou froide malgré consigne correcte.',
@@ -869,7 +869,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Raum zu warm/kalt trotz Sollwert.',
 			it: 'Stanza troppo calda/fredda.',
 			es: 'Habitación demasiado caliente/fría.',
-			nl: 'Ruimte te warm/koud ondanks setpoint.',
+			nl: 'De ruimte is te warm of te koud, hoewel de ingestelde temperatuur klopt.',
 		},
 		fix: {
 			fr: 'Calibrage offset dans Aqara Home / Z2M, mode vanne adapté (NC/NO), recalibrage après purge radiateur.',
@@ -877,7 +877,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Offset in App setzen, Ventilmodus prüfen.',
 			it: 'Offset in app, modalità valvola.',
 			es: 'Offset en app, modo válvula.',
-			nl: 'Stel offset in Aqara Home / Z2M, juiste klepmodus, kalibreer opnieuw na ontluchten.',
+			nl: 'Stel de temperatuurafwijking in via Aqara Home of Z2M, kies de juiste klepmodus (NC/NO) en kalibreer opnieuw nadat u de radiator hebt ontlucht.',
 		},
 	},
 	{
@@ -898,7 +898,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'SwitchBot Curtain — Motor-Timeout',
 			it: 'SwitchBot Curtain — timeout motore',
 			es: 'SwitchBot Curtain — timeout motor',
-			nl: 'SwitchBot Curtain — motor-timeout',
+			nl: 'SwitchBot Curtain — time-out van de motor',
 		},
 		symptoms: {
 			fr: 'Rideau s’arrête à mi-course, erreur dans l’app.',
@@ -906,7 +906,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Vorhang stoppt mittig.',
 			it: 'Tenda si ferma a metà.',
 			es: 'Cortina se detiene a mitad.',
-			nl: 'Gordijn stopt halverwege, fout in de app.',
+			nl: 'Het gordijn stopt halverwege en de app toont een foutmelding.',
 		},
 		fix: {
 			fr: 'Recalibrage des limites dans l’app, vérifiez rail et charge, Hub 2 à portée Bluetooth.',
@@ -914,7 +914,7 @@ export const EXTRA_DOMOTIC_ERRORS = [
 			de: 'Grenzen neu kalibrieren, Hub-Reichweite.',
 			it: 'Ricalibrare limiti, Hub vicino.',
 			es: 'Recalibrar límites, Hub cercano.',
-			nl: 'Kalibreer limieten opnieuw in de app, controleer rail en belasting, Hub 2 binnen Bluetooth-bereik.',
+			nl: 'Kalibreer de eindposities opnieuw in de app, controleer de rail en de belasting en zorg dat de Hub 2 binnen Bluetooth-bereik staat.',
 		},
 	},
 ];
@@ -1355,9 +1355,9 @@ function autoAnswer30(entry, lang, ctx) {
 		fr: `**Diagnostic express :** ${symShort} **Première action :** ${firstStep}${stacks ? ` (contexte : ${stacks}).` : '.'}`,
 		en: `**Quick read:** ${symShort} **First step:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
 		de: `**Kurzdiagnose:** ${symShort} **Erster Schritt:** ${firstStep}${stacks ? ` (System: ${stacks}).` : '.'}`,
-		it: `**Diagnosi rapida:** ${symShort} **Primo passo:** ${firstStep}${stacks ? ` (ambiente: ${stacks}).` : '.'}`,
-		es: `**Diagnóstico rápido:** ${symShort} **Primer paso:** ${firstStep}${stacks ? ` (entorno: ${stacks}).` : '.'}`,
-		nl: `**Snelle diagnose:** ${symShort} **Eerste stap:** ${firstStep}${stacks ? ` (omgeving: ${stacks}).` : '.'}`,
+		it: `**Diagnosi rapida${stacks ? ` (${stacks})` : ''}:** ${symShort} **Primo passo:** ${firstStep}`,
+		es: `**Diagnóstico rápido${stacks ? ` (${stacks})` : ''}:** ${symShort} **Primer paso:** ${firstStep}`,
+		nl: `**Snelle diagnose${stacks ? ` (${stacks})` : ''}:** ${symShort} **Eerste stap:** ${firstStep}`,
 	};
 	return templates[lang] ?? templates.en;
 }

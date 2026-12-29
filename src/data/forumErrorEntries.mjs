@@ -10,10 +10,10 @@ function tools(label, de, it, es, nl) {
 const secteur230 = t(
 	'Micromodule sur secteur 230 V : coupez le disjoncteur au tableau avant toute manipulation. Ne travaillez jamais sous tension.',
 	'In-wall module on 230 V mains: switch off the circuit breaker before any work. Never work live.',
-	'Unterputzmodul am 230-V-Netz: schalten Sie vor jeder Arbeit den Leitungsschutzschalter im Verteiler aus und prüfen Sie die Spannungsfreiheit. Niemals unter Spannung arbeiten.',
-	'Micromodulo su rete 230 V: staccate l’interruttore magnetotermico del quadro elettrico prima di qualsiasi intervento. Non lavorate mai sotto tensione.',
-	'Micromódulo en red 230 V: baje el magnetotérmico del cuadro de distribución y compruebe que no hay tensión antes de manipular el circuito. No trabaje nunca bajo tensión.',
-	'Inbouwmodule op 230 V: schakel de groepsschakelaar in de meterkast uit en controleer of de installatie spanningsvrij is voordat u gaat werken. Werk nooit onder spanning.',
+	'Unterputzmodul am 230-V-Netz: Schalten Sie vor jedem Eingriff den Leitungsschutzschalter im Verteiler aus und prüfen Sie die Spannungsfreiheit. Arbeiten Sie niemals unter Spannung.',
+	'Micromodulo alimentato a 230 V: staccate l’interruttore magnetotermico del quadro elettrico prima di qualsiasi intervento. Non lavorate mai sotto tensione.',
+	'Micromódulo conectado a 230 V: baje el magnetotérmico del cuadro eléctrico y compruebe que no hay tensión antes de cualquier manipulación. No trabaje nunca bajo tensión.',
+	'Inbouwmodule op 230 V: schakel vóór elke ingreep de groep in de meterkast uit en controleer of de installatie spanningsvrij is. Werk nooit onder spanning.',
 );
 
 /** @type {import('./unifiedErrorCatalog.mjs').CatalogErrorEntry[]} */
@@ -43,17 +43,17 @@ export const FORUM_ERROR_ENTRIES = [
 			'Les appareils Matter ou Thread passent hors ligne ; journal Homey ou forum : ERR_THREAD_BR_UNAVAILABLE, aucun routeur frontalier Thread actif.',
 			'Matter/Thread devices go offline; Homey logs or community reports ERR_THREAD_BR_UNAVAILABLE, no Thread border router.',
 			'Matter- oder Thread-Geräte gehen offline; Homey-Log oder Forum: ERR_THREAD_BR_UNAVAILABLE, kein Thread-Border-Router.',
-			'I dispositivi Matter o Thread risultano offline; log Homey o forum: ERR_THREAD_BR_UNAVAILABLE, nessun border router Thread attivo.',
-			'Los dispositivos Matter o Thread se desconectan; registro Homey o foro: ERR_THREAD_BR_UNAVAILABLE, sin un border router Thread activo.',
-			'Matter- of Thread-apparaten vallen uit; Homey-log of forum: ERR_THREAD_BR_UNAVAILABLE, geen actieve Thread-grensmodule.',
+			'I dispositivi Matter o Thread vanno offline; nel log di Homey o sul forum compare ERR_THREAD_BR_UNAVAILABLE e non risulta attivo alcun border router Thread.',
+			'Los dispositivos Matter o Thread se desconectan; en el registro de Homey o en el foro aparece ERR_THREAD_BR_UNAVAILABLE y no hay ningún border router Thread activo.',
+			'Matter- of Thread-apparaten gaan offline; in het Homey-logboek of op het forum staat ERR_THREAD_BR_UNAVAILABLE en er is geen Thread border router actief.',
 		),
 		fix: t(
 			'Mettez Homey et l’application à jour. Activez Thread sur un Homey Pro ou une Bridge reliés au même compte si le Mini n’assure pas le rôle de routeur frontalier. Rapprochez l’appareil Matter et redémarrez le Mini (débranchez l’USB pendant 30 s). Évitez deux coordinateurs Thread (Home Assistant + Homey) sans plan de migration.',
 			'Update Homey and the app. Enable Thread on a Homey Pro/Bridge on the same account if Mini is not the border router. Move Matter device closer, power-cycle Mini 30 s. Avoid duplicate Thread coordinators without a migration plan.',
 			'Homey und App aktualisieren. Thread auf Homey Pro/Bridge im gleichen Konto aktivieren, wenn das Mini kein Border-Router ist. Matter-Gerät näher, Mini 30 s vom USB trennen. Keine doppelten Thread-Koordinatoren (Home Assistant + Homey) ohne Migrationsplan.',
-			'Aggiornate Homey e l’app. Attivate Thread su un Homey Pro o una Bridge sullo stesso account se il Mini non funge da border router. Avvicinate il sensore Matter e riavviate il Mini (staccate l’USB per 30 s). Evitate due coordinatori Thread (Home Assistant + Homey) senza un piano di migrazione.',
-			'Actualice Homey y la app. Active Thread en un Homey Pro o Bridge de la misma cuenta si el Mini no actúa como border router. Acerque el sensor Matter y reinicie el Mini (desenchufe el USB 30 s). Evite dos coordinadores Thread (Home Assistant y Homey) sin un plan de migración.',
-			'Werk Homey en de app bij. Schakel Thread in op een Homey Pro of Bridge op hetzelfde account als de Mini zelf geen grensmodule is. Zet het Matter-apparaat dichterbij en herstart de Mini (USB 30 s loskoppelen). Vermijd twee Thread-coördinatoren (Home Assistant + Homey) zonder migratieplan.',
+			'Aggiornate Homey e l’app. Se il Mini non svolge il ruolo di border router, attivate Thread su un Homey Pro o un Bridge collegato allo stesso account. Avvicinate il dispositivo Matter e riavviate il Mini (scollegate l’USB per 30 secondi). Evitate di avere due coordinatori Thread (Home Assistant e Homey) senza un piano di migrazione.',
+			'Actualice Homey y la aplicación. Si el Mini no hace de border router, active Thread en un Homey Pro o un Bridge vinculado a la misma cuenta. Acerque el dispositivo Matter y reinicie el Mini (desconecte el USB durante 30 segundos). Evite tener dos coordinadores Thread (Home Assistant y Homey) sin un plan de migración.',
+			'Werk Homey en de app bij. Fungeert de Mini niet als border router, schakel Thread dan in op een Homey Pro of Bridge die aan hetzelfde account is gekoppeld. Zet het Matter-apparaat dichterbij en herstart de Mini (koppel de USB-kabel 30 seconden los). Vermijd twee Thread-coördinatoren (Home Assistant en Homey) zonder migratieplan.',
 		),
 		savNote: t(
 			'Homey Mini sous garantie : support.homey.app — ne démontez pas le boîtier.',
@@ -88,7 +88,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'Homey Mini — feste rote LED, Bootloop (USB-C-Stromversorgung)',
 			'Homey Mini — LED rossa fissa, bootloop (alimentazione USB-C)',
 			'Homey Mini — LED rojo fijo, bucle de arranque (alimentación USB-C)',
-			'Homey Mini — vaste rode LED, opstartlus (USB-C-voeding)',
+			'Homey Mini — continu brandende rode LED en herstartlus (USB-C-voeding)',
 		),
 		symptoms: t(
 			'LED rouge permanente, redémarrage en boucle ; forum Homey : alimentation USB-C < 5 V 2 A ou câble charge seule.',
@@ -104,10 +104,10 @@ export const FORUM_ERROR_ENTRIES = [
 			'Zertifiziertes **5 V ≥ 2 A**-Netzteil und **Daten**-USB-C-Kabel. Keine unversorgten USB-Hubs. USB Recovery Tool von Athom, wenn Bootloop nach 10 Min. offline bleibt.',
 			'Adattatore certificato **5 V ≥ 2 A** e cavo USB-C **dati**. Evitate hub USB non alimentati. USB Recovery Tool Athom se il bootloop persiste dopo 10 min offline.',
 			'Adaptador certificado **5 V ≥ 2 A** y cable USB-C de **datos**. Evite hubs USB sin alimentación. Herramienta USB Recovery Athom si el bucle persiste tras 10 min sin conexión.',
-			'1) Sluit een gecertificeerde adapter **5 V ≥ 2 A** aan met een USB-C-kabel die gegevens doorgeeft (geen oplaadkabel). 2) Gebruik geen ongevoede USB-hub. 3) Blijft de opstartlus langer dan tien minuten offline, gebruik dan de USB-hersteltool van Athom.',
+			'1) Gebruik een gecertificeerde adapter van **5 V ≥ 2 A** en een USB-C-**datakabel**. 2) Vermijd USB-hubs zonder eigen voeding. 3) Blijft de herstartlus na 10 minuten offline aanhouden, gebruik dan de herstelmodus met de USB Recovery Tool van Athom.',
 		),
 		answer30: {
-			nl: '**Snelle diagnose:** een vaste rode LED met herstartlus duidt meestal op te weinig stroom of een kabel zonder dataverbinding. **Eerste stap:** minstens 5 V / 2 A met een echte gegevenskabel. (omgeving: Homey).',
+			nl: '**Snelle diagnose:** een continu brandende rode LED in combinatie met een herstartlus wijst meestal op te weinig stroom of een kabel zonder dataverbinding. **Eerste stap:** gebruik een voeding van minstens 5 V / 2 A en een echte datakabel voor uw Homey.',
 		},
 		savNote: t(
 			'Brick après recovery : SAV Athom via support.homey.app.',
@@ -240,7 +240,7 @@ export const FORUM_ERROR_ENTRIES = [
 			'mDNS/Reflector bei getrennten Netzen (IoT/LAN) aktivieren. Kopplung im gleichen 2,4-GHz-SSID wie Homey. IPv6 am Router ggf. kurz deaktivieren. Matter-Gerät vor erneutem Versuch zurücksetzen.',
 			'Attivate mDNS/reflector su reti separate (IoT/LAN). Accoppiate sullo stesso SSID 2,4 GHz di Homey. Disattivate temporaneamente IPv6 sul router se consigliato. Reset di fabbrica del dispositivo Matter prima di riprovare.',
 			'Active mDNS/reflector en redes separadas (IoT/LAN). Empareje en el mismo SSID 2,4 GHz que Homey. Desactive IPv6 en el router si el foro lo recomienda. Restablecimiento de fábrica del dispositivo Matter antes de reintentar.',
-			'Schakel mDNS/reflector in bij gescheiden netwerken (IoT/LAN). Koppel op dezelfde 2,4 GHz-SSID als Homey. Zet router-IPv6 tijdelijk uit indien uw model dat vereist. Voer een fabrieksreset van het Matter-apparaat uit vóór u opnieuw probeert.',
+			'Schakel mDNS of een mDNS-reflector in als u gescheiden netwerken gebruikt (IoT / LAN). Probeer te koppelen op dezelfde 2,4GHz-SSID als Homey. Schakel IPv6 op de router tijdelijk uit als het Homey-forum dat voor uw model aanraadt. Voer een fabrieksreset van het Matter-apparaat uit voordat u het opnieuw probeert.',
 		),
 	},
 	// —— Shelly ——
@@ -859,18 +859,18 @@ export const FORUM_ERROR_ENTRIES = [
 		title: t(
 			'Home Assistant Yellow — échec de détection (/dev/ttyAMA1)',
 			'Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)',
-			'Home Assistant Yellow — Gerät nicht erreichbar (/dev/ttyAMA1)',
-			'Home Assistant Yellow — rilevamento radio fallito (/dev/ttyAMA1)',
-			'Home Assistant Yellow — fallo al sondear (/dev/ttyAMA1)',
-			'Home Assistant Yellow — radio niet gevonden (/dev/ttyAMA1)',
+			'Home Assistant Yellow — Erkennung fehlgeschlagen (/dev/ttyAMA1)',
+			'Home Assistant Yellow — rilevamento non riuscito (/dev/ttyAMA1)',
+			'Home Assistant Yellow — fallo de detección (/dev/ttyAMA1)',
+			'Home Assistant Yellow — detectie mislukt (/dev/ttyAMA1)',
 		),
 		symptoms: t(
 			'ZHA ou Z2M : échec de détection de /dev/ttyAMA1 ou ttyUSB0 sur la radio Yellow intégrée.',
 			'ZHA or Z2M: failed to probe /dev/ttyAMA1 or ttyUSB0 on built-in Yellow radio.',
-			'ZHA oder Z2M: Gerät /dev/ttyAMA1 oder ttyUSB0 an der integrierten Yellow-Funk nicht erreichbar.',
-			'ZHA o Z2M: rilevamento fallito di /dev/ttyAMA1 o ttyUSB0 sulla radio Yellow integrata.',
-			'ZHA o Z2M: fallo al sondear /dev/ttyAMA1 o ttyUSB0 en la radio Yellow integrada.',
-			'ZHA of Z2M: kan /dev/ttyAMA1 of ttyUSB0 op de ingebouwde Yellow-radio niet openen.',
+			'ZHA oder Z2M kann /dev/ttyAMA1 oder ttyUSB0 für das integrierte Funkmodul des Yellow nicht erkennen.',
+			'ZHA o Z2M non riesce a rilevare /dev/ttyAMA1 o ttyUSB0 per il modulo radio integrato nello Yellow.',
+			'ZHA o Z2M no consigue detectar /dev/ttyAMA1 o ttyUSB0 del módulo de radio integrado en el Yellow.',
+			'ZHA of Z2M kan /dev/ttyAMA1 of ttyUSB0 voor de ingebouwde radiomodule van de Yellow niet detecteren.',
 		),
 		fix: t(
 			'Utilisez le device path documenté pour Yellow (Silabs firmware). Un seul intégration Zigbee active. Mettez à jour firmware radio via Yellow dashboard. Débranchez dongle USB externe en conflit.',
