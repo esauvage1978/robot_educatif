@@ -1,6 +1,6 @@
 ---
 import SmartHomeCompatMatrix from '../SmartHomeCompatMatrix.astro';
-import { COMPAT_PAGE_META, COMPAT_FAQ, COMPAT_AFFILIATE } from '../../data/smartHomeCompat.mjs';
+import { COMPAT_PAGE_META, COMPAT_AFFILIATE } from '../../data/smartHomeCompat.mjs';
 import { withBase } from '../../lib/siteUrl';
 
 interface Props {
@@ -9,7 +9,6 @@ interface Props {
 
 const { lang } = Astro.props;
 const meta = COMPAT_PAGE_META[lang];
-const faq = COMPAT_FAQ[lang] || COMPAT_FAQ.fr;
 const affLink = COMPAT_AFFILIATE[lang];
 const tocTitle =
 	lang === 'fr' ? 'Sommaire' : lang === 'de' ? 'Inhaltsverzeichnis' : lang === 'it' ? 'Sommario' : lang === 'es' ? 'Índice' : 'Contents';
@@ -21,7 +20,7 @@ const faqTitle = lang === 'fr' ? 'FAQ' : lang === 'de' ? 'FAQ' : lang === 'it' ?
 <nav class="cmx-toc" aria-label={tocTitle}>
 	<ul>
 		<li><a href="#cmx-matrice">{matTitle}</a></li>
-		<li><a href="#cmx-faq">{faqTitle}</a></li>
+		<li><a href="#cat-faq">{faqTitle}</a></li>
 	</ul>
 </nav>
 
@@ -92,16 +91,6 @@ const faqTitle = lang === 'fr' ? 'FAQ' : lang === 'de' ? 'FAQ' : lang === 'it' ?
 <section id="cmx-matrice">
 	<h2>{matTitle}</h2>
 	<SmartHomeCompatMatrix lang={lang} />
-</section>
-
-<section id="cmx-faq">
-	<h2>{faqTitle}</h2>
-	{faq.map((item) => (
-		<div>
-			<h3>{item.question}</h3>
-			<p>{item.answer}</p>
-		</div>
-	))}
 </section>
 
 <p>

@@ -1,0 +1,50 @@
+---
+import CompatMatrixContent from './CompatMatrixContent.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { COMPAT_FAQ, COMPAT_PAGE_META, COMPAT_TOOL_SHELL } from '../../data/smartHomeCompat.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
+}
+
+const { lang } = Astro.props;
+const meta = COMPAT_PAGE_META[lang];
+const shell = COMPAT_TOOL_SHELL[lang];
+const faqSchema = [...(COMPAT_FAQ[lang] || COMPAT_FAQ.fr), shell.faqExtra];
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/products/homey-pro-mini.webp',
+		width: 1200,
+		height: 900,
+		alt: 'Homey Pro Mini',
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref={shell.answerCtaHash}
+/>
+
+<p>{meta.intro}</p>
+
+<CompatMatrixContent lang={lang} />
+
+<section class="gsc-intent-conclusion rx" aria-labelledby="gsc-intent-conclusion-title">
+	<RxmSectionTitle id="gsc-intent-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />
+	<p>{shell.conclusionHtml}</p>
+</section>
+
+<GuideRxmFaq
+	title={shell.faqTitle}
+	items={faqSchema.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />

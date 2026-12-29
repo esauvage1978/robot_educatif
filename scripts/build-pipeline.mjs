@@ -99,6 +99,7 @@ const STEPS = [
 	},
 	{ label: "check-html-integrity", fn: () => node("check-html-integrity.mjs", dist) },
 	{ label: "verify-rxm-dist", fn: () => node("massxf/verify-rxm-dist.mjs", dist) },
+	{ label: "verify-no-legacy-rxm-layout", fn: () => node("verify-no-legacy-rxm-layout-dist.mjs", dist) },
 	{ label: "gen-llms-full", fn: () => node("gen-llms-full.mjs") },
 	{
 		label: "verify-hreflang-sitemap.test",

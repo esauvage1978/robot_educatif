@@ -1,19 +1,14 @@
 ---
 import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
-import CompatMatrixContent from '../../../components/domotique-pages/CompatMatrixContent.astro';
-import { COMPAT_PAGE_META, COMPAT_FAQ } from '../../../data/smartHomeCompat.mjs';
+import CompatMatrixToolShell from '../../../components/domotique-pages/CompatMatrixToolShell.astro';
+import { COMPAT_FAQ, COMPAT_PAGE_META, COMPAT_TOOL_SHELL } from '../../../data/smartHomeCompat.mjs';
 import { withBase } from '../../../lib/siteUrl';
-import FollowBlock from '../../../components/FollowBlock.astro';
 
 const lang = 'de';
 const meta = COMPAT_PAGE_META[lang];
 const pubDate = new Date('2026-10-24T00:00:00Z');
-const faqThird = {
-	question: 'Läuft ein Shelly-Wi-Fi-Modul über Zigbee?',
-	answer:
-		'Nein — Shelly Gen3/Plus nutzen lokales Wi-Fi; Zigbee betrifft vor allem Sonoff, Aqara und Sensoren mit ZHA oder Zigbee2MQTT.',
-};
-const faqSchema = [...COMPAT_FAQ[lang], faqThird];
+const shell = COMPAT_TOOL_SHELL[lang];
+const faqSchema = [...COMPAT_FAQ[lang], shell.faqExtra];
 ---
 
 <DomotiqueToolLayout
@@ -21,61 +16,11 @@ const faqSchema = [...COMPAT_FAQ[lang], faqThird];
 	description={meta.description}
 	lang={lang}
 	pubDate={pubDate}
-
 	articlePath="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/"
 	hubLabel="Smart Home"
 	guideTemplateStyle={true}
 	image={withBase('/images/products/homey-pro-mini.webp')}
 	faqSchema={faqSchema}
 >
-	<figure style="margin:0 0 1.25rem;">
-		<img
-			src={withBase('/images/products/homey-pro-mini.webp')}
-			alt="Homey Pro Mini"
-			width="1200"
-			height="900"
-			loading="eager"
-			decoding="async"
-			style="max-width:100%;height:auto;border-radius:12px;"
-		/>
-	</figure>
-	<section class="gt-answer">
-		<div class="gt-answer__body">
-			<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
-			<p>
-				Diese <strong>interaktive Matrix</strong> verknüpft <strong>Protokoll</strong> (Zigbee, Wi-Fi, Matter) und <strong>Zentrale</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) für Shelly, Sonoff, Aqara und Tuya.
-			</p>
-		</div>
-		<figure class="gt-answer__media">
-			<img
-				src={withBase('/images/products/homey-pro-mini.webp')}
-				alt="Homey Pro Mini"
-				width="1200"
-				height="900"
-				loading="eager"
-				decoding="async"
-			/>
-		</figure>
-	</section>
-	<p>{meta.intro}</p>
-	<CompatMatrixContent lang={lang} />
-	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-		<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-		<p>
-			Filtern Sie nach Ihrer Zentrale und prüfen Sie die Herstellerseite — ein Shelly-Wi-Fi-Modul läuft nicht über Zigbee.
-		</p>
-	</section>
-	<section class="gt-faq">
-		<h2 id="gt-faq-title">FAQ</h2>
-		{faqSchema.map((item) => (
-			<details class="gt-fold gt-fold--faq">
-				<summary>{item.question}</summary>
-				<p>{item.answer}</p>
-			</details>
-		))}
-	</section>
-	<section class="gt-readalso rx rx-ra3" aria-labelledby="gt-readalso-title" data-pagefind-ignore="all"><h2 class="st" id="gt-readalso-title"><span class="st-bubble"><svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true"><use width="24" height="24" href="#rxc-ti-robot" /></svg></span><span class="st-band">Mehr zum Lesen</span><svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg></h2><div class="ac-grid"><a class="ac" href="/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/"><div class="ac-cover"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Fehlercodes Zigbee" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Fehlercodes Zigbee</h3></div></a><a class="ac" href="/de/smart-home/bester-zigbee-stick-home-assistant/"><div class="ac-cover"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Bester Zigbee-Stick" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Bester Zigbee-Stick</h3></div></a><a class="ac" href="/de/smart-home/einstieg/"><div class="ac-cover"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Einstieg Smart Home" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>Einstieg Smart Home</h3></div></a></div></section>
-	<aside class="rx-follow">
-		<FollowBlock lang="de" />
-	</aside>
+	<CompatMatrixToolShell lang={lang} />
 </DomotiqueToolLayout>

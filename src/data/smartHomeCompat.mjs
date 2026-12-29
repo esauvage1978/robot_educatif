@@ -242,3 +242,174 @@ export const COMPAT_AFFILIATE = {
 	it: { go: '/go/az-it-93c0ac1f3b/', label: 'SONOFF ZBDongle-E su Amazon.it' },
 	es: { go: '/go/az-es-a772e10f6e/', label: 'SONOFF ZBDongle-E en Amazon.es' },
 };
+
+export const COMPAT_TOOL_SHELL = {
+	fr: {
+		answerTitle: 'La réponse en 30 secondes',
+		answerHtml:
+			'Cette <strong>matrice interactive</strong> croise <strong>protocole</strong> (Zigbee, Wi-Fi, Matter) et <strong>box</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) pour Shelly, Sonoff, Aqara et Tuya — statut natif, plugin ou non supporté.',
+		answerCta: 'Aller au tableau',
+		answerCtaHash: '#cmx-matrice',
+		conclusionTitle: 'Notre conclusion',
+		conclusionHtml:
+			'Avant d’acheter, filtrez par votre box actuelle et ouvrez la fiche fabricant ; un module Wi-Fi Shelly ne passe pas par Zigbee.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'À lire aussi',
+		faqExtra: {
+			question: 'Un module Shelly Wi-Fi utilise-t-il le Zigbee ?',
+			answer:
+				'Non : les Shelly Gen3/Plus sont en Wi-Fi local ; le Zigbee concerne surtout Sonoff, Aqara et capteurs compatibles ZHA ou Zigbee2MQTT.',
+		},
+		readAlso: [
+			{
+				href: '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
+				title: 'Codes erreurs Zigbee',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/domotique/meilleur-dongle-zigbee-home-assistant/',
+				title: 'Meilleur dongle Zigbee',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/domotique/debuter-domotique-par-ou-commencer/',
+				title: 'Débuter en domotique',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+			},
+		],
+	},
+	en: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml:
+			'This <strong>interactive matrix</strong> matches <strong>protocol</strong> (Zigbee, Wi-Fi, Matter) and <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) for Shelly, Sonoff, Aqara and Tuya — native, plugin or unsupported.',
+		answerCta: 'Open the table',
+		answerCtaHash: '#cmx-matrice',
+		conclusionTitle: 'Our conclusion',
+		conclusionHtml:
+			'Filter by the hub you already run and confirm on the vendor page; a Wi-Fi Shelly module is not a Zigbee device.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Read also',
+		faqExtra: {
+			question: 'Does a Wi-Fi Shelly module use Zigbee?',
+			answer:
+				'No — Shelly Gen3/Plus run on local Wi-Fi; Zigbee applies to Sonoff, Aqara and sensors on ZHA or Zigbee2MQTT.',
+		},
+		readAlso: [
+			{
+				href: '/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+				title: 'Zigbee error codes',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
+				title: 'Best Zigbee dongle',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/en/smart-home/getting-started/',
+				title: 'Getting started',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+			},
+		],
+	},
+	de: {
+		answerTitle: 'Die Antwort in 30 Sekunden',
+		answerHtml:
+			'Diese <strong>interaktive Matrix</strong> verknüpft <strong>Protokoll</strong> (Zigbee, Wi-Fi, Matter) und <strong>Zentrale</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) für Shelly, Sonoff, Aqara und Tuya.',
+		answerCta: 'Zur Tabelle',
+		answerCtaHash: '#cmx-matrice',
+		conclusionTitle: 'Unser Fazit',
+		conclusionHtml:
+			'Filtern Sie nach Ihrer Zentrale und prüfen Sie die Herstellerseite — ein Wi-Fi-Shelly-Modul ist kein Zigbee-Gerät.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Lesetipp',
+		faqExtra: {
+			question: 'Nutzt ein Wi-Fi-Shelly-Modul Zigbee?',
+			answer: 'Nein — Shelly Gen3/Plus laufen per Wi-Fi; Zigbee betrifft Sonoff, Aqara und ZHA-/Z2M-Sensoren.',
+		},
+		readAlso: [
+			{
+				href: '/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/',
+				title: 'Zigbee-Fehlercodes',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/de/smart-home/bester-zigbee-stick-home-assistant/',
+				title: 'Zigbee-Stick',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/de/smart-home/einstieg/',
+				title: 'Einstieg Smart Home',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+			},
+		],
+	},
+	it: {
+		answerTitle: 'La risposta in 30 secondi',
+		answerHtml:
+			'Questa <strong>matrice interattiva</strong> incrocia <strong>protocollo</strong> (Zigbee, Wi-Fi, Matter) e <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) per Shelly, Sonoff, Aqara e Tuya.',
+		answerCta: 'Vai alla tabella',
+		answerCtaHash: '#cmx-matrice',
+		conclusionTitle: 'La nostra conclusione',
+		conclusionHtml:
+			'Filtrate per l’hub che usate e verificate la scheda produttore; un modulo Shelly Wi-Fi non è Zigbee.',
+		faqTitle: 'FAQ',
+		readAlsoTitle: 'Da leggere anche',
+		faqExtra: {
+			question: 'Un modulo Shelly Wi-Fi usa Zigbee?',
+			answer: 'No — Shelly Gen3/Plus sono Wi-Fi; Zigbee riguarda Sonoff, Aqara e sensori ZHA/Z2M.',
+		},
+		readAlso: [
+			{
+				href: '/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/',
+				title: 'Codici errore Zigbee',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
+				title: 'Chiavetta Zigbee',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/it/domotica/come-iniziare/',
+				title: 'Iniziare domotica',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+			},
+		],
+	},
+	es: {
+		answerTitle: 'La respuesta en 30 segundos',
+		answerHtml:
+			'Esta <strong>matriz interactiva</strong> cruza <strong>protocolo</strong> (Zigbee, Wi-Fi, Matter) y <strong>central</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) para Shelly, Sonoff, Aqara y Tuya.',
+		answerCta: 'Ir a la tabla',
+		answerCtaHash: '#cmx-matrice',
+		conclusionTitle: 'Nuestra conclusión',
+		conclusionHtml:
+			'Filtrad por vuestra central y comprobad la ficha del fabricante; un Shelly Wi-Fi no es un dispositivo Zigbee.',
+		faqTitle: 'Preguntas frecuentes',
+		readAlsoTitle: 'Leer también',
+		faqExtra: {
+			question: '¿Un módulo Shelly Wi-Fi usa Zigbee?',
+			answer:
+				'No: Shelly Gen3/Plus van por Wi-Fi local; Zigbee aplica a Sonoff, Aqara y sensores en ZHA o Zigbee2MQTT.',
+		},
+		readAlso: [
+			{
+				href: '/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/',
+				title: 'Códigos error Zigbee',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
+				title: 'Mejor dongle Zigbee',
+				image: '/images/products/sonoff-zbdongle-e.webp',
+			},
+			{
+				href: '/es/domotica/como-empezar/',
+				title: 'Empezar domótica',
+				image: '/images/illustrations/home-assistant-raspberry-pi-5-installation.webp',
+			},
+		],
+	},
+};
