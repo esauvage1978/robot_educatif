@@ -47,10 +47,6 @@ function cleanAmazonUrl(url) {
 		u = u.replace(/#x26;tag=[^#&]*/gi, '');
 		changed = true;
 	}
-	if (/&amp%3Btag=/i.test(u)) {
-		u = u.replace(/&amp%3Btag=[^&]*/gi, '');
-		changed = true;
-	}
 	const tagIdx = u.search(/([?&]tag=)/);
 	if (tagIdx >= 0) {
 		const head = u.slice(0, tagIdx);
@@ -79,25 +75,6 @@ for (const id of REMOVABLE_IDS) {
 	if (links[id]) {
 		delete links[id];
 		removed++;
-		fixed++;
-	}
-}
-
-/** Vitrine node 340861031 : ids figés, tags Associates canoniques, sans &amp%3Btag parasite. */
-const CANONICAL_BROWSE_NODE = {
-	'az-ca-0631df22f0': { host: 'www.amazon.ca', tag: 'roboteduca-20', country: 'CA' },
-	'az-ca-0ac733f810': { host: 'www.amazon.ca', tag: 'roboteduca-20', country: 'CA' },
-	'az-ca-90edaa507d': { host: 'www.amazon.ca', tag: 'roboteduca-20', country: 'CA' },
-	'az-gb-7b4e1a75e1': { host: 'www.amazon.co.uk', tag: 'roboteduuk-21', country: 'GB' },
-};
-for (const [id, cfg] of Object.entries(CANONICAL_BROWSE_NODE)) {
-	const entry = links[id];
-	if (!entry) continue;
-	const want = `https://${cfg.host}/gp/browse.html?node=340861031&tag=${cfg.tag}`;
-	if (entry.url !== want || entry.tag !== cfg.tag || entry.country !== cfg.country) {
-		entry.url = want;
-		entry.tag = cfg.tag;
-		entry.country = cfg.country;
 		fixed++;
 	}
 }
