@@ -1,15 +1,18 @@
-import { COMPAT_AFFILIATE } from './smartHomeCompat.mjs';
+import { compatMarketAffiliate } from './smartHomeCompat.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
+import { requireShellLocales } from '../lib/domotiqueShellI18n.mjs';
+
+const TOOL_SHELL_LANGS = ['fr', 'en', 'uk', 'ca', 'de', 'it', 'es', 'nl'];
 
 export const COVERAGE_PAGE_PATHS = {
 	fr: '/domotique/simulateur-couverture-zigbee/',
 	en: '/en/smart-home/zigbee-coverage-simulator/',
-	uk: '/en/smart-home/zigbee-coverage-simulator/',
-	ca: '/en/smart-home/zigbee-coverage-simulator/',
+	uk: '/uk/smart-home/zigbee-coverage-simulator/',
+	ca: '/ca/smart-home/zigbee-coverage-simulator/',
 	de: '/de/smart-home/zigbee-reichweiten-simulator/',
 	es: '/es/domotica/simulador-cobertura-zigbee/',
 	it: '/it/domotica/simulatore-copertura-zigbee/',
-	nl: '/en/smart-home/zigbee-coverage-simulator/',
+	nl: '/nl/domotica/zigbee-bereik-simulator/',
 };
 
 const hubFr = '/domotique/';
@@ -45,15 +48,30 @@ const guides = {
 		z2m: '/es/domotica/home-assistant-zigbee2mqtt-o-zha/',
 	},
 	nl: {
-		dongle: '/en/smart-home/best-zigbee-dongle-home-assistant/',
-		plugs: '/en/smart-home/smart-plugs-uk-us/',
-		protocols: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/',
-		z2m: '/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/',
+		dongle: '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/',
+		plugs: '/nl/smart-home/',
+		protocols: '/nl/smart-home/',
+		z2m: '/nl/smart-home/',
+	},
+	uk: {
+		dongle: '/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		plugs: '/uk/smart-home/esp32-smart-home-project-ideas/',
+		protocols: '/uk/smart-home/',
+		z2m: '/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+	},
+	ca: {
+		dongle: '/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		plugs: '/ca/smart-home/esp32-smart-home-project-ideas/',
+		protocols: '/ca/smart-home/',
+		z2m: '/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
 	},
 };
 
-function aff(lang) {
-	return COMPAT_AFFILIATE[lang === 'uk' || lang === 'ca' ? 'en' : lang] || COMPAT_AFFILIATE.en;
+/** @param {keyof typeof guides} marketLang */
+function affiliateProductRow(marketLang) {
+	const row = compatMarketAffiliate(marketLang);
+	if (!row) return [];
+	return [{ href: row.go, label: row.label, external: true }];
 }
 
 const PAGE_FR = {
@@ -86,9 +104,8 @@ const PAGE_FR = {
 		'Une prise Zigbee alimentée en permanence agit comme routeur. Pour le coordinateur, privilégiez un dongle sur rallonge.',
 	productLinks: (lang) => {
 		const g = guides[lang] || guides.fr;
-		const a = aff(lang);
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow(lang),
 			{ href: g.plugs, label: 'Guide prises connectées Zigbee' },
 			{ href: g.dongle, label: 'Comparatif dongles Zigbee' },
 		];
@@ -146,9 +163,8 @@ const PAGE_EN = {
 	productsIntro: 'A permanently powered Zigbee plug works as a router. Use a USB extension for the coordinator.',
 	productLinks: (lang) => {
 		const g = guides[lang] || guides.en;
-		const a = aff(lang);
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow(lang),
 			{ href: g.plugs, label: 'Smart plug guide' },
 			{ href: g.dongle, label: 'Best Zigbee dongles' },
 		];
@@ -199,11 +215,10 @@ const PAGE_DE = {
 	],
 	productsTitle: 'Hardware für ein stabileres Mesh',
 	productsIntro: 'Eine dauerhaft eingeschaltete Zigbee-Steckdose fungiert als Router.',
-	productLinks: (lang) => {
+	productLinks: () => {
 		const g = guides.de;
-		const a = aff('de');
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow('de'),
 			{ href: g.plugs, label: 'Smarte Steckdosen' },
 			{ href: g.dongle, label: 'Zigbee-Sticks im Vergleich' },
 		];
@@ -229,66 +244,183 @@ const PAGE_DE = {
 };
 
 const PAGE_ES = {
-	...PAGE_EN,
 	title: 'Simulador de cobertura Zigbee, Thread, Wi-Fi y Z-Wave',
 	description:
-		'Plano interactivo: estima señal (dBm, LQI), dibuja paredes, coloca coordinador y repetidores, sugerencia de emplazamiento.',
+		'Plano interactivo: estima la señal (dBm, LQI), dibuja paredes, coloca el coordinador y los repetidores en red y obtén una sugerencia de emplazamiento.',
 	hubLabel: 'Domótica',
+	tocSimulator: 'Simulador',
 	tocLearn: 'Entender dBm y LQI',
+	tocFaq: 'Preguntas frecuentes',
 	intro:
-		'Herramienta orientativa para interiores: distancia, materiales y malla (Zigbee, Thread, Z-Wave con corriente) o repetidores Wi-Fi. Confirme con el mapa real en ZHA, Zigbee2MQTT o la app del router.',
+		'Esta herramienta estima la señal en interior sobre un plano en 2D según la distancia, los materiales de las paredes y el enrutamiento en malla (Zigbee, Thread, Z-Wave con corriente) o los repetidores Wi-Fi. Los resultados son orientativos: confírmelos con el mapa de red en ZHA, Zigbee2MQTT o la aplicación de su router.',
+	learnTitle: 'Cómo leer el mapa',
+	learnBlocks: [
+		{
+			title: 'dBm y LQI',
+			body: 'El dBm mide la potencia recibida (cuanto más cerca de 0, más fuerte). En Zigbee, el LQI (0–255) resume la calidad del enlace; por debajo de ~80, los comandos se vuelven poco fiables.',
+		},
+		{
+			title: 'Coordinador, router y dispositivo final',
+			body: 'El coordinador (dongle USB o central) inicia la red. Los enchufes y módulos con corriente son routers. Los sensores a pilas son dispositivos finales: no repiten la señal; colóquelos donde ya haya cobertura.',
+		},
+		{
+			title: 'Consejos prácticos',
+			body: 'Aleje el dongle Zigbee de los puertos USB 3.0 (use una extensión de 0,5–1 m). En 2,4 GHz, separe canales Wi-Fi y Zigbee/Thread si es posible.',
+		},
+	],
 	productsTitle: 'Material para ampliar la malla',
-	productLinks: (lang) => {
+	productsIntro:
+		'Un enchufe Zigbee alimentado de forma permanente actúa como router. Para el coordinador, use una extensión USB.',
+	productLinks: () => {
 		const g = guides.es;
-		const a = aff('es');
 		return [
-			{ href: a.go, label: a.label, external: true },
-			{ href: g.plugs, label: 'Enchufes inteligentes' },
-			{ href: g.dongle, label: 'Mejores dongles Zigbee' },
+			...affiliateProductRow('es'),
+			{ href: g.plugs, label: 'Guía de enchufes inteligentes' },
+			{ href: g.dongle, label: 'Comparativa de dongles Zigbee' },
 		];
 	},
+	faq: [
+		{
+			question: '¿Los porcentajes de cobertura son exactos?',
+			answer:
+				'No. El modelo aplica pérdidas realistas por material, pero no sustituye una medición en su vivienda (mapa Zigbee en ZHA/Z2M, ping Wi-Fi, etc.).',
+		},
+		{
+			question: '¿Por qué mi sensor a pilas no repite la señal?',
+			answer:
+				'Los dispositivos finales ahorran energía y no enrutan paquetes. Solo el coordinador y los aparatos con corriente (routers) amplían la malla.',
+		},
+		{
+			question: '¿El Wi-Fi 5 GHz atraviesa mejor las paredes?',
+			answer:
+				'No: el 5 GHz se atenúa más. El simulador aplica una pérdida mayor que en 2,4 GHz.',
+		},
+		{
+			question: '¿Z-Wave 868 MHz es mejor que Zigbee en España?',
+			answer:
+				'En interior, 868 MHz puede propagarse bien, pero el ecosistema y el caudal difieren. Compare protocolos antes de comprar.',
+		},
+	],
 };
 
 const PAGE_IT = {
-	...PAGE_EN,
-	title: 'Simulatore copertura Zigbee, Thread, Wi-Fi e Z-Wave',
+	title: 'Simulatore di copertura Zigbee, Thread, Wi-Fi e Z-Wave',
 	description:
-		'Planimetria interattiva: stima segnale (dBm, LQI), pareti, coordinatore e prese router, suggerimento posizione ripetitore.',
+		'Planimetria interattiva: stima del segnale (dBm, LQI), pareti, coordinatore e prese router, con suggerimento per un ripetitore.',
 	hubLabel: 'Domotica',
-	tocLearn: 'dBm e LQI',
+	tocSimulator: 'Simulatore',
+	tocLearn: 'Capire dBm e LQI',
+	tocFaq: 'Domande frequenti',
 	intro:
-		'Stima in 2D con distanza, muri e mesh (Zigbee, Thread, Z-Wave su corrente) o ripetitori Wi-Fi. Verificate sempre con la mappa rete ZHA/Zigbee2MQTT.',
+		'Questo strumento stima il segnale in ambiente chiuso su un piano in 2D usando distanza, materiali delle pareti e instradamento mesh (Zigbee, Thread, Z-Wave su corrente) o ripetitori Wi-Fi. I valori sono solo indicativi: verificate con la mappa reale in ZHA, Zigbee2MQTT o l’app del router.',
+	learnTitle: 'Come leggere la mappa',
+	learnBlocks: [
+		{
+			title: 'dBm e LQI',
+			body: 'Il dBm è la potenza ricevuta (più vicino a 0 significa più forte). Su Zigbee, il LQI (0–255) riassume la qualità del collegamento; sotto ~80 i comandi diventano inaffidabili.',
+		},
+		{
+			title: 'Coordinatore, router, end-device',
+			body: 'Il coordinatore (chiavetta USB o hub) avvia la rete. Prese e moduli su corrente sono router. I sensori a batteria sono end-device e non ripetono: posizionateli dove la copertura c’è già.',
+		},
+		{
+			title: 'Consigli pratici',
+			body: 'Tenete la chiavetta Zigbee lontano dalle porte USB 3.0 (prolunga 0,5–1 m). Su 2,4 GHz, separate i canali Wi-Fi e Zigbee/Thread quando possibile.',
+		},
+	],
 	productsTitle: 'Hardware per estendere la mesh',
+	productsIntro:
+		'Una presa Zigbee sempre alimentata funge da router. Per il coordinatore usate una prolunga USB.',
 	productLinks: () => {
 		const g = guides.it;
-		const a = aff('it');
 		return [
-			{ href: a.go, label: a.label, external: true },
-			{ href: g.plugs, label: 'Guide prese smart' },
-			{ href: g.dongle, label: 'Chiavette Zigbee a confronto' },
+			...affiliateProductRow('it'),
+			{ href: g.plugs, label: 'Guida alle prese smart' },
+			{ href: g.dongle, label: 'Confronto chiavette Zigbee' },
 		];
 	},
+	faq: [
+		{
+			question: 'Le percentuali di copertura sono garantite?',
+			answer:
+				'No. Il modello usa attenueazioni realistiche ma non sostituisce una misura in casa (mappa ZHA/Z2M, ping Wi-Fi, ecc.).',
+		},
+		{
+			question: 'Perché il sensore a batteria non ripete?',
+			answer:
+				'Gli end-device risparmiano energia e non instradano. Solo coordinatore e router su corrente estendono la mesh.',
+		},
+		{
+			question: 'Il Wi-Fi 5 GHz attraversa meglio le pareti?',
+			answer:
+				'No, il 5 GHz è più attenuato. Il simulatore applica perdite maggiori rispetto al 2,4 GHz.',
+		},
+		{
+			question: 'Z-Wave è migliore di Zigbee?',
+			answer:
+				'In interni 868 MHz può propagarsi bene, ma ecosistemi e requisiti differiscono. Confrontate i protocolli prima dell’acquisto.',
+		},
+	],
 };
 
 const PAGE_NL = {
-	...PAGE_EN,
 	title: 'Zigbee-bereiksimulator (Thread, Wi-Fi, Z-Wave)',
 	description:
-		'Interactieve plattegrond: signaal (dBm, LQI), muren tekenen, coördinator en router-stopcontacten, suggestie voor een repeater.',
-	hubLabel: 'Domotica',
-	tocLearn: 'dBm en LQI',
+		'Interactieve plattegrond: schat signaal (dBm, LQI), teken muren, plaats coördinator en router-stopcontacten en krijg een repeater-suggestie.',
+	hubLabel: 'Smart home',
+	tocSimulator: 'Simulator',
+	tocLearn: 'dBm en LQI begrijpen',
+	tocFaq: 'Veelgestelde vragen',
 	intro:
-		'Indicatieve schatting voor binnen: afstand, wanden en mesh (Zigbee, Thread, Z-Wave op netstroom) of Wi-Fi-repeaters. Controleer met uw echte netwerkkaart.',
+		'Deze tool schat binnenshuis het signaal op een 2D-plattegrond op basis van afstand, wandmaterialen en mesh-routing (Zigbee, Thread, Z-Wave op netstroom) of Wi-Fi-repeaters. Resultaten zijn richtlijnen: controleer met uw echte netwerkkaart in ZHA, Zigbee2MQTT of de router-app.',
+	learnTitle: 'De kaart lezen',
+	learnBlocks: [
+		{
+			title: 'dBm en LQI',
+			body: 'dBm is ontvangen vermogen (dichter bij 0 is sterker). Bij Zigbee vat LQI (0–255) de linkkwaliteit samen; onder ~80 worden commando’s onbetrouwbaar.',
+		},
+		{
+			title: 'Coördinator, router, eindapparaat',
+			body: 'De coördinator (USB-stick of hub) start het netwerk. Stopcontacten en modules op netstroom zijn routers. Batterijsensoren zijn eindapparaten en herhalen niet: plaats ze waar dekking al aanwezig is.',
+		},
+		{
+			title: 'Praktische tips',
+			body: 'Houd de Zigbee-stick weg van USB 3.0-poorten (verlengkabel 0,5–1 m). Schei op 2,4 GHz Wi-Fi- en Zigbee/Thread-kanalen waar mogelijk.',
+		},
+	],
 	productsTitle: 'Materiaal om het mesh te versterken',
+	productsIntro:
+		'Een permanent gevoed Zigbee-stopcontact werkt als router. Gebruik een USB-verlenging voor de coördinator.',
 	productLinks: () => {
 		const g = guides.nl;
-		const a = aff('en');
 		return [
-			{ href: a.go, label: a.label, external: true },
-			{ href: g.plugs, label: 'Slimme stopcontacten' },
-			{ href: g.dongle, label: 'Zigbee-dongles' },
+			...affiliateProductRow('nl'),
+			{ href: g.plugs, label: 'Smart-home-overzicht' },
+			{ href: g.dongle, label: 'Zigbee-bereik testen (Homey, ESP32-C6)' },
 		];
 	},
+	faq: [
+		{
+			question: 'Zijn de dekkingpercentages exact?',
+			answer:
+				'Nee. Het model is vereenvoudigd — meet altijd na met uw echte mesh of Wi-Fi-kaart (ZHA, Zigbee2MQTT, router).',
+		},
+		{
+			question: 'Waarom herhaalt mijn batterijsensor niet?',
+			answer:
+				'Eindapparaten sparen energie en routeren niet. Alleen coördinator en netstroom-routers vergroten het mesh.',
+		},
+		{
+			question: 'Doordringt 5 GHz Wi-Fi muren beter?',
+			answer:
+				'Nee, 5 GHz wordt sterker gedempt. De simulator rekent hoger wandverlies dan op 2,4 GHz.',
+		},
+		{
+			question: 'Is Z-Wave beter dan Zigbee?',
+			answer:
+				'868 MHz kan binnen goed reiken, maar ecosystemen verschillen. Vergelijk protocollen vóór u koopt.',
+		},
+	],
 };
 
 export const COVERAGE_PAGE = {
@@ -301,6 +433,347 @@ export const COVERAGE_PAGE = {
 	it: PAGE_IT,
 	nl: PAGE_NL,
 };
+
+const COVERAGE_READ_ALSO = {
+	fr: [
+		{
+			href: '/domotique/protocoles-domotique-zigbee-wifi-thread-matter/',
+			title: 'Protocoles Zigbee, Matter, Wi-Fi',
+			image: '/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp',
+		},
+		{
+			href: '/domotique/meilleur-dongle-zigbee-home-assistant/',
+			title: 'Meilleur dongle Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/',
+			title: 'Matrice compatibilité',
+			image: '/images/blog-thumbnails/domotique-hub.png',
+		},
+	],
+	en: [
+		{ href: '/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/', title: 'Protocols guide' },
+		{
+			href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
+			title: 'Best Zigbee dongle',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/',
+			title: 'Compatibility matrix',
+		},
+	],
+	uk: [
+		{
+			href: '/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+			title: 'Zigbee error codes (Home Assistant, Shelly)',
+		},
+		{ href: '/uk/smart-home/esp32-smart-home-project-ideas/', title: 'ESP32 smart home project ideas' },
+		{ href: '/uk/smart-home/esp32-project-bom-generator/', title: 'ESP32 project BOM generator' },
+	],
+	ca: [
+		{
+			href: '/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+			title: 'Zigbee error codes (Home Assistant, Shelly)',
+		},
+		{ href: '/ca/smart-home/esp32-smart-home-project-ideas/', title: 'ESP32 smart home project ideas' },
+		{ href: '/ca/smart-home/home-assistant-vs-homey-pro/', title: 'Home Assistant vs Homey Pro' },
+	],
+	de: [
+		{ href: '/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/', title: 'Protokolle im Überblick' },
+		{
+			href: '/de/smart-home/bester-zigbee-stick-home-assistant/',
+			title: 'Zigbee-Stick für Home Assistant',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/',
+			title: 'Kompatibilitätsmatrix',
+		},
+	],
+	it: [
+		{ href: '/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/', title: 'Protocolli domotici' },
+		{
+			href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
+			title: 'Chiavetta Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/',
+			title: 'Matrice di compatibilità',
+		},
+	],
+	es: [
+		{ href: '/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/', title: 'Protocolos domóticos' },
+		{
+			href: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
+			title: 'Dongle Zigbee',
+			image: '/images/products/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/',
+			title: 'Matriz de compatibilidad',
+		},
+	],
+	nl: [
+		{ href: '/nl/smart-home/', title: 'Smart home overzicht' },
+		{
+			href: '/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/',
+			title: 'Zigbee-foutcodes (Home Assistant, Shelly)',
+		},
+		{
+			href: '/nl/smart-home/zigbee-bereik-tester-homey-pro-esp32-c6/',
+			title: 'Zigbee-bereik testen met Homey Pro en ESP32-C6',
+		},
+	],
+};
+
+export const COVERAGE_TOOL_SHELL = {
+	fr: {
+		answerTitle: 'La réponse en 30 secondes',
+		answerHtml:
+			'Tracez un <strong>plan</strong>, placez le coordinateur et les routeurs : ce simulateur estime la couverture <strong>Zigbee, Thread, Wi-Fi et Z-Wave</strong> (dBm, LQI), les murs et une idée d’emplacement pour un répéteur. Les chiffres restent indicatifs.',
+		answerCta: 'Ouvrir le simulateur',
+		pointsTitle: 'Les points à vérifier',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Protocole',
+				text: 'Zigbee et Thread ne se comportent pas comme le Wi-Fi : prévoyez au moins un routeur sur secteur par zone.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: 'Éloignez le dongle des ports USB 3.0 avec une rallonge de 50 cm à 1 m.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Sur le terrain',
+				text: 'Confirmez avec la carte réseau ZHA ou Zigbee2MQTT, ou un test Wi-Fi réel.',
+			},
+		],
+		conclusionTitle: 'Notre conclusion',
+		conclusionHtml:
+			'Le simulateur aide à placer les répéteurs avant l’achat ; seule une mesure chez vous évite les capteurs hors ligne.',
+		readAlsoTitle: 'À lire aussi',
+		readAlso: COVERAGE_READ_ALSO.fr,
+	},
+	en: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml:
+			'Sketch a <strong>floor plan</strong>, place the coordinator and routers: this tool estimates <strong>Zigbee, Thread, Wi-Fi and Z-Wave</strong> coverage (dBm, LQI), wall loss and a likely repeater spot. Figures are indicative only.',
+		answerCta: 'Open the simulator',
+		pointsTitle: 'What to check',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Protocol',
+				text: 'Zigbee and Thread are not Wi-Fi: plan at least one mains-powered router per area.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: 'Keep the stick away from USB 3.0 ports with a 0.5–1 m extension cable.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'On site',
+				text: 'Confirm with your ZHA or Zigbee2MQTT map, or a real Wi-Fi check.',
+			},
+		],
+		conclusionTitle: 'Our conclusion',
+		conclusionHtml:
+			'The simulator helps you place repeaters before buying hardware; only a measurement at home keeps sensors online.',
+		readAlsoTitle: 'Read also',
+		readAlso: COVERAGE_READ_ALSO.en,
+	},
+	uk: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml:
+			'Sketch a <strong>floor plan</strong>, place the coordinator and routers: this tool estimates <strong>Zigbee, Thread, Wi-Fi and Z-Wave</strong> coverage (dBm, LQI), wall loss and a likely repeater spot. Figures are indicative only.',
+		answerCta: 'Open the simulator',
+		pointsTitle: 'What to check',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Protocol',
+				text: 'Zigbee and Thread are not Wi-Fi: plan at least one mains-powered router per area.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: 'Keep the stick away from USB 3.0 ports with a 0.5–1 m extension cable.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'On site',
+				text: 'Confirm with your ZHA or Zigbee2MQTT map, or a real Wi-Fi check.',
+			},
+		],
+		conclusionTitle: 'Our conclusion',
+		conclusionHtml:
+			'The simulator helps you place repeaters before buying hardware; only a measurement at home keeps sensors online.',
+		readAlsoTitle: 'Read also',
+		readAlso: COVERAGE_READ_ALSO.uk,
+	},
+	ca: {
+		answerTitle: 'The answer in 30 seconds',
+		answerHtml:
+			'Sketch a <strong>floor plan</strong>, place the coordinator and routers: this tool estimates <strong>Zigbee, Thread, Wi-Fi and Z-Wave</strong> coverage (dBm, LQI), wall loss and a likely repeater spot. Figures are indicative only.',
+		answerCta: 'Open the simulator',
+		pointsTitle: 'What to check',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Protocol',
+				text: 'Zigbee and Thread are not Wi-Fi: plan at least one mains-powered router per area.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: 'Keep the stick away from USB 3.0 ports with a 0.5–1 m extension cable.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'On site',
+				text: 'Confirm with your ZHA or Zigbee2MQTT map, or a real Wi-Fi check.',
+			},
+		],
+		conclusionTitle: 'Our conclusion',
+		conclusionHtml:
+			'The simulator helps you place repeaters before buying hardware; only a measurement at home keeps sensors online.',
+		readAlsoTitle: 'Read also',
+		readAlso: COVERAGE_READ_ALSO.ca,
+	},
+	de: {
+		answerTitle: 'Die Antwort in 30 Sekunden',
+		answerHtml:
+			'Zeichnen Sie einen <strong>Grundriss</strong>, setzen Sie Koordinator und Router: Das Tool schätzt <strong>Zigbee-, Thread-, Wi-Fi- und Z-Wave</strong>-Abdeckung (dBm, LQI), Wanddämpfung und einen sinnvollen Repeater-Platz. Werte sind nur Richtwerte.',
+		answerCta: 'Simulator öffnen',
+		pointsTitle: 'Checkliste',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Protokoll',
+				text: 'Zigbee und Thread sind kein Wi-Fi: pro Bereich mindestens ein netzbetriebenes Router-Gerät einplanen.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: 'Stick per 0,5–1 m Verlängerung von blauen USB-3.0-Ports weghalten.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Vor Ort',
+				text: 'Mit ZHA- oder Zigbee2MQTT-Karte bzw. echtem Wi-Fi-Test abgleichen.',
+			},
+		],
+		conclusionTitle: 'Unser Fazit',
+		conclusionHtml:
+			'Der Simulator hilft beim Planen von Repeatern; nur eine Messung zu Hause verhindert offline gehende Sensoren.',
+		readAlsoTitle: 'Weiterlesen',
+		readAlso: COVERAGE_READ_ALSO.de,
+	},
+	it: {
+		answerTitle: 'La risposta in 30 secondi',
+		answerHtml:
+			'Disegnate una <strong>pianta</strong>, posizionate coordinatore e router: lo strumento stima la copertura <strong>Zigbee, Thread, Wi-Fi e Z-Wave</strong> (dBm, LQI), le pareti e un punto repeater plausibile. I valori sono solo indicativi.',
+		answerCta: 'Apri il simulatore',
+		pointsTitle: 'Punti da controllare',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Protocollo',
+				text: 'Zigbee e Thread non sono Wi-Fi: almeno un router su corrente per area.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: 'Chiavetta su prolunga 0,5–1 m, lontano dalle porte USB 3.0.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Sul posto',
+				text: 'Verificate con mappa ZHA o Zigbee2MQTT, o test Wi-Fi reale.',
+			},
+		],
+		conclusionTitle: 'La nostra conclusione',
+		conclusionHtml:
+			'Il simulatore aiuta a scegliere dove mettere i ripetitori; solo una misura in casa evita sensori offline.',
+		readAlsoTitle: 'Da leggere anche',
+		readAlso: COVERAGE_READ_ALSO.it,
+	},
+	es: {
+		answerTitle: 'La respuesta en 30 segundos',
+		answerHtml:
+			'Dibuje un <strong>plano</strong>, coloque coordinador y routers: esta herramienta estima la cobertura <strong>Zigbee, Thread, Wi-Fi y Z-Wave</strong> (dBm, LQI), las paredes y un sitio razonable para un repetidor. Las cifras son orientativas.',
+		answerCta: 'Abrir el simulador',
+		pointsTitle: 'Qué comprobar',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Protocolo',
+				text: 'Zigbee y Thread no son Wi-Fi: al menos un router con corriente por zona.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: 'Aleje el dongle de los puertos USB 3.0 con una extensión de 0,5–1 m.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'En casa',
+				text: 'Confirme con el mapa ZHA o Zigbee2MQTT, o una prueba Wi-Fi real.',
+			},
+		],
+		conclusionTitle: 'Nuestra conclusión',
+		conclusionHtml:
+			'El simulador orienta dónde colocar repetidores; solo una medición en su vivienda evita sensores fuera de línea.',
+		readAlsoTitle: 'Leer también',
+		readAlso: COVERAGE_READ_ALSO.es,
+	},
+	nl: {
+		answerTitle: 'Het antwoord in 30 seconden',
+		answerHtml:
+			'Teken een <strong>plattegrond</strong>, plaats coördinator en routers: deze tool schat <strong>Zigbee-, Thread-, Wi-Fi- en Z-Wave</strong>-dekking (dBm, LQI), wandverlies en een logische plek voor een repeater. Cijfers zijn indicatief.',
+		answerCta: 'Simulator openen',
+		pointsTitle: 'Controlelijst',
+		points: [
+			{
+				icon: 'ti-target',
+				title: 'Protocol',
+				text: 'Zigbee en Thread zijn geen Wi-Fi: minstens één router op netstroom per zone.',
+			},
+			{
+				icon: 'ti-home',
+				title: 'USB 3.0',
+				text: 'Houd de stick weg van USB 3.0 met een verlengkabel van 0,5–1 m.',
+			},
+			{
+				icon: 'ti-zigbee',
+				title: 'Ter plaatse',
+				text: 'Bevestig met uw ZHA- of Zigbee2MQTT-kaart, of een echte Wi-Fi-test.',
+			},
+		],
+		conclusionTitle: 'Onze conclusie',
+		conclusionHtml:
+			'De simulator helpt repeaters te plannen; alleen een meting thuis houdt sensoren online.',
+		readAlsoTitle: 'Lees ook',
+		readAlso: COVERAGE_READ_ALSO.nl,
+	},
+};
+
+requireShellLocales('COVERAGE_TOOL_SHELL', COVERAGE_TOOL_SHELL, TOOL_SHELL_LANGS);
+requireShellLocales('COVERAGE_READ_ALSO', COVERAGE_READ_ALSO, TOOL_SHELL_LANGS);
+
+/** @param {keyof typeof COVERAGE_TOOL_SHELL} lang */
+export function coverageToolShell(lang) {
+	if (!COVERAGE_TOOL_SHELL[lang]) {
+		throw new Error(`coverageToolShell: langue inconnue « ${lang} »`);
+	}
+	return COVERAGE_TOOL_SHELL[lang];
+}
 
 /** Chaînes UI du composant interactif (injectées en JSON). */
 export const COVERAGE_UI = {
@@ -606,7 +1079,8 @@ export const COVERAGE_UI = {
 	},
 };
 
-COVERAGE_UI.uk = COVERAGE_UI.en;
-COVERAGE_UI.ca = COVERAGE_UI.en;
+COVERAGE_UI.uk = { ...COVERAGE_UI.en };
+COVERAGE_UI.ca = { ...COVERAGE_UI.en };
+requireShellLocales('COVERAGE_UI', COVERAGE_UI, TOOL_SHELL_LANGS);
 
 export { SMART_HOME_TOOL_PATHS };

@@ -1,0 +1,53 @@
+---
+import SparePartsContent from './SparePartsContent.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GuideRxmPoints from '../guide-rxm/GuideRxmPoints.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { SPARE_PARTS_META, sparePartsToolShell } from '../../data/smartHomeSpareParts.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
+	faqSchema: { question: string; answer: string }[];
+}
+
+const { lang, faqSchema } = Astro.props;
+const meta = SPARE_PARTS_META[lang];
+const shell = sparePartsToolShell(lang);
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/products/sonoff-zbdongle-e.webp',
+		width: 1200,
+		height: 900,
+		alt: 'SONOFF ZBDongle-E',
+	}}
+	ctaLabel={lang === 'fr' ? 'Voir le tableau' : 'Open the table'}
+	ctaHref={shell.answerCta}
+/>
+
+<GuideRxmPoints pointsTitle={shell.pointsTitle} pointsIntro={shell.pointsIntro} points={shell.points} />
+
+<p>{meta.intro}</p>
+
+<SparePartsContent lang={lang} />
+
+<section class="gsc-intent-conclusion rx" aria-labelledby="gsc-intent-conclusion-title">
+	<RxmSectionTitle id="gsc-intent-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />
+	<p>{shell.conclusionHtml}</p>
+</section>
+
+<GuideRxmFaq
+	title={shell.faqTitle}
+	items={faqSchema.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />

@@ -1,6 +1,7 @@
 ---
 import RepairComplianceSections from '../RepairComplianceSections.astro';
 import RepairIndicators from '../RepairIndicators.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
 import {
 	sparePartsRows,
 	SPARE_PARTS_META,
@@ -19,14 +20,6 @@ const ui = SPARE_PARTS_UI[lang];
 const rows = sparePartsRows(lang);
 const shopLabel =
 	lang === 'fr' ? 'Boutiques' : lang === 'de' ? 'Shops' : lang === 'it' ? 'Negozi' : lang === 'es' ? 'Tiendas' : 'Shops';
-
-const toolsPath = {
-	fr: '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
-	en: '/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
-	de: '/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/',
-	it: '/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/',
-	es: '/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/',
-}[lang];
 
 const donglePath = {
 	fr: '/domotique/meilleur-dongle-zigbee-home-assistant/',
@@ -47,40 +40,6 @@ const matrixPath = {
 const mblockPath = SPARE_PARTS_MBLOCK_HREF[lang as keyof typeof SPARE_PARTS_MBLOCK_HREF];
 ---
 
-<nav class="page-toc" aria-label={ui.tocTitle}>
-	<p><strong>{ui.tocTitle}</strong></p>
-	<ol>
-		<li><a href="#sp-table">{ui.tocTable}</a></li>
-		<li><a href="#sp-tips">{ui.tocTips}</a></li>
-		<li><a href="#sp-links">{ui.tocLinks}</a></li>
-	</ol>
-</nav>
-
-<p>{meta.intro}</p>
-
-<figure style="margin:1rem 0 1.25rem;">
-	<img
-		src={withBase('/images/products/sonoff-zbdongle-e.webp')}
-		alt={ui.altDongle}
-		width="480"
-		height="360"
-		loading="lazy"
-		decoding="async"
-		style="max-width:320px;height:auto;border-radius:10px;"
-	/>
-</figure>
-
-<figure style="margin:0 0 1.25rem;">
-	<img
-		src={withBase('/images/products/raspberry-pi-5-4gb.webp')}
-		alt={ui.altPi}
-		width="480"
-		height="360"
-		loading="lazy"
-		decoding="async"
-		style="max-width:320px;height:auto;border-radius:10px;"
-	/>
-</figure>
 
 <RepairComplianceSections lang={lang} showSupport={false} variant="smart-home" />
 <RepairIndicators
@@ -91,7 +50,7 @@ const mblockPath = SPARE_PARTS_MBLOCK_HREF[lang as keyof typeof SPARE_PARTS_MBLO
 	lang={lang}
 />
 
-<h2 id="sp-table">{ui.hTable}</h2>
+<RxmSectionTitle id="sp-table" title={ui.hTable} icon="ti-target" variant="y" />
 
 <div class="tableau empile">
 <table>
@@ -136,7 +95,7 @@ const mblockPath = SPARE_PARTS_MBLOCK_HREF[lang as keyof typeof SPARE_PARTS_MBLO
 </table>
 </div>
 
-<h2 id="sp-tips">{ui.hTips}</h2>
+<RxmSectionTitle id="sp-tips" title={ui.hTips} icon="ti-tag" variant="v" />
 <p>
 	{ui.tip1}{' '}
 	<a href={withBase(donglePath)}>{ui.tip1Link}</a>.
@@ -146,25 +105,9 @@ const mblockPath = SPARE_PARTS_MBLOCK_HREF[lang as keyof typeof SPARE_PARTS_MBLO
 	<a href={withBase(matrixPath)}>{ui.tip2Link}</a>.
 </p>
 
-<h2 id="sp-links">{ui.hLinks}</h2>
-<ul>
-	<li>
-		<a href={withBase(toolsPath)}>{ui.linkErrors}</a>
-	</li>
-	<li>
-		<a href={withBase(donglePath)}>{ui.linkDongle}</a>
-	</li>
-	{ui.linkDiag && (
-		<li>
-			<a href={withBase('/domotique/diagnostic-par-symptome/')}>{ui.linkDiag}</a>
-		</li>
-	)}
-</ul>
 {ui.roboticsLead && mblockPath && (
 	<p>
 		{ui.roboticsLead}{' '}
 		<a href={withBase(mblockPath)}>{ui.roboticsLink}</a>.
 	</p>
 )}
-
-<RepairComplianceSections lang={lang} showAssist={false} showDisclaimer={false} showSav={false} variant="smart-home" />

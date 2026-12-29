@@ -1,0 +1,51 @@
+---
+import SymptomDiagnosticTree from '../SymptomDiagnosticTree.astro';
+import GuideRxmAnswer from '../guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmFaq from '../guide-rxm/GuideRxmFaq.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
+import RxmSectionTitle from '../guide-rxm/RxmSectionTitle.astro';
+import { SYMPTOM_DIAG_PAGE, SYMPTOM_TOOL_SHELL } from '../../data/smartHomeSymptomDiagnostic.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	lang?: 'fr';
+}
+
+const { lang = 'fr' } = Astro.props;
+const shell = SYMPTOM_TOOL_SHELL;
+---
+
+<GuideRxmAnswer
+	title={shell.answerTitle}
+	html={shell.answerHtml}
+	illustration={{
+		src: '/images/products/sonoff-zbdongle-e.webp',
+		width: 1200,
+		height: 900,
+		alt: 'Clé USB Zigbee SONOFF ZBDongle-E',
+	}}
+	ctaLabel={shell.answerCta}
+	ctaHref="#symptom-tree"
+/>
+
+<p>{SYMPTOM_DIAG_PAGE.intro}</p>
+
+<section id="symptom-tree" aria-labelledby="symptom-tree-title">
+	<RxmSectionTitle id="symptom-tree-title" title={shell.treeTitle} icon="ti-target" variant="y" />
+	<SymptomDiagnosticTree />
+</section>
+
+<section class="gsc-intent-conclusion rx" aria-labelledby="gsc-intent-conclusion-title">
+	<RxmSectionTitle id="gsc-intent-conclusion-title" title={shell.conclusionTitle} icon="ti-star" variant="v" />
+	<p>{shell.conclusionHtml}</p>
+</section>
+
+<GuideRxmFaq
+	title={shell.faqTitle}
+	items={shell.faq.map((item) => ({
+		question: item.question,
+		answerHtml: item.answer,
+	}))}
+/>
+
+<GtReadAlsoRxm title={shell.readAlsoTitle} cards={shell.readAlso.map((c) => ({ ...c, href: withBase(c.href) }))} />

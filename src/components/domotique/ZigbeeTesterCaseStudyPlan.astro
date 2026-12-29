@@ -1,0 +1,249 @@
+---
+import { caseStudyCopy } from '../../data/zigbeeTesterCaseStudyI18n.mjs';
+import ZigbeeTesterCaseStudyBadge from './ZigbeeTesterCaseStudyBadge.astro';
+
+interface Props {
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	floor: 'ground' | 'upper';
+	title: string;
+}
+
+const { lang, floor, title } = Astro.props;
+const L = caseStudyCopy(lang);
+
+function room(id: string) {
+	return L.rooms[id as keyof typeof L.rooms] ?? id;
+}
+---
+
+<section class="zcs-floor-wrap" aria-labelledby={`zcs-floor-${floor}`}>
+	<h4 class="zcs-floor-wrap__title" id={`zcs-floor-${floor}`}>
+		{title}
+	</h4>
+	{
+		floor === 'ground' ? (
+			<div class="zcs-floor zcs-floor--ground">
+				<div class="zcs-cell zcs-cell--bathroom">
+					<p class="zcs-cell__name">{room('bathroom')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="bathroom" />
+				</div>
+				<div class="zcs-cell zcs-cell--corridor-narrow">
+					<p class="zcs-cell__name">{L.corridorNarrow}</p>
+				</div>
+				<div class="zcs-cell zcs-cell--homey">
+					<p class="zcs-cell__name">{room('homey_room')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="homey_room" />
+				</div>
+				<div class="zcs-cell zcs-cell--kitchen">
+					<span class="zcs-repeater" title={L.repeaters.repeater_kitchen}>
+						R1
+					</span>
+					<p class="zcs-cell__name">{room('kitchen')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="kitchen" />
+				</div>
+				<div class="zcs-cell zcs-cell--corridor-point">
+					<p class="zcs-cell__name">{room('corridor_stairs')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="corridor_stairs" />
+				</div>
+				<div class="zcs-cell zcs-cell--stairs">
+					<p class="zcs-cell__name">{L.stairsLabel}</p>
+				</div>
+				<div class="zcs-cell zcs-cell--open">
+					<p class="zcs-open__label">{L.openSpaceLabel}</p>
+					<div class="zcs-open__inner">
+						<div class="zcs-open__spot">
+							<p class="zcs-cell__name">{room('dining')}</p>
+							<ZigbeeTesterCaseStudyBadge lang={lang} id="dining" />
+						</div>
+						<div class="zcs-open__spot">
+							<p class="zcs-cell__name">{room('living')}</p>
+							<ZigbeeTesterCaseStudyBadge lang={lang} id="living" />
+						</div>
+					</div>
+				</div>
+			</div>
+		) : (
+			<div class="zcs-floor zcs-floor--upper">
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('office')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="office" />
+				</div>
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('bedroom1')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="bedroom1" />
+				</div>
+				<div class="zcs-cell zcs-cell--landing">
+					<span class="zcs-repeater" title={L.repeaters.repeater_landing}>
+						R2
+					</span>
+					<p class="zcs-cell__name">{room('landing')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="landing" />
+				</div>
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('toilet')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="toilet" />
+				</div>
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('bedroom2')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="bedroom2" />
+				</div>
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('bedroom3')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="bedroom3" />
+				</div>
+			</div>
+		)
+	}
+</section>
+
+<style>
+	.zcs-floor-wrap {
+		width: 100%;
+		margin: 0;
+		min-width: 0;
+	}
+	.zcs-floor-wrap__title {
+		font-size: 0.95rem;
+		font-weight: 600;
+		margin: 0 0 0.5rem;
+		text-align: left;
+	}
+	.zcs-floor {
+		width: 100%;
+		display: grid;
+		gap: 1px;
+		background: #94a3b8;
+		border: 1px solid #64748b;
+		font-size: clamp(0.75rem, 1.05vw, 0.95rem);
+		line-height: 1.3;
+	}
+	.zcs-floor--ground {
+		grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.55fr) minmax(0, 1.1fr);
+		grid-template-rows: minmax(4.75rem, auto) minmax(5.25rem, auto) minmax(5.5rem, auto);
+	}
+	.zcs-floor--upper {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		grid-template-rows: repeat(3, minmax(4.75rem, auto));
+	}
+	.zcs-cell {
+		position: relative;
+		padding: 0.5rem 0.55rem;
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		gap: 0.35rem;
+		min-height: 0;
+		background: #fff;
+	}
+	.zcs-cell--bathroom {
+		grid-area: 1 / 1;
+	}
+	.zcs-cell--corridor-narrow {
+		grid-area: 1 / 2;
+	}
+	.zcs-cell--homey {
+		grid-area: 1 / 3;
+	}
+	.zcs-cell--kitchen {
+		grid-area: 2 / 1;
+	}
+	.zcs-cell--corridor-point {
+		grid-area: 2 / 2;
+	}
+	.zcs-cell--stairs {
+		grid-area: 2 / 3 / 4 / 4;
+		justify-content: center;
+	}
+	.zcs-cell--open {
+		grid-area: 3 / 1 / 4 / 3;
+	}
+	.zcs-cell__name {
+		margin: 0;
+		font-weight: 600;
+		font-size: 1em;
+		color: #1e293b;
+	}
+	.zcs-open__label {
+		margin: 0;
+		font-size: 0.85em;
+		color: #64748b;
+		font-weight: 500;
+	}
+	.zcs-open__inner {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.5rem;
+		flex: 1;
+		align-items: stretch;
+	}
+	.zcs-open__spot {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		min-width: 0;
+	}
+	.zcs-repeater {
+		position: absolute;
+		top: 0.35rem;
+		right: 0.4rem;
+		font-size: 13px;
+		font-weight: 700;
+		color: #3730a3;
+		border: 1.5px solid #6d28d9;
+		background: #f5f3ff;
+		padding: 0.12rem 0.4rem;
+		border-radius: 4px;
+		line-height: 1.2;
+		z-index: 1;
+	}
+	.zcs-cell--kitchen .zcs-cell__name,
+	.zcs-cell--landing .zcs-cell__name {
+		padding-right: 2rem;
+	}
+	.zcs-cell__name {
+		hyphens: manual;
+		overflow-wrap: normal;
+		word-break: normal;
+	}
+
+	@media (max-width: 480px) {
+		.zcs-floor {
+			font-size: clamp(0.65rem, 2.5vw, 0.82rem);
+		}
+		.zcs-cell {
+			padding: 0.32rem 0.42rem;
+		}
+		.zcs-cell--open {
+			padding: 0.3rem 0.5rem 0.35rem;
+		}
+		.zcs-open__spot .zcs-cell__name {
+			font-size: 0.86em;
+			padding-right: 0.35rem;
+			padding-left: 0.05rem;
+		}
+		.zcs-floor--ground {
+			grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr) minmax(0, 1fr);
+			grid-template-rows: minmax(5rem, auto) minmax(5.75rem, auto) minmax(6.25rem, auto);
+		}
+		/* Couloir escalier : largeur des colonnes 2 + 3 (l’escalier ne commence qu’en rangée 3) */
+		.zcs-cell--corridor-point {
+			grid-area: 2 / 2 / 3 / 4;
+			z-index: 1;
+		}
+		.zcs-cell--stairs {
+			grid-area: 3 / 3 / 4 / 4;
+		}
+		.zcs-cell--corridor-narrow .zcs-cell__name {
+			white-space: nowrap;
+			font-size: 0.78em;
+			text-align: center;
+		}
+		.zcs-cell--corridor-point .zcs-cell__name {
+			font-size: 0.72em;
+			line-height: 1.2;
+		}
+		.zcs-open__inner {
+			gap: 0.35rem;
+		}
+	}
+</style>
