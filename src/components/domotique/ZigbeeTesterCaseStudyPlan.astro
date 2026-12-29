@@ -1,6 +1,6 @@
 ---
-import { pointsForFloor, repeatersForFloor, rssiColor } from '../../data/zigbeeTesterCaseStudy.mjs';
 import { caseStudyCopy } from '../../data/zigbeeTesterCaseStudyI18n.mjs';
+import ZigbeeTesterCaseStudyBadge from './ZigbeeTesterCaseStudyBadge.astro';
 
 interface Props {
 	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -10,141 +10,193 @@ interface Props {
 
 const { lang, floor, title } = Astro.props;
 const L = caseStudyCopy(lang);
-const points = pointsForFloor(floor);
-const repeaters = repeatersForFloor(floor);
-const uid = floor === 'ground' ? 'zcs-g' : 'zcs-u';
 
-const STAIRS_GROUND = { x: 54, y: 30, w: 20, h: 28 };
-
-function dotCx(plan: { x: number; y: number; w: number; h: number }) {
-	return plan.x + plan.w / 2;
-}
-
-function dotCy(plan: { x: number; y: number; w: number; h: number }) {
-	return plan.y + plan.h / 2;
+function room(id: string) {
+	return L.rooms[id as keyof typeof L.rooms] ?? id;
 }
 ---
 
-<figure class="zigbee-case-study__plan-cell">
-	<figcaption class="zigbee-case-study__plan-title">{title}</figcaption>
-	<svg
-		class="zigbee-case-study__svg"
-		xmlns="http://www.w3.org/2000/svg"
-		viewBox="0 0 100 96"
-		role="img"
-		aria-labelledby={`${uid}-t ${uid}-d`}
-	>
-		<title id={`${uid}-t`}>{title}</title>
-		<desc id={`${uid}-d`}>{L.planDesc}</desc>
-		<rect width="100" height="96" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
-		<text x="50" y="5" text-anchor="middle" font-size="3.2" fill="#64748b" font-family="system-ui,sans-serif">
-			{L.mitoyenLabel} ↑
-		</text>
-		{
-			floor === 'ground' ? (
-				<>
-					<rect
-						x={STAIRS_GROUND.x}
-						y={STAIRS_GROUND.y}
-						width={STAIRS_GROUND.w}
-						height={STAIRS_GROUND.h}
-						rx="1.5"
-						fill="#f1f5f9"
-						stroke="#94a3b8"
-						stroke-dasharray="2 1.5"
-					/>
-					<text
-						x={STAIRS_GROUND.x + STAIRS_GROUND.w / 2}
-						y={STAIRS_GROUND.y + STAIRS_GROUND.h / 2 + 1}
-						text-anchor="middle"
-						font-size="3"
-						fill="#64748b"
-						font-family="system-ui,sans-serif"
-					>
-						{L.stairsLabel}
-					</text>
-					<text x="22" y="58" font-size="2.8" fill="#94a3b8" font-family="system-ui,sans-serif">
-						{L.openSpaceLabel}
-					</text>
-				</>
-			) : null
-		}
-		{
-			points.map((pt) => {
-				const label = L.rooms[pt.id as keyof typeof L.rooms] ?? pt.id;
-				const short = label.length > 14 ? `${label.slice(0, 12)}…` : label;
-				const fill = rssiColor(pt.rssi);
-				const cx = dotCx(pt.plan);
-				const cy = dotCy(pt.plan);
-				const isOpen =
-					floor === 'ground' && (pt.id === 'kitchen' || pt.id === 'dining' || pt.id === 'living');
-				return (
-					<g>
-						<rect
-							x={pt.plan.x}
-							y={pt.plan.y}
-							width={pt.plan.w}
-							height={pt.plan.h}
-							rx="1.5"
-							fill="#fff"
-							stroke={isOpen ? '#cbd5e1' : '#94a3b8'}
-							stroke-width={isOpen ? 1 : 1.2}
-							stroke-dasharray={isOpen ? '2 2' : undefined}
-						/>
-						<text
-							x={cx}
-							y={pt.plan.y + 4}
-							text-anchor="middle"
-							font-size="2.6"
-							font-weight="600"
-							fill="#334155"
-							font-family="system-ui,sans-serif"
-						>
-							{short}
-						</text>
-						<circle cx={cx} cy={cy + 2} r="3.2" fill={fill} stroke="#fff" stroke-width="0.8" />
-						<text
-							x={cx}
-							y={cy + 3.1}
-							text-anchor="middle"
-							font-size="2.4"
-							font-weight="700"
-							fill="#fff"
-							font-family="system-ui,sans-serif"
-						>
-							{pt.rssi}
-						</text>
-					</g>
-				);
-			})
-		}
-		{
-			repeaters.map((rep, i) => (
-				<g>
-					<rect
-						x={rep.cx - 4}
-						y={rep.cy - 4}
-						width="8"
-						height="8"
-						rx="1"
-						fill="#eef2ff"
-						stroke="#4f46e5"
-						stroke-width="0.9"
-						stroke-dasharray="1.5 1"
-					/>
-					<text
-						x={rep.cx}
-						y={rep.cy + 1.2}
-						text-anchor="middle"
-						font-size="3.2"
-						font-weight="700"
-						fill="#4338ca"
-						font-family="system-ui,sans-serif"
-					>
-						{i + 1}
-					</text>
-				</g>
-			))
-		}
-	</svg>
-</figure>
+<section class="zcs-floor-wrap" aria-labelledby={`zcs-floor-${floor}`}>
+	<h4 class="zcs-floor-wrap__title" id={`zcs-floor-${floor}`}>
+		{title}
+	</h4>
+	{
+		floor === 'ground' ? (
+			<div class="zcs-floor zcs-floor--ground">
+				<div class="zcs-cell zcs-cell--bathroom">
+					<p class="zcs-cell__name">{room('bathroom')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="bathroom" />
+				</div>
+				<div class="zcs-cell zcs-cell--corridor-narrow">
+					<p class="zcs-cell__name">{L.corridorNarrow}</p>
+				</div>
+				<div class="zcs-cell zcs-cell--homey">
+					<p class="zcs-cell__name">{room('homey_room')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="homey_room" />
+				</div>
+				<div class="zcs-cell zcs-cell--kitchen">
+					<span class="zcs-repeater" title={L.repeaters.repeater_kitchen}>
+						R1
+					</span>
+					<p class="zcs-cell__name">{room('kitchen')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="kitchen" />
+				</div>
+				<div class="zcs-cell zcs-cell--corridor-point">
+					<p class="zcs-cell__name">{room('corridor_stairs')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="corridor_stairs" />
+				</div>
+				<div class="zcs-cell zcs-cell--stairs">
+					<p class="zcs-cell__name">{L.stairsLabel}</p>
+				</div>
+				<div class="zcs-cell zcs-cell--open">
+					<p class="zcs-open__label">{L.openSpaceLabel}</p>
+					<div class="zcs-open__inner">
+						<div class="zcs-open__spot">
+							<p class="zcs-cell__name">{room('dining')}</p>
+							<ZigbeeTesterCaseStudyBadge lang={lang} id="dining" />
+						</div>
+						<div class="zcs-open__spot">
+							<p class="zcs-cell__name">{room('living')}</p>
+							<ZigbeeTesterCaseStudyBadge lang={lang} id="living" />
+						</div>
+					</div>
+				</div>
+			</div>
+		) : (
+			<div class="zcs-floor zcs-floor--upper">
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('office')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="office" />
+				</div>
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('bedroom1')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="bedroom1" />
+				</div>
+				<div class="zcs-cell zcs-cell--landing">
+					<span class="zcs-repeater" title={L.repeaters.repeater_landing}>
+						R2
+					</span>
+					<p class="zcs-cell__name">{room('landing')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="landing" />
+				</div>
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('toilet')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="toilet" />
+				</div>
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('bedroom2')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="bedroom2" />
+				</div>
+				<div class="zcs-cell">
+					<p class="zcs-cell__name">{room('bedroom3')}</p>
+					<ZigbeeTesterCaseStudyBadge lang={lang} id="bedroom3" />
+				</div>
+			</div>
+		)
+	}
+</section>
+
+<style>
+	.zcs-floor-wrap {
+		width: 100%;
+		margin: 0 0 1.25rem;
+	}
+	.zcs-floor-wrap__title {
+		font-size: 0.95rem;
+		font-weight: 600;
+		margin: 0 0 0.5rem;
+		text-align: left;
+	}
+	.zcs-floor {
+		width: 100%;
+		display: grid;
+		gap: 1px;
+		background: #94a3b8;
+		border: 1px solid #64748b;
+		font-size: clamp(0.75rem, 1.05vw, 0.95rem);
+		line-height: 1.3;
+	}
+	.zcs-floor--ground {
+		grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.55fr) minmax(0, 1.1fr);
+		grid-template-rows: minmax(4.75rem, auto) minmax(5.25rem, auto) minmax(5.5rem, auto);
+	}
+	.zcs-floor--upper {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		grid-template-rows: repeat(3, minmax(4.75rem, auto));
+	}
+	.zcs-cell {
+		position: relative;
+		padding: 0.5rem 0.55rem;
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		gap: 0.35rem;
+		min-height: 0;
+		background: #fff;
+	}
+	.zcs-cell--bathroom {
+		grid-area: 1 / 1;
+	}
+	.zcs-cell--corridor-narrow {
+		grid-area: 1 / 2;
+	}
+	.zcs-cell--homey {
+		grid-area: 1 / 3;
+	}
+	.zcs-cell--kitchen {
+		grid-area: 2 / 1;
+	}
+	.zcs-cell--corridor-point {
+		grid-area: 2 / 2;
+	}
+	.zcs-cell--stairs {
+		grid-area: 2 / 3 / 4 / 4;
+		justify-content: center;
+	}
+	.zcs-cell--open {
+		grid-area: 3 / 1 / 4 / 3;
+	}
+	.zcs-cell__name {
+		margin: 0;
+		font-weight: 600;
+		font-size: 1em;
+		color: #1e293b;
+	}
+	.zcs-open__label {
+		margin: 0;
+		font-size: 0.85em;
+		color: #64748b;
+		font-weight: 500;
+	}
+	.zcs-open__inner {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.5rem;
+		flex: 1;
+		align-items: stretch;
+	}
+	.zcs-open__spot {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		min-width: 0;
+	}
+	.zcs-repeater {
+		position: absolute;
+		top: 0.35rem;
+		right: 0.4rem;
+		font-size: 0.78em;
+		font-weight: 700;
+		color: #3730a3;
+		border: 1.5px dashed #4f46e5;
+		background: #eef2ff;
+		padding: 0.1rem 0.35rem;
+		border-radius: 4px;
+		line-height: 1.2;
+		z-index: 1;
+	}
+	.zcs-cell--kitchen .zcs-cell__name,
+	.zcs-cell--landing .zcs-cell__name {
+		padding-right: 2rem;
+	}
+</style>
