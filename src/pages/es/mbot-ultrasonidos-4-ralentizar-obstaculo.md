@@ -78,11 +78,6 @@ Progresión **suave** — velocidad a partir de la distancia.
 | **Entre 15 y 50 cm** | Ralentizado progresivo |
 | **≤ 15 cm** | Parada |
 
-<figure class="article-figure">
-  <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock frente a un obstáculo plano; el sensor de ultrasonidos mide la distancia en centímetros." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Prueba con obstáculo plano: apuntar el sensor de frente. Foto: Emmanuel Sauvage, Robot Éducatif — octubre de 2026.</figcaption>
-</figure>
-
 ---
 
 ## 2) Construir la lógica
@@ -92,11 +87,6 @@ Variables: `distancia_cm`, `velocidad` (0–100).
 ### 2.1 Actualizar la distancia
 
 Como en <a href="/es/actividad-mbot-medir-distancias/">medir distancias</a>: sensor en bucle **para siempre**, breve espera.
-
-<figure class="article-figure">
-  <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="Captura mBlock: bucle que lee el sensor ultrasónico del mBot en una variable de distancia." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>mBlock: guardar la distancia en una variable. Captura: Emmanuel Sauvage, Robot Éducatif — octubre de 2026. Los nombres de bloques dependen del idioma de mBlock.</figcaption>
-</figure>
 
 ### 2.2 Velocidad al acercarse
 
@@ -127,12 +117,17 @@ al iniciar
       esperar 0,1 s
     si no
       si distancia_cm >= 50 → velocidad 80
-      si no → fórmula o escalones
+      si no → velocidad = 30 + (distancia_cm - 15) * (80 - 30) / 35
 
       avanzar (izquierda = velocidad, derecha = velocidad)
       pitido corto
       esperar 0,5 s
 ```
+
+<figure class="article-figure">
+  <img src="/images/blog/tutoriels-mblock/ultrason4-ralentir-arreter-es.webp" alt="Programa mBlock: parada hasta 15 cm, velocidad 80 desde 50 cm y velocidad calculada entre 30 y 80 en medio" width="617" height="719" loading="lazy" decoding="async" />
+  <figcaption>«no (distance_cm > 15)» equivale a «<= 15» y «no (distance_cm < 50)» a «>= 50». Aquí las variables se llaman distance_cm y vitesse, y la nota grave sustituye la espera en parada.</figcaption>
+</figure>
 
 ### 3.1 Sonidos
 

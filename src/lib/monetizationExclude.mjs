@@ -1,5 +1,6 @@
 import { normalizePath } from './gscIntentPages.mjs';
 import { NVME_PI5_ARTICLE_PATHS } from './nvmePi5ArticlePaths.mjs';
+import { MBOT2_SERIES_PATHS } from '../data/mbot2Series.mjs';
 
 /** Pages institutionnelles / baisses de prix — pas d’injection automatique de cartes affiliées (manifeste re-audit bb38646b). */
 const EXCLUDED = new Set([
@@ -45,6 +46,8 @@ const EXCLUDED = new Set([
 	'/uk/price-drops/',
 	'/uk/price-drops/how-we-measure/',
 	...NVME_PI5_ARTICLE_PATHS,
+	// Série mBot2 : carte produit dédiée dans Mbot2Series.
+	...MBOT2_SERIES_PATHS,
 ]);
 
 export function isMonetizationExcluded(pathname) {

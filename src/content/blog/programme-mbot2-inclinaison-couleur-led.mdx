@@ -1,0 +1,54 @@
+---
+title: "Gyroscope mBot2 : une couleur selon l'inclinaison"
+description: "Exploitez le gyroscope du mBot2 dans mBlock : les LED changent de couleur quand vous inclinez la CyberPi. Conditions imbriquées, fichier et code Python."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+On parle souvent du gyroscope du mBot2 pour désigner le capteur de mouvement de la CyberPi. Ce programme utilise ses blocs d'inclinaison, sans lire d'angle. Tenez le robot en main.
+
+<Mbot2Series part="answer" text="Incliner la CyberPi vers l'avant allume les LED en bleu, vers l'arrière en jaune, à gauche en vert et à droite en rouge. Sinon, elles restent éteintes." />
+
+## La notion apprise
+
+Des conditions imbriquées forment une cascade. Dès qu'une condition est vraie, les suivantes sont ignorées. L'ordre fixe donc la priorité.
+
+## Construire le programme
+
+Suivez d'abord [la préparation de la série](/programmes-mbot2-mblock/).
+
+1. Placez `pour toujours` sous `lorsque CyberPi démarre`.
+2. Ajoutez un `si … alors` avec branche `sinon`, la condition `[incliné vers l'avant] ?` et `mettre la LED [tous] en [bleu]`.
+3. Dans `sinon`, imbriquez un nouveau bloc du même type avec `[incliné vers l'arrière] ?` et le jaune.
+4. Continuez de la même façon avec `[incliné à gauche] ?` en vert, puis `[incliné à droite] ?` en rouge.
+5. Dans le dernier `sinon`, mettez `éteindre la LED [tous]`.
+6. Sous la première condition, ajoutez `attendre [0.1] secs`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock traduit la cascade par des `if` décalés sous chaque `else`. En écrivant à la main, on utiliserait plutôt `elif`.
+
+## Réglages et erreurs
+
+- Si le robot penche en diagonale, seule la première condition vraie compte. L'avant l'emporte sur les côtés.
+- Les directions sont définies par rapport à la CyberPi. Repérez-les en inclinant doucement la carte dans chaque sens.
+- Une attente placée dans une branche ne ralentit que cette branche. Gardez-la sous toute la cascade.
+
+## Variantes
+
+- Échangez l'ordre des conditions pour donner la priorité aux côtés.
+- Associez un son bref à l'une des inclinaisons.
+
+<Mbot2Series part="end" />

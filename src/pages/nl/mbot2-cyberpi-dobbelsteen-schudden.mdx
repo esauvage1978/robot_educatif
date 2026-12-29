@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "CyberPi-dobbelsteen: schud de mBot2 om te gooien"
+description: "Maak een elektronische dobbelsteen met de CyberPi van de mBot2: schudden geeft een getal van 1 tot 6. Variabelen, toeval en wachten in mBlock."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+De CyberPi wordt een dobbelsteen met zes kanten. Eerst staat er 1-6, daarna de uitkomst van elke worp. Houd de robot stevig vast en schud voorzichtig.
+
+<Mbot2Series part="answer" text="Als je de CyberPi schudt, kiest het programma een getal van 1 tot 6, bewaart het in de variabele n en toont het. De leds branden één seconde groen." />
+
+## Wat je leert
+
+Een variabele is een vakje met een naam waarin een waarde bewaard blijft. Het wachtblok houdt het script tegen zolang de voorwaarde onwaar is.
+
+## Het programma bouwen
+
+Open het meegeleverde bestand zoals beschreven in [de voorbereiding van mBlock](/nl/mbot2-programmas-mblock/). In de Nederlandse interface toont het schudblok `kanteling gedetecteerd?` zonder keuzelijst, terwijl het in dit bestand op schudden staat ingesteld.
+
+1. In de categorie `Variabelen` staat de variabele n.
+2. Onder `wanneer CyberPi opstart` komen `wis scherm` en `print [1-6]`, gevolgd door `herhaal`.
+3. In de lus wacht `wacht tot` op de voorwaarde `kanteling gedetecteerd?`.
+4. Daarna vult `maak [n]` de variabele met `willekeurig getal tussen [1] en [6]`.
+5. Dan volgen `wis scherm`, `print [n]` met het variabeleblok en `LED [alle] toon [groen] voor [1] seconden`.
+6. Een tweede `wacht tot` met `niet` rond dezelfde voorwaarde sluit af.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+Wachten wordt een lege lus die draait tot aan de voorwaarde is voldaan. De dubbele `not not` maakt mBlock precies zo: het programma wacht zolang het schudden duurt.
+
+## Instellingen en fouten
+
+- Het scherm toont de letter n: je hebt n getypt in plaats van het variabeleblok erin te slepen.
+- Het laatste blok voorkomt dat dezelfde schudbeweging meteen een nieuwe worp start. Zonder dat blok kunnen er meerdere getallen voorbijflitsen.
+
+## Varianten
+
+- Vervang 6 door 2 voor kop of munt.
+- Voeg vlak na de uitkomst een kort geluid toe.
+
+<Mbot2Series part="end" />

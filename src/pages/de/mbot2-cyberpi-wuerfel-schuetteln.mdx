@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/DePost.astro
+title: "CyberPi-Würfel: den mBot2 schütteln und würfeln"
+description: "Baue mit der CyberPi des mBot2 einen elektronischen Würfel, der beim Schütteln 1 bis 6 zeigt. Variablen, Zufall und Warten auf eine Bedingung in mBlock."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Die CyberPi wird zum sechsseitigen Würfel. Zuerst steht 1-6 auf dem Bildschirm, danach das Ergebnis jedes Wurfs. Halte den Roboter gut fest und schüttle behutsam.
+
+<Mbot2Series part="answer" text="Schüttelst du die CyberPi, zieht das Programm eine Zahl von 1 bis 6, legt sie in der Variablen n ab und zeigt sie an. Die LEDs leuchten eine Sekunde grün." />
+
+## Was du lernst
+
+Eine Variable ist ein benannter Speicherplatz für einen Wert. Der Warteblock hält das Skript an, solange seine Bedingung falsch ist.
+
+## Das Programm bauen
+
+Öffne ein CyberPi-Projekt wie in [der mBlock-Vorbereitung](/de/mbot2-programme-mblock/).
+
+1. Lege in der Kategorie `Variablen` eine Variable namens n an.
+2. Unter `wenn CyberPi gestartet wird` kommen `Bildschirminhalt löschen`, `schreibe [1-6]` und `wiederhole fortlaufend`.
+3. In die Schleife setzt du `warte bis` mit der Bedingung `[geschüttelt] erkannt?`.
+4. Ergänze `setze [n] auf` und ziehe `zufällige Zahl zwischen [1] und [6]` hinein.
+5. Danach folgen `Bildschirminhalt löschen`, `schreibe [n]` mit dem Variablenblock und `LED [alle] zeigt [Grün] für [1] Sekunden an`.
+6. Zum Schluss ein zweites `warte bis` mit `nicht` um dieselbe Schüttelbedingung.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+Das Warten wird zu einer leeren Schleife, die läuft, bis die Bedingung erfüllt ist. Das doppelte `not not` erzeugt mBlock genau so: Das Programm wartet, solange geschüttelt wird.
+
+## Einstellungen und Fehler
+
+- Der Bildschirm zeigt den Buchstaben n: Du hast n eingetippt statt den Variablenblock hineinzuziehen.
+- Der letzte Block verhindert, dass ein Schütteln sofort den nächsten Wurf auslöst. Ohne ihn können mehrere Zahlen durchlaufen.
+
+## Varianten
+
+- Ersetze 6 durch 2 für Kopf oder Zahl.
+- Füge direkt nach der Anzeige einen kurzen Ton ein.
+
+<Mbot2Series part="end" />

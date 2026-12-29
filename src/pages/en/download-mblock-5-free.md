@@ -94,10 +94,6 @@ At the end of the mBlock 5 installation, a small window titled **Driver Setup (C
 - The **CH340** is a common USB-serial chip on the **mBot mCore board**; this driver is essential so Windows or macOS recognises the robot or an **Arduino UNO / Nano** on a serial port (`COM3`, `COM4`, etc.).
 - **No mandatory registration**: when mBlock 5 opens, you do not need to create an account to program, save `.mblock` files to your hard drive, or upload to the robot.
 
-![Screenshot: mBlock 5 installation finished on Windows](/images/blog/installer-mblock/ecran-10-termine.png)
-
-*Screenshot: end of the mBlock 5 desktop installation on Windows. Credit: Emmanuel Sauvage, Robot Éducatif — October 2026.*
-
 <h2 id="macos">4. Installation on Mac (macOS), Linux and Chromebook</h2>
 
 - **On Mac**: open the downloaded `.dmg` or `.pkg` file, drag the **mBlock** icon into the **Applications** folder. On first launch, if macOS blocks opening, go to **System Settings → Privacy & Security → Open Anyway**.

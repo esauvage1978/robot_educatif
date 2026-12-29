@@ -75,7 +75,7 @@ Passo pratico: carica un programma che mostra una sola parola (es. «HELLO») a 
 
 E la cattura del programma corrispondente (attività 2.1):
 
-![Immagine della prima attività di visualizzazione testo](/capture/activite-mbot-faire-defiler-un-texte/2.1/premiere-activite-affichage-texte.png)
+![Programma mBlock: all’avvio del mBot, mostra il testo hello sulla matrice LED della porta 1](/capture/activite-mbot-faire-defiler-un-texte/2.1/premiere-activite-affichage-texte.png)
 
 Programma mBlock: [`afficher_1_mot.mblock`](/capture/activite-mbot-faire-defiler-un-texte/2.1/afficher_1_mot.mblock) («mostra una parola»).
 
@@ -119,13 +119,9 @@ Dopo il <strong>caricamento</strong>, spesso costati che <strong>solo le prime l
 
 - Spingendo <strong>`X`</strong> (ad es. verso <strong>10</strong> o <strong>15</strong>), puoi <strong>nascondere</strong> l'inizio della parola o farla <strong>entrare</strong> da destra.
 
-Ecco la stessa parola, ma con uno scostamento `X` diverso (esempio `X = 10`):
-
-![Foto: un solo carattere quando X vale 10](/capture/activite-mbot-faire-defiler-un-texte/2.2/photo_affichage_h.jpeg)
-
 Cattura del programma (attività 2.2):
 
-![Immagine dell'attività di visualizzazione quando X vale 10](/capture/activite-mbot-faire-defiler-un-texte/2.2/activite-affichage-texte-x-vaut-10.png)
+![Programma mBlock: mostra hello sulla matrice LED a x = 10 e y = 0](/capture/activite-mbot-faire-defiler-un-texte/2.2/activite-affichage-texte-x-vaut-10.png)
 
 Programma mBlock: [`afficher_1_mot_x_vaut_10.mblock`](/capture/activite-mbot-faire-defiler-un-texte/2.2/afficher_1_mot_x_vaut_10.mblock) («mostra una parola, X = 10»).
 
@@ -284,7 +280,7 @@ testo = "Il mio nuovo messaggio";
 
 mentre `testo` è dichiarato in `float`, il caricamento può fallire (cattura sotto):
 
-![Errore di caricamento: variabile float usata come testo](/capture/activite-mbot-faire-defiler-un-texte/5.2/erreur_televersement.png)
+![Errore di caricamento: variabile float usata come testo](/images/blog/tutoriels-mblock/texte-defilant-erreur-compilation.webp)
 
 Esempio di codice che provoca l'errore. I nomi delle variabili vengono dal progetto mBlock delle catture (`testo`, `longueur_texte` = lunghezza del testo, `taille_ecran` = larghezza schermo, `nombre_de_repetition` = numero di ripetizioni); puoi chiamare le tue come preferisci.
 
@@ -350,6 +346,14 @@ La correzione consiste nel dichiarare `testo` come <strong>stringa</strong>.
 2. <strong>Copiare</strong> il codice.
 3. Andare nella scheda <strong>Arduino C</strong> (questa è fatta per essere modificata).
 4. <strong>Incollare</strong> il codice poi sostituire la dichiarazione di `testo`.
+
+![Anteprima del codice Arduino C in mBlock, dove texte è dichiarato come float](/images/blog/tutoriels-mblock/texte-defilant-apercu-arduino-it.webp)
+
+*L’anteprima in sola lettura, con la riga float texte = 0. In questo progetto la variabile testo si chiama texte.*
+
+![Codice Arduino C incollato nell’editor di mBlock, con texte dichiarato come const char*](/images/blog/tutoriels-mblock/texte-defilant-code-corrige-it.webp)
+
+*Il codice corretto nella scheda Arduino C modificabile.*
 
 Versione corretta:
 

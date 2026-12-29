@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "Make the mBot2 Drive a Square with a Repeat Loop"
+description: "Have the mBot2 drive a 20 cm square using a repeat-4 loop in mBlock. Starts with button A, with tips on tuning turns, the file and the Python code."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+The square is the classic exercise for learning to drive the mBot2. Starting on button A gives you time to set the robot on the floor.
+
+<Mbot2Series part="answer" text="Pressing button A starts the route: four times in a row the mBot2 drives 20 cm forward and turns 90° right." />
+
+## What you learn
+
+A counted loop saves you from copying the same blocks four times. To enlarge the square you change a single value.
+
+## Build the program
+
+Connect the robot following [the setup](/en/mbot2-programs-mblock/) and add the motor extension.
+
+<Mbot2Series part="extension" />
+
+1. Begin with `when button [A] pressed`.
+2. Attach `repeat [4]`.
+3. Inside it, place `[moves forward] [20] [cm] until done`.
+4. Just below, still inside the loop, add `[turns right] [90] ° until done`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`for count in range(4):` repeats the two indented lines four times. Distance is in centimeters and the angle in degrees.
+
+## Settings and mistakes
+
+- The robot drives 80 cm and then spins in place: the turn was left outside the loop.
+- If the square does not close, try a smooth, clear floor. You can then adjust the angle by a degree or two.
+- Do not press A again during the run.
+
+## Variations
+
+- For a triangle, repeat 3 times with a 120° turn.
+- For a hexagon, repeat 6 times with a 60° turn. In both cases the angle is 360 divided by the number of sides.
+
+<Mbot2Series part="end" />

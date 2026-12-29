@@ -1,0 +1,53 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "Quad RGB-sensor mBot2: de lijn uitlezen"
+description: "Lees de Quad RGB-sensor van de mBot2 uit in mBlock: lijnstatus van 0 tot 15 op het scherm en groene leds als beide middelste sensoren de lijn zien."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Voordat je een lijnvolger programmeert, is het handig te bekijken wat de Quad RGB-sensor van de mBot2 ziet. De robot rijdt niet. Je schuift hem met de hand over een donkere lijn op een lichte ondergrond.
+
+<Mbot2Series part="answer" text="Het scherm toont de lijnstatus van de Quad RGB-sensor, een getal van 0 tot 15. De leds zijn groen als L1 en R1 allebei de lijn zien, anders rood." />
+
+## Wat je leert
+
+De en-operator is alleen waar als beide voorwaarden waar zijn. Het getal vat de vier meetsensoren samen: elk kent twee toestanden, samen 16 combinaties.
+
+## Het programma bouwen
+
+Bereid het project voor volgens [de aanwijzingen van de reeks](/nl/mbot2-programmas-mblock/) en voeg de sensorextensie toe.
+
+<Mbot2Series part="extension" />
+
+1. Open onder `wanneer CyberPi opstart` de lus `herhaal` met `wis scherm`.
+2. Voeg `print` toe met `quad rgb sensor [1] [lijn] status (0~15)`.
+3. Plaats `als … dan` met `anders` en zet `en` in de voorwaarde.
+4. Zet links `quad rgb sensor [1] probe [(3) L1] detecteert [lijn] ?` en rechts hetzelfde blok op (2) R1.
+5. Zet `LED [alle] toont [groen]` in de eerste tak en hetzelfde in rood bij `anders`.
+6. Sluit de lus af met `wacht [0.5] sec`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`get_line_sta("all", 1)` leest de totale status. `is_line("L1",1)` geeft waar of onwaar voor één meetsensor.
+
+## Instellingen en fouten
+
+- Makeblock raadt aan eerst te kalibreren. Zet de sensoren op de achtergrond, druk twee keer op de knop van de sensor en beweeg heen en weer over lijn en achtergrond tot het knipperen stopt. Langzaam knipperen betekent dat het mislukt is.
+- De opgegeven detectieafstand is 5 tot 15 mm.
+- Noteer de getallen links, midden en rechts van de lijn. Die komen van pas bij een latere lijnvolger.
+
+## Varianten
+
+- Vervang `en` door de of-operator, zodat één sensor op de lijn genoeg is voor groen.
+- Probeer de buitenste sensoren L2 en R2.
+
+<Mbot2Series part="end" />

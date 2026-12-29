@@ -1,0 +1,52 @@
+---
+/**
+ * Figure d'article avec légende. L'agrandissement plein écran est assuré par RELightbox
+ * (public/rxm/rxm-zoom-v1.js), qui marque les images d'au moins 300 px de large.
+ * La hauteur n'est pas plafonnée, pour garder les captures lisibles.
+ */
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	src: string;
+	alt: string;
+	width: number;
+	height: number;
+	caption?: string;
+	/** Largeur d'affichage maximale en pixels (par défaut la largeur de l'image). */
+	maxWidth?: number;
+}
+
+const { src, alt, width, height, caption, maxWidth = width } = Astro.props;
+---
+
+<figure class="article-figure zoomable" style={`--article-figure-max: ${maxWidth}px`}>
+	<img src={withBase(src)} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+	{caption && <figcaption>{caption}</figcaption>}
+</figure>
+
+<style is:global>
+	.article-figure {
+		margin: 1.5rem 0;
+	}
+	.article-figure,
+	.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figure.article-figure {
+		max-width: min(760px, var(--article-figure-max)) !important;
+	}
+	.article-figure img,
+	.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .article-figure img {
+		display: block;
+		width: auto;
+		max-width: min(100%, var(--article-figure-max));
+		box-sizing: border-box;
+		height: auto;
+		max-height: none;
+		border: 1px solid #e2e8f0;
+		border-radius: 12px;
+		background: #fff;
+	}
+	.article-figure figcaption {
+		margin-top: 0.45rem;
+		font-size: 0.9rem;
+		text-align: center;
+	}
+</style>

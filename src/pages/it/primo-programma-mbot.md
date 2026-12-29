@@ -21,7 +21,7 @@ Alcuni link sono link di affiliazione <strong>Amazon.it</strong>: in caso di acq
 <h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
 <p>Apri mBlock 5 (software a blocchi Makeblock, vicino a Scratch), aggiungi il dispositivo mBot, costruisci: Quando il mBot si avvia → aspetta fino a (pulsante scheda premuto) → suona una nota. Salva, collega via USB, carica. All'avvio, una pressione sul pulsante fa suonare la nota. Aiuto connessione: [primi passi mBlock](/it/primi-passi-mblock-5/).</p>
 </div>
-<figure class="gt-answer__media"><img src="/capture/premier_programme/04-jouer-note-c4.png" alt="primo programma mbot" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/capture/premier_programme/04-jouer-note-c4.png" alt="Primo programma mBot in mBlock: attesa del pulsante e nota C4" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 > <strong>Risposta diretta (ottobre 2026)</strong>: Apri <strong>mBlock 5</strong> (software a blocchi Makeblock, vicino a <strong>Scratch</strong>), aggiungi il dispositivo <strong>mBot</strong>, costruisci: <strong>Quando il mBot si avvia</strong> → <strong>aspetta fino a</strong> (pulsante scheda premuto) → <strong>suona una nota</strong>. Salva, collega via <strong>USB</strong>, <strong>carica</strong>. All'avvio, una pressione sul pulsante fa suonare la nota. Aiuto connessione: [primi passi mBlock](/it/primi-passi-mblock-5/).
@@ -111,7 +111,7 @@ Salva spesso: <strong>File → Salva sul computer</strong>, cartella e nome (<st
 </figure>
 
 <figure class="article-figure">
-  <img src="/capture/premier_programme/06-save-destination.png" alt="Finestra nome file e cartella per .mblock." width="960" height="540" loading="lazy" decoding="async" />
+  <img src="/capture/premier_programme/06-save-destination.png" alt="Campo del nome del progetto premier_programme accanto al pulsante di salvataggio." width="960" height="540" loading="lazy" decoding="async" />
   <figcaption>Conserva una copia prima di ogni caricamento. Screenshot mBlock 5: Emmanuel Sauvage, Robotica educativa, ottobre 2026.</figcaption>
 </figure>
 
@@ -122,8 +122,8 @@ I salvataggi successivi sono più rapidi con l'<strong>icona disco</strong> nell
 Collega il robot in <strong>USB</strong> (cavo in dotazione) o prepara l'<strong>accoppiamento Bluetooth</strong>. Accendi il mBot. In mBlock clicca <strong>Connetti</strong>: compare l'elenco dispositivi.
 
 <figure class="article-figure">
-  <img src="/capture/premier_programme/07-connexion-dialogue.png" alt="Finestra Connetti mBlock con elenco dispositivi." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Lista vuota: controlla cavo USB e driver (vedi sotto). Screenshot mBlock 5: Emmanuel Sauvage, Robotica educativa, ottobre 2026.</figcaption>
+  <img src="/capture/premier_programme/07-connexion-dialogue.png" alt="Pulsante di connessione di mBlock." width="960" height="540" loading="lazy" decoding="async" />
+  <figcaption>Clicca qui per aprire la finestra di connessione. Screenshot mBlock 5: Emmanuel Sauvage, Robotica educativa, ottobre 2026.</figcaption>
 </figure>
 
 Il chip <strong>CH340</strong> (a volte <strong>CP2102</strong>) è un convertitore <strong>USB-seriale</strong>: collega PC e <strong>mCore</strong>. Senza <strong>driver</strong> installato su Windows, macOS o Linux, <strong>Connetti</strong> resta vuoto. Installalo con la nostra [guida installazione mBlock 5](/it/installare-mblock-5-windows/) o dal sito del produttore del chip (nome nel gestore dispositivi). Usa un cavo <strong>dati</strong>, non solo ricarica.
@@ -135,16 +135,6 @@ Scegli <strong>USB</strong> o <strong>Bluetooth</strong> (etichette variabili).
   <figcaption>Primo caricamento: preferisci USB. Screenshot mBlock 5: Emmanuel Sauvage, Robotica educativa, ottobre 2026.</figcaption>
 </figure>
 
-<figure class="article-figure">
-  <img src="/capture/premier_programme/09-bluetooth-connecte.png" alt="Bluetooth connesso." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Bluetooth: comodo per la modalità Live. Screenshot mBlock 5: Emmanuel Sauvage, Robotica educativa, ottobre 2026.</figcaption>
-</figure>
-
-<figure class="article-figure">
-  <img src="/capture/premier_programme/10-usb-connecte.png" alt="USB connesso." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>USB: consigliato per caricamento e firmware. Screenshot mBlock 5: Emmanuel Sauvage, Robotica educativa, ottobre 2026.</figcaption>
-</figure>
-
 <strong>Bluetooth</strong> per test <strong>Live</strong>; <strong>USB</strong> per <strong>firmware</strong> e <strong>caricamento</strong> affidabile. Vedi [problemi Bluetooth mBlock](/it/mblock-bluetooth-problemi/).
 
 ## Firmware
@@ -152,7 +142,7 @@ Scegli <strong>USB</strong> o <strong>Bluetooth</strong> (etichette variabili).
 Aggiornamento <strong>solo in USB</strong>, batterie cariche. <strong>Non scollegare</strong> durante l'operazione.
 
 <figure class="article-figure">
-  <img src="/capture/premier_programme/11-firmware-a-jour.png" alt="mBlock: firmware aggiornato." width="960" height="540" loading="lazy" decoding="async" />
+  <img src="/images/blog/tutoriels-mblock/premier-programme-mise-a-jour-firmware.webp" alt="Finestra di aggiornamento del firmware del mBot in mBlock." width="576" height="367" loading="lazy" decoding="async" />
   <figcaption>Non spegnere durante l'aggiornamento firmware. Screenshot mBlock 5: Emmanuel Sauvage, Robotica educativa, ottobre 2026.</figcaption>
 </figure>
 
@@ -163,11 +153,6 @@ Clic sui blocchi nell'area script (o bandiera verde) per <strong>verificare</str
 ## Caricare il programma nel mBot
 
 <strong>Carica</strong> / <strong>Scarica sul dispositivo</strong>, poi lo script gira <strong>senza</strong> computer.
-
-<figure class="article-figure">
-  <img src="/capture/premier_programme/12-televersement.png" alt="mBlock durante il caricamento." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Attendi la fine del trasferimento prima di spegnere. Screenshot mBlock 5: Emmanuel Sauvage, Robotica educativa, ottobre 2026.</figcaption>
-</figure>
 
 Se il <strong>caricamento fallisce</strong>, mBlock mostra un errore (connessione persa, dispositivo non trovato): mantieni il robot <strong>alimentato</strong>, <strong>ricollega in USB</strong>, seleziona <strong>mBot (mCore)</strong>, controlla il programma <strong>blocco per blocco</strong>: tutto annidato sotto <strong>Quando il mBot si avvia</strong>. Salva, ritesta in <strong>Live</strong>, <strong>Carica</strong> di nuovo. Se il Bluetooth fallisce, passa all'USB e leggi [Bluetooth mBlock](/it/mblock-bluetooth-problemi/).
 

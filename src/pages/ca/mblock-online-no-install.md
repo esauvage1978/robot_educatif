@@ -90,6 +90,10 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 
 Use **File → Save to your computer** (`.mblock`). Store copies on USB or Google Drive — school accounts sometimes wipe browser storage on logout. For a classroom hub, see [Install mBot blocks](/en/install-mbot-blocks/) and [First mBot program](/en/first-mbot-program/) (EN tutorials).
 
+![mBlock online File menu open, with the commands to open from and save to your computer](/images/blog/tutoriels-mblock/mblock-en-ligne-menu-fichier-en.webp)
+
+*The File menu lets you save and reopen a project without an account.*
+
 ## Connect an mBot from Canada
 
 Typical path: open [ide.mblock.cc](https://ide.mblock.cc/), pick your board, plug in USB, allow the browser to access the serial device once. If the port is missing, try another cable (data, not charge-only) and a rear USB port on a desktop.

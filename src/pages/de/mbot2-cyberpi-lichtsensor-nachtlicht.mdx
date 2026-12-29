@@ -1,0 +1,48 @@
+---
+layout: ../../layouts/DePost.astro
+title: "CyberPi-Lichtsensor: ein Nachtlicht mit dem mBot2"
+description: "Baue ein Nachtlicht mit dem Lichtsensor der CyberPi: Unter dem Schwellwert 20 gehen die LEDs des mBot2 an. Mit Tipps zum Einstellen, Datei und Python."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Der Lichtsensor der CyberPi steuert ein kleines Nachtlicht. Der Messwert bleibt sichtbar, so findest du leichter die passende Schwelle.
+
+<Mbot2Series part="answer" text="Das Programm zeigt die Helligkeit an. Unter 20 leuchten die LEDs weiß, ab 20 gehen sie aus. Gemessen wird jede halbe Sekunde." />
+
+## Was du lernst
+
+Eine Wenn-sonst-Struktur führt immer genau einen ihrer beiden Zweige aus. Der Schwellwert ist die Grenze zwischen ihnen.
+
+## Das Programm bauen
+
+Verbinde die Platine wie in [den Startschritten](/de/mbot2-programme-mblock/).
+
+1. Setze `Bildschirminhalt löschen` unter `wenn CyberPi gestartet wird` und `wiederhole fortlaufend`.
+2. Ergänze `schreibe` mit `Intensität des Umgebungslichts` im Feld.
+3. Füge einen Block `wenn … , dann` mit Zweig `sonst` ein. Nimm den Kleiner-als-Vergleich mit `Intensität des Umgebungslichts` links und 20 rechts.
+4. In den ersten Zweig kommt `LED [alle] zeigt [Weiß]`, in `sonst` kommt `LED ausschalten [alle]`.
+5. Unter der Bedingung, noch in der Schleife, ergänzt du `warte [0.5] Sekunde(n)`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.get_bri()` wird pro Durchlauf zweimal aufgerufen, für die Anzeige und für den Vergleich. Beide Werte können leicht abweichen.
+
+## Einstellungen und Fehler
+
+- Makeblock gibt einen Bereich von 0 bis 100 an. Die 20 ist nur ein Startwert: Lies den Wert im hellen und im abgedunkelten Raum ab und lege die Schwelle dazwischen.
+- LEDs und Sensor sitzen auf derselben Platine. Möglicherweise erhöht das Licht der LEDs den Messwert und lässt sie nahe der Schwelle flackern. Probiere dann eine andere Schwelle oder eine gedämpftere Farbe.
+
+## Varianten
+
+- Drehe die Logik mit Größer-als und einer hohen Schwelle um, um zu viel Licht zu melden.
+- Wähle eine warme Farbe für ein angenehmeres Nachtlicht.
+
+<Mbot2Series part="end" />

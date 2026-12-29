@@ -69,7 +69,7 @@ Antes de la primera sesión, instala mBlock en los equipos ([guía de instalaci�
 </div>
 
 <div style="margin: 2rem 0; padding: 1.5rem; background: linear-gradient(135deg, #e3f2fd 0%, #e8eaf6 100%); border: 2px solid #64b5f6; border-radius: 12px; text-align: center;">
-  <h3 style="margin-top: 0; color: #1565c0;">Soluciones con diagramas mBlock</h3>
+  <h3 style="margin-top: 0; color: #1565c0;">Soluciones mBlock</h3>
   <p style="margin-bottom: 1.5rem; color: #283593;">Una posible solución en bloques mBlock para cada uno de los 10 proyectos</p>
   <a href="/downloads/mbot/corriges-diagrammes.pdf" download style="display: inline-block; padding: 0.75rem 2rem; background: #1976d2; color: white; text-decoration: none; font-weight: 700; border-radius: 8px;">Descargar las soluciones (gratis)</a>
 </div>
@@ -157,7 +157,7 @@ Trazas en el suelo una línea de llegada a 1 metro. Los alumnos deben:
 
 ### Proyecto 5: Detección básica de obstáculo
 
-> En los diagramas, **SI** = **si** (condición): «si ocurre esto, entonces…».
+> En las soluciones, **SI** = **si** (condición): «si ocurre esto, entonces…».
 
 **Objetivo**: Descubrir el sensor ultrasónico  
 **Duración**: 25–30 minutos  

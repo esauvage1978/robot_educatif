@@ -1,0 +1,47 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "CyberPi Buttons A and B: an mBot2 Program"
+description: "Program the A and B buttons on the mBot2 CyberPi. Each button shows its letter and lights a color for one second. Includes the mBlock file and Python."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Here each of the CyberPi buttons, A and B, triggers its own response. Until someone presses one, the program just waits.
+
+<Mbot2Series part="answer" text="Button A shows A and lights the LEDs green. Button B shows B and lights them red. After one second the screen clears and the LEDs go off." />
+
+## What you learn
+
+An event is something outside the program that starts a script. Two independent scripts can live in the same project, each with its own trigger.
+
+## Build the program
+
+Connecting and choosing `Upload` mode are covered in [the series guide](/en/mbot2-programs-mblock/).
+
+1. Take `when button [A] pressed` and attach `clear screen`, `print [A]` and `LED [all] displays [green]`.
+2. Add `wait [1] seconds`, another `clear screen` and finally `turn off LED [all]`.
+3. Duplicate the script by right-clicking its top block.
+4. In the copy, choose button B, change the text to B and set the color to red.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock creates one function per button. The second is named `is_btn_press1` so the two names differ. The repeated `import time` line comes from automatic generation and does no harm.
+
+## Settings and mistakes
+
+- Both scripts react to A: the copy kept the original setting. Change the letter in its top block.
+- If you press B while A is still active, the end of the first script may clear the second one's output. Leave a second between presses.
+
+## Variations
+
+- Put a different sound in each script instead of the wait.
+- Stretch the wait for button B to 3 seconds and compare the two.
+
+<Mbot2Series part="end" />

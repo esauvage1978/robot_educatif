@@ -21,7 +21,7 @@ Alcuni link in questa pagina sono di affiliazione (Amazon.it). Se acquisti trami
 <h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
 <p>In mBlock 5 (software a blocchi Makeblock, simile a Scratch), impila avvio, ciclo, blocchi LED RGB e attendi sul mBot classico; carica in modalità Carica (Upload) se il robot deve lampeggiare senza cavo USB.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="attivita mbot far lampeggiare led" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="Robot educativo mBot Makeblock classico, vista frontale, due LED RGB sulla scheda mCore." width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 > <strong>Risposta diretta (ottobre 2026)</strong> — In <strong>mBlock 5</strong> (software a blocchi Makeblock, simile a <strong>Scratch</strong>), impila <strong>avvio</strong>, <strong>ciclo</strong>, blocchi <strong>LED RGB</strong> e <strong>attendi</strong> sul <strong>mBot classico</strong>; <strong>carica</strong> in modalità <strong>Carica (Upload)</strong> se il robot deve lampeggiare <strong>senza cavo USB</strong>.
@@ -70,8 +70,8 @@ Il [robot educativo mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) ha <
 - [Panoramica mBot](/it/mbot-il-mio-primo-robot-educativo/) · [Installare mBlock 5](/it/installare-mblock-5-windows/) · [Primi passi](/it/primi-passi-mblock-5/) · [Blocchi mBot](/it/installare-blocchi-mbot/) · [mBlock vs Scratch](/it/mblock-vs-scratch/)
 
 <figure class="article-figure">
-  <img src="/images/blog/installer-blocs-mbot/etape-04-palette-blocs-mbot.webp" alt="Screenshot mBlock 5: palette arancione blocchi mBot con categoria LED visibile." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>I blocchi LED compaiono nella palette arancione « mBot » dopo aver selezionato il dispositivo mBot. Screenshot mBlock 5 — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-palette-blocs-it.webp" alt="Palette mBlock del mBot con i tre blocchi che accendono i LED RGB" width="619" height="190" loading="lazy" decoding="async" />
+  <figcaption>I blocchi LED del mBot. Il terzo regola separatamente rosso, verde e blu.</figcaption>
 </figure>
 
 Ogni componente <strong>R</strong>, <strong>G</strong>, <strong>B</strong> da <strong>0 a 255</strong>; <strong>0, 0, 0</strong> = <strong>spento</strong>. Non confondere questi <strong>LED laterali RGB</strong> con la <strong>matrice LED</strong> centrale (testo scorrevole): vedi [far scorrere un testo](/it/attivita-mbot-far-scorrere-testo/).
@@ -89,8 +89,8 @@ Circa <strong>16 milioni</strong> di colori (<strong>16.777.216</strong>).
 <strong>Obiettivo:</strong> accendere i LED <strong>alternativamente sinistra e destra in rosso</strong>, <strong>10 volte</strong>, <strong>1 secondo</strong> ciascuno. Un LED acceso <strong>non</strong> si spegne da solo: <strong>0-0-0</strong>.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite1-clignotement.webp" alt="Diagramma pedagogico dei blocchi mBlock per lampeggio rosso alternato dei LED del mBot" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Sequenza blocchi attività 1 (ricostruire in mBlock 5). Diagramma — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-clignotement-alterne-it.webp" alt="Programma mBlock che accende di rosso il LED sinistro e poi il destro, un secondo ciascuno, per dieci volte" width="567" height="380" loading="lazy" decoding="async" />
+  <figcaption>Il programma dell’attività 1 in mBlock.</figcaption>
 </figure>
 
 <strong>Pseudo-codice:</strong>
@@ -108,18 +108,13 @@ ripeti 10 volte
 
 Salva come `led_lampeggio_01.mblock`.
 
-<figure class="article-figure">
-  <img src="/capture/premier_programme/12-televersement.png" alt="Screenshot mBlock 5: progresso o conferma dopo il caricamento del programma sul mBot." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Dopo un caricamento riuscito, scollega l’USB: il robot lampeggia da solo. Screenshot mBlock 5 — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
-</figure>
-
 ## 3. Attività 2: rosso, verde, blu
 
 <strong>Obiettivo:</strong> <strong>rosso, verde e blu</strong> su <strong>entrambi</strong> i LED, <strong>10 cicli</strong>.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite2-rgb.webp" alt="Diagramma pedagogico dei blocchi mBlock per ciclo rosso-verde-blu dei LED" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Sequenza blocchi attività 2. Diagramma — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-cycle-rouge-vert-bleu-it.webp" alt="Programma mBlock che accende tutti i LED di rosso, verde e blu, un secondo per colore, per dieci volte" width="545" height="380" loading="lazy" decoding="async" />
+  <figcaption>Il programma dell’attività 2 in mBlock.</figcaption>
 </figure>
 
 <strong>Pseudo-codice:</strong>
@@ -141,8 +136,8 @@ Salva come `led_rgb_ciclo.mblock`. Prossimo passo: [misurare distanze](/it/attiv
 <strong>Obiettivo:</strong> aumentare progressivamente rosso, verde e blu da <strong>0 a 255</strong>. Variabile (es. `intensita`), partenza <strong>0</strong>, incremento <strong>1</strong>, ogni passo <strong>0,01 s</strong>.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite3-progressif.webp" alt="Diagramma pedagogico della dissolvenza progressiva dei LED con variabile intensità" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Attività 3: una variabile aumenta l’intensità colore. Diagramma — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-fondu-progressif-it.webp" alt="Programma mBlock di dissolvenza: la variabile intensité sale da 0 a 255 per il rosso, il verde e il blu" width="576" height="739" loading="lazy" decoding="async" />
+  <figcaption>Il programma completo dell’attività 3. La variabile, qui chiamata intensité, riparte da 0 prima di ogni colore.</figcaption>
 </figure>
 
 <strong>Pseudo-codice (fade rosso — ripetere per verde e blu):</strong>

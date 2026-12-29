@@ -127,8 +127,6 @@ Et affiche-la dans la scène (case à cocher de la variable).
 
 ### 2.2 Lire le capteur en boucle
 
-![Mode Live mBlock : variable distance_cm qui change](/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp)
-
 Le principe : en continu, tu affectes à `distance_cm` la valeur renvoyée par le capteur.
 
 Pseudo-logique :
@@ -139,6 +137,12 @@ quand le drapeau vert est cliqué (ou en mode Live)
     mettre distance_cm à (distance capteur ultrason en cm)
     attendre 0,1 s
 ```
+
+![Script mBlock : au clic sur le drapeau vert, une boucle met la distance ultrason dans distance_cm puis attend 0,1 s](/images/blog/tutoriels-mblock/ultrason1-distance-boucle-fr.webp)
+
+*Le script à lancer en mode Live, avec le mBot connecté.*
+
+Télécharger ce programme mBlock : [ultrason1_distance_cm_boucle.mblock](/capture/capteur/ultrason1_distance_cm_boucle.mblock)
 
 ### 2.3 Live vs téléverser : lequel choisir ici ?
 

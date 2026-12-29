@@ -162,6 +162,10 @@ repeat 4
 pen up
 ```
 
+![mBlock script with the pen and a repeat 4 loop, next to the stage where the square is drawn](/images/blog/tutoriels-mblock/carre-stylo-boucle-en.webp)
+
+*The pen line follows the guide square in the backdrop, with a slight offset.*
+
 The first three lines after the event put the sprite back in its starting state: you can rerun the program as often as you like without the previous trails or the final position getting in the way. It is worth making a habit of this.
 
 </details>

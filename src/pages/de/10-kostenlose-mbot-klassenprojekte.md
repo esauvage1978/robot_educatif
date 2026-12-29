@@ -68,7 +68,7 @@ Vor der ersten Sitzung: mBlock auf den Rechnern installieren ([Installationsanle
 </div>
 
 <div style="margin: 2rem 0; padding: 1.5rem; background: linear-gradient(135deg, #e3f2fd 0%, #e8eaf6 100%); border: 2px solid #64b5f6; border-radius: 12px; text-align: center;">
-  <h3 style="margin-top: 0; color: #1565c0;">Lösungen mit mBlock-Diagrammen</h3>
+  <h3 style="margin-top: 0; color: #1565c0;">mBlock-Lösungen</h3>
   <p style="margin-bottom: 1.5rem; color: #283593;">Eine mögliche Blocklösung in mBlock für jedes der 10 Projekte</p>
   <a href="/downloads/mbot/corriges-diagrammes.pdf" download style="display: inline-block; padding: 0.75rem 2rem; background: #1976d2; color: white; text-decoration: none; font-weight: 700; border-radius: 8px;">Lösungen herunterladen (kostenlos)</a>
 </div>

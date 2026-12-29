@@ -1,0 +1,51 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Joystick del mBot2: conducir el robot con la CyberPi"
+description: "Usa el joystick del mBot2 para conducir el robot: cuatro direcciones, pasos de 15 cm y giros de 90°. Bloques de mBlock, archivo descargable y Python."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+El joystick del mBot2 funciona aquí como un mando montado en el propio robot. Cada toque produce un movimiento fijo y cambia el color de los LED. Deja el robot en el suelo con espacio alrededor.
+
+<Mbot2Series part="answer" text="Un bucle vigila el joystick de la CyberPi. Arriba o abajo, el mBot2 avanza o retrocede 15 cm. A izquierda o derecha, gira 90°." />
+
+## Qué se aprende
+
+Cuatro condiciones «si» van seguidas dentro de un bucle infinito. Cada una se comprueba por turno, sin depender de las demás.
+
+## Construir el programa
+
+Prepara mBlock con [los pasos comunes](/es/programas-mbot2-mblock/) y añade la extensión que aporta los bloques de movimiento.
+
+<Mbot2Series part="extension" />
+
+1. Coloca `para siempre` bajo `cuando CyberPi se inicia`.
+2. Dentro del bucle inserta `si … entonces` con la condición `[pulsado ↑] mando de juego?` y mete `LED [todos] encendido en [verde]` y `[cm] [avanza] [15]`.
+3. Justo debajo haz lo mismo con `[pulsado ↓] mando de juego?`, naranja y `[cm] [retrocede] [15]`.
+4. Para `[pulsado ←] mando de juego?` usa amarillo y `girar a la [izquierda] [90] °`.
+5. Para `[pulsado →] mando de juego?` usa morado y `girar a la [derecha] [90] °`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+Una distancia negativa hace retroceder. `mbot2.turn(-90)` gira a la izquierda y `mbot2.turn(90)` a la derecha.
+
+## Ajustes y errores
+
+- El robot ignora el joystick mientras se mueve. Según Makeblock, el siguiente bloque espera a que acabe el movimiento, aunque en español el bloque no lo indique.
+- Una dirección nunca responde: seguramente su «si» quedó dentro de otro o debajo del bucle.
+- Los LED mantienen el último color porque ningún bloque los apaga.
+
+## Variantes
+
+- Reduce a 5 cm y 45° para moverte en poco espacio.
+- Añade un quinto «si» para la pulsación central del joystick con `apaga LED [todos]`.
+
+<Mbot2Series part="end" />

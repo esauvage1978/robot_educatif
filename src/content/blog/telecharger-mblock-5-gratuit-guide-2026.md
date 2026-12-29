@@ -130,10 +130,6 @@ Pour SmartScreen détaillé, taille sur disque et vérifications supplémentaire
 - Le **CH340** est une puce USB-série courante sur la carte **mCore du mBot** ; ce pilote est indispensable pour que Windows ou macOS reconnaisse le robot ou une carte **Arduino UNO / Nano** sur un port série (`COM3`, `COM4`, etc.).
 - **Aucune inscription obligatoire** : lorsque mBlock 5 s'ouvre, vous n'avez pas besoin de créer de compte pour programmer, enregistrer vos fichiers `.mblock` sur votre disque dur ou téléverser vers le robot.
 
-![Capture : écran de fin d’installation mBlock 5 sur Windows](/images/blog/installer-mblock/ecran-10-termine.png)
-
-*Capture : fin de l’installation bureau mBlock 5 (Windows). Crédit : Emmanuel Sauvage, Robot Éducatif — octobre 2026.*
-
 <h2 id="macos">4. Installation sur Mac (macOS), Linux et Chromebook</h2>
 
 - **Sur Mac** : ouvrez le fichier `.dmg` ou `.pkg` téléchargé, glissez l'icône **mBlock** dans le dossier **Applications**. Au premier lancement, si macOS bloque l'ouverture, allez dans **Réglages Système → Confidentialité et sécurité → Ouvrir quand même**.

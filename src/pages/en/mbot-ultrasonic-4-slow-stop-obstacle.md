@@ -15,7 +15,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
-<p>Map distance to motor speed: above twenty centimetres full speed, between ten and twenty ease off, below ten stop and beep. A forever loop reads the ultrasonic sensor in centimetres and sets both motors to the same value.</p>
+<p>Map distance to motor speed: from 50 cm full speed, between 15 and 50 cm ease off, at 15 cm or less stop and beep. A forever loop reads the ultrasonic sensor in centimetres and sets both motors to the same value.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle.webp" alt="mBot ultrasonic lesson — slow down and stop at an obstacle" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
@@ -80,11 +80,6 @@ Between 15 and 50 cm, speed decreases gradually.
 | **Between 15 and 50 cm** | Progressive slowdown |
 | **≤ 15 cm** | Stop (speed 0) |
 
-<figure class="article-figure">
-  <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Makeblock mBot facing a flat obstacle; the front ultrasonic sensor measures distance in centimetres." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Flat obstacle test: aim the ultrasonic module straight at the surface. Photo: Emmanuel Sauvage, Robot Éducatif — October 2026.</figcaption>
-</figure>
-
 ---
 
 ## 2) Build the logic
@@ -100,11 +95,6 @@ As in [measure distances](/en/mbot-activity-measure-distance/):
 
 - read the ultrasonic sensor inside a **forever** loop ;
 - add a short `wait` after each read.
-
-<figure class="article-figure">
-  <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="mBlock screenshot: loop reading the mBot ultrasonic sensor into a distance variable." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>mBlock example: store ultrasonic distance in a variable (same idea as episode 1). Screenshot: Emmanuel Sauvage, Robot Éducatif — October 2026. Block labels depend on mBlock language; the logic stays the same.</figcaption>
-</figure>
 
 ### 2.2 Speed that drops as you approach
 
@@ -151,12 +141,17 @@ on start
       if distance_cm >= 50
         set speed to 80
       else
-        set speed using formula (between SPEED_MIN and SPEED_MAX)
+        set speed to 30 + (distance_cm - 15) * (80 - 30) / 35
 
       move forward (left motor = speed, right motor = speed)
       play short beep
       wait 0.5 s (or shorter when slowing)
 ```
+
+<figure class="article-figure">
+  <img src="/images/blog/tutoriels-mblock/ultrason4-ralentir-arreter-en.webp" alt="mBlock program: stop up to 15 cm, speed 80 from 50 cm and a calculated speed between 30 and 80 in between" width="601" height="719" loading="lazy" decoding="async" />
+  <figcaption>“not (distance_cm > 15)” means “<= 15” and “not (distance_cm < 50)” means “>= 50”. Here speed is called vitesse, and the low note replaces the wait while stopped.</figcaption>
+</figure>
 
 ### 3.1 Sounds
 

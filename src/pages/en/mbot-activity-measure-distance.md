@@ -21,7 +21,7 @@ Some links on this page are affiliate links (**Amazon.com** is the default shop 
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p>In <strong>mBlock 5</strong>, read the mBot <strong>ultrasonic sensor</strong> into a <strong>variable</strong> in <strong>Live</strong> mode, then <strong>join</strong> the number with <code>" cm"</code> and <strong>upload</strong> so the <strong>LED matrix</strong> shows distance without the USB cable.</p>
-</div><div class="ans-i"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Makeblock mBot with ultrasonic sensor and LED matrix" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot robot with its front ultrasonic sensor" width="800" height="600" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-products" aria-labelledby="gt-products-title">
@@ -43,11 +43,6 @@ This **two-part** activity guides you to:
 2. **Display that distance on the LED matrix** **without the cable** (program **stored on the robot**), handling **number → text**.
 
 Exact block labels may vary with the **mBlock version** and **interface language**; the **logical sequence** stays the same.
-
-<figure class="article-figure">
-  <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Front view of the Makeblock mBot with ultrasonic sensor and LED matrix on the mCore board." width="960" height="540" loading="eager" decoding="async" />
-  <figcaption>On the classic mBot the ultrasonic sensor is usually at the front; the LED matrix shows messages or values. Photo: Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
-</figure>
 
 <aside class="article-callout" role="note">
 <p><strong>Classic mBot or mBot2?</strong></p>
@@ -111,11 +106,11 @@ The speed of sound is used in the board-side calculation; for the activity, the 
 When you run the script (green flag or Live button depending on version), the variable **updates**: you read the distance in **cm** (as long as the obstacle stays in the valid range).
 
 <figure class="article-figure">
-  <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="mBlock screenshot: loop script that reads the mBot ultrasonic sensor and assigns the value to a variable shown in the sprite area." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Example script: loop → read distance → set variable. mBlock 5 screenshot — Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/distances-variable-boucle-en.webp" alt="mBlock script: when the green flag is clicked, a loop stores the ultrasonic sensor reading in the distance variable every 0.1 s" width="514" height="220" loading="lazy" decoding="async" />
+  <figcaption>The part one script, to run in Live mode. Tick the distance variable to see it on the stage.</figcaption>
 </figure>
 
-You can also open the sample project [distance_sans_affichage.mblock](/capture/capteur/distance_sans_affichage.mblock) to compare with your script.
+You can also open the sample project [distance_boucle_live.mblock](/capture/capteur/distance_boucle_live.mblock) to compare with your script.
 
 **Check without the matrix:** place a sheet about **40 cm** in front of the sensor; the stage variable should show a value near **40**. Say “forty-two centimetres” aloud when it shows **42** — that is the same string you will scroll on the matrix.
 
@@ -127,6 +122,20 @@ You can also open the sample project [distance_sans_affichage.mblock](/capture/c
   <img src="/capture/activite-mbot-faire-defiler-un-texte/2.1/photo_affichage_hel.webp" alt="Photo of the mBot showing a word on the LED matrix." width="960" height="540" loading="lazy" decoding="async" />
   <figcaption>Same LED matrix as for scrolling text: you will display a string like “42 cm”. Photo: Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
 </figure>
+
+To show just the number, the LED matrix text block accepts a variable directly:
+
+1. Start with the mBot start-up block, then add a **forever** loop.
+2. Set `distance` to the **rounded** ultrasonic reading (port 3).
+3. Show `distance` on the LED matrix (port 1).
+4. Wait 0.2 s.
+
+<figure class="article-figure">
+  <img src="/images/blog/tutoriels-mblock/distances-affichage-matrice-en.webp" alt="Standalone mBlock program: a loop rounds the ultrasonic distance and shows it on the port 1 LED matrix every 0.2 s" width="570" height="265" loading="lazy" decoding="async" />
+  <figcaption>The simple version: the rounded number, with no unit and no scrolling.</figcaption>
+</figure>
+
+Download this mBlock program: [distance_matrice_led.mblock](/capture/capteur/distance_matrice_led.mblock)
 
 ### 4.1 The problem: number vs text
 

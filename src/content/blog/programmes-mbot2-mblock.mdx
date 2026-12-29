@@ -1,0 +1,73 @@
+---
+title: "Programme mBot2 : 10 exemples mBlock pour débuter"
+description: "Dix exemples de programme mBot2 pour débuter dans mBlock, du premier message à l'écran jusqu'au capteur de ligne, chacun avec son fichier et son code Python."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Vous cherchez un programme mBot2 à reproduire ? Commencez par le premier de la liste ou choisissez le capteur qui vous intéresse. Tous fonctionnent avec le kit mBot2 standard.
+
+<Mbot2Series part="answer" text="Un programme mBot2 se construit dans mBlock 5 avec l'appareil CyberPi. Cette série réunit dix programmes pour débutants : chacun explique une notion et fournit le fichier .mblock ainsi que le code Python." />
+
+<Mbot2Series part="list" />
+
+## Préparer mBlock avant le premier programme
+
+Ces étapes sont les mêmes pour toute la série.
+
+1. Ouvrez mBlock 5, en version installée ou sur le web à l'adresse ide.mblock.cc. Si vous hésitez, lisez [quel logiciel mBlock choisir](/logiciel-mblock-makeblock-mbot-quel-choisir/).
+2. Reliez la CyberPi à l'ordinateur avec un câble USB-C qui transmet les données, puis allumez le robot.
+3. Dans l'onglet `Appareils`, ajoutez l'appareil CyberPi s'il n'y est pas déjà.
+4. Lancez la connexion par câble, le bouton `Série` sur la version web, et choisissez le port proposé.
+5. Sous `Commutateur de mode`, sélectionnez `Téléverser`. Le programme est copié dans la carte et continue de tourner une fois le câble débranché. Le mode `En direct` exige au contraire que la carte reste connectée.
+6. Envoyez le programme vers la carte avec le bouton d'envoi qui apparaît après la connexion.
+
+L'interface est présentée plus en détail dans [les premiers pas avec mBlock 5](/premier-pas-avec-mblock-5/).
+
+### Ajouter une extension
+
+Les blocs de l'écran et des LED sont fournis avec la CyberPi. Pour les moteurs et les capteurs externes, cliquez sur `extension` en bas des catégories de blocs et ajoutez l'extension indiquée dans le tutoriel. Une fois ajoutée, sa carte affiche `Supprimer`.
+
+### Ouvrir un fichier .mblock
+
+Téléchargez le fichier depuis le tutoriel, puis choisissez `Fichier` et `Ouvrir à partir de votre ordinateur`. Le projet s'ouvre avec l'appareil et les extensions nécessaires. Les dix fichiers figurent aussi dans [l'index des programmes mBlock](/programmes/).
+
+## Lire le code Python
+
+Chaque tutoriel montre le code Python que mBlock génère à partir des blocs. Vous n'en avez pas besoin pour suivre la série. Il sert à voir comment une boucle ou une condition s'écrit en texte. Les deux commentaires en tête de fichier ont été retirés.
+
+Les programmes ont été assemblés dans mBlock 5. Ils n'ont pas été essayés sur un robot : les seuils et les distances sont des valeurs de départ à adapter chez vous.
+
+## Si rien ne se passe
+
+- La carte n'apparaît pas : essayez un autre câble USB, car certains ne font que charger. Pour le sans-fil, voyez [le dépannage Bluetooth de mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/).
+- Un bloc manque : vérifiez que la CyberPi est sélectionnée et que l'extension est ajoutée.
+- Le robot ne démarre pas seul : certains programmes attendent un appui sur le bouton A.
+
+Pour situer le matériel, consultez [la présentation du mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/) et [celle de la CyberPi](/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/).
+
+<Mbot2Series part="end" />
+
+## FAQ
+
+### Ces programmes marchent-ils sur le premier mBot ?
+
+Non. Le mBot d'origine utilise la carte mCore, dont les blocs sont différents. Les écarts sont détaillés dans [la comparaison mBot et mBot2](/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/).
+
+### Faut-il suivre les tutoriels dans l'ordre ?
+
+L'ordre est conseillé, car les notions s'enchaînent. Chaque tutoriel reste toutefois utilisable seul.
+
+### Peut-on faire ces programmes avec une CyberPi seule ?
+
+Ceux qui n'utilisent que l'écran, les LED, le son et les capteurs intégrés conviennent à une CyberPi. Les déplacements et les capteurs externes demandent le robot ou le module correspondant.

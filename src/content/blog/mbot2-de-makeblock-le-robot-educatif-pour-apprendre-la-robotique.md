@@ -105,7 +105,7 @@ La fiche indique 10 ans et plus. Un enfant plus jeune peut l'utiliser avec un ad
 
 ### Le mBot2 se programme-t-il en blocs ou en Python ?
 
-Les deux, dans mBlock. On commence par les blocs, puis on passe au Python sur le même robot. Voir [quel logiciel mBlock choisir](/logiciel-mblock-makeblock-mbot-quel-choisir/).
+Les deux, dans mBlock. On commence par les blocs, puis on passe au Python sur le même robot. Voir [quel logiciel mBlock choisir](/logiciel-mblock-makeblock-mbot-quel-choisir/). Pour commencer, essayez nos [programmes mBot2 pour débuter dans mBlock](/programmes-mbot2-mblock/).
 
 ### Quelle différence entre le mBot et le mBot2 ?
 

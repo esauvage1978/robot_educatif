@@ -40,7 +40,7 @@ faqSchema:
 <h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
 <p>Pour un <strong>compte mBlock 5</strong> : installez le logiciel, passez l'interface en <strong>français</strong>, ouvrez l'<strong>icône profil</strong> en haut à droite, saisissez l'<strong>e-mail</strong>, répondez sur l'<strong>âge</strong> (règles mineurs), choisissez un <strong>mot de passe</strong>, puis validez le lien reçu par mail. Le compte est utile pour la <strong>sauvegarde cloud</strong>, pas obligatoire pour coder en local.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/blog/sinscrire-mblock-compte/02-menu-compte.png" alt="Menu compte mBlock 5 en haut à droite de l'interface" width="960" height="540" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Illustration d’enfants qui programment avec des blocs" width="1129" height="630" loading="lazy" decoding="async" /></figure>
 </section>
 
 Ce guide explique **comment créer un compte mBlock** et vous **connecter** dans l’application bureau — pas comment ouvrir mBlock dans le navigateur. Avant l’inscription, installez mBlock 5 : [Installer mBlock 5 sous Windows 10/11](/installer-mblock-5-sous-windows-10/), puis [premiers pas dans l’interface](/premier-pas-avec-mblock-5/).
@@ -63,7 +63,9 @@ Par défaut, mBlock peut s’ouvrir en **anglais** (ou une autre langue). Pour q
 2. Choisissez **Français** dans la liste, puis validez si une confirmation vous est proposée.
 3. **Redémarrez** l’application si mBlock vous l’indique : certains textes ne passent en français qu’après un nouveau lancement.
 
-![mBlock 5 : choix de la langue du logiciel (ex. français)](/images/blog/sinscrire-mblock-compte/01-langue-francais.png)
+![Menu de langue de mBlock ouvert, avec Français sélectionné](/images/blog/tutoriels-mblock/compte-mblock-choix-langue-fr.webp)
+
+*Le menu de langue s’ouvre avec l’icône globe, en haut à gauche.*
 
 À partir de là, les **écrans de connexion et d’inscription** de cet article correspondent à des **captures en français** : vous devriez voir les **mêmes libellés** sur votre machine après avoir appliqué la langue française.
 
@@ -80,15 +82,19 @@ Les captures ci-dessous illustrent le **parcours dans le logiciel**.
 
 Dans la barre du haut, à **droite**, cliquez sur **l’icône de profil** (souvent une **silhouette / tête** ou un avatar). C’est le point d’entrée pour **se connecter** ou **créer un compte**.
 
-![mBlock 5 : icône de compte / profil en haut à droite](/images/blog/sinscrire-mblock-compte/02-menu-compte.png)
+![Barre supérieure de mBlock avec l’icône de profil tout à droite](/images/blog/tutoriels-mblock/compte-mblock-icone-profil-fr.webp)
+
+*L’icône de profil se trouve à l’extrémité droite de la barre.*
 
 ## 4. Saisir l’adresse e-mail
 
-Une fenêtre vous propose de **vous connecter** ou de **démarrer une inscription**. Indiquez votre **adresse e-mail** dans le champ prévu, puis cliquez sur **Suivant** (ou l’équivalent affiché à l’écran).
+Une fenêtre vous propose de **vous connecter** ou de **démarrer une inscription**. Pour créer un compte, cliquez sur **S’enregistrer** (ou l’équivalent affiché à l’écran). Vous indiquerez ensuite votre **adresse e-mail**.
 
 Utilisez une **boîte mail que vous consultez vraiment** : vous en aurez besoin pour la **confirmation** du compte.
 
-![mBlock 5 : formulaire de connexion ou d’inscription avec adresse e-mail](/images/blog/sinscrire-mblock-compte/03-formulaire-email.png)
+![Fenêtre de connexion Makeblock avec les champs e-mail et mot de passe et le lien S’enregistrer](/images/blog/tutoriels-mblock/compte-mblock-fenetre-connexion-fr.webp)
+
+*Le lien S’enregistrer, en bas de la fenêtre, lance la création du compte.*
 
 ## 5. Âge et protection des mineurs
 
@@ -96,11 +102,9 @@ Makeblock vous demande si vous avez **16 ans ou plus**. Cette étape sert à app
 
 ![mBlock 5 : question « avez-vous 16 ans ou plus ? »](/images/blog/sinscrire-mblock-compte/04-age-16-ans.png)
 
-- Si vous répondez **non** (moins de 16 ans), des **écrans d’information** peuvent apparaître — par exemple rappel des précautions en ligne ou **conseils destinés aux parents** selon le flux affiché par l’application. Les captures suivantes donnent un exemple de ces messages **en français** :
+- Si vous répondez **non** (moins de 16 ans), des **écrans d’information** peuvent apparaître — par exemple rappel des précautions en ligne ou **conseils destinés aux parents** selon le flux affiché par l’application. La capture suivante donne un exemple de ces messages **en français** :
 
 ![mBlock 5 : mention destinée aux utilisateurs de moins de 16 ans](/images/blog/sinscrire-mblock-compte/05-moins-de-16-ans.png)
-
-![mBlock 5 : information pour les parents ou responsables](/images/blog/sinscrire-mblock-compte/06-mention-parents.png)
 
 **Côté classe ou famille** : un **enseignant** ou un **parent** peut créer le compte à votre place si votre établissement ou votre foyer le préfère ; l’important est de respecter la **politique du logiciel** et la **réglementation locale** sur les données des mineurs.
 
@@ -132,7 +136,7 @@ Après validation, **consultez votre messagerie** : Makeblock envoie en principe
 </tr>
 <tr>
 <td data-label="Étape"><span class="td-val">3</span></td>
-<td data-label="Action"><span class="td-val">Saisir l’<strong>e-mail</strong> → <strong>Suivant</strong></span></td>
+<td data-label="Action"><span class="td-val">Cliquer sur <strong>S’enregistrer</strong></span></td>
 </tr>
 <tr>
 <td data-label="Étape"><span class="td-val">4</span></td>

@@ -75,7 +75,7 @@ Prima della prima sessione, installa mBlock sui computer ([guida di installazion
 </div>
 
 <div style="margin: 2rem 0; padding: 1.5rem; background: linear-gradient(135deg, #e3f2fd 0%, #e8eaf6 100%); border: 2px solid #64b5f6; border-radius: 12px; text-align: center;">
-  <h3 style="margin-top: 0; color: #1565c0;">Soluzioni con diagrammi mBlock</h3>
+  <h3 style="margin-top: 0; color: #1565c0;">Soluzioni mBlock</h3>
   <p style="margin-bottom: 1.5rem; color: #283593;">Una possibile soluzione a blocchi mBlock per ciascuno dei 10 progetti</p>
   <a href="/downloads/mbot/corriges-diagrammes.pdf" download style="display: inline-block; padding: 0.75rem 2rem; background: #1976d2; color: white; text-decoration: none; font-weight: 700; border-radius: 8px;">Scarica le soluzioni mBlock (PDF gratis)</a>
 </div>

@@ -10,7 +10,7 @@ faqSchema:
     answer: "1. Conecta el mBot por USB al ordenador y pon el interruptor del robot en ON."
   - question: "¿Cómo abrir mBlock online gratis?"
     answer: "Abre https://ide.mblock.cc en Chrome o Edge, haz clic en el icono del globo arriba a la izquierda y elige el idioma."
-heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
+heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 ---
 
 
@@ -45,7 +45,9 @@ Algunos enlaces de esta página son de afiliados. Si compras a través de ellos,
 
 **mBlock online** (gratis en **[ide.mblock.cc](https://ide.mblock.cc/)**) permite programar con **bloques al estilo Scratch 3** y **Python** (en dispositivos compatibles) **directamente en el navegador**, sin instalar el software de escritorio completo (~1 GB). Es la solución ideal en un **Chromebook**, en un **PC de colegio sin derechos de administrador**, o para arrancar un taller en menos de 30 segundos.
 
-![Interfaz de mBlock online (ide.mblock.cc): escenario Panda, bloques Scratch y zona de script](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Interfaz de mBlock online: escenario con el panda, pestaña de dispositivos con el mBot seleccionado y categorías de bloques](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-es.webp)
+
+*mBlock online con un proyecto nuevo y el mBot añadido.*
 
 <h2 id="paso-a-paso">1. Guía paso a paso: abrir ide.mblock.cc en Chrome o Edge</h2>
 
@@ -86,6 +88,10 @@ En clase o en casa **no es obligatorio crear una cuenta Makeblock** (también ev
 - **Para guardar el trabajo**: haz clic en **Archivo** (arriba a la izquierda) → **Guardar en el ordenador**. El navegador descarga un archivo `.mblock` en *Descargas* o en una memoria USB.
 - **Para retomar un proyecto**: en `ide.mblock.cc`, haz clic en **Archivo → Abrir desde el ordenador** y selecciona tu archivo `.mblock`.
 - **Compatibilidad total**: un archivo `.mblock` creado en `ide.mblock.cc` se abre igual en la aplicación de escritorio [mBlock 5](/es/descargar-mblock-5-gratis/), y al revés.
+
+![Menú Archivo de mBlock online abierto, con las opciones para abrir y guardar en el ordenador](/images/blog/tutoriels-mblock/mblock-en-ligne-menu-fichier-es.webp)
+
+*El menú Archivo permite guardar y volver a abrir un proyecto sin cuenta.*
 
 <h2 id="comparativa">4. Comparativa: mBlock online vs mBlock 5 de escritorio</h2>
 

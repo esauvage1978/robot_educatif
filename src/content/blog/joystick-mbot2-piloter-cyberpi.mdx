@@ -1,0 +1,55 @@
+---
+title: "Joystick mBot2 : piloter le robot avec la CyberPi"
+description: "Utilisez le joystick du mBot2 pour piloter le robot : quatre directions, des pas de 15 cm et des virages à 90°. Blocs mBlock, fichier et code Python."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Le joystick du mBot2 sert ici de télécommande posée sur le robot. Chaque impulsion produit un mouvement de longueur fixe et change la couleur des LED. Posez le robot au sol, avec de la place autour.
+
+<Mbot2Series part="answer" text="Une boucle surveille le joystick de la CyberPi. Vers le haut ou le bas, le mBot2 avance ou recule de 15 cm. Vers la gauche ou la droite, il tourne de 90°." />
+
+## La notion apprise
+
+Quatre conditions « si » se suivent dans une boucle sans fin. Chacune est examinée à son tour, indépendamment des autres.
+
+## Construire le programme
+
+Préparez mBlock en suivant [les étapes communes](/programmes-mbot2-mblock/), puis ajoutez l'extension qui fournit les blocs de déplacement.
+
+<Mbot2Series part="extension" />
+
+1. Sous `lorsque CyberPi démarre`, placez `pour toujours`.
+2. Dans la boucle, insérez `si … alors` avec la condition `joystick [tiré↑] ?`. Mettez à l'intérieur `mettre la LED [tous] en [vert]` et `[avancer] [15] [cm] jusqu'à la fin`.
+3. Juste dessous, faites de même avec `joystick [tiré↓] ?`, la couleur orange et `[reculer] [15] [cm] jusqu'à la fin`.
+4. Pour `joystick [tiré←] ?`, choisissez le jaune et `tourner à [gauche] [90] ° jusqu'à la fin`.
+5. Pour `joystick [tiré→] ?`, choisissez le violet et `tourner à [droite] [90] ° jusqu'à la fin`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+Une distance négative fait reculer le robot. Pour la rotation, `mbot2.turn(-90)` tourne à gauche et `mbot2.turn(90)` à droite.
+
+## Réglages et erreurs
+
+- Le robot ignore le joystick pendant qu'il bouge. Selon Makeblock, le bloc suivant attend la fin du mouvement, donc le joystick n'est relu qu'ensuite.
+- Une direction ne répond jamais : son « si » est probablement rangé dans un autre « si » ou sous la boucle.
+- Les LED gardent la dernière couleur, car aucun bloc ne les éteint.
+
+## Variantes
+
+- Réduisez les pas à 5 cm et les virages à 45° pour manœuvrer dans un espace étroit.
+- Ajoutez un cinquième « si » pour l'appui au centre du joystick, avec `éteindre la LED [tous]`.
+
+<Mbot2Series part="end" />

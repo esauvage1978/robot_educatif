@@ -21,7 +21,7 @@ Algunos enlaces de esta página son de afiliados (Amazon.es). Si compras a trav�
 <h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
 <p>En mBlock 5 (software por bloques de Makeblock, cercano a Scratch), apila inicio, bucle, bloques LED RGB y esperar en el mBot clásico; sube en modo Carga (Upload) si el robot debe parpadear sin cable USB.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="actividad mbot hacer parpadear leds" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="Robot educativo mBot Makeblock clásico, vista frontal, dos LED RGB en la placa mCore." width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 El [robot educativo mBot Makeblock](/es/mbot-mi-primer-robot-educativo/) tiene **dos LED RGB** en la placa **mCore** — la **placa electrónica principal** del robot (microcontrolador, alimentación, conectores). Cada LED es un **diodo emisor de luz (LED)** que mezcla **rojo, verde y azul** (**RGB**: *Red, Green, Blue*). Tres programas breves: parpadeo **rojo alternado**, ciclo **rojo/verde/azul** y **fundido progresivo** con una **variable**. Ideal tras el [primer programa mBot](/es/primer-programa-mbot/) o las [ideas de proyecto en una hora](/es/proyectos-mbot-una-hora/).
@@ -68,8 +68,8 @@ El [robot educativo mBot Makeblock](/es/mbot-mi-primer-robot-educativo/) tiene *
 - [Presentación mBot](/es/mbot-mi-primer-robot-educativo/) · [Instalar mBlock 5](/es/instalar-mblock-5-windows/) · [Primeros pasos](/es/primeros-pasos-mblock-5/) · [Bloques mBot](/es/instalar-bloques-mbot/) · [mBlock vs Scratch](/es/mblock-vs-scratch/)
 
 <figure class="article-figure">
-  <img src="/images/blog/installer-blocs-mbot/etape-04-palette-blocs-mbot.webp" alt="Captura mBlock 5: paleta naranja de bloques mBot con categoría LED visible." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Los bloques LED aparecen en la paleta naranja « mBot » al seleccionar el dispositivo mBot. Captura mBlock 5 — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-palette-blocs-es.webp" alt="Paleta mBlock del mBot con los tres bloques que encienden los LED RGB" width="569" height="190" loading="lazy" decoding="async" />
+  <figcaption>Los bloques LED del mBot. El tercero ajusta por separado el rojo, el verde y el azul.</figcaption>
 </figure>
 
 Cada componente **R**, **G**, **B** de **0 a 255**; **0, 0, 0** = **apagado**. No confundas estos **LED RGB laterales** con la **matriz LED** central (texto deslizante): ver [desfilar un texto](/es/actividad-mbot-desfilar-texto/).
@@ -87,8 +87,8 @@ Más de **16 millones** de colores (**16.777.216**).
 **Objetivo:** encender los LED **alternativamente izquierda y derecha en rojo**, **10 veces**, **1 segundo** cada uno. Un LED encendido **no** se apaga solo: **0-0-0**.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite1-clignotement.webp" alt="Diagrama pedagógico de bloques mBlock para parpadeo rojo alternado de LED del mBot" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Secuencia de bloques actividad 1 (reconstruir en mBlock 5). Diagrama — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-clignotement-alterne-es.webp" alt="Programa mBlock que enciende en rojo el LED izquierdo y luego el derecho, un segundo cada uno, diez veces" width="517" height="380" loading="lazy" decoding="async" />
+  <figcaption>El programa de la actividad 1 en mBlock.</figcaption>
 </figure>
 
 **Pseudo-código:**
@@ -106,18 +106,13 @@ repetir 10 veces
 
 Guarda como `parpadeo_led_01.mblock`.
 
-<figure class="article-figure">
-  <img src="/capture/premier_programme/12-televersement.png" alt="Captura mBlock 5: progreso o confirmación tras subir el programa al mBot." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Tras una subida correcta, desconecta el USB: el robot debe parpadear solo. Captura mBlock 5 — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
-</figure>
-
 ## 3. Actividad 2: rojo, verde, azul
 
 **Objetivo:** **rojo, verde y azul** en **ambos** LED, **10 ciclos**.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite2-rgb.webp" alt="Diagrama pedagógico de bloques mBlock para ciclo rojo-verde-azul de LED" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Secuencia de bloques actividad 2. Diagrama — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-cycle-rouge-vert-bleu-es.webp" alt="Programa mBlock que enciende todos los LED en rojo, verde y azul, un segundo por color, diez veces" width="494" height="380" loading="lazy" decoding="async" />
+  <figcaption>El programa de la actividad 2 en mBlock.</figcaption>
 </figure>
 
 **Pseudo-código:**
@@ -139,8 +134,8 @@ Guarda como `parpadeo_rgb.mblock`. Siguiente paso: [medir distancias](/es/activi
 **Objetivo:** subir progresivamente rojo, verde y azul de **0 a 255**. Variable (p. ej. `intensidad`), inicio **0**, suma **1**, cada paso **0,01 s**.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite3-progressif.webp" alt="Diagrama pedagógico del fundido progresivo de LED con variable intensidad" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Actividad 3: una variable sube la intensidad del color. Diagrama — Emmanuel Sauvage, Robot Éducatif — octubre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-fondu-progressif-es.webp" alt="Programa mBlock de fundido: la variable intensité sube de 0 a 255 para el rojo, el verde y el azul" width="526" height="739" loading="lazy" decoding="async" />
+  <figcaption>El programa completo de la actividad 3. La variable, aquí llamada intensité, vuelve a 0 antes de cada color.</figcaption>
 </figure>
 
 **Pseudo-código (fundido rojo — repetir para verde y azul):**

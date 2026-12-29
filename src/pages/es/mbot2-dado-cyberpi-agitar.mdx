@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Dado con CyberPi: agita el mBot2 para tirar"
+description: "Crea un dado electrónico con la CyberPi del mBot2: al agitarla sale un número del 1 al 6. Variables, azar y espera de una condición en mBlock."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+La CyberPi se convierte en un dado de seis caras. Primero aparece 1-6 y después el resultado de cada tirada. Sujeta bien el robot y agítalo con suavidad.
+
+<Mbot2Series part="answer" text="Al agitar la CyberPi, el programa elige un número del 1 al 6, lo guarda en la variable n y lo muestra. Los LED se encienden en verde un segundo." />
+
+## Qué se aprende
+
+Una variable es una casilla con nombre que guarda un valor. El bloque de espera detiene el script mientras su condición sea falsa.
+
+## Construir el programa
+
+Abre un proyecto CyberPi siguiendo [la preparación de mBlock](/es/programas-mbot2-mblock/).
+
+1. En la categoría `Variables`, crea una variable llamada n.
+2. Bajo `cuando CyberPi se inicia` pon `borra la pantalla` y `escribe [1-6]`, y después `para siempre`.
+3. Dentro del bucle coloca `espera hasta que` con la condición `¿detectado [sacudido] ?`.
+4. Añade `fija [n] a` y mete dentro `número al azar entre [1] y [6]`.
+5. Sigue con `borra la pantalla`, `escribe [n]` usando el bloque de la variable y `LED [todos] encendido en [verde] durante [1] seg`.
+6. Termina con otro `espera hasta que` que contenga `no` y la misma condición.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+La espera pasa a ser un bucle vacío que gira hasta que se cumple la condición. mBlock genera tal cual el doble `not not`: el programa espera mientras dure la sacudida.
+
+## Ajustes y errores
+
+- Aparece la letra n: la escribiste con el teclado en vez de arrastrar el bloque de la variable.
+- El último bloque impide que una misma sacudida lance otra tirada. Sin él pueden desfilar varios números.
+
+## Variantes
+
+- Cambia 6 por 2 para jugar a cara o cruz.
+- Añade un sonido corto justo después de mostrar el resultado.
+
+<Mbot2Series part="end" />

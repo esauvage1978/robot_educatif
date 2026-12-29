@@ -1,0 +1,48 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Sensor de luz CyberPi: una luz nocturna con mBot2"
+description: "Crea una luz nocturna con el sensor de luz de la CyberPi: los LED del mBot2 se encienden bajo un umbral de 20. Ajuste del umbral, archivo y Python."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+El sensor de luz de la CyberPi controla una pequeña luz nocturna. El valor medido queda a la vista para ayudarte a elegir el umbral.
+
+<Mbot2Series part="answer" text="El programa muestra la intensidad de luz. Por debajo de 20 los LED se encienden en blanco y desde 20 se apagan. La medida se repite cada medio segundo." />
+
+## Qué se aprende
+
+La estructura «si… si no» ejecuta siempre una sola de sus dos ramas. El umbral es el valor en el que se cambia de una a otra.
+
+## Construir el programa
+
+Conecta la placa como en [los pasos iniciales](/es/programas-mbot2-mblock/).
+
+1. Bajo `cuando CyberPi se inicia` y `para siempre`, coloca `borra la pantalla`.
+2. Añade `escribe` con `intensidad de luz ambiente` en su hueco.
+3. Inserta un `si … entonces` con rama `si no`. Usa la comparación «menor que», con `intensidad de luz ambiente` a la izquierda y 20 a la derecha.
+4. En la primera rama pon `LED [todos] encendido en [blanco]` y en `si no` pon `apaga LED [todos]`.
+5. Debajo de la condición, aún dentro del bucle, añade `espera [0.5] segundos`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.get_bri()` se llama dos veces por vuelta, para mostrar y para comparar. Las dos lecturas pueden variar un poco.
+
+## Ajustes y errores
+
+- Makeblock indica un rango de 0 a 100. El 20 es solo un punto de partida: anota el valor con la luz encendida y en penumbra, y sitúa el umbral entre ambos.
+- Los LED y el sensor están en la misma placa. Es posible que la luz de los LED suba la medida y cause parpadeos cerca del umbral. Si ocurre, prueba otro umbral o un color menos intenso.
+
+## Variantes
+
+- Invierte la lógica con «mayor que» y un umbral alto para avisar de exceso de luz.
+- Elige un color cálido, más agradable de noche.
+
+<Mbot2Series part="end" />

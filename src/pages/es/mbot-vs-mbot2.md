@@ -200,6 +200,8 @@ Más lecturas: [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/) (artículo en ing
 
 Ambos se pilotan con **mBlock** en el ordenador. En el mBot2 puedes **encadenar** bloques y **Python**. ¿Dudas con el software? [Qué software mBlock elegir](/es/software-mblock-cual-elegir/). Bloques: [Instalar bloques mBot](/es/instalar-bloques-mbot/). Primer programa: [Primer programa mBot](/es/primer-programa-mbot/).
 
+Tienes ejemplos en bloques en los [programas mBot2 para principiantes](/es/programas-mbot2-mblock/).
+
 ## Solución de problemas (Bluetooth, mBlock, módulo incorrecto)
 
 | Síntoma | Causa frecuente | Qué hacer |

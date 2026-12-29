@@ -1,0 +1,54 @@
+---
+title: "Capteur ultrason mBot2 : afficher la distance"
+description: "Affichez sur l'écran du mBot2 la distance mesurée par son capteur ultrason. Une boucle mBlock rafraîchit la valeur deux fois par seconde, fichier fourni."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Ce programme transforme le capteur ultrason du mBot2 en télémètre. Le robot reste immobile pendant que vous approchez ou éloignez un objet devant lui.
+
+<Mbot2Series part="answer" text="Deux fois par seconde, le programme efface l'écran, écrit cm sur la première ligne et affiche dessous la distance mesurée par le capteur ultrason." />
+
+## La notion apprise
+
+Une boucle sans fin permet de suivre une mesure qui change. Le bloc rond du capteur ne fait rien seul : il se glisse dans la case d'un autre bloc.
+
+## Construire le programme
+
+Après [la mise en route de mBlock](/programmes-mbot2-mblock/), ajoutez l'extension du capteur ultrason.
+
+<Mbot2Series part="extension" />
+
+1. Accrochez `pour toujours` sous `lorsque CyberPi démarre`.
+2. Dans la boucle, mettez `effacer l'écran` puis `afficher le texte [cm] et sauter une ligne`.
+3. Ajoutez `afficher le texte` et glissez `capteur ultrason [1] : distance jusqu'à l'objet (cm)` dans sa case.
+4. Finissez la boucle par `attendre [0.5] secs`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`println` passe à la ligne après avoir écrit, contrairement à `print`. Le 1 de `mbuild.ultrasonic2.get(1)` désigne le premier capteur de ce type.
+
+## Réglages et erreurs
+
+- L'écran indique 300. Makeblock annonce une plage de 5 à 300 cm et précise que le capteur renvoie 300 hors de cette plage. Un objet collé au capteur peut donc aussi donner 300.
+- L'erreur annoncée est de 5 % en plus ou en moins. Visez de préférence une surface large et plate, placée bien en face.
+- Sans `effacer l'écran`, les mesures s'accumulent à l'écran.
+
+## Variantes
+
+- Passez l'attente à 1 seconde pour lire plus tranquillement.
+- Ajoutez un « si » qui allume les LED en rouge quand la distance passe sous 20 cm.
+
+<Mbot2Series part="end" />

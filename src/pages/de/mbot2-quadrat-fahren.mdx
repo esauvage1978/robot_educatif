@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/DePost.astro
+title: "mBot2 Quadrat fahren lassen mit einer Schleife"
+description: "Lass den mBot2 mit einer Schleife in mBlock ein Quadrat von 20 cm fahren. Start mit Taste A, Tipps für die Drehung, Datei und Python-Code inklusive."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Das Quadrat ist die klassische Übung, um den mBot2 fahren zu lassen. Durch den Start mit Taste A hast du Zeit, den Roboter auf den Boden zu stellen.
+
+<Mbot2Series part="answer" text="Ein Druck auf Taste A startet die Fahrt: Viermal fährt der mBot2 20 cm vorwärts und dreht sich um 90° nach rechts." />
+
+## Was du lernst
+
+Eine Zählschleife erspart es dir, dieselben Blöcke viermal zu kopieren. Für ein größeres Quadrat änderst du nur einen Wert.
+
+## Das Programm bauen
+
+Verbinde den Roboter nach [der Einrichtung](/de/mbot2-programme-mblock/) und füge die Erweiterung für die Motoren hinzu.
+
+<Mbot2Series part="extension" />
+
+1. Beginne mit `wenn Taste [A] gedrückt`.
+2. Hänge `wiederhole [4]` an.
+3. Setze `[vorwärts] bewegen [20] [cm] bis fertig` hinein.
+4. Direkt darunter, noch in der Schleife, folgt `nach [rechts] drehen [90] ° bis fertig`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`for count in range(4):` wiederholt die zwei eingerückten Zeilen viermal. Die Strecke ist in Zentimetern, der Winkel in Grad.
+
+## Einstellungen und Fehler
+
+- Der Roboter fährt 80 cm und dreht sich dann auf der Stelle: Die Drehung liegt außerhalb der Schleife.
+- Schließt sich das Quadrat nicht, versuche es auf glattem, freiem Boden. Danach kannst du den Winkel um ein oder zwei Grad korrigieren.
+- Drücke während der Fahrt nicht erneut A.
+
+## Varianten
+
+- Für ein Dreieck wiederholst du 3-mal mit 120°.
+- Für ein Sechseck wiederholst du 6-mal mit 60°. Der Winkel ist jeweils 360 geteilt durch die Zahl der Seiten.
+
+<Mbot2Series part="end" />

@@ -31,7 +31,7 @@ heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
 2. **Intermediate** — [Scratch game part 1](/scratch-creer-un-jeu-video-premiere-partie/), [mBlock or Scratch?](/mblock-vs-scratch-lequel-choisir/).
 3. **Advanced** — [First mBot program](/mon-premier-programme-mbot/), [mBlock 5 first steps](/premier-pas-avec-mblock-5/), then [Python track](/programmation/python/) when blocks are explained without help.
 
-![Scratch 3 interface — blocks and stage](/images/blog/lot11/scratch-3-interface.webp)
+![Illustration of a child programming with blocks on a tablet](/images/illustrations/scratch-ecole-maison-par-ou-commencer.webp)
 
 ## School vs home (summary)
 

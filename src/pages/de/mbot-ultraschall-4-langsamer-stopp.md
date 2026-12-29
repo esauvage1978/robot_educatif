@@ -15,7 +15,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
-<p>Über zwanzig Zentimeter volle Geschwindigkeit, zwischen zehn und zwanzig abbremsen, unter zehn Stop und Piepton. Eine Endlosschleife liest den Ultraschallsensor in Zentimetern und setzt beide Motoren gleich.</p>
+<p>Ab 50 cm volle Geschwindigkeit, zwischen 15 und 50 cm abbremsen, bis 15 cm Stopp und Piepton. Eine Endlosschleife liest den Ultraschallsensor in Zentimetern und setzt beide Motoren gleich.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle.webp" alt="Ultraschall-Lektion — langsamer werden und vor Hindernis stoppen" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
@@ -78,11 +78,6 @@ Zwischen 15 und 50 cm sinkt die Geschwindigkeit stufenlos oder über Stufen.
 | **15–50 cm** | Progressives Abbremsen |
 | **≤ 15 cm** | Stopp |
 
-<figure class="article-figure">
-  <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock vor einem flachen Hindernis; der Ultraschallsensor misst den Abstand in Zentimetern." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Test mit flachem Hindernis: Sensor gerade auf die Fläche richten. Foto: Emmanuel Sauvage, Robot Éducatif — Oktober 2026.</figcaption>
-</figure>
-
 ---
 
 ## 2) Logik aufbauen
@@ -92,11 +87,6 @@ Variablen: `distance_cm`, `speed` (0–100).
 ### 2.1 Abstand laufend lesen
 
 Wie bei <a href="/de/mbot-aktivitaet-entfernung-messen/">Entfernung messen</a>: Sensor in einer **für immer**-Schleife, kurz warten.
-
-<figure class="article-figure">
-  <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="mBlock-Screenshot: Schleife liest Ultraschall-Distanz des mBot in eine Variable." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>mBlock: Distanz in einer Variable speichern. Screenshot: Emmanuel Sauvage, Robot Éducatif — Oktober 2026. Blocknamen hängen von der mBlock-Sprache ab.</figcaption>
-</figure>
 
 ### 2.2 Geschwindigkeit beim Annähern senken
 
@@ -129,12 +119,17 @@ beim Start
       warte 0,1 s
     sonst
       wenn distance_cm >= 50 → speed 80
-      sonst → Formel für Zwischengeschwindigkeit
+      sonst → speed = 30 + (distance_cm - 15) * (80 - 30) / 35
 
       vorwärts (links = speed, rechts = speed)
       kurzer Piep
       warte 0,5 s
 ```
+
+<figure class="article-figure">
+  <img src="/images/blog/tutoriels-mblock/ultrason4-ralentir-arreter-de.webp" alt="mBlock-Programm: Stopp bis 15 cm, Tempo 80 ab 50 cm und dazwischen ein berechnetes Tempo zwischen 30 und 80" width="616" height="719" loading="lazy" decoding="async" />
+  <figcaption>„nicht (distance_cm > 15)“ entspricht „<= 15“, „nicht (distance_cm < 50)“ entspricht „>= 50“. speed heißt hier vitesse, und der tiefe Ton ersetzt das Warten im Stand.</figcaption>
+</figure>
 
 ### 3.1 Töne
 

@@ -1,0 +1,48 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "CyberPi Light Sensor: an mBot2 Night Light"
+description: "Build a night light with the CyberPi light sensor: the mBot2 LEDs switch on below a threshold of 20. Tuning tips, mBlock file and Python code included."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+The CyberPi light sensor controls a small night light. The measured value stays on screen, which makes choosing a threshold easier.
+
+<Mbot2Series part="answer" text="The program displays the light level. Below 20 the LEDs turn white, and from 20 up they turn off. The reading is taken again every half second." />
+
+## What you learn
+
+An if-else structure always runs exactly one of its two branches. The threshold is the value where it switches over.
+
+## Build the program
+
+Connect the board as shown in [the starting steps](/en/mbot2-programs-mblock/).
+
+1. Under `when CyberPi starts up` and `forever`, add `clear screen`.
+2. Add `print` with `ambient light intensity` in its slot.
+3. Insert an `if … then` block that has an `else` branch. Use the less-than comparison, with `ambient light intensity` on the left and 20 on the right.
+4. Put `LED [all] displays [white]` in the first branch and `turn off LED [all]` in `else`.
+5. Below the condition, still inside the loop, add `wait [0.5] seconds`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.get_bri()` is called twice per pass, once for the display and once for the comparison, so the two readings can differ slightly.
+
+## Settings and mistakes
+
+- Makeblock gives a range of 0 to 100. The threshold of 20 is only a starting point: note the value with the room lit and again in dim light, then set the threshold between them.
+- The LEDs and the sensor share the same board. Light from the LEDs might raise the reading and cause flickering near the threshold. If that happens, try another threshold or a dimmer color.
+
+## Variations
+
+- Flip the logic with a greater-than comparison and a high threshold to warn about too much light.
+- Pick a warm color for a softer night light.
+
+<Mbot2Series part="end" />

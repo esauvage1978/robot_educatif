@@ -94,10 +94,6 @@ Alla fine dell’installazione si apre <strong>Driver Setup (CH340 / CH341SER)</
 - Il <strong>CH340</strong> è il chip USB-seriale sulla <strong>mCore del mBot</strong>; necessario per <strong>Arduino UNO / Nano</strong> su `COM3`, `COM4`, ecc.
 - <strong>Nessuna iscrizione obbligatoria</strong> per programmare e salvare `.mblock`.
 
-![Screenshot: installazione mBlock 5 completata su Windows](/images/blog/installer-mblock/ecran-10-termine.png)
-
-*Fine installazione desktop. Crediti: Emmanuel Sauvage, Robot Éducatif — ottobre 2026.*
-
 <h2 id="macos">4. Installazione su Mac (macOS), Linux e Chromebook</h2>
 
 - <strong>Mac</strong>: `.dmg`/`.pkg` → trascina <strong>mBlock</strong> in <strong>Applicazioni</strong>; se bloccato: <strong>Impostazioni di Sistema → Privacy e sicurezza → Apri comunque</strong>.

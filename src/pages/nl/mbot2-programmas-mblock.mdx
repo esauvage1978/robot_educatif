@@ -1,0 +1,68 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "mBot2-programma's: 10 mBlock-voorbeelden voor beginners"
+description: "Tien mBot2-programma's om met mBlock te beginnen, van een eerste bericht op het scherm tot de lijnsensor. Elk met het bestand en de Python-code erbij."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Zoek je een mBot2-programma om na te bouwen? Begin bovenaan de lijst of kies meteen de sensor die je interesseert. Voor alles volstaat de standaard mBot2-kit.
+
+<Mbot2Series part="answer" text="Een mBot2-programma bouw je in mBlock 5 met het apparaat CyberPi. Deze reeks bundelt tien programma's voor beginners, elk met één begrip, het .mblock-bestand en de Python-code." />
+
+<Mbot2Series part="list" />
+
+## mBlock klaarzetten voor je eerste programma
+
+Deze stappen gelden voor de hele reeks.
+
+1. Open mBlock 5, geïnstalleerd of in de browser op ide.mblock.cc. Twijfel je, lees dan [welke mBlock-software je kiest](/nl/mblock-software-welke-kiezen/).
+2. Sluit de CyberPi met een USB-C-datakabel aan op de computer en zet de robot aan.
+3. Voeg op het tabblad `Apparaten` het apparaat CyberPi toe als het er nog niet staat.
+4. Maak verbinding via de kabel, in de webversie met de knop `Serieel`, en kies de aangeboden poort.
+5. Kies onder `Mode-schakelaar` voor `Uploaden`. Het programma komt op het bord en blijft werken als de kabel eruit is. In de modus `Live` moet het bord juist verbonden blijven.
+6. Stuur het programma naar het bord met de knop die na het verbinden verschijnt.
+
+### Een extensie toevoegen
+
+Blokken voor scherm en leds horen bij de CyberPi. Voor de motoren en externe sensoren klik je onder de blokcategorieën op `extensie` en voeg je de extensie uit de handleiding toe. Daarna toont de kaart `Verwijderen`.
+
+### Een .mblock-bestand openen
+
+Download het bestand bij de handleiding en kies `Bestand` en dan `Openen vanaf uw computer`. Het project opent met het apparaat en de benodigde extensies.
+
+## De Python-code lezen
+
+Elke handleiding toont de Python die mBlock van de blokken maakt. Je hebt die niet nodig om mee te doen. Zo zie je wel hoe een lus of voorwaarde er in tekst uitziet. De twee commentaarregels bovenaan zijn weggelaten.
+
+De programma's zijn in mBlock 5 samengesteld en niet op een echte robot uitgeprobeerd. Zie drempels en afstanden als beginwaarden die je thuis aanpast.
+
+## Als er niets gebeurt
+
+- Het bord verschijnt niet: probeer een andere USB-kabel, want sommige laden alleen op.
+- Er ontbreekt een blok: controleer of de CyberPi geselecteerd is en de extensie is toegevoegd.
+- De robot start niet vanzelf: sommige programma's wachten op knop A.
+
+Meer over wat de robot kan lees je in [mBot2 tegenover Sphero BOLT+](/nl/mbot2-vs-sphero-bolt-plus/).
+
+<Mbot2Series part="end" />
+
+## FAQ
+
+### Werken deze programma's op de eerste mBot?
+
+Nee. De oorspronkelijke mBot gebruikt het mCore-bord, dat andere blokken heeft.
+
+### Moet ik de volgorde aanhouden?
+
+Dat is aan te raden omdat de begrippen op elkaar voortbouwen, maar elke handleiding staat ook op zichzelf.
+
+### Kan het met alleen een CyberPi?
+
+Projecten die enkel scherm, leds, geluid en ingebouwde sensoren gebruiken, passen bij een losse CyberPi. Voor rijden en externe sensoren heb je de robot of de juiste module nodig.

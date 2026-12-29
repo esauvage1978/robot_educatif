@@ -325,7 +325,7 @@ const noelHref =
 			)}
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			<Fragment slot="readalso">
-				<EditorialReadAlso supplementalLinks={hubRelated} />
+				<EditorialReadAlso pathname={Astro.url.pathname} supplementalLinks={hubRelated} />
 			</Fragment>
 			<Fragment slot="engage-row">
 				<ShareBarVisuel url={withBase(sharePath)} title={shareTitle ?? title} description={shareDescription ?? description} lang={pageLang} />

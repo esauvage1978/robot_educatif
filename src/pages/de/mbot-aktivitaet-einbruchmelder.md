@@ -3,7 +3,7 @@ layout: ../../layouts/DePost.astro
 title: "mBot-Aktivität: Einbruchmelder"
 description: "Einbruchmelder mit mBot: Ultraschall überwacht einen Schwellwert; LEDs und Summer alarmieren. Variablen und Bedingungen."
 updated: "30. Oktober 2026"
-heroImage: "/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png"
+heroImage: "/images/models/makeblock-mbot-mcore.webp"
 faqSchema:
   - question: "Welchen Schwellwert für die Intrusion?"
     answer: "Etwa 3 cm Abweichung von der Referenz-Distanz — nicht einfaches Ungleich, wegen Mess-Schwankungen."
@@ -21,7 +21,7 @@ faqSchema:
 <h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
 <p>Der mBot speichert eine <strong>Referenz-Distanz</strong>, vergleicht in einer Schleife und alarmiert bei Abweichung &gt; <strong>3 cm</strong> mit roten LEDs, Matrix-Gesicht und Piepton. Variablen: <code>reference</code>, <code>mesure</code>, optional <code>intrusions</code>.</p>
 </div>
-<figure class="gt-answer__media"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot erkennt eine Intrusion mit rotem Alarm" width="960" height="540" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock-mBot-Roboter mit Ultraschallsensor vorne" width="800" height="600" loading="lazy" decoding="async" /></figure>
 </section>
 <section class="gt-points">
 <h2 id="zu-pruefen">Zu prüfen</h2>
@@ -115,11 +115,9 @@ Wenn sie sich stark ändert, ruft er „Intrusion!“.
 
 ### Illustrationen (Screenshots)
 
-![Bild: mBot wartet auf Erkennung](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-attente-detection.png)
+![mBlock-Programm des Einbruchmelders: reference beim Start, mesure in der Schleife und zwei Bedingungen für mehr als 3 cm Abweichung](/images/blog/tutoriels-mblock/intrusion-programme-base-de.webp)
 
-![Bild: mBot erkennt eine Intrusion](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png)
-
-![Bild: Basisprogramm Erkennung](/capture/activite-mbot-detecteur-dintrusion/programme-detection-basique.png)
+*Der Schwellwert von 3 cm steckt in zwei verschachtelten „falls“-Blöcken: mesure > reference + 3, sonst mesure + 3 < reference.*
 
 #### Warum 3 Sekunden am Anfang warten?
 
@@ -183,7 +181,9 @@ Also:
 - bei jeder Intrusion erhöhen,
 - die Zahl auf der LED-Matrix anzeigen (oder scrollen).
 
-![Bild: Erkennung mit Intrusionszähler](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion.png)
+![mBlock-Programm mit Zähler: intrusions startet bei 0, steigt bei jedem Alarm um 1 und erscheint auf der LED-Matrix](/images/blog/tutoriels-mblock/intrusion-programme-compteur-de.webp)
+
+*Jeder Alarm erhöht intrusions um 1. In Ruhe erscheint das ruhige Gesicht, solange der Zähler 0 ist.*
 
 #### In den Blöcken ergänzen (einfache Version)
 
@@ -202,15 +202,17 @@ Deshalb Aktionen in „kleine Funktionen“ packen (in mBlock: **Meine Blöcke**
 
 **Ziel**: Das Hauptprogramm bleibt kurz und klar.
 
-![Bild: Erkennung mit Zähler und Unterprogrammen](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion-sous-programme.png)
+![mBlock-Programm mit den eigenen Blöcken EtatVeille und AlerteIntrusion, ihren Definitionen und dem Hauptskript](/images/blog/tutoriels-mblock/intrusion-blocs-personnalises-de.webp)
+
+*Links die Definitionen von EtatVeille und AlerteIntrusion, rechts das Hauptskript. Der Zähler wird in Ruhe angezeigt.*
 
 #### Aufteilungsvorschlag (sehr einfach)
 
-- **Eigener Block „Ruhezustand“**:
+- **Eigener Block „EtatVeille“ (Ruhezustand)**:
   - grüne LEDs
   - ruhiges Gesicht
   - *(didaktische Option)* Parameter `nbr_intrusion`, um den Zähler auch in Ruhe anzuzeigen — siehe unten
-- **Eigener Block „Intrusionsalarm“**:
+- **Eigener Block „AlerteIntrusion“ (Intrusionsalarm)**:
   - rote LEDs
   - wütendes Gesicht
   - Piep
@@ -219,12 +221,12 @@ Deshalb Aktionen in „kleine Funktionen“ packen (in mBlock: **Meine Blöcke**
 
 In der Schleife dann nur:
 
-- bei Intrusion → **Intrusionsalarm** aufrufen
-- sonst → **Ruhezustand** aufrufen
+- bei Intrusion → **AlerteIntrusion** aufrufen
+- sonst → **EtatVeille** aufrufen
 
-#### Warum `nbr_intrusion` am Block „Ruhezustand“? (Didaktik)
+#### Warum `nbr_intrusion` am Block „EtatVeille“? (Didaktik)
 
-Für den Unterricht habe ich dem eigenen Block **„Ruhezustand“** absichtlich einen **Parameter** `nbr_intrusion` gegeben, obwohl er **nicht zwingend nötig** war.
+Für den Unterricht habe ich dem eigenen Block **„EtatVeille“** absichtlich einen **Parameter** `nbr_intrusion` gegeben, obwohl er **nicht zwingend nötig** war.
 
 In mBlock / Scratch ist `intrusions` meist eine **globale** Variable: einmal unter *Variablen* angelegt, kann das **gesamte Programm** (auch in eigenen Blöcken) sie **lesen** und **ändern**, ohne sie „als Argument zu übergeben“.
 
@@ -235,7 +237,7 @@ In der Informatik ist der **Scope** der Ort im Programm, an dem eine Variable **
 - **Globale Variable**: überall im Projekt bekannt (Hauptskript, eigene Blöcke …). Oft der Fall bei `intrusions`.
 - **Lokale Variable**: nur in einem kleinen Codeabschnitt sichtbar (z. B. **innerhalb** einer Funktion oder als Parameter nur für diesen Block). Wenn die Funktion endet, „verschwindet“ sie oft aus Sicht des Programms.
 
-Für **Ruhezustand** *könnte* man also direkt `intrusions` im Block nutzen: der Zähler wäre dank **globalem** Scope trotzdem korrekt.
+Für **EtatVeille** *könnte* man also direkt `intrusions` im Block nutzen: der Zähler wäre dank **globalem** Scope trotzdem korrekt.
 
 **Warum trotzdem `nbr_intrusion`?**
 
@@ -244,7 +246,9 @@ Für **Ruhezustand** *könnte* man also direkt `intrusions` im Block nutzen: der
 
 Wenn mBlock das Programm in **C** (Arduino) **generiert**, sieht man oft **Funktionen mit Parametern**. Der Screenshot unten zeigt Scope und wie der eigene Block `nbr_intrusion` empfängt:
 
-![C-Code-Auszug: Scope von intrusions und Parameter nbr_intrusion](/capture/activite-mbot-detecteur-dintrusion/code-c-portee-variable.png)
+![Von mBlock erzeugter Arduino-C-Code: globale Variable intrusions und Funktion EtatVeille_N mit dem Parameter nbr_intrusion](/images/blog/tutoriels-mblock/intrusion-code-c-parametre-de.webp)
+
+*mBlock macht aus dem Block EtatVeille die Funktion EtatVeille_N, die nbr_intrusion erhält.*
 
 ## 3.4 Anzeige optimieren
 
@@ -272,7 +276,7 @@ Wenn bei dir Dezimalstellen erscheinen, kannst du den Typ im Code ändern.
 Du kannst die mBlock-Programme der Aktivität herunterladen:
 
 - Basisprogramm: [`programme_detection_basique.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_basique.mblock)
-- Zähler-Version: [`programme_detection_compteur intrusion.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur%20intrusion.mblock)
+- Zähler-Version: [`programme_detection_compteur_intrusion.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion.mblock)
 - Version „Unterprogramme“: [`programme_detection_compteur_intrusion_sous_programme.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion_sous_programme.mblock)
 
 Wenn du lieber von Hand nachbaust:

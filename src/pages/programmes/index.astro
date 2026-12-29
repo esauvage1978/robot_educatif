@@ -6,8 +6,9 @@ import { withBase } from '../../lib/siteUrl';
 import { SITE_TITLE } from '../../consts';
 import PageColumns from '../../components/PageColumns.astro';
 import StructuredDataFaq from '../../components/StructuredDataFaq.astro';
+import { MBOT2_SERIES_PROGRAMS, mbot2HubPath, mbot2ProgramFile, mbot2ProgramFileHref, mbot2ProgramPath } from '../../data/mbot2Series.mjs';
 
-const pageUpdated = new Date('2026-11-17T12:00:00+01:00');
+const pageUpdated = new Date('2026-12-29T12:00:00+01:00');
 
 const faqSchema = [
 	{
@@ -23,7 +24,7 @@ const faqSchema = [
 	{
 		question: 'Quels robots sont concernés par ces programmes ?',
 		answer:
-			'Surtout Makeblock mBot et activités Scratch liées ; voir aussi le hub programmation et les guides mBlock du site.',
+			'Surtout Makeblock mBot, mBot2 et activités Scratch liées ; voir aussi le hub programmation et les guides mBlock du site.',
 	},
 ];
 ---
@@ -54,13 +55,14 @@ const faqSchema = [
 					height="600"
 				/>
 			</figure>
-			<p class="chapo"><strong>En bref</strong> — {SITE_TITLE}, mis à jour le 17 novembre 2026 : la plupart des tutoriels se suivent en <strong>recopiant les blocs</strong> des captures. Quand un <strong>.mblock</strong> existe, il est listé ci-dessous avec l’article. Kit : <a href={withBase('/go/az-fr-02bdae0a15/')} rel="sponsored nofollow noopener">recherche robot ESP32 / mBot — Amazon.fr</a> (vérifier la fiche vendeur).</p>
+			<p class="chapo"><strong>En bref</strong> — {SITE_TITLE}, mis à jour le 29 décembre 2026 : la plupart des tutoriels se suivent en <strong>recopiant les blocs</strong> des captures. Quand un <strong>.mblock</strong> existe, il est listé ci-dessous avec l’article. Kit : <a href={withBase('/go/az-fr-02bdae0a15/')} rel="sponsored nofollow noopener">recherche robot ESP32 / mBot — Amazon.fr</a> (vérifier la fiche vendeur).</p>
 			<p>
 				Parcours pédagogique : hub <a href={withBase('/programmation/python/')}>Python</a>, cours{' '}
 				<a href={withBase('/programmation/')}>programmation</a>,{' '}
 				<a href={withBase('/premier-pas-avec-mblock-5/')}>premiers pas mBlock 5</a>,{' '}
 				<a href={withBase('/installer-mblock-5-sous-windows-10/')}>installation mBlock</a>,{' '}
-				<a href={withBase('/telecharger-mblock-5-gratuit-guide-2026/')}>télécharger mBlock</a>.
+				<a href={withBase('/telecharger-mblock-5-gratuit-guide-2026/')}>télécharger mBlock</a>,{' '}
+				<a href={withBase(mbot2HubPath('fr'))}>programmes mBot2</a>.
 			</p>
 
 			<h2>Index des fichiers .mblock</h2>
@@ -73,6 +75,13 @@ const faqSchema = [
 					</tr>
 				</thead>
 				<tbody>
+					{MBOT2_SERIES_PROGRAMS.map((program) => (
+						<tr>
+							<td><a href={withBase(mbot2ProgramFileHref(program))}>{mbot2ProgramFile(program)}</a></td>
+							<td><a href={withBase(mbot2ProgramPath(program, 'fr'))}>{program.pages.fr.title}</a></td>
+							<td>{program.pages.fr.summary}</td>
+						</tr>
+					))}
 					<tr>
 						<td><a href={withBase('/programmes/premier_programme.mblock')}>premier_programme.mblock</a></td>
 						<td><a href={withBase('/mon-premier-programme-mbot/')}>Mon premier programme mBot</a></td>
@@ -99,9 +108,34 @@ const faqSchema = [
 						<td>Point de départ carré</td>
 					</tr>
 					<tr>
-						<td><a href={withBase('/capture/capteur/distance_sans_affichage.mblock')}>distance_sans_affichage.mblock</a></td>
+						<td><a href={withBase('/capture/capteur/ultrason1_distance_cm_boucle.mblock')}>ultrason1_distance_cm_boucle.mblock</a></td>
 						<td><a href={withBase('/serie-capteur-ultrason-mbot-1-mesurer-distance/')}>Série ultrason mBot (1)</a></td>
-						<td>Lecture ultrason sans affichage</td>
+						<td>Lecture ultrason en boucle</td>
+					</tr>
+					<tr>
+						<td><a href={withBase('/capture/capteur/ultrason2_radar_paliers.mblock')}>ultrason2_radar_paliers.mblock</a></td>
+						<td><a href={withBase('/serie-capteur-ultrason-mbot-2-radar-recul-paliers/')}>Série ultrason mBot (2)</a></td>
+						<td>Radar de recul à trois zones</td>
+					</tr>
+					<tr>
+						<td><a href={withBase('/capture/capteur/ultrason3_delai_calcule.mblock')}>ultrason3_delai_calcule.mblock</a></td>
+						<td><a href={withBase('/serie-capteur-ultrason-mbot-3-radar-recul-cadence-distance/')}>Série ultrason mBot (3)</a></td>
+						<td>Délai calculé selon la distance</td>
+					</tr>
+					<tr>
+						<td><a href={withBase('/capture/capteur/distance_boucle_live.mblock')}>distance_boucle_live.mblock</a></td>
+						<td><a href={withBase('/activite-mbot-mesurer-des-distances/')}>Mesurer des distances (mBot)</a></td>
+						<td>Distance en mode Live</td>
+					</tr>
+					<tr>
+						<td><a href={withBase('/capture/capteur/distance_matrice_led.mblock')}>distance_matrice_led.mblock</a></td>
+						<td><a href={withBase('/activite-mbot-mesurer-des-distances/')}>Mesurer des distances (mBot)</a></td>
+						<td>Distance sur la matrice LED</td>
+					</tr>
+					<tr>
+						<td><a href={withBase('/capture/jeu-video-partie1/decor-defilement.mblock')}>decor-defilement.mblock</a></td>
+						<td><a href={withBase('/scratch-creer-un-jeu-video-premiere-partie/')}>Créer un jeu vidéo (Scratch)</a></td>
+						<td>Décor qui défile</td>
 					</tr>
 					<tr>
 						<td><a href={withBase('/capture/activite-mbot-detecteur-dintrusion/programme_detection_basique.mblock')}>programme_detection_basique.mblock</a></td>
@@ -109,7 +143,7 @@ const faqSchema = [
 						<td>Détection basique</td>
 					</tr>
 					<tr>
-						<td><a href={withBase('/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur%20intrusion.mblock')}>programme_detection_compteur intrusion.mblock</a></td>
+						<td><a href={withBase('/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion.mblock')}>programme_detection_compteur_intrusion.mblock</a></td>
 						<td><a href={withBase('/activite-mbot-detecteur-dintrusion/')}>Détecteur d’intrusion mBot</a></td>
 						<td>Compteur d’intrusions</td>
 					</tr>
@@ -152,7 +186,7 @@ const faqSchema = [
 			</details>
 			<details class="gt-fold gt-fold--faq">
 				<summary>Quels robots sont concernés ?</summary>
-				<div class="gt-fold__answer"><p>Surtout <a href={withBase('/mbot-avis-faut-il-acheter-pour-un-enfant/')}>mBot</a> et activités Makeblock ; hub <a href={withBase('/programmation/')}>programmation</a> et <a href={withBase('/premier-pas-avec-mblock-5/')}>premiers pas mBlock</a>.</p></div>
+				<div class="gt-fold__answer"><p>Surtout <a href={withBase('/mbot-avis-faut-il-acheter-pour-un-enfant/')}>mBot</a>, <a href={withBase(mbot2HubPath('fr'))}>mBot2</a> et activités Makeblock ; hub <a href={withBase('/programmation/')}>programmation</a> et <a href={withBase('/premier-pas-avec-mblock-5/')}>premiers pas mBlock</a>.</p></div>
 			</details>
 		</PageColumns>
 </main>

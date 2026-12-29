@@ -1,0 +1,47 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Botones A y B de la CyberPi: un programa mBot2"
+description: "Programa los botones A y B de la CyberPi del mBot2: cada uno muestra su letra y enciende un color durante un segundo. Con archivo mBlock y Python."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Los botones A y B de la CyberPi provocan aquí cada uno su propia reacción. Mientras nadie pulsa, el programa espera.
+
+<Mbot2Series part="answer" text="El botón A muestra A y enciende los LED en verde. El botón B muestra B y los enciende en rojo. Pasado un segundo, pantalla y LED se apagan." />
+
+## Qué se aprende
+
+Un evento es una acción externa que inicia un script. Dos scripts independientes pueden convivir en el mismo proyecto, cada uno con su disparador.
+
+## Construir el programa
+
+La conexión y el modo `Cargar` se describen en [la guía de la serie](/es/programas-mbot2-mblock/).
+
+1. Toma `al pulsar el botón [A]` y engancha `borra la pantalla`, `escribe [A]` y `LED [todos] encendido en [verde]`.
+2. Añade `espera [1] segundos`, otra vez `borra la pantalla` y por último `apaga LED [todos]`.
+3. Duplica el script con clic derecho sobre el primer bloque.
+4. En la copia elige el botón B, cambia el texto a B y el color a rojo.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock crea una función por botón. La segunda se llama `is_btn_press1` para que los nombres no coincidan. La línea `import time` repetida viene de la generación automática y no molesta.
+
+## Ajustes y errores
+
+- Los dos scripts responden a A: la copia conservó el ajuste original. Cambia la letra en su primer bloque.
+- Si pulsas B mientras A sigue activo, el final del primer script puede borrar lo que muestra el segundo. Deja pasar un segundo entre pulsaciones.
+
+## Variantes
+
+- Pon un sonido distinto en cada script en lugar de la espera.
+- Alarga la espera del botón B a 3 segundos y compara.
+
+<Mbot2Series part="end" />

@@ -1,0 +1,53 @@
+---
+title: "LED mBot2 et mélodie : cinq notes puis un arc-en-ciel"
+description: "Animez les LED du mBot2 avec une courte mélodie : cinq notes numérotées de 60 à 67, puis l'animation arc-en-ciel. Tutoriel mBlock avec fichier et Python."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Ce programme combine le haut-parleur et les LED du mBot2. La mélodie monte de do à sol, et la dernière note dure deux fois plus longtemps.
+
+<Mbot2Series part="answer" text="Les LED passent au violet, la CyberPi joue les notes 60, 62, 64, 65 et 67, puis lance l'animation arc-en-ciel avant d'éteindre les LED." />
+
+## La notion apprise
+
+Une note se règle par deux nombres : sa hauteur et sa durée. Le bloc d'animation bloque la suite du script jusqu'à la fin de l'effet.
+
+## Construire le programme
+
+Mettez mBlock en route avec [les réglages communs](/programmes-mbot2-mblock/).
+
+1. Sous `lorsque CyberPi démarre`, placez `mettre la LED [tous] en [violet]`.
+2. Ajoutez `jouer la note [60] pendant [0.5] temps`.
+3. Empilez trois autres blocs identiques avec les notes 62, 64 et 65.
+4. Ajoutez la note 67 avec une durée de 1.
+5. Placez `jouer l'animation LED [Arc-en-ciel] jusqu'à la fin`, puis `éteindre la LED [tous]`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.audio.play_music(60, 0.5)` reçoit la note puis la durée. `cyberpi.led.play('rainbow')` correspond à l'animation.
+
+## Réglages et erreurs
+
+- Les numéros suivent la norme MIDI : 60 est un do, et chaque unité ajoute un demi-ton. C'est pourquoi la suite saute de 60 à 62 mais passe directement de 64 à 65.
+- D'après Makeblock, la hauteur va de 0 à 132 et un temps vaut une seconde à vitesse normale.
+- Sans le dernier bloc, rien ne garantit l'extinction des LED après l'animation.
+
+## Variantes
+
+- Ajoutez les mêmes notes dans l'ordre inverse pour redescendre.
+- Ajoutez 12 à chaque note pour jouer une octave plus haut.
+
+<Mbot2Series part="end" />

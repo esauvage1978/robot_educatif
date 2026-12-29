@@ -39,7 +39,7 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p><strong>10 progressive mBot activities</strong> with duration, skills, challenge, and free <strong>PDF pupil sheets</strong> plus mBlock solution diagrams.</p>
+<p><strong>10 progressive mBot activities</strong> with duration, skills, challenge, and free <strong>PDF pupil sheets</strong> plus mBlock solutions.</p>
 </div><div class="ans-i"><img src="/images/illustrations/robot-pedagogique-ecole.webp" alt="Pupils programming mBot robots in a classroom" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <section class="gt-points"><h2 id="gt-points-title">Classroom checklist</h2><ul><li><a href="/en/install-mblock-5-windows/">Install mBlock 5</a> and <a href="/en/install-mbot-blocks/">add the mBot device</a> before session 1</li><li><strong>1 robot per 2–3 pupils</strong> (~8 kits for 24 children); charged AA cells or USB power banks</li><li>Keep <strong>USB cables</strong> on the bench — Bluetooth fails often on crowded Wi‑Fi</li><li>Print or project the <strong>PDF pupil sheets</strong> below; solutions PDF stays with the teacher</li></ul></section>
@@ -61,7 +61,7 @@ Before the first session, install mBlock on the computers ([mBlock 5 install gui
 </div>
 
 <div style="margin: 2rem 0; padding: 1.5rem; background: linear-gradient(135deg, #e3f2fd 0%, #e8eaf6 100%); border: 2px solid #64b5f6; border-radius: 12px; text-align: center;">
-  <h3 style="margin-top: 0; color: #1565c0;">Solutions with mBlock diagrams</h3>
+  <h3 style="margin-top: 0; color: #1565c0;">mBlock solutions</h3>
   <p style="margin-bottom: 1.5rem; color: #283593;">One possible block solution in mBlock for each of the 10 projects</p>
   <a 
     href="/downloads/mbot/corriges-diagrammes.pdf" 

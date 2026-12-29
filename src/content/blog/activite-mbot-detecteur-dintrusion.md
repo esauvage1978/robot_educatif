@@ -33,7 +33,7 @@ faqSchema:
 <h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
 <p>Le mBot mémorise une <strong>distance de référence</strong> avec son <strong>capteur à ultrasons</strong>, puis compare en boucle. Si la mesure s'écarte de plus de quelques centimètres, il passe en <strong>alerte</strong> (LED rouges, visage en colère, bip). Ajoutez une <strong>variable compteur</strong> et des <strong>blocs personnalisés</strong> pour structurer le programme dans mBlock 5.</p>
 </div>
-<figure class="gt-answer__media"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Robot mBot Makeblock déclenchant une alerte intrusion devant un obstacle" width="960" height="540" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Robot Makeblock mBot avec son capteur ultrason à l’avant" width="800" height="600" loading="lazy" decoding="async" /></figure>
 </section>
 
 Tu vas transformer ton **mBot** en petit “gardien” :
@@ -117,11 +117,9 @@ Si ça change beaucoup, il crie “intrusion !”.
 
 ### Illustrations (captures)
 
-![Image représentant le robot mBot en attente de détection](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-attente-detection.png)
+![Programme mBlock du détecteur d’intrusion : reference mesurée au départ, mesure lue en boucle et deux conditions pour un écart de plus de 3 cm](/images/blog/tutoriels-mblock/intrusion-programme-base-fr.webp)
 
-![Image représentant le robot mBot détectant une intrusion](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png)
-
-![Image représentant le programme de détection basique](/capture/activite-mbot-detecteur-dintrusion/programme-detection-basique.png)
+*Le seuil de 3 cm est écrit avec deux « si » imbriqués : mesure > reference + 3, sinon mesure + 3 < reference.*
 
 #### Pourquoi on attend 3 secondes au début ?
 
@@ -202,7 +200,9 @@ On va donc :
 - l’incrémenter à chaque intrusion,
 - afficher le nombre sur la matrice LED (ou le faire défiler).
 
-![Image représentant le programme de détection avec compteur intrusion](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion.png)
+![Programme mBlock avec compteur : intrusions mis à 0 au départ, augmenté de 1 à chaque alerte et affiché sur la matrice LED](/images/blog/tutoriels-mblock/intrusion-programme-compteur-fr.webp)
+
+*Chaque alerte ajoute 1 à intrusions. En veille, le visage calme s’affiche tant que le compteur vaut 0.*
 
 #### À ajouter dans les blocs (version simple)
 
@@ -221,15 +221,17 @@ On va donc ranger les actions dans des “petites fonctions” (dans mBlock : **
 
 **But** : que le programme principal reste court et clair.
 
-![Image représentant le programme de détection avec compteur intrusion sous-programme](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion-sous-programme.png)
+![Programme mBlock avec les blocs personnalisés EtatVeille et AlerteIntrusion, leurs définitions et le script principal](/images/blog/tutoriels-mblock/intrusion-blocs-personnalises-fr.webp)
+
+*Les définitions d’EtatVeille et d’AlerteIntrusion à gauche, le script principal à droite. Le compteur s’affiche en veille.*
 
 #### Idée de découpage (très simple)
 
-- **Bloc personnalisé “État veille”** :
+- **Bloc personnalisé “EtatVeille”** :
   - LED vertes
   - visage calme
   - *(option pédagogique)* un paramètre `nbr_intrusion` pour afficher le compteur même en veille — voir l’encadré ci-dessous
-- **Bloc personnalisé “Alerte intrusion”** :
+- **Bloc personnalisé “AlerteIntrusion”** :
   - LED rouges
   - visage en colère
   - bip
@@ -238,12 +240,12 @@ On va donc ranger les actions dans des “petites fonctions” (dans mBlock : **
 
 Ensuite, dans la boucle, tu fais juste :
 
-- si intrusion → appeler **Alerte intrusion**
-- sinon → appeler **État veille**
+- si intrusion → appeler **AlerteIntrusion**
+- sinon → appeler **EtatVeille**
 
-#### Pourquoi j’ai ajouté `nbr_intrusion` au bloc “État veille” ? (pédagogie)
+#### Pourquoi j’ai ajouté `nbr_intrusion` au bloc “EtatVeille” ? (pédagogie)
 
-Pour l’enseignement, j’ai volontairement donné au bloc personnalisé **« État veille »** un **paramètre** du type `nbr_intrusion`, même si **ce n’était pas strictement nécessaire**.
+Pour l’enseignement, j’ai volontairement donné au bloc personnalisé **« EtatVeille »** un **paramètre** du type `nbr_intrusion`, même si **ce n’était pas strictement nécessaire**.
 
 Dans mBlock / Scratch, la variable `intrusions` est en général une variable **globale** : une fois créée dans l’onglet *Variables*, **tout le programme** (y compris l’intérieur d’un bloc personnalisé) peut la **lire** et la **modifier** sans qu’on ait besoin de la « passer en argument ».
 
@@ -254,7 +256,7 @@ En informatique, la **portée** (ou *scope* en anglais), c’est **l’endroit d
 - **Variable globale** : connue **partout** dans le projet (le script principal, les blocs personnalisés, etc.). C’est souvent le cas de `intrusions` quand tu l’as créée comme variable de scène.
 - **Variable locale** : visible **seulement** dans un petit morceau de code (par exemple **à l’intérieur** d’une fonction, ou un paramètre qui n’existe que pour ce bloc). Quand la fonction se termine, cette variable « disparaît » souvent du point de vue du programme.
 
-Donc, pour **État veille**, on *pourrait* tout à fait utiliser directement `intrusions` à l’intérieur du bloc : le compteur serait quand même le bon, grâce à la portée **globale**.
+Donc, pour **EtatVeille**, on *pourrait* tout à fait utiliser directement `intrusions` à l’intérieur du bloc : le compteur serait quand même le bon, grâce à la portée **globale**.
 
 **Alors pourquoi ajouter `nbr_intrusion` quand même ?**
 
@@ -263,7 +265,9 @@ Donc, pour **État veille**, on *pourrait* tout à fait utiliser directement `in
 
 Quand mBlock **génère** le programme en **C** (Arduino), on voit souvent ça sous forme de **fonctions** avec des **paramètres**. La capture ci-dessous illustre cette idée de portée et la façon dont le bloc personnalisé reçoit `nbr_intrusion` :
 
-![Extrait de code C : portée de la variable intrusions et paramètre nbr_intrusion du bloc État veille](/capture/activite-mbot-detecteur-dintrusion/code-c-portee-variable.png)
+![Code Arduino C généré par mBlock : variable globale intrusions et fonction EtatVeille_N avec le paramètre nbr_intrusion](/images/blog/tutoriels-mblock/intrusion-code-c-parametre-fr.webp)
+
+*mBlock transforme le bloc EtatVeille en fonction EtatVeille_N, qui reçoit nbr_intrusion.*
 
 ## 3.4 Optimisation d’affichage
 
@@ -291,7 +295,7 @@ Si, chez toi, ça affiche en décimal, tu peux corriger côté code.
 Tu peux télécharger les programmes mBlock de l’activité :
 
 - Programme de base : [`programme_detection_basique.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_basique.mblock)
-- Version compteur : [`programme_detection_compteur intrusion.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur%20intrusion.mblock)
+- Version compteur : [`programme_detection_compteur_intrusion.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion.mblock)
 - Version “sous-programmes” : [`programme_detection_compteur_intrusion_sous_programme.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion_sous_programme.mblock)
 
 Si tu préfères le reconstruire à la main, tu peux aussi suivre :

@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Sensor de ultrasonidos mBot2: mostrar la distancia"
+description: "Muestra en pantalla la distancia que mide el sensor de ultrasonidos del mBot2. Un bucle de mBlock actualiza el valor dos veces por segundo. Con archivo."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Este programa convierte el sensor de ultrasonidos del mBot2 en un medidor de distancia. El robot se queda quieto mientras acercas o alejas un objeto.
+
+<Mbot2Series part="answer" text="Dos veces por segundo el programa borra la pantalla, escribe cm en la primera línea y debajo la distancia medida por el sensor de ultrasonidos." />
+
+## Qué se aprende
+
+Un bucle infinito permite seguir una medida que cambia. El bloque redondo del sensor no hace nada solo y va dentro del hueco de otro bloque.
+
+## Construir el programa
+
+Tras [poner en marcha mBlock](/es/programas-mbot2-mblock/), añade la extensión del sensor.
+
+<Mbot2Series part="extension" />
+
+1. Engancha `para siempre` bajo `cuando CyberPi se inicia`.
+2. Dentro del bucle pon `borra la pantalla` y luego `escribe [cm] y pasa a la línea siguiente`.
+3. Añade `escribe` y mete `distancia del sensor de ultrasonidos 2 [1] a un objeto (cm)` en su hueco.
+4. Cierra el bucle con `espera [0.5] segundos`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`println` salta de línea tras escribir, a diferencia de `print`. El 1 de `mbuild.ultrasonic2.get(1)` indica el primer sensor de este tipo.
+
+## Ajustes y errores
+
+- La pantalla marca 300. Makeblock indica un rango de 5 a 300 cm y que fuera de él el sensor devuelve 300. Un objeto pegado al sensor también puede dar 300.
+- El error anunciado es del 5 % arriba o abajo. Apunta de frente a una superficie ancha y plana.
+- Sin `borra la pantalla`, las medidas se acumulan en pantalla.
+
+## Variantes
+
+- Sube la espera a 1 segundo para leer con más calma.
+- Añade un «si» que ponga los LED en rojo por debajo de 20 cm.
+
+<Mbot2Series part="end" />

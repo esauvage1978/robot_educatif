@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/DePost.astro
+title: "mBot2-Ultraschallsensor: den Abstand anzeigen"
+description: "Zeige den Abstand vom Ultraschallsensor des mBot2 auf dem Bildschirm an. Eine mBlock-Schleife aktualisiert den Wert zweimal pro Sekunde. Mit Datei."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Dieses Programm macht aus dem Ultraschallsensor des mBot2 einen Entfernungsmesser. Der Roboter bleibt stehen, während du einen Gegenstand davor bewegst.
+
+<Mbot2Series part="answer" text="Zweimal pro Sekunde löscht das Programm den Bildschirm, schreibt cm in die erste Zeile und darunter den gemessenen Abstand des Ultraschallsensors." />
+
+## Was du lernst
+
+Mit einer Endlosschleife verfolgst du einen Messwert, der sich ändert. Der runde Sensorblock tut allein nichts und gehört in das Feld eines anderen Blocks.
+
+## Das Programm bauen
+
+Nach [dem Start in mBlock](/de/mbot2-programme-mblock/) fügst du die Erweiterung des Ultraschallsensors hinzu.
+
+<Mbot2Series part="extension" />
+
+1. Hänge `wiederhole fortlaufend` unter `wenn CyberPi gestartet wird`.
+2. Setze `Bildschirminhalt löschen` und dann `schreibe [cm] und neue Zeile` in die Schleife.
+3. Ergänze `schreibe` und ziehe `Ultraschallsensor 2 [1] Abstand zu einem Objekt (cm)` in das Feld.
+4. Beende die Schleife mit `warte [0.5] Sekunde(n)`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`println` wechselt nach der Ausgabe die Zeile, `print` nicht. Die 1 in `mbuild.ultrasonic2.get(1)` meint den ersten Sensor dieser Art.
+
+## Einstellungen und Fehler
+
+- Auf dem Bildschirm steht 300. Makeblock nennt einen Bereich von 5 bis 300 cm, außerhalb liefert der Sensor 300. Auch ein Gegenstand direkt am Sensor kann also 300 ergeben.
+- Die angegebene Abweichung beträgt plus oder minus 5 %. Ziele am besten frontal auf eine breite, flache Fläche.
+- Ohne `Bildschirminhalt löschen` sammeln sich die Werte auf dem Bildschirm.
+
+## Varianten
+
+- Stelle die Wartezeit auf 1 Sekunde, damit die Anzeige ruhiger wird.
+- Ergänze ein Wenn, das die LEDs unter 20 cm rot färbt.
+
+<Mbot2Series part="end" />

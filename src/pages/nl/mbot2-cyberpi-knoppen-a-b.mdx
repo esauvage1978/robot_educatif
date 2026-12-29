@@ -1,0 +1,48 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "CyberPi-knoppen A en B: een mBot2-programma"
+description: "Programmeer de knoppen A en B van de CyberPi op de mBot2: elke knop toont zijn letter en één seconde een kleur. Met mBlock-bestand en Python-code."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+De knoppen A en B van de CyberPi geven hier elk hun eigen reactie. Zolang niemand drukt, wacht het programma.
+
+<Mbot2Series part="answer" text="Knop A toont A en maakt de leds groen. Knop B toont B en maakt ze rood. Na één seconde gaan scherm en leds weer uit." />
+
+## Wat je leert
+
+Een gebeurtenis is iets van buitenaf dat een script start. Twee onafhankelijke scripts kunnen samen in één project staan, elk met een eigen startsein.
+
+## Het programma bouwen
+
+Verbinden en de modus `Uploaden` staan in [de gids van de reeks](/nl/mbot2-programmas-mblock/).
+
+1. Neem `wanneer knop [A] wordt ingedrukt` en klik `wis scherm`, `print [A]` en `LED [alle] toont [groen]` eronder.
+2. Voeg `wacht [1] sec` toe, nog eens `wis scherm` en daarna `schakel LED [alle] uit`.
+3. Dupliceer het script met een rechtermuisklik op het bovenste blok.
+4. Kies in de kopie knop B, verander de tekst in B en de kleur in rood.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock maakt per knop een functie. De tweede heet `is_btn_press1` zodat de namen verschillen. De dubbele regel `import time` komt van het automatisch genereren en kan geen kwaad.
+
+## Instellingen en fouten
+
+- Beide scripts reageren op A: de kopie heeft de oude instelling gehouden. Pas de letter in het bovenste blok aan.
+- Druk je op B terwijl A nog bezig is, dan kan het einde van het eerste script de weergave van het tweede wissen. Wacht een seconde tussen twee keer drukken.
+
+## Varianten
+
+- Zet in elk script een ander geluid in plaats van de wachttijd.
+- Verleng de wachttijd van knop B naar 3 seconden en vergelijk.
+
+<Mbot2Series part="end" />

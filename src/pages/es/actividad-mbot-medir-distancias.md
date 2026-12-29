@@ -21,7 +21,7 @@ Algunos enlaces de esta página son de afiliados (Amazon.es). Podemos recibir un
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
 <p>En <strong>mBlock 5</strong>, lee el <strong>ultrasonidos</strong> en una <strong>variable</strong> en modo <strong>Live</strong>, <strong>une</strong> el número con <code>" cm"</code> y <strong>carga</strong> el programa para ver la distancia en la <strong>matriz LED</strong> sin cable USB.</p>
-</div><div class="ans-i"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock con sensor ultrasónico y matriz LED" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Robot Makeblock mBot con su sensor de ultrasonidos delante" width="800" height="600" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-products" aria-labelledby="gt-products-title">
@@ -37,11 +37,6 @@ Algunos enlaces de esta página son de afiliados (Amazon.es). Podemos recibir un
 </section>
 
 En **dos partes**: (1) distancia del ultrasonido del <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" class="affiliate-link">mBot</a> en una **variable** con **Live**; (2) la misma medida en la **matriz LED** en **Upload**, convirtiendo **número → texto** (`unir`). Los nombres de bloques cambian según el idioma de mBlock; el orden lógico no.
-
-<figure class="article-figure">
-  <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Vista frontal del mBot Makeblock: sensor ultrasónico y matriz LED en la placa mCore." width="960" height="540" loading="eager" decoding="async" />
-  <figcaption>Sensor delante, matriz LED para mensajes o valores. Foto: Emmanuel Sauvage — octubre de 2026.</figcaption>
-</figure>
 
 <aside class="article-callout" role="note">
 <p><strong>¿mBot clásico o mBot2?</strong></p>
@@ -105,11 +100,11 @@ Valor del bloque en **centímetros (cm)** — comprueba la unidad en mBlock.
 Al ejecutar el script (bandera verde o botón Live), la variable se actualiza en **cm** mientras el obstáculo esté en rango.
 
 <figure class="article-figure">
-  <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="Captura mBlock: bucle con sensor ultrasónico y variable." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Ejemplo: bucle → sensor → variable. Captura mBlock 5 — Emmanuel Sauvage, Robot Éducatif — octubre de 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/distances-variable-boucle-es.webp" alt="Programa mBlock: al pulsar la bandera verde, un bucle guarda cada 0,1 s la lectura del sensor de ultrasonidos en la variable distance" width="590" height="220" loading="lazy" decoding="async" />
+  <figcaption>El programa de la primera parte, para ejecutarlo en modo Live. Marca la variable distance para verla en el escenario.</figcaption>
 </figure>
 
-Proyecto ejemplo: [distance_sans_affichage.mblock](/capture/capteur/distance_sans_affichage.mblock).
+Proyecto ejemplo: [distance_boucle_live.mblock](/capture/capteur/distance_boucle_live.mblock).
 
 **Comprobación:** hoja a **40 cm** — valor cercano a **40**. Con **42**, di « cuarenta y dos centímetros » — misma cadena en la matriz.
 
@@ -121,6 +116,20 @@ Proyecto ejemplo: [distance_sans_affichage.mblock](/capture/capteur/distance_san
   <img src="/capture/activite-mbot-faire-defiler-un-texte/2.1/photo_affichage_hel.webp" alt="Foto: palabra en la matriz LED del mBot." width="960" height="540" loading="lazy" decoding="async" />
   <figcaption>Misma matriz que para texto deslizante — mostrarás « 42 cm ». Foto: Emmanuel Sauvage, Robot Éducatif — octubre de 2026.</figcaption>
 </figure>
+
+Para mostrar solo el número, el bloque de texto de la matriz LED acepta directamente una variable:
+
+1. Empieza con el bloque de arranque del mBot y añade un bucle **para siempre**.
+2. Pon `distance` al valor **redondeado** del sensor de ultrasonidos (puerto 3).
+3. Muestra `distance` en la matriz LED (puerto 1).
+4. Espera 0,2 s.
+
+<figure class="article-figure">
+  <img src="/images/blog/tutoriels-mblock/distances-affichage-matrice-es.webp" alt="Programa mBlock autónomo: un bucle redondea la distancia de ultrasonidos y la muestra en la matriz LED del puerto 1 cada 0,2 s" width="674" height="265" loading="lazy" decoding="async" />
+  <figcaption>La versión sencilla: el número redondeado, sin unidad ni desplazamiento.</figcaption>
+</figure>
+
+Descarga este programa mBlock: [distance_matrice_led.mblock](/capture/capteur/distance_matrice_led.mblock)
 
 ### 4.1 Número vs texto
 

@@ -75,7 +75,7 @@ Cet article s’appuie sur la documentation Makeblock et l’usage décrit du ki
 
 ## Première séquence Python (résumé)
 
-Dans mBlock 5, ajoutez l’appareil CyberPi, passez en mode **Python**, puis testez un court programme qui affiche un message et allume les LED au bouton A. Les noms de fonctions suivent la doc Makeblock (`cyberpi.console.println`, `cyberpi.led.on`, etc.). En cas de blocage Bluetooth, consultez [les erreurs fréquentes mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/). Pour installer l’outil : [télécharger mBlock 5](/premier-pas-avec-mblock-5/).
+Dans mBlock 5, ajoutez l’appareil CyberPi, passez en mode **Python**, puis testez un court programme qui affiche un message et allume les LED au bouton A. Les noms de fonctions suivent la doc Makeblock (`cyberpi.console.println`, `cyberpi.led.on`, etc.). En cas de blocage Bluetooth, consultez [les erreurs fréquentes mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/). Pour installer l’outil : [télécharger mBlock 5](/premier-pas-avec-mblock-5/). Pour démarrer en blocs, suivez la série de [programmes mBot2 pour débutants](/programmes-mbot2-mblock/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>

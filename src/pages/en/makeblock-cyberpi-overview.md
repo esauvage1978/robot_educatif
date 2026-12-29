@@ -148,6 +148,8 @@ This opinion is based on Makeblock’s documentation, on the board’s published
 - You can start with blocks and move to Python in the same software, mBlock, without changing hardware.
 - It is compact, light and can later slip into an mBot2 robot.
 
+To start coding in blocks, try our [mBot2 programs for beginners](/en/mbot2-programs-mblock/).
+
 **Limits**
 
 - On its own, it does not roll: if you want a robot that moves and follows lines, look instead at the [mBot2 and how it compares](/en/mbot-vs-mbot2/).

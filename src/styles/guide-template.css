@@ -512,3 +512,26 @@ nav.sommaire {
 	margin-top: 0;
 }
 
+/* Captures des tutoriels mBlock : taille réelle, sans plafond de hauteur, pour garder les blocs lisibles. */
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose img[src*="/tutoriels-mblock/"] {
+	width: auto !important;
+	max-width: min(100%, 760px);
+	height: auto !important;
+	max-height: none;
+	margin-inline: auto !important;
+	border-radius: 12px !important;
+	background: #fff;
+}
+/* Sur grand écran, la capture reste au-dessus de sa légende au lieu de flotter à droite. */
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose > p:has(img[src*="/tutoriels-mblock/"]) {
+	float: none;
+	width: auto;
+	max-width: 760px !important;
+	margin: 1.2rem auto !important;
+}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose p:has(img[src*="/tutoriels-mblock/"]) + p:has(> em:only-child) {
+	max-width: 760px !important;
+	margin: -0.6rem auto 1.2rem !important;
+	font-size: 0.88rem;
+	text-align: center;
+}

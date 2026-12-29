@@ -1,0 +1,51 @@
+---
+title: "Boutons A et B de la CyberPi : un programme mBot2"
+description: "Programmez les boutons A et B de la CyberPi du mBot2 : chaque bouton affiche sa lettre et allume une couleur pendant une seconde. Fichier mBlock et Python."
+pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
+heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+amazonPreset: "mbot2"
+categories:
+  - "mBot 2"
+  - "mBlock"
+  - "CyberPi"
+  - "Tutoriel"
+articleTheme: refonte
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Les boutons A et B de la CyberPi déclenchent ici chacun leur propre réaction. Tant que personne n'appuie, le programme attend.
+
+<Mbot2Series part="answer" text="Le bouton A affiche A et allume les LED en vert. Le bouton B affiche B et les allume en rouge. Après une seconde, l'écran et les LED s'éteignent." />
+
+## La notion apprise
+
+Un événement est une action extérieure qui lance un script. Deux scripts indépendants peuvent cohabiter dans le même projet, chacun avec son déclencheur.
+
+## Construire le programme
+
+La connexion et le mode `Téléverser` sont décrits dans [le guide de la série](/programmes-mbot2-mblock/).
+
+1. Prenez `lorsque le bouton [A] est pressé` et accrochez dessous `effacer l'écran`, `afficher le texte [A]` et `mettre la LED [tous] en [vert]`.
+2. Ajoutez `attendre [1] secs`, puis de nouveau `effacer l'écran` et enfin `éteindre la LED [tous]`.
+3. Dupliquez ce script avec un clic droit sur le premier bloc.
+4. Dans la copie, choisissez le bouton B, remplacez le texte par B et passez la couleur au rouge.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock crée une fonction par bouton. La seconde s'appelle `is_btn_press1` pour éviter deux fonctions du même nom. La ligne `import time` répétée vient de la génération automatique et ne gêne pas.
+
+## Réglages et erreurs
+
+- Les deux scripts répondent au bouton A : la copie a gardé le réglage d'origine. Changez la lettre dans son premier bloc.
+- Si vous appuyez sur B pendant que A est encore actif, la fin du premier script peut éteindre l'affichage du second. Attendez la fin de la seconde entre deux appuis.
+
+## Variantes
+
+- Glissez un son différent dans chaque script, à la place de l'attente.
+- Allongez l'attente du bouton B à 3 secondes pour comparer les deux durées.
+
+<Mbot2Series part="end" />

@@ -171,6 +171,10 @@ ripeti 4 volte
 alza penna
 ```
 
+![Script mBlock con la penna e un ciclo ripeti 4, accanto alla scena dove è tracciato il quadrato](/images/blog/tutoriels-mblock/carre-stylo-boucle-it.webp)
+
+*La linea della penna segue il quadrato guida dello sfondo, con un leggero scarto.*
+
 Le prime tre righe dopo l’evento riportano lo sprite al suo stato iniziale: così puoi rilanciare il programma quante volte vuoi, senza che le tracce precedenti o la posizione finale diano fastidio. Vale la pena prendere questa abitudine.
 
 </details>

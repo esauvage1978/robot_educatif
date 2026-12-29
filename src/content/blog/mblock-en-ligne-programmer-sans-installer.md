@@ -63,7 +63,9 @@ faqSchema:
 
 <p><strong>mBlock en ligne</strong> (accessible gratuitement sur <strong><a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank">ide.mblock.cc</a></strong>) permet de programmer en blocs (type Scratch 3) et en Python <strong>directement dans votre navigateur web</strong>, sans installer le logiciel complet de 1 Go. C'est la solution idéale sur un <strong>Chromebook</strong>, sur un <strong>PC d'école ou de collège sans droits administrateur</strong>, ou pour démarrer un atelier en moins de 30 secondes. Si vous <strong>pouvez installer</strong> mBlock sur le poste (firmware, USB stable, travail hors ligne), préférez plutôt [Télécharger mBlock 5 Gratuit](/telecharger-mblock-5-gratuit-guide-2026/) puis [Installer mBlock 5 sous Windows 10/11](/installer-mblock-5-sous-windows-10/) — ou consultez [quel logiciel mBlock choisir](/logiciel-mblock-makeblock-mbot-quel-choisir/) pour comparer les options.</p>
 
-![Interface de mBlock en ligne (ide.mblock.cc) dans le navigateur : scène Panda, blocs Scratch et zone de script](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Interface de mBlock en ligne : scène avec le panda, onglet Appareils avec le mBot sélectionné et catégories de blocs](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-fr.webp)
+
+*mBlock en ligne avec un projet neuf et le mBot ajouté.*
 
 <h2 id="tutoriel-ide">1. Guide pas à pas : lancer ide.mblock.cc en français dans Chrome ou Edge</h2>
 
@@ -102,6 +104,10 @@ En classe ou à la maison, **il n'est pas obligatoire de créer un compte Makebl
 - **Pour sauvegarder votre travail** : cliquez sur **Fichier** (en haut à gauche) → **Enregistrer sur votre ordinateur**. Le navigateur enregistre un fichier `.mblock` dans votre dossier *Téléchargements* ou sur une clé USB.
 - **Pour reprendre un projet** : sur `ide.mblock.cc`, cliquez sur **Fichier → Ouvrir depuis votre ordinateur** et sélectionnez votre fichier `.mblock`.
 - **Compatibilité totale** : un fichier `.mblock` créé sur `ide.mblock.cc` s'ouvre à l'identique dans l'application bureau [mBlock 5 téléchargée sur PC/Mac](/telecharger-mblock-5-gratuit-guide-2026/), et inversement !
+
+![Menu Fichier de mBlock en ligne ouvert, avec les commandes pour ouvrir et enregistrer sur l’ordinateur](/images/blog/tutoriels-mblock/mblock-en-ligne-menu-fichier-fr.webp)
+
+*Le menu Fichier permet d’enregistrer et de rouvrir un projet sans compte.*
 
 <h2 id="comparatif">4. Tableau comparatif : mBlock en ligne vs mBlock 5 PC/Mac</h2>
 

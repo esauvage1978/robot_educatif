@@ -10,13 +10,13 @@ faqSchema:
     answer: "No: valide cada paso antes de continuar."
   - question: "¿Dónde pedir ayuda?"
     answer: "Revise los tutoriales enlazados o use el formulario al final."
-heroImage: "/images/blog/lot11/scratch-3-interface.webp"
+heroImage: "/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
 <p><strong>Scratch: desplazar un decorado con las flechas</strong> — Parte 1: dibujar un suelo más ancho que el escenario y moverlo 5 píxeles con las flechas, tres variables y un tope.</p>
-</div><div class="ans-i"><img src="/images/blog/lot11/scratch-3-interface.webp" alt="Scratch: desplazar un decorado con las flechas" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp" alt="Ilustración de un niño frente a un videojuego de plataformas" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
@@ -37,6 +37,10 @@ Esta es la primera parte de una serie. Construye el suelo de un juego y lo despl
 
 Varios programas pueden vivir en el mismo objeto y correr a la vez. La zona de programas muestra el objeto seleccionado.
 
+![Interfaz de mBlock: escenario con el panda, lista de objetos, categorías de bloques y zona de programas](/images/blog/tutoriels-mblock/jeu-video-interface-mblock-es.webp)
+
+*La interfaz de mBlock, con el escenario, los objetos y las categorías de bloques.*
+
 ## 2. Un suelo más ancho que el escenario
 
 El suelo es un **objeto**, no un fondo. El fondo no tiene la categoría **Movimiento**, así que no cambia x.
@@ -47,6 +51,10 @@ El suelo es un **objeto**, no un fondo. El fondo no tiene la categoría **Movimi
 4. Duplica (Ctrl+C, Ctrl+V), alinea cinco copias, selecciona todo (Ctrl+A) y vuelve a fundir.
 5. Desplaza ese bloque al borde derecho del área de dibujo y añade una losa. En el recorrido original la anchura pasaba entonces a 841 píxeles. Lee el número de tu pantalla.
 6. Repite hasta un disfraz de al menos 7 000 píxeles. El escenario de Scratch mide 480 píxeles de ancho.
+
+![Editor de disfraces de mBlock con una parte del suelo que sobresale por ambos lados de la zona del escenario](/images/blog/tutoriels-mblock/jeu-video-sol-editeur-costumes-es.webp)
+
+*El suelo del ejemplo en el editor de disfraces: solo se ve una parte, porque mide 7 000 píxeles de ancho.*
 
 ## 3. El programa
 
@@ -63,12 +71,22 @@ Cuando se pulsa la bandera verde:
 
 Con 7 000, el inicio vale 3 260 y el fin −3 260. El borde izquierdo del disfraz coincide entonces con el borde izquierdo del escenario. Esta cuenta no se ha vuelto a ejecutar en Scratch para esta actualización. Si el suelo no empieza a la izquierda, el signo o la anchura leída no coinciden con el disfraz.
 
+![Programa mBlock de la bandera verde: decor_largeur a 7000, cálculo de decor_debut y decor_fin, y luego ir a x decor_debut y 0](/images/blog/tutoriels-mblock/jeu-video-variables-initialisation-es.webp)
+
+*El programa de inicio del objeto Decor.*
+
 Dentro de **por siempre**:
 
 - si **flecha derecha presionada** y **posición x > decor_fin**, **suma −5 a x**;
 - si **flecha izquierda presionada** y **posición x < decor_debut**, **suma 5 a x**.
 
 Comprobación: bandera verde, el suelo está a la izquierda. La flecha derecha lo desplaza y se para en `decor_fin`. La flecha izquierda lo devuelve y se para en `decor_debut`.
+
+![Los dos programas de las flechas derecha e izquierda en mBlock, junto al escenario con el suelo en x 3260](/images/blog/tutoriels-mblock/jeu-video-fleches-bornes-es.webp)
+
+*Tras la bandera verde, el suelo está en su posición inicial. Cada flecha tiene su propio programa.*
+
+Descarga este programa mBlock: [decor-defilement.mblock](/capture/jeu-video-partie1/decor-defilement.mblock)
 
 ## 4. Seguir
 

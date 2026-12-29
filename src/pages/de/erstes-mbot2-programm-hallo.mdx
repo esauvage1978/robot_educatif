@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/DePost.astro
+title: "Erstes mBot2-Programm: Text, Ton und LEDs"
+description: "Dein erstes mBot2-Programm in mBlock: Die CyberPi zeigt eine Nachricht, spielt einen Ton und leuchtet grün. Fünf Blöcke samt Datei und Python-Code."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Mit diesem ersten mBot2-Programm begrüßt dich der Roboter gleich nach dem Einschalten. Die Motoren bleiben stehen, er kann also auf dem Tisch bleiben.
+
+<Mbot2Series part="answer" text="Beim Start löscht die CyberPi den Bildschirm, zeigt Hello, spielt einen Ton und lässt danach alle LEDs 2 Sekunden grün leuchten." />
+
+## Was du lernst
+
+Hier lernst du die Abfolge kennen. Blöcke laufen einzeln von oben nach unten. Der Ton ist deshalb zu Ende, bevor die LEDs angehen.
+
+## Das Programm bauen
+
+Die CyberPi sollte im Modus `Hochladen` verbunden sein, wie in [der gemeinsamen Vorbereitung](/de/mbot2-programme-mblock/) beschrieben. Eine Erweiterung brauchst du nicht.
+
+1. Ziehe `wenn CyberPi gestartet wird` in den Arbeitsbereich.
+2. Hänge `Bildschirminhalt löschen` an, damit der Bildschirm leer ist.
+3. Füge `schreibe [Hello]` hinzu. Du kannst ein eigenes Wort eintragen.
+4. Setze `spiele [hi] bis fertig` darunter und wähle diesen Ton aus.
+5. Schließe mit `LED [alle] zeigt [Grün] für [2] Sekunden an` ab.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`@event.start` steht für den Start. Aus dem zeitgesteuerten LED-Block werden drei Zeilen: einschalten, 2 Sekunden warten und die Farbe auf Schwarz setzen, was die LEDs ausschaltet.
+
+## Einstellungen und Fehler
+
+- Die Nachricht bleibt am Ende stehen. Das ist so gewollt, weil sie danach niemand löscht.
+- Stehen die LEDs über dem Ton, kommt das Licht zuerst. Die Reihenfolge entscheidet.
+- Ein Block, der lose neben dem Stapel liegt, wird nie ausgeführt.
+
+## Varianten
+
+- Hänge unten ein zweites `Bildschirminhalt löschen` an, um den Text nach dem Licht zu löschen.
+- Ersetze `wenn CyberPi gestartet wird` durch `wenn Taste [A] gedrückt`, dann startest du die Abfolge ohne Neustart erneut.
+
+<Mbot2Series part="end" />

@@ -70,7 +70,7 @@ Um zu sehen, was „echt“ passiert, hier ein Foto/Screenshot am Roboter mit ei
 
 Und die passende Programm-Aufnahme (Aktivität 2.1):
 
-![Bild der ersten Textanzeige-Aktivität](/capture/activite-mbot-faire-defiler-un-texte/2.1/premiere-activite-affichage-texte.png)
+![mBlock-Programm: Beim Start des mBot den Text hello auf der LED-Matrix an Port 1 anzeigen](/capture/activite-mbot-faire-defiler-un-texte/2.1/premiere-activite-affichage-texte.png)
 
 mBlock-Programm: [`afficher_1_mot.mblock`](/capture/activite-mbot-faire-defiler-un-texte/2.1/afficher_1_mot.mblock)
 
@@ -114,13 +114,9 @@ Nach dem **Hochladen** siehst du oft, dass **nur die ersten Buchstaben** erschei
 
 - Indem du **`X`** verschiebst (z. B. Richtung **10** oder **15**), kannst du den Wortanfang **verstecken** oder ihn von rechts **einlaufen** lassen.
 
-Hier dasselbe Wort mit anderem `X`-Versatz (Beispiel `X = 10`):
-
-![Foto: ein einzelnes Zeichen bei X = 10](/capture/activite-mbot-faire-defiler-un-texte/2.2/photo_affichage_h.jpeg)
-
 Programm-Aufnahme (Aktivität 2.2):
 
-![Bild der Textanzeige-Aktivität bei X = 10](/capture/activite-mbot-faire-defiler-un-texte/2.2/activite-affichage-texte-x-vaut-10.png)
+![mBlock-Programm: hello auf der LED-Matrix bei x = 10 und y = 0 anzeigen](/capture/activite-mbot-faire-defiler-un-texte/2.2/activite-affichage-texte-x-vaut-10.png)
 
 mBlock-Programm: [`afficher_1_mot_x_vaut_10.mblock`](/capture/activite-mbot-faire-defiler-un-texte/2.2/afficher_1_mot_x_vaut_10.mblock)
 
@@ -285,7 +281,7 @@ texte = "Meine neue Nachricht";
 
 während `texte` als `float` deklariert ist, kann das Hochladen scheitern (Aufnahme unten):
 
-![Upload-Fehler: float-Variable als Text verwendet](/capture/activite-mbot-faire-defiler-un-texte/5.2/erreur_televersement.png)
+![Upload-Fehler: float-Variable als Text verwendet](/images/blog/tutoriels-mblock/texte-defilant-erreur-compilation.webp)
 
 Beispielcode, der den Fehler auslöst. Die Variablennamen stammen aus dem mBlock-Projekt der Aufnahmen (`texte` = Text, `longueur_texte` = Textlänge, `taille_ecran` = Bildschirmbreite, `nombre_de_repetition` = Anzahl Wiederholungen); eigene Namen sind frei wählbar.
 
@@ -351,6 +347,14 @@ Die Korrektur: `texte` als **Zeichenkette** deklarieren.
 2. Den Code **kopieren**.
 3. Den Tab **Arduino C** öffnen (dieser ist zum Bearbeiten gedacht).
 4. Den Code **einfügen**, dann die Deklaration von `texte` ersetzen.
+
+![Arduino-C-Vorschau in mBlock, in der texte als float deklariert ist](/images/blog/tutoriels-mblock/texte-defilant-apercu-arduino-de.webp)
+
+*Die schreibgeschützte Vorschau mit der Zeile float texte = 0.*
+
+![In den mBlock-Editor eingefügter Arduino-C-Code, texte ist als const char* deklariert](/images/blog/tutoriels-mblock/texte-defilant-code-corrige-de.webp)
+
+*Der korrigierte Code im bearbeitbaren Arduino-C-Tab.*
 
 Korrigierte Version:
 

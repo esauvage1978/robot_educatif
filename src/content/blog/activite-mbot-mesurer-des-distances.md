@@ -35,7 +35,7 @@ faqSchema:
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
 <p>Dans mBlock, lisez l’ultrason en <strong>mode Live</strong> dans une variable (centimètres), puis formez une <strong>chaîne</strong> (nombre + « cm ») et <strong>téléversez</strong> pour afficher la distance sur la matrice LED sans câble USB.</p>
 </div>
-<figure class="gt-answer__media"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock de face avec capteur ultrason et matrice LED" width="960" height="540" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Robot Makeblock mBot avec son capteur ultrason à l’avant" width="800" height="600" loading="eager" decoding="async" /></figure>
 </section>
 
 <section class="gt-products" aria-labelledby="gt-products-title">
@@ -93,15 +93,29 @@ La vitesse du son intervient dans le calcul côté carte ; pour l’activité, l
 Quand vous lancez le script, la variable se **met à jour** : vous lisez la distance en **cm** (tant que l’obstacle reste dans la plage valide).
 
 <figure class="article-figure">
-  <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="Capture mBlock : script en boucle qui lit le capteur ultrason du mBot et affecte la valeur à une variable affichée dans la zone du lutin." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Exemple de script : le capteur alimente une variable visible près du lutin — pratique pour vérifier que la mesure « vit » quand tu bouges une feuille devant le robot.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/distances-variable-boucle-fr.webp" alt="Script mBlock : au clic sur le drapeau vert, une boucle met la distance du capteur ultrason dans la variable distance toutes les 0,1 s" width="652" height="220" loading="lazy" decoding="async" />
+  <figcaption>Le script de la première partie, à lancer en mode Live. Cochez la variable distance pour la voir sur la scène.</figcaption>
 </figure>
 
-Références d'époque (si besoin de comparer avec d'autres versions de mBlock) : anciennes captures désormais obsolètes.
+Télécharger ce programme mBlock : [distance_boucle_live.mblock](/capture/capteur/distance_boucle_live.mblock)
 
 ## 4. Deuxième partie : distance sur la matrice LED (autonome)
 
 **Objectif** : le robot **seul** affiche la distance sur la **matrice LED** (souvent 5×8), idéalement avec un **défilement** si le nombre est trop long — comme dans l’article [faire défiler un texte](/activite-mbot-faire-defiler-un-texte/).
+
+Pour afficher seulement le nombre, le bloc d’affichage de texte de la matrice LED accepte directement une variable :
+
+1. Partez du bloc de démarrage du mBot, puis ajoutez une boucle **pour toujours**.
+2. Mettez `distance` à la valeur **arrondie** du capteur ultrason (port 3).
+3. Affichez `distance` sur la matrice LED (port 1).
+4. Attendez 0,2 s.
+
+<figure class="article-figure">
+  <img src="/images/blog/tutoriels-mblock/distances-affichage-matrice-fr.webp" alt="Programme mBlock autonome : une boucle arrondit la distance ultrason et l’affiche sur la matrice LED du port 1 toutes les 0,2 s" width="721" height="265" loading="lazy" decoding="async" />
+  <figcaption>La version simple : le nombre arrondi, sans unité ni défilement.</figcaption>
+</figure>
+
+Télécharger ce programme mBlock : [distance_matrice_led.mblock](/capture/capteur/distance_matrice_led.mblock)
 
 ### 4.1 Le problème : nombre vs texte
 

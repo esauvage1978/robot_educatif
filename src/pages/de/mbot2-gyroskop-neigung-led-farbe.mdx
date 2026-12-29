@@ -1,0 +1,50 @@
+---
+layout: ../../layouts/DePost.astro
+title: "mBot2-Gyroskop: LED-Farbe durch Neigen ändern"
+description: "Nutze das Gyroskop des mBot2 in mBlock: Beim Neigen der CyberPi wechseln die LEDs die Farbe. Verschachtelte Bedingungen mit Datei und Python-Code."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Mit dem Gyroskop des mBot2 ist meist der Bewegungssensor der CyberPi gemeint. Dieses Programm nutzt seine Neigungsblöcke, ohne Winkel auszulesen. Halte den Roboter in der Hand.
+
+<Mbot2Series part="answer" text="Nach vorn geneigt leuchten die LEDs blau, nach hinten gelb, nach links grün und nach rechts rot. Sonst bleiben sie aus." />
+
+## Was du lernst
+
+Verschachtelte Bedingungen bilden eine Kette. Sobald eine zutrifft, werden die übrigen übersprungen. Die Reihenfolge bestimmt also den Vorrang.
+
+## Das Programm bauen
+
+Beginne mit [der Vorbereitung der Reihe](/de/mbot2-programme-mblock/).
+
+1. Setze `wiederhole fortlaufend` unter `wenn CyberPi gestartet wird`.
+2. Ergänze `wenn … , dann` mit Zweig `sonst`, der Bedingung `[Nach vorne gekippt] ?` und `LED [alle] zeigt [Blau]`.
+3. Verschachtle in `sonst` einen weiteren solchen Block mit `[Nach hinten gekippt] ?` und Gelb.
+4. Mach genauso weiter mit `[Nach links gekippt] ?` in Grün und `[Nach rechts gekippt] ?` in Rot.
+5. In das letzte `sonst` kommt `LED ausschalten [alle]`.
+6. Unter die erste Bedingung setzt du `warte [0.1] Sekunde(n)`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+mBlock schreibt die Kette als eingerückte `if` unter jedem `else`. Von Hand würde man eher `elif` verwenden.
+
+## Einstellungen und Fehler
+
+- Bei schräger Neigung zählt nur die erste zutreffende Bedingung. Vorn hat Vorrang vor den Seiten.
+- Die Richtungen beziehen sich auf die CyberPi. Finde sie heraus, indem du die Platine langsam in jede Richtung neigst.
+- Eine Wartezeit in einem Zweig bremst nur diesen. Lass sie unter der ganzen Kette.
+
+## Varianten
+
+- Ordne die Bedingungen um, damit die Seiten Vorrang haben.
+- Verbinde eine der Neigungen mit einem kurzen Ton.
+
+<Mbot2Series part="end" />

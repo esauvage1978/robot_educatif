@@ -53,7 +53,7 @@ const shells: Record<MbotLang, Omit<GuideTemplate, 'h1' | 'lede' | 'faq' | 'read
 		answer: {
 			title: 'The answer in 30 seconds',
 			html:
-				'<strong>10 progressive mBot activities</strong> with duration, skills, challenge, and free <strong>PDF pupil sheets</strong> plus mBlock solution diagrams.',
+				'<strong>10 progressive mBot activities</strong> with duration, skills, challenge, and free <strong>PDF pupil sheets</strong> plus mBlock solutions.',
 			ctaLabel: 'Download PDFs',
 			ctaHref: '#download-pdf',
 			ctaProductLabel: 'mBot review',

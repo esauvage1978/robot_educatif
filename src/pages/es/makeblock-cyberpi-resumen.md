@@ -91,6 +91,8 @@ El precio cambia según las ofertas y los kits: consulta la tarifa actual en la 
 
 *Enlace de afiliado: el sitio recibe una pequeña comisión si compras a través de este enlace, sin coste adicional para ti. Asegúrate de que el anuncio sea la placa CyberPi y no el robot mBot2 completo.*
 
+Para empezar con bloques, prueba nuestros [programas mBot2 para principiantes](/es/programas-mbot2-mblock/).
+
 ## Tutorial: mostrar un mensaje y reaccionar al botón A en Python
 
 Este pequeño programa muestra un texto en la pantalla y, cada vez que pulsas el botón A, enciende la luz en verde, reproduce un sonido y muestra «Muy bien!».

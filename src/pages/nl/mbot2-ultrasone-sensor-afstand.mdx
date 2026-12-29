@@ -1,0 +1,51 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "Ultrasone sensor mBot2: de afstand tonen"
+description: "Toon op het scherm de afstand die de ultrasone sensor van de mBot2 meet. Een mBlock-lus ververst de waarde twee keer per seconde. Bestand inbegrepen."
+pubDate: "2026-12-29"
+updated: "29 december 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Dit programma maakt van de ultrasone sensor van de mBot2 een afstandsmeter. De robot blijft staan terwijl jij een voorwerp dichterbij of verder weg houdt.
+
+<Mbot2Series part="answer" text="Twee keer per seconde wist het programma het scherm, schrijft cm op de eerste regel en daaronder de afstand die de ultrasone sensor meet." />
+
+## Wat je leert
+
+Met een eindeloze lus volg je een meting die verandert. Het ronde sensorblok doet alleen niets en hoort in het vakje van een ander blok.
+
+## Het programma bouwen
+
+Voeg na [het opstarten van mBlock](/nl/mbot2-programmas-mblock/) de extensie van de sensor toe.
+
+<Mbot2Series part="extension" />
+
+1. Klik `herhaal` onder `wanneer CyberPi opstart`.
+2. Zet in de lus `wis scherm` en daarna `print [cm] en verplaats naar een nieuwe regel`.
+3. Voeg `print` toe en sleep `ultrasone 2 [1] afstand tot een object (cm)` in het vakje.
+4. Sluit de lus af met `wacht [0.5] sec`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`println` gaat na het schrijven naar een nieuwe regel, `print` niet. De 1 in `mbuild.ultrasonic2.get(1)` staat voor de eerste sensor van dit type.
+
+## Instellingen en fouten
+
+- Het scherm toont 300. Makeblock noemt een bereik van 5 tot 300 cm en meldt dat de sensor daarbuiten 300 geeft. Ook een voorwerp tegen de sensor aan kan dus 300 opleveren.
+- De opgegeven afwijking is 5% meer of minder. Richt recht op een breed, vlak oppervlak.
+- Zonder `wis scherm` stapelen de metingen zich op het scherm op.
+
+## Varianten
+
+- Zet de wachttijd op 1 seconde voor een rustiger beeld.
+- Voeg een als-blok toe dat de leds onder 20 cm rood maakt.
+
+<Mbot2Series part="end" />

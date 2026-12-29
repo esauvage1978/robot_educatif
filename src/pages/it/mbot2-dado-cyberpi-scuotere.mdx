@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/ItPost.astro
+title: "Dado con CyberPi: scuoti l'mBot2 per lanciare"
+description: "Crea un dado elettronico con la CyberPi dell'mBot2: una scossa estrae un numero da 1 a 6. Variabili, casualità e attesa di una condizione in mBlock."
+pubDate: "2026-12-29"
+updated: "29 dicembre 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+La CyberPi diventa un dado a sei facce. Prima compare 1-6, poi il risultato di ogni lancio. Tieni saldamente il robot e scuotilo con delicatezza.
+
+<Mbot2Series part="answer" text="Quando scuoti la CyberPi il programma estrae un numero da 1 a 6, lo salva nella variabile n e lo mostra. I LED si accendono in verde per un secondo." />
+
+## Cosa si impara
+
+Una variabile è una casella con un nome che conserva un valore. Il blocco di attesa ferma lo script finché la sua condizione è falsa.
+
+## Costruire il programma
+
+Apri un progetto CyberPi seguendo [la preparazione di mBlock](/it/programmi-mbot2-mblock/).
+
+1. Nella categoria `Variabili` crea una variabile chiamata n.
+2. Sotto `all'avvio di CyberPi` metti `pulisci schermo` e `stampa [1-6]`, poi `per sempre`.
+3. Nel ciclo inserisci `attendi fino a quando` con la condizione `[agitato] rilevato?`.
+4. Aggiungi `imposta [n] a` e inserisci `numero a caso tra [1] e [6]`.
+5. Prosegui con `pulisci schermo`, `stampa [n]` usando il blocco della variabile e `LED [all] visualizza [verde] per [1] secondi`.
+6. Termina con un secondo `attendi fino a quando` che contiene `non` e la stessa condizione.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+L'attesa diventa un ciclo vuoto che gira finché la condizione non è soddisfatta. mBlock produce proprio così il doppio `not not`: il programma aspetta finché dura la scossa.
+
+## Regolazioni ed errori
+
+- Compare la lettera n: l'hai digitata invece di trascinare il blocco della variabile.
+- L'ultimo blocco impedisce che la stessa scossa avvii subito un altro lancio. Senza, possono scorrere più numeri.
+
+## Varianti
+
+- Sostituisci 6 con 2 per giocare a testa o croce.
+- Aggiungi un breve suono subito dopo il risultato.
+
+<Mbot2Series part="end" />

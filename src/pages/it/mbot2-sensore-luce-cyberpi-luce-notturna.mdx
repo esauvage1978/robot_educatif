@@ -1,0 +1,48 @@
+---
+layout: ../../layouts/ItPost.astro
+title: "Sensore di luce CyberPi: una luce notturna mBot2"
+description: "Crea una luce notturna con il sensore di luce della CyberPi: i LED dell'mBot2 si accendono sotto la soglia di 20. Regolazione, file mBlock e Python."
+pubDate: "2026-12-29"
+updated: "29 dicembre 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Il sensore di luce della CyberPi comanda una piccola luce notturna. Il valore misurato resta visibile e aiuta a scegliere la soglia.
+
+<Mbot2Series part="answer" text="Il programma mostra l'intensità luminosa. Sotto 20 i LED si accendono in bianco, da 20 in su si spengono. La misura si ripete ogni mezzo secondo." />
+
+## Cosa si impara
+
+La struttura «se… altrimenti» esegue sempre uno solo dei due rami. La soglia è il valore in cui si passa dall'uno all'altro.
+
+## Costruire il programma
+
+Collega la scheda come nei [passaggi iniziali](/it/programmi-mbot2-mblock/).
+
+1. Sotto `all'avvio di CyberPi` e `per sempre` metti `pulisci schermo`.
+2. Aggiungi `stampa` con `intensità della luce ambientale` nello spazio.
+3. Inserisci un `se … allora` con ramo `altrimenti`. Usa il confronto «minore di», con `intensità della luce ambientale` a sinistra e 20 a destra.
+4. Nel primo ramo metti `LED [all] display [bianco]`, in `altrimenti` metti `disattiva LED [all]`.
+5. Sotto la condizione, ancora nel ciclo, aggiungi `attendi [0.5] secondi`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.get_bri()` viene chiamata due volte per giro, per la visualizzazione e per il confronto. Le due letture possono differire leggermente.
+
+## Regolazioni ed errori
+
+- Makeblock indica un intervallo da 0 a 100. Il 20 è solo un punto di partenza: annota il valore a stanza illuminata e in penombra, poi metti la soglia in mezzo.
+- LED e sensore sono sulla stessa scheda. È possibile che la luce dei LED alzi la misura e causi sfarfallio vicino alla soglia. Se succede, prova un'altra soglia o un colore meno luminoso.
+
+## Varianti
+
+- Inverti la logica con «maggiore di» e una soglia alta per segnalare troppa luce.
+- Scegli un colore caldo, più riposante di notte.
+
+<Mbot2Series part="end" />

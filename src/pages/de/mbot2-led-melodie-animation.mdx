@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/DePost.astro
+title: "mBot2-LEDs und Melodie: fünf Töne und Regenbogen"
+description: "Kombiniere die LEDs des mBot2 mit einer kurzen Melodie: fünf Töne von 60 bis 67 und danach die Regenbogen-Animation. mBlock-Tutorial mit Datei."
+pubDate: "2026-12-29"
+updated: "29. Dezember 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Dieses Programm verbindet den Lautsprecher mit den LEDs des mBot2. Die Melodie steigt von C bis G, der letzte Ton dauert doppelt so lang.
+
+<Mbot2Series part="answer" text="Die LEDs werden violett, die CyberPi spielt die Töne 60, 62, 64, 65 und 67 und zeigt dann die Regenbogen-Animation, bevor die LEDs ausgehen." />
+
+## Was du lernst
+
+Ein Ton braucht zwei Zahlen, Höhe und Dauer. Der Animationsblock hält den Rest des Skripts an, bis der Effekt vorbei ist.
+
+## Das Programm bauen
+
+Starte mBlock mit [den gemeinsamen Einstellungen](/de/mbot2-programme-mblock/).
+
+1. Setze `LED [alle] zeigt [Violett]` unter `wenn CyberPi gestartet wird`.
+2. Ergänze `spiele Note [60] für [0.5] Takte`.
+3. Staple drei weitere gleiche Blöcke mit 62, 64 und 65.
+4. Füge Ton 67 mit der Dauer 1 hinzu.
+5. Danach folgen `spiele LED-Animation [regenbogen] ganz` und `LED ausschalten [alle]`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.audio.play_music(60, 0.5)` bekommt erst den Ton, dann die Dauer. `cyberpi.led.play('rainbow')` ist die Animation.
+
+## Einstellungen und Fehler
+
+- Die Nummern folgen dem MIDI-Standard: 60 ist ein C, jeder Schritt ein Halbton. Deshalb springt die Folge von 60 auf 62, aber direkt von 64 auf 65.
+- Laut Makeblock reicht die Tonhöhe von 0 bis 132, und ein Schlag dauert bei normalem Tempo eine Sekunde.
+- Ohne den letzten Block ist nicht sichergestellt, dass die LEDs nach der Animation ausgehen.
+
+## Varianten
+
+- Hänge dieselben Töne rückwärts an, um wieder abzusteigen.
+- Addiere 12 zu jedem Ton für eine Oktave höher.
+
+<Mbot2Series part="end" />

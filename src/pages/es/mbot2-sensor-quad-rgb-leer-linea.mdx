@@ -1,0 +1,52 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Sensor Quad RGB del mBot2: leer la línea"
+description: "Lee el sensor Quad RGB del mBot2 en mBlock: estado de la línea de 0 a 15 en pantalla y LED verdes cuando los dos detectores centrales ven la línea."
+pubDate: "2026-12-29"
+updated: "29 de diciembre de 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Antes de programar un seguidor de línea conviene observar qué ve el sensor Quad RGB del mBot2. El robot no se mueve solo: lo desplazas a mano sobre una línea oscura en fondo claro.
+
+<Mbot2Series part="answer" text="La pantalla muestra el estado de línea del sensor Quad RGB, un número de 0 a 15. Los LED son verdes si L1 y R1 detectan la línea a la vez, y rojos si no." />
+
+## Qué se aprende
+
+El operador «y» solo es cierto si lo son sus dos condiciones. El número resume los cuatro detectores: cada uno tiene dos estados, lo que da 16 combinaciones.
+
+## Construir el programa
+
+Prepara el proyecto según [las indicaciones de la serie](/es/programas-mbot2-mblock/) y añade la extensión del sensor.
+
+<Mbot2Series part="extension" />
+
+1. Bajo `cuando CyberPi se inicia` abre `para siempre` con `borra la pantalla`.
+2. Añade `escribe` con `estado [línea] del sensor cuádruple RGB [1] (0...15)`.
+3. Inserta un `si … entonces` con `si no` y pon `y` en la condición.
+4. A la izquierda coloca `¿detector [(3) L1] del sensor cuádruple RGB [1] detecta [línea] ?` y a la derecha el mismo bloque en (2) R1.
+5. Pon `LED [todos] encendido en [verde]` en la primera rama y lo mismo en rojo en `si no`.
+6. Cierra el bucle con `espera [0.5] segundos`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`get_line_sta("all", 1)` lee el estado global. `is_line("L1",1)` responde verdadero o falso para un solo detector.
+
+## Ajustes y errores
+
+- Makeblock recomienda calibrar antes de detectar líneas. Coloca los detectores sobre el fondo, pulsa dos veces el botón del sensor y muévelo de lado a lado sobre línea y fondo hasta que pare el parpadeo. Un parpadeo lento indica fallo.
+- La distancia de detección indicada es de 5 a 15 mm.
+- Apunta los números que obtienes a la izquierda, en el centro y a la derecha de la línea. Te servirán para un futuro seguidor.
+
+## Variantes
+
+- Cambia `y` por el operador «o» y el verde se encenderá con un solo detector sobre la línea.
+- Prueba los detectores exteriores L2 y R2.
+
+<Mbot2Series part="end" />

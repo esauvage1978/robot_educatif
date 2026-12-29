@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot ultrasonic sensor (3/4): a better parking radar"
 description: "A better mBot parking radar: beep speed scales with distance. Calculate a wait from centimeters using variables, operators, and a forever loop in mBlock."
-heroImage: "/images/products/mbot2.webp"
+heroImage: "/images/models/makeblock-mbot-mcore.webp"
 updated: "19 December 2026"
 faqSchema:
   - question: "Why force the distance up to 10 cm?"
@@ -16,7 +16,7 @@ faqSchema:
 <h2 id="cat-answer">The answer in 30 seconds</h2>
 <p>Build a <strong>continuous parking radar</strong>: map ultrasonic distance to beep delay with a forever loop in mBlock.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot robot with its front ultrasonic sensor" width="800" height="600" loading="lazy" decoding="async" /></figure>
 </section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/categorie/mbot/">mBot activities</a> · Ultrasonic sensor series (3/4)</nav>
@@ -95,8 +95,6 @@ If the formula feels too “mathy,” start with Option A.
 
 ## 3) Build the program (simple solution)
 
-![mBlock screenshot: blocks to read the ultrasonic distance and calculate a delay (Option A)](/capture/capteur/mblock-capteur-ultrason-variable-lutin.png)
-
 Suggested variables:
 
 - `distance_cm`
@@ -119,6 +117,12 @@ when started
       play a note (e.g. C4) for 0.25 beats
       wait delai_s
 ```
+
+![mBlock program for Option A: distance_cm floored at 10 cm, delai_s set to 0.05 times distance_cm, then a note and the wait](/images/blog/tutoriels-mblock/ultrason3-delai-calcule-en.webp)
+
+*Option A in blocks. “distance_cm < 70” stands in for “>= 70”, with the branches swapped.*
+
+Download this mBlock program: [ultrason3_delai_calcule.mblock](/capture/capteur/ultrason3_delai_calcule.mblock)
 
 Why “force” the distance to 10?
 

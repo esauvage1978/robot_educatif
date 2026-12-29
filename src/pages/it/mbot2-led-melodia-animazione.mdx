@@ -1,0 +1,49 @@
+---
+layout: ../../layouts/ItPost.astro
+title: "LED mBot2 e melodia: cinque note e un arcobaleno"
+description: "Anima i LED dell'mBot2 con una breve melodia: cinque note numerate da 60 a 67 e poi l'animazione arcobaleno. Tutorial mBlock con file e Python."
+pubDate: "2026-12-29"
+updated: "29 dicembre 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+Questo programma unisce l'altoparlante ai LED dell'mBot2. La melodia sale dal do al sol e l'ultima nota dura il doppio.
+
+<Mbot2Series part="answer" text="I LED diventano viola, la CyberPi suona le note 60, 62, 64, 65 e 67, poi avvia l'animazione arcobaleno prima di spegnere i LED." />
+
+## Cosa si impara
+
+Una nota si imposta con due numeri, altezza e durata. Il blocco di animazione trattiene il resto dello script fino alla fine dell'effetto.
+
+## Costruire il programma
+
+Avvia mBlock con [le impostazioni comuni](/it/programmi-mbot2-mblock/).
+
+1. Sotto `all'avvio di CyberPi` metti `LED [all] display [viola]`.
+2. Aggiungi `suona la nota [60] per [0.5] battute`.
+3. Impila altri tre blocchi uguali con 62, 64 e 65.
+4. Aggiungi la nota 67 con durata 1.
+5. Inserisci `riproduci animazione LED [arcobaleno] e attendi completamento` e poi `disattiva LED [all]`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+`cyberpi.audio.play_music(60, 0.5)` riceve la nota e poi la durata. `cyberpi.led.play('rainbow')` è l'animazione.
+
+## Regolazioni ed errori
+
+- I numeri seguono lo standard MIDI: 60 è un do e ogni unità vale un semitono. Per questo si salta da 60 a 62 ma si passa direttamente da 64 a 65.
+- Secondo Makeblock l'altezza va da 0 a 132 e un tempo dura un secondo a velocità normale.
+- Senza l'ultimo blocco nulla garantisce che i LED si spengano dopo l'animazione.
+
+## Varianti
+
+- Aggiungi le stesse note al contrario per ridiscendere.
+- Somma 12 a ogni nota per salire di un'ottava.
+
+<Mbot2Series part="end" />

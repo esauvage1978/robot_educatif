@@ -14,6 +14,7 @@ function resolvePartnerRedirect(path) {
 }
 import { SECTION_INDEX_LANG_PAIRS, SECTION_INDEX_PATHS } from '../data/domotiqueSectionIndexes.mjs';
 import { esp32ProjectLangPairs } from '../data/esp32Projects/index.mjs';
+import { MBOT2_SERIES_LANG_PAIRS } from '../data/mbot2Series.mjs';
 
 /** en-US pointe vers la même URL que en (/en/) — déclaré dans le head et le sitemap. */
 export const OMIT_US_HREFLANG = false;
@@ -1104,6 +1105,7 @@ export const LANG_PAIRS = fusionnerPaires(
 		...DOMOTIQUE_LANG_PAIRS,
 		...SMART_HOME_TOOL_LANG_PAIRS,
 		...ROBOT_TOOL_LANG_PAIRS,
+		...MBOT2_SERIES_LANG_PAIRS,
 		...PAIRES_PARTENAIRES,
 		...SECTION_INDEX_LANG_PAIRS,
 	],

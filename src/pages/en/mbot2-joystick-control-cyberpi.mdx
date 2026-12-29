@@ -1,0 +1,51 @@
+---
+layout: ../../layouts/EnPost.astro
+title: "mBot2 Joystick: Drive the Robot with the CyberPi"
+description: "Use the mBot2 joystick to drive the robot: four directions, 15 cm steps and 90° turns. Step-by-step mBlock blocks, downloadable file and Python code."
+pubDate: "2026-12-29"
+updated: "29 December 2026"
+heroImage: "/images/products/mbot2.webp"
+articleTheme: refonte
+hideHeroMedia: true
+---
+
+import Mbot2Series from '../../components/mbot2-series/Mbot2Series.astro';
+
+The mBot2 joystick acts as a controller mounted on the robot itself. Each push produces one fixed-length move and changes the LED color. Put the robot on the floor with room around it.
+
+<Mbot2Series part="answer" text="A loop watches the CyberPi joystick. Up or down moves the mBot2 15 cm forward or back. Left or right turns it 90°." />
+
+## What you learn
+
+Four if conditions follow one another inside an endless loop. Each is checked in turn, independently of the others.
+
+## Build the program
+
+Get mBlock ready with [the common steps](/en/mbot2-programs-mblock/), then add the extension that provides the movement blocks.
+
+<Mbot2Series part="extension" />
+
+1. Place `forever` under `when CyberPi starts up`.
+2. Inside the loop, add `if … then` with the condition `joystick [pulled↑] ?`. Put `LED [all] displays [green]` and `[moves forward] [15] [cm] until done` inside it.
+3. Right below, do the same with `joystick [pulled↓] ?`, orange and `[moves backward] [15] [cm] until done`.
+4. For `joystick [pulled←] ?`, use yellow and `[turns left] [90] ° until done`.
+5. For `joystick [pulled→] ?`, use purple and `[turns right] [90] ° until done`.
+
+<Mbot2Series part="shot" />
+
+<Mbot2Series part="files" />
+
+A negative distance drives backward. For turning, `mbot2.turn(-90)` goes left and `mbot2.turn(90)` goes right.
+
+## Settings and mistakes
+
+- The robot ignores the joystick while moving. According to Makeblock, the next block waits until the move is complete, so the joystick is only read again afterwards.
+- One direction never responds: its if block is probably nested inside another or sitting below the loop.
+- The LEDs keep the last color because no block turns them off.
+
+## Variations
+
+- Cut the steps to 5 cm and the turns to 45° for tighter spaces.
+- Add a fifth if for pressing the middle of the joystick, with `turn off LED [all]`.
+
+<Mbot2Series part="end" />

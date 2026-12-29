@@ -160,7 +160,7 @@ Al final, aparece una pantalla del tipo **«Install Finished»** / instalación 
 
 Tras la instalación, la carpeta **mBlock** (a menudo **`Program Files\mBlock5`**) muestra unos **1,05 GB** en las **propiedades** de Windows (**Tamaño** / **Tamaño en disco**) — la cifra exacta puede variar un poco según la **versión** de mBlock y el **sistema de archivos**.
 
-![Captura de pantalla: propiedades de la carpeta mBlock — tamaño en disco tras la instalación](/capture/installer-mblock-5-sous-windows-10/taille-dossier-mblock-apres-install.png)
+![Captura de pantalla: mBlock 5 en la lista de aplicaciones de Windows, con su tamaño de 1,05 GB](/capture/installer-mblock-5-sous-windows-10/taille-dossier-mblock-apres-install.png)
 
 ### 2.7 Abrir mBlock tras la instalación
 
@@ -183,10 +183,6 @@ Cuando conectas el **mBot** por USB, Windows debe crear un **puerto COM** (por e
 4. Reinicia mBlock y elige el **puerto COM** correcto en **Conectar**.
 
 Sin este controlador, la **carga** (Upload) del programa al robot falla aunque mBlock esté bien instalado. Más ayuda: [solución Bluetooth/USB mBlock](/es/mblock-bluetooth-solucion/), [primer programa mBot](/es/primer-programa-mbot/).
-
-![Captura: instalación de mBlock 5 finalizada en Windows](/images/blog/installer-mblock/ecran-10-termine.png)
-
-*Fin de la instalación de escritorio. Captura — Emmanuel Sauvage, Robot Éducatif — octubre 2026.*
 
 ### 2.9 Primer arranque de mBlock
 
