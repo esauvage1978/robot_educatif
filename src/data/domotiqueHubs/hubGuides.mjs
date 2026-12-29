@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
+import { DOMOTIQUE_SLUGS, domotiquePath, frDomotiquePath } from '../../lib/domotiqueI18n.mjs';
 import { LANG_PAIRS, expandLangPair } from '../../lib/i18n.mjs';
 import { titleFromSource } from '../../lib/maillagePageTitles.mjs';
 import { DEBUTER_GUIDE_INTERNAL_REPLACEMENTS } from '../../lib/debuterGuideRedirectPaths.mjs';
@@ -40,6 +41,13 @@ function normHref(h) {
 	if (!s.startsWith('/')) s = `/${s}`;
 	if (!s.endsWith('/')) s = `${s}/`;
 	return s;
+}
+
+/** @param {Date | string | undefined} d */
+function safePubDate(d) {
+	if (!d) return new Date(0);
+	const x = d instanceof Date ? d : new Date(d);
+	return Number.isNaN(x.getTime()) ? new Date(0) : x;
 }
 
 function isPublishedFrGuide(pathFr) {
@@ -96,6 +104,8 @@ function metaForPage(href, frCol) {
 				const fm = matter(raw);
 				if (fm.data?.description) desc = String(fm.data.description).trim();
 				if (fm.data?.pubDate) pubDate = new Date(fm.data.pubDate);
+				else if (fm.data?.updatedDate) pubDate = new Date(fm.data.updatedDate);
+				else if (fm.data?.updated) pubDate = new Date(fm.data.updated);
 			} catch {
 				/* frontmatter optionnel sur certains brouillons */
 			}
@@ -133,9 +143,27 @@ export function hubGuideCardsForLang(collectionPosts, lang, excludeHrefs, limit 
 		if (excludeHrefs.has(h)) continue;
 
 		const frSlug = fr.replace(/^\/domotique\/|\/$/g, '');
-		const meta = metaForPage(h, byFrSlug.get(frSlug));
+		const frCol = byFrSlug.get(frSlug);
+		const meta = metaForPage(h, frCol);
 		if (!meta.title) continue;
-		rows.push({ href: h, label: meta.title, desc: meta.desc || undefined, pubDate: meta.pubDate });
+		const pubDate = frCol?.pubDate ? safePubDate(frCol.pubDate) : safePubDate(meta.pubDate);
+		rows.push({ href: h, label: meta.title, desc: meta.desc || undefined, pubDate });
+	}
+
+	for (const frSlug of Object.keys(DOMOTIQUE_SLUGS)) {
+		const fr = frDomotiquePath(frSlug);
+		if (seenFr.has(fr) || !isPublishedFrGuide(fr)) continue;
+		const href =
+			lang === 'fr' ? fr : domotiquePath(lang, frSlug) || domotiquePath('en', frSlug) || null;
+		if (!href) continue;
+		seenFr.add(fr);
+		const h = normHref(href);
+		if (excludeHrefs.has(h)) continue;
+		const frCol = byFrSlug.get(frSlug);
+		const meta = metaForPage(h, frCol);
+		if (!meta.title) continue;
+		const pubDate = frCol?.pubDate ? safePubDate(frCol.pubDate) : safePubDate(meta.pubDate);
+		rows.push({ href: h, label: meta.title, desc: meta.desc || undefined, pubDate });
 	}
 
 	if (lang === 'fr') {
@@ -146,12 +174,16 @@ export function hubGuideCardsForLang(collectionPosts, lang, excludeHrefs, limit 
 				href: h,
 				label: data.title,
 				desc: data.description,
-				pubDate: data.pubDate,
+				pubDate: safePubDate(data.pubDate),
 			});
 		}
 	}
 
-	rows.sort((a, b) => b.pubDate.getTime() - a.pubDate.getTime() || a.label.localeCompare(b.label, lang === 'fr' ? 'fr' : 'en'));
+	rows.sort(
+		(a, b) =>
+			b.pubDate.getTime() - a.pubDate.getTime() ||
+			a.label.localeCompare(b.label, lang === 'fr' ? 'fr' : 'en'),
+	);
 	const out = rows.slice(0, limit);
 	return out.map(({ href, label, desc }) => ({ href, label, desc }));
 }

@@ -24,6 +24,7 @@ import FollowBlock from '../components/FollowBlock.astro';
 import GtReadAlsoRxm from '../components/guide-rxm/GtReadAlsoRxm.astro';
 import RxmSectionTitle from '../components/guide-rxm/RxmSectionTitle.astro';
 import ProductBox from '../components/ProductBox.astro';
+import ProductBoxGrid from '../components/ProductBoxGrid.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import GuideRxmPoints from '../components/guide-rxm/GuideRxmPoints.astro';
 import GuideRxmAnswer from '../components/guide-rxm/GuideRxmAnswer.astro';
@@ -190,31 +191,29 @@ function hubCardsToPosts(cards: DomotiqueHubExtras['toolCards']) {
 
 						<section id="fiches-produits" class="dom-hub-cards rxm-products" aria-labelledby="gt-cards-title">
 							<RxmSectionTitle id="gt-cards-title" title={extras.productCardsTitle} icon="ti-cart" variant="v" />
-							<div class="rx rx-cq">
-								<div class="cmp rx-cmp5">
-									{extras.productCardIds.map((pid) => {
-										const copy = domotiqueHubProductOverrides(pid, lang);
-										const hideStemMeta = pid === 'raspberry-pi-5-4gb';
-										return (
-											<ProductBox
-												id={pid}
-												productId={pid}
-												showProsCons={true}
-												lang={gscLocale}
-												layout="stack"
-												preferLocalImage={true}
-												culturaUrl=""
-												partnerUrl=""
-												ages={hideStemMeta ? '' : undefined}
-												languages={hideStemMeta ? [] : undefined}
-												description={copy.description}
-												pros={copy.pros}
-												badge={copy.badge}
-											/>
-										);
-									})}
-								</div>
-							</div>
+							<ProductBoxGrid lang={lang} count={extras.productCardIds.length}>
+								{extras.productCardIds.map((pid) => {
+									const copy = domotiqueHubProductOverrides(pid, lang);
+									const hideStemMeta = pid === 'raspberry-pi-5-4gb';
+									return (
+										<ProductBox
+											id={pid}
+											productId={pid}
+											showProsCons={true}
+											lang={gscLocale}
+											layout="pick"
+											preferLocalImage={true}
+											culturaUrl=""
+											partnerUrl=""
+											ages={hideStemMeta ? '' : undefined}
+											languages={hideStemMeta ? [] : undefined}
+											description={copy.description}
+											pros={copy.pros}
+											badge={copy.badge}
+										/>
+									);
+								})}
+							</ProductBoxGrid>
 						</section>
 
 						<section class="gt-prose prose rx-prose dom-hub-conclusion" aria-labelledby="dom-hub-conclusion-title">
