@@ -1,0 +1,262 @@
+---
+import {
+	MEASUREMENT_POINTS,
+	TABLE_POINT_ORDER_GROUND,
+	TABLE_POINT_ORDER_UPPER,
+	classifyLinkQuality,
+	rssiColor,
+} from '../../data/zigbeeTesterCaseStudy.mjs';
+import { caseStudyCopy } from '../../data/zigbeeTesterCaseStudyI18n.mjs';
+import ZigbeeTesterCaseStudyPlan from './ZigbeeTesterCaseStudyPlan.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+}
+
+const { lang = 'fr' } = Astro.props;
+const L = caseStudyCopy(lang);
+
+const pointById = Object.fromEntries(MEASUREMENT_POINTS.map((p) => [p.id, p]));
+
+function qualityLabel(id: string) {
+	const pt = pointById[id];
+	if (!pt) return '';
+	const key = classifyLinkQuality(pt.rssi, pt.lqi);
+	return L.quality[key];
+}
+---
+
+<div class="zigbee-case-study">
+	<h3 class="zigbee-case-study__heading">{L.heading}</h3>
+	{L.intro.map((para) => <p>{para}</p>)}
+
+	<p class="zigbee-case-study__table-label">{L.tableCaption}</p>
+
+	<div class="zcs-table-block">
+		<p class="zcs-table-block__floor">{L.floorGround}</p>
+		<div class="zcs-table-scroll">
+			<table class="zcs-table">
+				<thead>
+					<tr>
+						<th scope="col">{L.colRoom}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colRssi}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colLqi}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colQuality}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{
+						TABLE_POINT_ORDER_GROUND.map((id) => {
+							const pt = pointById[id];
+							if (!pt) return null;
+							return (
+								<tr>
+									<th scope="row">{L.rooms[id as keyof typeof L.rooms] ?? id}</th>
+									<td class="zcs-td-num zcs-td-nowrap">{pt.rssi}</td>
+									<td class="zcs-td-num zcs-td-nowrap">{pt.lqi}</td>
+									<td class="zcs-td-nowrap">{qualityLabel(id)}</td>
+								</tr>
+							);
+						})
+					}
+				</tbody>
+			</table>
+		</div>
+	</div>
+
+	<div class="zcs-table-block">
+		<p class="zcs-table-block__floor">{L.floorUpper}</p>
+		<div class="zcs-table-scroll">
+			<table class="zcs-table">
+				<thead>
+					<tr>
+						<th scope="col">{L.colRoom}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colRssi}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colLqi}</th>
+						<th scope="col" class="zcs-th-nowrap">{L.colQuality}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{
+						TABLE_POINT_ORDER_UPPER.map((id) => {
+							const pt = pointById[id];
+							if (!pt) return null;
+							return (
+								<tr>
+									<th scope="row">{L.rooms[id as keyof typeof L.rooms] ?? id}</th>
+									<td class="zcs-td-num zcs-td-nowrap">{pt.rssi}</td>
+									<td class="zcs-td-num zcs-td-nowrap">{pt.lqi}</td>
+									<td class="zcs-td-nowrap">{qualityLabel(id)}</td>
+								</tr>
+							);
+						})
+					}
+				</tbody>
+			</table>
+		</div>
+	</div>
+
+	<figure class="zigbee-case-study__plans">
+		<figcaption>{L.planFigureCaption}</figcaption>
+		<div class="zigbee-case-study__plans-row">
+			<ZigbeeTesterCaseStudyPlan lang={lang} floor="ground" title={L.planGroundTitle} />
+			<ZigbeeTesterCaseStudyPlan lang={lang} floor="upper" title={L.planUpperTitle} />
+		</div>
+		<ul class="zigbee-case-study__legend" aria-label={L.legendTitle}>
+			<li>
+				<span class="zigbee-case-study__swatch" style={`background:${rssiColor(-50)}`} />
+				{L.legendExcellent}
+			</li>
+			<li>
+				<span class="zigbee-case-study__swatch" style={`background:${rssiColor(-76)}`} />
+				{L.legendStable}
+			</li>
+			<li>
+				<span class="zigbee-case-study__swatch" style={`background:${rssiColor(-88)}`} />
+				{L.legendWeak}
+			</li>
+			<li>
+				<span class="zigbee-case-study__swatch zigbee-case-study__swatch--repeater" />
+				{L.legendRepeater}
+			</li>
+		</ul>
+		<ul class="zigbee-case-study__repeater-notes">
+			<li>{L.repeaters.repeater_kitchen}</li>
+			<li>{L.repeaters.repeater_landing}</li>
+		</ul>
+	</figure>
+
+	<h4 class="zigbee-case-study__sub">{L.analysisHeading}</h4>
+	{L.analysis.map((para) => <p>{para}</p>)}
+</div>
+
+<style>
+	.zigbee-case-study {
+		margin: 1.25rem 0 1.75rem;
+	}
+	.zigbee-case-study__heading {
+		font-size: 1.15rem;
+		margin: 1.5rem 0 0.75rem;
+	}
+	.zigbee-case-study__table-label {
+		font-size: 0.95rem;
+		font-weight: 600;
+		margin: 1.25rem 0 0.5rem;
+	}
+	.zcs-table-block {
+		margin-bottom: 0.85rem;
+	}
+	.zcs-table-block__floor {
+		margin: 0 0 0.25rem;
+		font-size: 0.88rem;
+		font-weight: 600;
+		color: #334155;
+	}
+	.zcs-table-scroll {
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+	}
+	.zcs-table {
+		width: 100%;
+		table-layout: auto;
+		border-collapse: collapse;
+		font-size: clamp(0.72rem, 2.8vw, 0.9rem);
+		line-height: 1.35;
+	}
+	.zcs-th-nowrap,
+	.zcs-td-nowrap {
+		white-space: nowrap;
+	}
+	.zcs-table th,
+	.zcs-table td {
+		border: 1px solid #cbd5e1;
+		padding: 0.35rem 0.45rem;
+		text-align: left;
+		vertical-align: top;
+	}
+	.zcs-table thead th {
+		font-weight: 600;
+		background: #f1f5f9;
+	}
+	.zcs-table tbody th {
+		font-weight: 600;
+	}
+	.zcs-td-num {
+		font-variant-numeric: tabular-nums;
+	}
+	.zigbee-case-study__plans {
+		margin: 1.5rem 0;
+		padding: 0;
+		width: 100% !important;
+		max-width: none !important;
+	}
+	.zigbee-case-study__plans-row {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1rem;
+		width: 100%;
+	}
+	@media (min-width: 640px) {
+		.zigbee-case-study__plans-row {
+			grid-template-columns: 1fr 1fr;
+			align-items: start;
+		}
+	}
+	.zigbee-case-study__plans > figcaption {
+		font-size: 0.95rem;
+		font-weight: 600;
+		margin-bottom: 0.75rem;
+		text-align: left;
+	}
+	.zigbee-case-study__legend {
+		list-style: none;
+		padding: 0;
+		margin: 1rem 0 0.35rem;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.45rem 1rem;
+		font-size: 0.85rem;
+	}
+	.zigbee-case-study__legend li {
+		display: flex;
+		align-items: center;
+		gap: 0.35rem;
+	}
+	.zigbee-case-study__swatch {
+		width: 0.85rem;
+		height: 0.85rem;
+		border-radius: 999px;
+		flex-shrink: 0;
+		border: 1px solid rgba(0, 0, 0, 0.12);
+	}
+	.zigbee-case-study__swatch--repeater {
+		background: #f5f3ff;
+		border: 1.5px solid #6d28d9;
+		border-radius: 3px;
+	}
+	@media (max-width: 480px) {
+		.zcs-table-block,
+		.zcs-table-scroll,
+		.zcs-table {
+			width: 100%;
+			max-width: 100%;
+		}
+	}
+	.zigbee-case-study__repeater-notes {
+		margin: 0;
+		padding-left: 1.1rem;
+		font-size: 0.85rem;
+		color: #475569;
+	}
+	.zigbee-case-study__sub {
+		font-size: 1.05rem;
+		margin: 1.25rem 0 0.5rem;
+	}
+</style>
+
+<style is:global>
+	.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figure.zigbee-case-study__plans {
+		max-width: none !important;
+		width: 100% !important;
+	}
+</style>
