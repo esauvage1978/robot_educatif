@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1306,
+  "pageCount": 1314,
   "outbound": {
     "/about/": [
       {
@@ -122,12 +122,12 @@
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       },
       {
-        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+        "href": "/ca/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
       },
       {
-        "href": "/ca/smart-home/home-assistant-vs-homey-pro/",
-        "title": "Home Assistant Green vs Homey Pro 2026"
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/ca/educational-robot-christmas-gifts-2026/": [
@@ -360,15 +360,19 @@
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       },
       {
-        "href": "/ca/smart-home/zigbee-coverage-simulator/",
-        "title": "Zigbee Coverage Simulator"
-      },
-      {
         "href": "/ca/smart-home/robot-vacuum-under-200/",
         "title": "Best robot vacuums under CA$200: 2026 price comparison"
+      },
+      {
+        "href": "/ca/smart-home/homey-pro-vs-homey-pro-mini/",
+        "title": "Homey Pro 2026 vs Homey Pro mini"
       }
     ],
     "/ca/smart-home/esp32-project-bom-generator/": [
+      {
+        "href": "/ca/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+      },
       {
         "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
@@ -376,10 +380,6 @@
       {
         "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
-      },
-      {
-        "href": "/ca/smart-home/zigbee-coverage-simulator/",
-        "title": "Zigbee Coverage Simulator"
       }
     ],
     "/ca/smart-home/esp32-smart-home-project-ideas/": [
@@ -398,19 +398,23 @@
     ],
     "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/": [
       {
+        "href": "/ca/smart-home/zigbee-coverage-simulator/",
+        "title": "Zigbee Coverage Simulator"
+      },
+      {
         "href": "/ca/smart-home/homey-pro-vs-homey-pro-mini/",
         "title": "Homey Pro 2026 vs Homey Pro mini"
       },
       {
         "href": "/ca/smart-home/home-assistant-vs-homey-pro/",
         "title": "Home Assistant Green vs Homey Pro 2026"
-      },
-      {
-        "href": "/ca/smart-home/esp32-project-bom-generator/",
-        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
+      {
+        "href": "/ca/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+      },
       {
         "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
@@ -418,10 +422,6 @@
       {
         "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
-      },
-      {
-        "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
-        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/": [
@@ -440,16 +440,16 @@
     ],
     "/ca/smart-home/home-assistant-vs-homey-pro/": [
       {
+        "href": "/ca/smart-home/zigbee-coverage-simulator/",
+        "title": "Zigbee Coverage Simulator"
+      },
+      {
         "href": "/ca/smart-home/homey-pro-vs-homey-pro-mini/",
         "title": "Homey Pro 2026 vs Homey Pro mini"
       },
       {
         "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
         "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
-        "href": "/ca/smart-home/esp32-project-bom-generator/",
-        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/ca/smart-home/homey-pro-vs-homey-pro-mini/": [
@@ -480,6 +480,20 @@
         "title": "Homey Pro 2026 vs Homey Pro mini"
       }
     ],
+    "/ca/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
+        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
+      },
+      {
+        "href": "/ca/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
+      },
+      {
+        "href": "/ca/smart-home/robot-vacuum-under-200/",
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
+      }
+    ],
     "/ca/smart-home/robot-vacuum-under-200/": [
       {
         "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
@@ -504,8 +518,8 @@
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       },
       {
-        "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
-        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
+        "href": "/ca/smart-home/robot-vacuum-under-200/",
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
       }
     ],
     "/ca/thymio-vs-mbot/": [
@@ -794,8 +808,8 @@
         "title": "mBot3: Erscheinungstermin, Gerüchte und Alternativen (mBot2 Rover, 2026)"
       },
       {
-        "href": "/de/monkmakes-plant-monitor-bodenfeuchtesensor/",
-        "title": "Bodenfeuchtesensor MonkMakes Plant Monitor: echte Messwerte vor und nach dem Gießen"
+        "href": "/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe-SSD: Smart-Home-Server mit Home Assistant, Zigbee2MQTT und Docker"
       },
       {
         "href": "/de/mbot-ultraschall-4-langsamer-stopp/",
@@ -1896,16 +1910,16 @@
     ],
     "/de/raspberry-pi-3-vs-4-vs-5/": [
       {
+        "href": "/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe-SSD: Smart-Home-Server mit Home Assistant, Zigbee2MQTT und Docker"
+      },
+      {
         "href": "/de/kaufberater/",
         "title": "Kaufberater: programmierbare Roboter, Raspberry Pi und Smart Home"
       },
       {
         "href": "/de/mblock-online-ohne-installation/",
         "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
-      },
-      {
-        "href": "/de/lernroboter-200-500-euro/",
-        "title": "Lernroboter 200–500 €: welche lohnen sich?"
       }
     ],
     "/de/raspberry-pi-4-welcher-ram/": [
@@ -2166,12 +2180,12 @@
         "title": "Homey Pro im Test: Auspacken und Einrichtung (Teil 1)"
       },
       {
-        "href": "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/",
-        "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
+        "href": "/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe-SSD: Smart-Home-Server mit Home Assistant, Zigbee2MQTT und Docker"
       },
       {
-        "href": "/de/smart-home/raspberry-pi-co2-scd41-home-assistant/",
-        "title": "CO₂-Messung mit SCD41 am Raspberry Pi und Home Assistant (MQTT)"
+        "href": "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/",
+        "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
       }
     ],
     "/de/smart-home/esp32-verkabelung-gpio-grundlagen/": [
@@ -2240,8 +2254,8 @@
         "title": "Home Assistant, Jeedom, Homey: FHEM-Alternative und welche Smart-Home-Zentrale?"
       },
       {
-        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
+        "href": "/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe-SSD: Smart-Home-Server mit Home Assistant, Zigbee2MQTT und Docker"
       }
     ],
     "/de/smart-home/garagentor-smartphone-esp32-esphome/": [
@@ -2512,16 +2526,16 @@
     ],
     "/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/": [
       {
+        "href": "/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe-SSD: Smart-Home-Server mit Home Assistant, Zigbee2MQTT und Docker"
+      },
+      {
         "href": "/de/smart-home/homey-pro-mini-auspacken-einrichtung/",
         "title": "Homey Pro mini: Auspacken und Einrichtung (Teil 1)"
       },
       {
         "href": "/de/smart-home/smart-home-anfaengerfehler-faq/",
         "title": "Smart-Home-Anfängerfehler (FAQ)"
-      },
-      {
-        "href": "/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/",
-        "title": "Ein KI-Agent erstellt meine Homey Advanced Flows per API-Schlüssel"
       }
     ],
     "/de/smart-home/projekte/": [
@@ -2550,6 +2564,20 @@
       {
         "href": "/de/smart-home/",
         "title": "Smart Home"
+      }
+    ],
+    "/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/de/smart-home/projekte/elektrisches-tor-vom-telefon/",
+        "title": "Ein elektrisches Tor vom Telefon aus bedienen"
+      },
+      {
+        "href": "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/",
+        "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
+      },
+      {
+        "href": "/de/smart-home/home-assistant-2026-10-matter-reolink-tuya-batterien/",
+        "title": "Home Assistant 2026.10 (7. Okt. 2026): Matter, Reolink, Tuya lokal, Batterien"
       }
     ],
     "/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/": [
@@ -2652,16 +2680,16 @@
     ],
     "/de/smart-home/saugroboter-wischstation-selbstreinigung/": [
       {
+        "href": "/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe-SSD: Smart-Home-Server mit Home Assistant, Zigbee2MQTT und Docker"
+      },
+      {
         "href": "/de/smart-home/projekte/elektrisches-tor-vom-telefon/",
         "title": "Ein elektrisches Tor vom Telefon aus bedienen"
       },
       {
         "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
         "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
-      },
-      {
-        "href": "/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/",
-        "title": "Fehlercodes Stoerungen Zigbee Home Assistant Shelly"
       }
     ],
     "/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/": [
@@ -2950,12 +2978,12 @@
         "title": "mBot-Zubehör: mBuild-Sensoren, Packs und Erweiterungen (Ratgeber 2026)"
       },
       {
-        "href": "/de/smart-home/einstieg/",
-        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
+        "href": "/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe-SSD: Smart-Home-Server mit Home Assistant, Zigbee2MQTT und Docker"
       },
       {
-        "href": "/de/vier-gewinnt-python-3-zuege/",
-        "title": "Vier gewinnt in Python, Kapitel 3: Spalten und Züge"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       }
     ],
     "/de/vier-gewinnt-python-3-zuege/": [
@@ -4734,16 +4762,16 @@
     ],
     "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/": [
       {
+        "href": "/en/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+      },
+      {
         "href": "/en/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
       },
       {
         "href": "/en/smart-home/robot-vacuums/",
         "title": "Robot Vacuums"
-      },
-      {
-        "href": "/en/smart-home/error/esphome-api-noise-handshake/",
-        "title": "ESPHome — API noise handshake failed"
       }
     ],
     "/en/monkmakes-plant-monitor-soil-moisture-sensor/": [
@@ -5322,16 +5350,16 @@
     ],
     "/en/python-intermediate-venv-pip/": [
       {
-        "href": "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/",
-        "title": "mBot3 release date rumors and alternatives (mBot2 Rover, 2026)"
-      },
-      {
         "href": "/en/mbot-ultrasonic-2-distance-bands/",
         "title": "mBot ultrasonic sensor (2/4): parking radar in bands"
       },
       {
         "href": "/en/connect-four-python-3-turns/",
         "title": "Connect Four in Python, chapter 3: columns and turns"
+      },
+      {
+        "href": "/en/arduino-alvik-unboxing-setup/",
+        "title": "Arduino Alvik unboxing (part 1): box tour, hardware walk-through and screen-free first steps"
       }
     ],
     "/en/python-journal-cli-1-architecture/": [
@@ -6092,16 +6120,16 @@
     ],
     "/en/smart-home/electrohobby-esp32-kit-unboxing/": [
       {
-        "href": "/en/smart-home/projects/electric-gate-from-phone/",
-        "title": "Operate an electric gate from your phone"
+        "href": "/en/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       },
       {
         "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/en/smart-home/robot-vacuums/",
-        "title": "Robot Vacuums"
+        "href": "/en/smart-home/error/z2m-data-request-207/",
+        "title": "Zigbee2MQTT — Data request failed (code 207)"
       }
     ],
     "/en/smart-home/error/": [
@@ -6276,8 +6304,8 @@
         "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
       },
       {
-        "href": "/en/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
+        "href": "/en/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/en/smart-home/garage-door-nodon-relay-homey/": [
@@ -6380,12 +6408,12 @@
     ],
     "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/": [
       {
-        "href": "/en/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
-      },
-      {
         "href": "/en/smart-home/robot-vacuum-home-assistant/",
         "title": "Robot vacuums that work with Home Assistant: brands and how they integrate"
+      },
+      {
+        "href": "/en/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
+        "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
       },
       {
         "href": "/en/smart-home/esp32-smart-home-project-ideas/",
@@ -6600,6 +6628,20 @@
       {
         "href": "/en/smart-home/raspberry-pi-co2-scd41-home-assistant/",
         "title": "Raspberry Pi CO₂ sensor (SCD41) with Home Assistant and MQTT"
+      }
+    ],
+    "/en/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/",
+        "title": "mBot3 release date rumors and alternatives (mBot2 Rover, 2026)"
+      },
+      {
+        "href": "/en/smart-home/error/ha-supervisor-emmc-recorder/",
+        "title": "Home Assistant — eMMC faible durée de vie / Recorder SQLite verrouillée"
+      },
+      {
+        "href": "/en/smart-home/projects/electric-gate-from-phone/",
+        "title": "Operate an electric gate from your phone"
       }
     ],
     "/en/smart-home/raspberry-pi-co2-scd41-home-assistant/": [
@@ -8038,6 +8080,20 @@
         "title": "Flashear un ESP32 con ESPHome (USB)"
       }
     ],
+    "/es/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/es/domotica/robot-aspirador-menos-200-euros/",
+        "title": "Robot aspirador por menos de 200 €: selección 2026"
+      },
+      {
+        "href": "/es/domotica/primeros-dispositivos-domotica-comprar/",
+        "title": "Primeros dispositivos de domótica a comprar"
+      },
+      {
+        "href": "/es/domotica/robot-fregasuelos-estacion-autolimpieza/",
+        "title": "Robot fregasuelos y estación de autolimpieza: mopas y bases comparadas"
+      }
+    ],
     "/es/domotica/raspberry-pi-co2-scd41-home-assistant/": [
       {
         "href": "/es/domotica/proyectos/porton-electrico-desde-el-telefono/",
@@ -8408,12 +8464,12 @@
         "title": "mBot ultrasonidos (4/4): ralentizar ante obstáculo"
       },
       {
-        "href": "/es/scratch-escuela-casa-empezar/",
-        "title": "Scratch en la escuela o en casa: por dónde empezar (2026)"
+        "href": "/es/marca-raspberry-pi/",
+        "title": "Raspberry Pi: nuestra opinión sobre la marca (Pi 3, 4, 5)"
       },
       {
-        "href": "/es/accesorios/",
-        "title": "Accesorios de los robots y placas ya presentados"
+        "href": "/es/scratch-escuela-casa-empezar/",
+        "title": "Scratch en la escuela o en casa: por dónde empezar (2026)"
       }
     ],
     "/es/makeblock-cyberpi-resumen/": [
@@ -8674,12 +8730,12 @@
         "title": "Kit Raspberry Pi 3: puesta en marcha e instalación del sistema"
       },
       {
-        "href": "/es/domotica/temas/",
-        "title": "Temas"
+        "href": "/es/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: servidor domótico con Home Assistant, Zigbee2MQTT y Docker"
       },
       {
-        "href": "/es/raspberry-pi-4-que-ram/",
-        "title": "Raspberry Pi 4: ¿qué versión de RAM comprar?"
+        "href": "/es/domotica/temas/",
+        "title": "Temas"
       }
     ],
     "/es/mejor-robot-educativo-2027/": [
@@ -9146,16 +9202,16 @@
     ],
     "/es/robots-educativos-4-7-anos/": [
       {
-        "href": "/es/marca-matatalab/",
-        "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
-      },
-      {
         "href": "/es/ofertas/promocion-navidad-ecovacs-2026/",
         "title": "Promocion Navidad Ecovacs 2026"
       },
       {
         "href": "/es/domotica/sensor-temperatura-zigbee/",
         "title": "Sensor temperatura Zigbee Home Assistant: comparativa 2026"
+      },
+      {
+        "href": "/es/python-packaging-pyproject/",
+        "title": "pyproject.toml: empaquetado moderno en Python"
       }
     ],
     "/es/robots-educativos-6-9-anos/": [
@@ -9224,8 +9280,8 @@
         "title": "Robot programable para 7 años (2026)"
       },
       {
-        "href": "/es/marca-matatalab/",
-        "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
+        "href": "/es/domotica/que-box-domotica-elegir-principiante/",
+        "title": "Qué box domótica elegir: guía para principiantes"
       }
     ],
     "/es/sensor-humedad-suelo-monkmakes-plant-monitor/": [
@@ -9356,16 +9412,16 @@
     ],
     "/es/unboxing-monkmakes-plant-monitor/": [
       {
-        "href": "/es/marca-matatalab/",
-        "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
-      },
-      {
         "href": "/es/domotica/mejor-dongle-zigbee-home-assistant/",
         "title": "Mejor dongle Zigbee para Home Assistant (2026): comparativa"
       },
       {
         "href": "/es/marcas/",
         "title": "Nuestras páginas de marca: Makeblock, Matatalab, ELEGOO, Raspberry Pi"
+      },
+      {
+        "href": "/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/",
+        "title": "Hogar inteligente 2027: comparativa Home Assistant, Homey, Jeedom y Alexa"
       }
     ],
     "/es/unboxing-osoyoo-sport-car-v1/": [
@@ -10058,8 +10114,8 @@
         "title": "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
       },
       {
-        "href": "/it/domotica/matrice-protocolli-hub-costo-installazione/",
-        "title": "Matrice Protocolli HUB Costo Installazione"
+        "href": "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: server domotico con Home Assistant, Zigbee2MQTT e Docker"
       }
     ],
     "/it/domotica/porta-garage-smartphone-esp32-esphome/": [
@@ -10188,6 +10244,20 @@
         "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       }
     ],
+    "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/it/domotica/aggiornamenti-ota-esphome/",
+        "title": "Aggiornamenti OTA ESPHome senza cavo"
+      },
+      {
+        "href": "/it/domotica/matrice-protocolli-hub-costo-installazione/",
+        "title": "Matrice Protocolli HUB Costo Installazione"
+      },
+      {
+        "href": "/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/",
+        "title": "Matrice Compatibilita Home Assistant Homey Zigbee Matter"
+      }
+    ],
     "/it/domotica/raspberry-pi-co2-scd41-home-assistant/": [
       {
         "href": "/it/domotica/raspberry-pi-sensore-porta-notifica/",
@@ -10218,16 +10288,16 @@
     ],
     "/it/domotica/raspberry-pi-sensore-porta-notifica/": [
       {
+        "href": "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: server domotico con Home Assistant, Zigbee2MQTT e Docker"
+      },
+      {
         "href": "/it/domotica/simulatore-copertura-zigbee/",
         "title": "Simulatore Copertura Zigbee"
       },
       {
         "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
         "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
-      },
-      {
-        "href": "/it/domotica/robot-aspirapolvere-navigazione-lidar/",
-        "title": "Robot aspirapolvere: LiDAR vs telecamera (2026)"
       }
     ],
     "/it/domotica/raspberry-pi-stazione-meteo-bme280/": [
@@ -10282,8 +10352,8 @@
         "title": "Installare Heatzy Pilote: meno di 6 minuti al cronometro"
       },
       {
-        "href": "/it/domotica/generatore-progetto-esp32-bom/",
-        "title": "Generatore Progetto Esp32 BOM"
+        "href": "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: server domotico con Home Assistant, Zigbee2MQTT e Docker"
       }
     ],
     "/it/domotica/robot-aspirapolvere-sotto-200-euro/": [
@@ -10296,8 +10366,8 @@
         "title": "Matrice Protocolli HUB Costo Installazione"
       },
       {
-        "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
-        "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
+        "href": "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: server domotico con Home Assistant, Zigbee2MQTT e Docker"
       }
     ],
     "/it/domotica/robot-lavapavimenti-stazione-autopulente/": [
@@ -10390,12 +10460,12 @@
         "title": "Installare Heatzy Pilote: meno di 6 minuti al cronometro"
       },
       {
-        "href": "/it/domotica/test-homey-pro-unboxing-installazione/",
-        "title": "Prova Homey Pro: unboxing e installazione (parte 1)"
+        "href": "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: server domotico con Home Assistant, Zigbee2MQTT e Docker"
       },
       {
-        "href": "/it/domotica/porta-garage-smartphone-esp32-esphome/",
-        "title": "Aprire il garage dallo smartphone con ESP32, ESPHome e Home Assistant"
+        "href": "/it/domotica/test-homey-pro-unboxing-installazione/",
+        "title": "Prova Homey Pro: unboxing e installazione (parte 1)"
       }
     ],
     "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/": [
@@ -10772,8 +10842,8 @@
         "title": "Raspberry Pi 4: quale versione di RAM comprare?"
       },
       {
-        "href": "/it/domotica/tendenze-domotica-2027-ces-mmwave-ia-locale-energia/",
-        "title": "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
+        "href": "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: server domotico con Home Assistant, Zigbee2MQTT e Docker"
       }
     ],
     "/it/matatalab-tale-bot-robot-educativo/": [
@@ -10814,8 +10884,8 @@
         "title": "Le nostre pagine marchio: Makeblock, Matatalab, ELEGOO, Raspberry Pi"
       },
       {
-        "href": "/it/mbot-il-mio-primo-robot-educativo/",
-        "title": "Robot mBot Makeblock: il mio primo robot educativo"
+        "href": "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: server domotico con Home Assistant, Zigbee2MQTT e Docker"
       }
     ],
     "/it/mblock-vs-scratch/": [
@@ -11262,8 +11332,8 @@
         "title": "Attività mBot: far scorrere un testo sulla matrice LED"
       },
       {
-        "href": "/it/unboxing-joy-pi-note-2-raspberry-pi-5/",
-        "title": "Unboxing Joy-Pi Note II: la valigetta-laboratorio Raspberry Pi 5 da 8 GB di Joy-IT, molto completa e di ottima fattura"
+        "href": "/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: server domotico con Home Assistant, Zigbee2MQTT e Docker"
       }
     ],
     "/it/regalo-natale-robot-educativo-2026/": [
@@ -11276,8 +11346,8 @@
         "title": "Prese smart per Home Assistant in Italia: guida 2026"
       },
       {
-        "href": "/it/domotica/raspberry-pi-sensore-movimento-luci/",
-        "title": "Sensore PIR su Raspberry Pi per accendere le luci con Home Assistant"
+        "href": "/it/mblock-vs-scratch/",
+        "title": "mBlock o Scratch: quale scegliere per iniziare?"
       }
     ],
     "/it/ribassi-prezzo/come-misuriamo/": [
@@ -11374,8 +11444,8 @@
         "title": "Robot aspirapolvere compatibile con Home Assistant: marche e integrazione"
       },
       {
-        "href": "/it/domotica/porta-garage-rele-nodon-homey/",
-        "title": "Porta del garage connessa: relè NodOn e Homey Pro"
+        "href": "/it/mblock-vs-scratch/",
+        "title": "mBlock o Scratch: quale scegliere per iniziare?"
       }
     ],
     "/it/robot-educativo-200-500-euro/": [
@@ -11930,12 +12000,12 @@
         "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
       },
       {
-        "href": "/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/",
-        "title": "Foutcodes Zigbee Home Assistant Shelly"
+        "href": "/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: complete domoticaserver met Home Assistant, Zigbee2MQTT en Docker"
       },
       {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+        "href": "/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/",
+        "title": "Foutcodes Zigbee Home Assistant Shelly"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12176,8 +12246,8 @@
         "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
       },
       {
-        "href": "/nl/adverteren/",
-        "title": "Adverteren"
+        "href": "/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: complete domoticaserver met Home Assistant, Zigbee2MQTT en Docker"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12506,8 +12576,8 @@
         "title": "Topics"
       },
       {
-        "href": "/nl/smart-home/heatzy-pilote-installeren-stuurdraad-radiator/",
-        "title": "Heatzy Pilote installeren: onder de 6 minuten op de stopwatch"
+        "href": "/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: complete domoticaserver met Home Assistant, Zigbee2MQTT en Docker"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12568,12 +12638,12 @@
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
       },
       {
-        "href": "/nl/smart-home/",
-        "title": "Smart Home"
+        "href": "/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: complete domoticaserver met Home Assistant, Zigbee2MQTT en Docker"
       },
       {
-        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
-        "title": "Protocollen Hubs Matrix Installatiekosten"
+        "href": "/nl/smart-home/",
+        "title": "Smart Home"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12650,18 +12720,40 @@
         "title": "Elegoo Kerst Sale 2026"
       }
     ],
+    "/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
+        "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
+      },
+      {
+        "href": "/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/",
+        "title": "Foutcodes Zigbee Home Assistant Shelly"
+      },
+      {
+        "href": "/nl/smart-home/heatzy-pilote-installeren-stuurdraad-radiator/",
+        "title": "Heatzy Pilote installeren: onder de 6 minuten op de stopwatch"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
     "/nl/smart-home/topics/": [
       {
         "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
       },
       {
-        "href": "/nl/smart-home/esp32-projects/",
-        "title": "Esp32 Projects"
+        "href": "/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: complete domoticaserver met Home Assistant, Zigbee2MQTT en Docker"
       },
       {
-        "href": "/nl/smart-home/",
-        "title": "Smart Home"
+        "href": "/nl/smart-home/esp32-projects/",
+        "title": "Esp32 Projects"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12678,12 +12770,12 @@
         "title": "Error"
       },
       {
-        "href": "/nl/smart-home/esp32-projects/",
-        "title": "Esp32 Projects"
+        "href": "/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: complete domoticaserver met Home Assistant, Zigbee2MQTT en Docker"
       },
       {
-        "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
+        "href": "/nl/smart-home/esp32-projects/",
+        "title": "Esp32 Projects"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12700,12 +12792,12 @@
         "title": "Unboxing Monkmakes Plant Monitor"
       },
       {
-        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
-        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
+        "href": "/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: complete domoticaserver met Home Assistant, Zigbee2MQTT en Docker"
       },
       {
-        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
-        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -13244,12 +13336,12 @@
         "title": "Thymio vs mBot: educational robot duel"
       },
       {
-        "href": "/uk/best-programmable-robot-for-kids/",
-        "title": "Best Programmable Robot FOR Kids"
+        "href": "/uk/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
       },
       {
-        "href": "/uk/price-drops/how-we-measure/",
-        "title": "HOW WE Measure"
+        "href": "/uk/best-programmable-robot-for-kids/",
+        "title": "Best Programmable Robot FOR Kids"
       }
     ],
     "/uk/": [
@@ -13338,16 +13430,16 @@
     ],
     "/uk/price-drops/how-we-measure/": [
       {
+        "href": "/uk/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+      },
+      {
         "href": "/uk/educational-robot-finder/",
         "title": "Educational Robot Finder"
       },
       {
         "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
-      },
-      {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/uk/price-drops/": [
@@ -13380,16 +13472,16 @@
     ],
     "/uk/smart-home/esp32-project-bom-generator/": [
       {
+        "href": "/uk/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+      },
+      {
         "href": "/uk/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
       },
       {
         "href": "/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
-      },
-      {
-        "href": "/uk/smart-home/homey-pro-vs-homey-pro-mini/",
-        "title": "Homey Pro 2026 vs Homey Pro mini"
       }
     ],
     "/uk/smart-home/esp32-smart-home-project-ideas/": [
@@ -13412,12 +13504,12 @@
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
       },
       {
-        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
-        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+        "href": "/uk/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
       },
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       }
     ],
     "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
@@ -13436,16 +13528,16 @@
     ],
     "/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/": [
       {
+        "href": "/uk/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+      },
+      {
         "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
         "title": "Esp32 Smart Home Project Ideas"
       },
       {
         "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
-      },
-      {
-        "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
-        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/uk/smart-home/home-assistant-vs-homey-pro/": [
@@ -13488,6 +13580,20 @@
       {
         "href": "/uk/smart-home/homey-pro-vs-homey-pro-mini/",
         "title": "Homey Pro 2026 vs Homey Pro mini"
+      }
+    ],
+    "/uk/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
+      {
+        "href": "/uk/smart-home/homey-pro-vs-homey-pro-mini/",
+        "title": "Homey Pro 2026 vs Homey Pro mini"
+      },
+      {
+        "href": "/uk/smart-home/home-assistant-vs-homey-pro/",
+        "title": "Home Assistant Green vs Homey Pro 2026"
       }
     ],
     "/uk/smart-home/zigbee-coverage-simulator/": [
@@ -13828,16 +13934,16 @@
     ],
     "/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/": [
       {
-        "href": "/quel-robot-acheter-enfant-6-ans-guide-achat/",
-        "title": "Quel robot acheter pour un enfant de 6 ans ? Guide cadeaux Noël 2026"
-      },
-      {
         "href": "/kit-raspberry-pi-5-complet/",
         "title": "Kit Raspberry Pi 5 complet : quel kit choisir en 2026 ?"
       },
       {
         "href": "/domotique/bases-cablage-esp32-gpio/",
         "title": "Câblage ESP32 : GPIO, 3,3 V et pull-up"
+      },
+      {
+        "href": "/programmation/carnet-todo/",
+        "title": "Carnet Todo"
       }
     ],
     "/equipement-robotique-locataire/": [
@@ -14760,8 +14866,8 @@
         "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
-        "href": "/python-environnement-developpement/",
-        "title": "Python : environnement de développement (Win, Mac, Linux)"
+        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
       }
     ],
     "/python-boucles-for-while/": [
@@ -15292,8 +15398,8 @@
         "title": "Homey — Cloud Bridge disconnected / ETIMEDOUT"
       },
       {
-        "href": "/about/",
-        "title": "About"
+        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
       }
     ],
     "/quel-robot-acheter-enfant-7-ans-guide-achat/": [
@@ -15456,12 +15562,12 @@
         "title": "Configurateur Projet Domotique"
       },
       {
-        "href": "/domotique/rubrique/robots-aspirateurs/",
-        "title": "Robots Aspirateurs"
+        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
       },
       {
-        "href": "/domotique/code-erreur/shelly-pro-3em-negative-power/",
-        "title": "Shelly Pro 3EM — puissance négative (CT)"
+        "href": "/domotique/rubrique/robots-aspirateurs/",
+        "title": "Robots Aspirateurs"
       }
     ],
     "/robot-educatif-codey-rocky-makeblock/": [
@@ -15960,12 +16066,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/projets-esp32-domotique/",
-        "title": "Projets ESP32 pour la domotique avec ESPHome (2026)"
+        "href": "/domotique/code-erreur/sonoff-zbmini-l2-led-blink/",
+        "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
       },
       {
-        "href": "/domotique/code-erreur/aqara-thermostat-calibration/",
-        "title": "Aqara T1 — écart de température / vanne qui claque"
+        "href": "/domotique/projets-esp32-domotique/",
+        "title": "Projets ESP32 pour la domotique avec ESPHome (2026)"
       }
     ],
     "/domotique/esp32-esphome-capteur-temperature/": [
@@ -16184,12 +16290,12 @@
         "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
       },
       {
-        "href": "/domotique/code-erreur/roborock-error-4-dust/",
-        "title": "Roborock / Dreame — Error 4 (bac poussière / filtre)"
+        "href": "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe : monter un serveur domotique complet avec Home Assistant, Zigbee2MQTT et Docker"
       },
       {
-        "href": "/domotique/code-erreur/shelly-wifi-24/",
-        "title": "Shelly — ne se connecte pas au Wi-Fi (5 GHz / mot de passe)"
+        "href": "/domotique/code-erreur/roborock-error-4-dust/",
+        "title": "Roborock / Dreame — Error 4 (bac poussière / filtre)"
       }
     ],
     "/domotique/meilleur-dongle-zigbee-home-assistant/": [
@@ -16282,12 +16388,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/code-erreur/shelly-plus-2pm-cover-calibration/",
-        "title": "Shelly Plus 2PM — erreur calibration volet (fins de course)"
+        "href": "/domotique/code-erreur/sonoff-zbmini-l2-led-blink/",
+        "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
       },
       {
-        "href": "/domotique/code-erreur/mbot-motor-reverse/",
-        "title": "mBot — moteur qui tourne à l’envers"
+        "href": "/domotique/code-erreur/shelly-plus-2pm-cover-calibration/",
+        "title": "Shelly Plus 2PM — erreur calibration volet (fins de course)"
       }
     ],
     "/domotique/prise-connectee-zigbee-home-assistant/": [
@@ -16358,6 +16464,20 @@
       {
         "href": "/domotique/home-assistant-zigbee2mqtt-ou-zha/",
         "title": "Zigbee2MQTT ou ZHA : lequel choisir pour Home Assistant ?"
+      }
+    ],
+    "/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/": [
+      {
+        "href": "/quel-robot-acheter-enfant-6-ans-guide-achat/",
+        "title": "Quel robot acheter pour un enfant de 6 ans ? Guide cadeaux Noël 2026"
+      },
+      {
+        "href": "/domotique/code-erreur/mbot-com-port-missing/",
+        "title": "mBlock — port COM invisible (Windows / macOS)"
+      },
+      {
+        "href": "/domotique/secours-electrique-home-assistant-onduleur-station/",
+        "title": "Secours électrique Home Assistant : onduleur, station, autonomie et arrêt propre"
       }
     ],
     "/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/": [
@@ -16700,12 +16820,12 @@
         "title": "Qué box domótica elegir: guía para principiantes"
       },
       {
-        "href": "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/",
-        "title": "Tendencias domótica 2027: CES, mmWave, IA local y energía sin suscripción"
+        "href": "/es/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + SSD NVMe: servidor domótico con Home Assistant, Zigbee2MQTT y Docker"
       },
       {
-        "href": "/es/domotica/como-empezar/",
-        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
+        "href": "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/",
+        "title": "Tendencias domótica 2027: CES, mmWave, IA local y energía sin suscripción"
       }
     ],
     "/domotique/code-erreur/z2m-205/": [
@@ -22240,19 +22360,23 @@
     ],
     "/uk/mbot3-release-date-rumors-mbot2-rover-alternatives/": [
       {
+        "href": "/uk/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+      },
+      {
         "href": "/uk/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
       },
       {
         "href": "/uk/smart-home/robot-vacuums/",
         "title": "Robot Vacuums"
-      },
-      {
-        "href": "/uk/smart-home/error/esphome-api-noise-handshake/",
-        "title": "Esphome API Noise Handshake"
       }
     ],
     "/ca/mbot3-release-date-rumors-mbot2-rover-alternatives/": [
+      {
+        "href": "/ca/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/",
+        "title": "Raspberry Pi 5 + NVMe SSD: build a complete smart-home server with Home Assistant, Zigbee2MQTT and Docker"
+      },
       {
         "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
@@ -22260,10 +22384,6 @@
       {
         "href": "/ca/smart-home/robot-vacuums/",
         "title": "Robot Vacuums"
-      },
-      {
-        "href": "/ca/smart-home/error/esphome-api-noise-handshake/",
-        "title": "Esphome API Noise Handshake"
       }
     ],
     "/uk/osoyoo-sport-car-v1-assembly-wiring/": [
@@ -23276,23 +23396,19 @@
     ],
     "/uk/python-intermediate-venv-pip/": [
       {
-        "href": "/uk/mbot3-release-date-rumors-mbot2-rover-alternatives/",
-        "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
-      },
-      {
         "href": "/uk/mbot-ultrasonic-2-distance-bands/",
         "title": "Mbot Ultrasonic 2 Distance Bands"
       },
       {
         "href": "/uk/connect-four-python-3-turns/",
         "title": "Connect Four Python 3 Turns"
+      },
+      {
+        "href": "/uk/arduino-alvik-unboxing-setup/",
+        "title": "Arduino Alvik Unboxing Setup"
       }
     ],
     "/ca/python-intermediate-venv-pip/": [
-      {
-        "href": "/ca/mbot3-release-date-rumors-mbot2-rover-alternatives/",
-        "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
-      },
       {
         "href": "/ca/mbot-ultrasonic-2-distance-bands/",
         "title": "Mbot Ultrasonic 2 Distance Bands"
@@ -23300,6 +23416,10 @@
       {
         "href": "/ca/connect-four-python-3-turns/",
         "title": "Connect Four Python 3 Turns"
+      },
+      {
+        "href": "/ca/arduino-alvik-unboxing-setup/",
+        "title": "Arduino Alvik Unboxing Setup"
       }
     ],
     "/uk/python-journal-cli-1-architecture/": [
@@ -24816,30 +24936,30 @@
     ],
     "/uk/smart-home/electrohobby-esp32-kit-unboxing/": [
       {
-        "href": "/uk/smart-home/projects/electric-gate-from-phone/",
-        "title": "Electric Gate From Phone"
+        "href": "/uk/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       },
       {
         "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/smart-home/robot-vacuums/",
-        "title": "Robot Vacuums"
+        "href": "/uk/smart-home/error/z2m-data-request-207/",
+        "title": "Z2M Data Request 207"
       }
     ],
     "/ca/smart-home/electrohobby-esp32-kit-unboxing/": [
       {
-        "href": "/ca/smart-home/projects/electric-gate-from-phone/",
-        "title": "Electric Gate From Phone"
+        "href": "/ca/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       },
       {
         "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/ca/smart-home/robot-vacuums/",
-        "title": "Robot Vacuums"
+        "href": "/ca/smart-home/error/z2m-data-request-207/",
+        "title": "Z2M Data Request 207"
       }
     ],
     "/uk/smart-home/error/": [
@@ -25076,8 +25196,8 @@
         "title": "Sonoff Zigbee Bridge PRO Offline"
       },
       {
-        "href": "/uk/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
+        "href": "/uk/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/ca/smart-home/flash-esp32-esphome/": [
@@ -25090,8 +25210,8 @@
         "title": "Sonoff Zigbee Bridge PRO Offline"
       },
       {
-        "href": "/ca/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
+        "href": "/ca/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/uk/smart-home/garage-door-nodon-relay-homey/": [
@@ -25208,12 +25328,12 @@
     ],
     "/uk/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/": [
       {
-        "href": "/uk/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
-      },
-      {
         "href": "/uk/smart-home/robot-vacuum-home-assistant/",
         "title": "Robot Vacuum Home Assistant"
+      },
+      {
+        "href": "/uk/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
+        "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
       },
       {
         "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
@@ -25222,12 +25342,12 @@
     ],
     "/ca/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/": [
       {
-        "href": "/ca/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
-      },
-      {
         "href": "/ca/smart-home/robot-vacuum-home-assistant/",
         "title": "Robot Vacuum Home Assistant"
+      },
+      {
+        "href": "/ca/smart-home/error/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
+        "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
       },
       {
         "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
@@ -29550,7 +29670,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1915,
+    "pagesWithSupplement": 1923,
     "b09InKnown": 72
   }
 }
