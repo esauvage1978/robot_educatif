@@ -320,7 +320,7 @@ const PAGE_NL = {
 	tocTool: 'Generator',
 	tocLearn: 'Bekabeling',
 	intro:
-		'Aanvulling op de ESP32-tutorials: aanbevolen bekabeling, ESPHome-YAML en boodschappenlijst met /go/-links. GPIO’s voor DevKit, C3 Mini of S3.',
+		'Aanvulling op de ESP32-tutorials: aanbevolen bekabeling, ESPHome-YAML en boodschappenlijst met partnerlinks naar Amazon. GPIO’s voor DevKit, C3 Mini of S3.',
 	learnTitle: 'Voor u bekabelt',
 	learnBlocks: [
 		{
@@ -353,7 +353,7 @@ const PAGE_NL = {
 		},
 		{
 			question: 'Is verzending inbegrepen in de BOM?',
-			answer: 'Nee, richtprijzen per onderdeel. Vink aan wat u al heeft. Amazon-links via /go/.',
+			answer: 'Nee, richtprijzen per onderdeel. Vink aan wat u al heeft. Amazon-links lopen via onze partnerlinks op deze site.',
 		},
 		{
 			question: 'Configuratie delen?',

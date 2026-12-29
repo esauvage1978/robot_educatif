@@ -344,6 +344,7 @@ const primary: ShopLink | null = amazonUrl
 const extras: ShopLink[] = [];
 const amazonHrefNorm = amazonUrl ? toHref(amazonUrl) : '';
 for (const pt of resolvedPartners) {
+	if (propCulturaUrl === '' && /^cultura$/i.test(String(pt.label || '').trim())) continue;
 	const href = pt.href.startsWith('/') ? toHref(pt.href) : pt.href;
 	if (href && href !== amazonHrefNorm && href !== primary?.href) {
 		extras.push({ href, label: pt.label, sponsored: pt.sponsored ?? true });

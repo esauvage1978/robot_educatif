@@ -1,6 +1,6 @@
 ---
 title: "mBot2 Makeblock : prix et ce qu'il apprend (2026)"
-description: "mBot2 Makeblock : relevé Amazon.fr à 127,48 € le 10 novembre 2026, Scratch et Python dans mBlock, CyberPi, Wi-Fi, âge 10 ans et plus — comparatif avec le mBot."
+description: "mBot2 Makeblock : relevé Amazon.fr à 127,48 € le 10 novembre 2026, Scratch et Python dans mBlock, CyberPi, Wi-Fi, âge 10 ans et plus. Comparatif avec le mBot."
 pubDate: "2023-04-10"
 updatedDate: "2026-12-19"
 heroImage: "../../assets/mbot2/mbot2-hero.jpg"
@@ -51,7 +51,7 @@ faqSchema:
 <th scope="col">Valeur</th>
 </tr></thead><tbody>
 <tr><td data-label="Champ"><span class="td-val">Modèle</span></td><td data-label="Valeur"><span class="td-val">Makeblock mBot2</span></td></tr>
-<tr><td data-label="Champ"><span class="td-val">ASIN</span></td><td data-label="Valeur"><span class="td-val">B0919F9CKS</span></td></tr>
+<tr><td data-label="Champ"><span class="td-val">Âge indiqué</span></td><td data-label="Valeur"><span class="td-val">10 ans et plus</span></td></tr>
 <tr><td data-label="Champ"><span class="td-val">Prix relevé</span></td><td data-label="Valeur"><span class="td-val">127,48&nbsp;€</span></td></tr>
 <tr><td data-label="Champ"><span class="td-val">Place de marché</span></td><td data-label="Valeur"><span class="td-val">Amazon.fr</span></td></tr>
 <tr><td data-label="Champ"><span class="td-val">Date du relevé</span></td><td data-label="Valeur"><span class="td-val">10 novembre 2026, 06:14</span></td></tr>
@@ -60,14 +60,14 @@ faqSchema:
 </table>
 </div>
 
-<p>Le montant affiché sur Amazon peut avoir changé depuis ce relevé. Utilisez le lien <a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">/go/</a> affilié ci-dessus — vérifiez le prix avant paiement.</p>
+<p>Le montant affiché sur Amazon peut avoir changé depuis ce relevé. Utilisez ce <a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">lien affilié</a> et vérifiez le prix avant de payer.</p>
 
 <h2 id="ce-qu-il-apprend">Ce que le mBot2 apprend</h2>
 
 <p>Le titre de la fiche indique <strong>10 ans et plus</strong>. Pour un enfant de cet âge, le <a href="/quel-robot-acheter-enfant-10-ans-guide-achat/">guide 10 ans</a> compare ce robot aux autres kits du même moment. Le logiciel est <a href="/logiciel-mblock-makeblock-mbot-quel-choisir/">mBlock</a> : blocs d'abord, Python ensuite, sur le même robot.</p>
 
 <ul>
-<li><strong>Algorithmique</strong> : séquences, boucles, conditions — comme sur le mBot, avec plus de capteurs possibles via mBuild.</li>
+<li><strong>Algorithmique</strong> : séquences, boucles, conditions, comme sur le mBot, avec plus de capteurs possibles via mBuild.</li>
 <li><strong>Affichage</strong> : écran CyberPi pour texte, graphiques simples ou scores de défi.</li>
 <li><strong>Python</strong> : transition vers un langage texte sans changer de matériel, utile en 4e–3e (voir <a href="/robots-technologie-college-guide/">robots au collège</a>).</li>
 <li><strong>Connectivité</strong> : Wi-Fi pour des échanges entre robots ou vers un serveur, si le réseau de la maison ou du collège l'autorise.</li>

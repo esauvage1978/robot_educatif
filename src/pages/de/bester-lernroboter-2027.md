@@ -9,23 +9,23 @@ faqSchema:
   - question: "Soll man 2027 noch den klassischen Makeblock mBot kaufen?"
     answer: "Der mBot v1 ist am Ende des Produktzyklus. Für den ersten fahrbaren Roboter mit mBlock und Python ist mBot2 Neo (CyberPi, Wi-Fi) sinnvoller als Restposten mBot v1."
   - question: "Was ersetzt LEGO SPIKE Essential und Prime?"
-    answer: "LEGO Education hat den Direktvertrieb von SPIKE Essential und Prime am 30. Juni 2026 beendet. Nachfolger im Fokus: LEGO Education Computer Science & AI; SPIKE-Restposten bei Händlern — Hub-Generation prüfen."
+    answer: "LEGO Education hat den Direktvertrieb von SPIKE Essential und Prime am 30. Juni 2026 beendet. Nachfolger im Fokus: LEGO Education Computer Science & AI; SPIKE-Restposten bei Händlern. Hub-Generation prüfen."
   - question: "Welcher Roboter für ein Kind ohne Programmiererfahrung?"
-    answer: "4–6 Jahre: bildschirmfrei, z. B. Tale-Bot Pro oder günstiger Botley 2.0 — Leitfäden ab 5 Jahren. Ab etwa 8 Jahren mit PC: mBot2 Neo."
+    answer: "4–6 Jahre: bildschirmfrei, z. B. Tale-Bot Pro oder günstiger Botley 2.0. Leitfäden ab 5 Jahren. Ab etwa 8 Jahren mit PC: mBot2 Neo."
   - question: "Eignen sich Vector 2.0 oder Miko 3 zum Programmierenlernen?"
-    answer: "Das sind KI-Begleiter mit Cloud-Abo und dünnem Coding — Spielzeug, kein Ersatz für mBlock, micro:bit oder Arduino."
+    answer: "Das sind KI-Begleiter mit Cloud-Abo und dünnem Coding: Spielzeug, kein Ersatz für mBlock, micro:bit oder Arduino."
   - question: "Welche Software vor dem Auspacken?"
-    answer: "mBlock 5 für Makeblock oder LEGO CS & KI / SPIKE-App bei LEGO. Einen Testabend einplanen — siehe mBlock unter Windows."
+    answer: "mBlock 5 für Makeblock oder LEGO CS & KI / SPIKE-App bei LEGO. Einen Testabend einplanen (siehe mBlock unter Windows)."
   - question: "Wo ist die Ausgabe 2026?"
     answer: "Unter /de/bester-lernroboter-2026/ bleibt der Oktober-2026-Leitfaden mit mBot v1 und SPIKE-Vergleichen online."
 ---
 
-Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte — vor der Bestellung die aktuelle Produktseite prüfen.
+Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte: vor der Bestellung die aktuelle Produktseite prüfen.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="antwort-in-30-sekunden">Unser Kurzfazit (Dezember 2026)</h2>
-<p>In <strong>2027</strong> gilt: <strong>SPIKE</strong> nicht mehr direkt, <strong>mBot v1</strong> auslaufend — Standard <strong>mBot2 Neo</strong> — und keine Cloud-KI-Spielzeuge statt echtem Code. Erste Käufe: <strong>Tale-Bot Pro</strong> (4–6), <strong>mBot2 Neo</strong> (8–12), <strong>ELEGOO V4</strong> (Teen). Eine Tabelle und je eine Produktkarte unten.</p>
+<p>In <strong>2027</strong> gilt: <strong>SPIKE</strong> nicht mehr direkt, <strong>mBot v1</strong> auslaufend, Standard <strong>mBot2 Neo</strong> und keine Cloud-KI-Spielzeuge statt echtem Code. Erste Käufe: <strong>Tale-Bot Pro</strong> (4–6), <strong>mBot2 Neo</strong> (8–12), <strong>ELEGOO V4</strong> (Teen). Eine Tabelle und je eine Produktkarte unten.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/products/mbot-neo.webp" alt="Makeblock mBot2 Neo" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
@@ -35,7 +35,7 @@ Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte — vor der Bes
 <div class="gt-points__grid">
 <div class="gt-point"><h3>LEGO SPIKE</h3><p>Direktverkauf beendet <strong>30.06.2026</strong> — <a href="/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/">CS &amp; KI</a> oder Händler-SPIKE mit Vorsicht.</p></div>
 <div class="gt-point"><h3>mBot → Neo</h3><p><strong>mBot2 Neo</strong> ist die aktuelle Makeblock-Linie (CyberPi, Python).</p></div>
-<div class="gt-point"><h3>Fallen</h3><p><strong>Vector</strong> und <strong>Miko</strong> sind KI-Begleiter mit Abo — kein echter Programmierpfad. Vorsicht bei „STEM“-Kisten ohne aktuelle Software-Dokumentation.</p></div>
+<div class="gt-point"><h3>Fallen</h3><p><strong>Vector</strong> und <strong>Miko</strong> sind KI-Begleiter mit Abo: kein echter Programmierpfad. Vorsicht bei „STEM“-Kisten ohne aktuelle Software-Dokumentation.</p></div>
 </div>
 </section>
 
@@ -56,7 +56,7 @@ Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte — vor der Bes
 <tr><th scope="row" data-label="Altersstufe">12+</th><td data-label="Roboter"><span class="td-val"><strong>SunFounder PiCar-X</strong></span></td><td data-label="Programmierung"><span class="td-val">Python</span></td><td data-label="Richtpreis"><span class="td-val">Angebot prüfen</span></td><td data-label="Stärke"><span class="td-val">Kamerawagen (Raspberry Pi extra)</span></td></tr>
 </tbody></table></div></div>
 
-<h2 id="fiches-produits">Produktkarten (einmal pro Roboter — Amazon zuerst)</h2>
+<h2 id="fiches-produits">Produktkarten (einmal pro Roboter, Amazon zuerst)</h2>
 
 <div class="rx rxm-prods"><div class="cmp rx-picks rxm-n7">
 <article class="cmp-c v" id="fiche-tale-bot-pro">
@@ -93,7 +93,7 @@ Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte — vor der Bes
 <article class="cmp-c" id="fiche-microbit">
 <div class="brand"><b>BBC micro:bit</b> · V2 Go</div>
 <div class="cmp-body">
-<img src="/images/products/mbot2.webp" alt="Modularer Roboter — Illustration" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<img src="/images/products/mbot2.webp" alt="Modularer Roboter: Illustration" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-de-e0bf3fad7e/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>micro:bit bei Amazon.de</span></a>
@@ -139,7 +139,7 @@ Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte — vor der Bes
 
 <h2 id="age-6-8">6–8 Jahre</h2>
 
-- **VinciBot:** [Marke Matatalab](/de/marke-matatalab/) · **Edison / Ozobot:** [~200-€-Rundgang](/quel-robot-educatif-autour-de-200-euros-guide-2026/).
+- VinciBot: [Marke Matatalab](/de/marke-matatalab/) · Edison / Ozobot: [~200-€-Rundgang](/quel-robot-educatif-autour-de-200-euros-guide-2026/).
 
 ![Ozobot Evo Entry Kit](/images/blog/robots-educatif-200-euros-2026/ozobot-evo-entry-kit.jpg)
 

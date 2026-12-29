@@ -9,23 +9,23 @@ faqSchema:
   - question: "What is the difference between the mBot2 and the CyberPi?"
     answer: "The mBot2 is a mobile robot for paths, floor sensors and short demos. The CyberPi is a development board for a console, connected objects and projects that do not need wheels. Both are Makeblock and use mBlock."
   - question: "What were the Amazon.com prices on 10 November 2026?"
-    answer: "At 06:14 the mBot2 was around $140 (ASIN B0919F9CKS, listing titled ages 10 and up) and the CyberPi learning kit was around $50 (ASIN B0BBZY9L59). Another pack can show a different amount. We do not invent a dollar or pound price."
+    answer: "At 06:14 the mBot2 was around $140 (listing titled ages 10 and up) and the CyberPi learning kit was around $50. Another pack can show a different amount. We do not invent a dollar or pound price."
 ---
 
 Some links on this page are affiliate links. Prices checked **19 December 2026**.
 
 <section class="gt-answer">
 <div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2>
-<p><strong>mBot2</strong> = rolling robot for floor challenges and demos. <strong>CyberPi kit</strong> = board on the desk for interfaces, sound and Wi-Fi projects without wheels. Both use mBlock — pick from the learner’s first goal.</p>
+<p><strong>mBot2</strong> = rolling robot for floor challenges and demos. <strong>CyberPi kit</strong> = board on the desk for interfaces, sound and Wi-Fi projects without wheels. Both use mBlock, so pick from the learner’s first goal.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="mBot2 vs CyberPi" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
 
-<section class="gt-points"><h2 id="points">What to check</h2><p class="gt-section-intro">Mobile chassis vs maker board — not interchangeable roles.</p>
+<section class="gt-points"><h2 id="points">What to check</h2><p class="gt-section-intro">Mobile chassis vs maker board: not interchangeable roles.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">First project</h3><p class="gt-point__text">Video of a moving robot → mBot2. Screen/game on a board → CyberPi.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Budget</h3><p class="gt-point__text">CyberPi kit is cheaper; mBot2 includes chassis and motors.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Fleet</h3><p class="gt-point__text">mBot2 already contains CyberPi — do not buy both unless you need a spare board.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Fleet</h3><p class="gt-point__text">mBot2 already contains CyberPi. Do not buy both unless you need a spare board.</p></div>
 </div></section>
 
 <section class="gt-products" aria-labelledby="gt-products-title">
@@ -49,19 +49,19 @@ Some links on this page are affiliate links. Prices checked **19 December 2026**
 
 ## Prices on 10 November 2026 (Amazon.com)
 
-Reading from 10 November 2026, 06:14. The [mBot2](/go/az-us-ec1bc8bab3/) was **around $140** (ASIN B0919F9CKS, listing titled "ages 10 and up"). The [CyberPi kit](/go/az-us-b5314845bf/) in that same reading was **around $50** (ASIN B0BBZY9L59). The listing title is a learning kit, not a bare board sold on its own. Another pack can show a different amount. These figures are the Amazon.com listing on that date. We do not invent a dollar or pound price.
+Reading from 10 November 2026, 06:14. The [mBot2](/go/az-us-ec1bc8bab3/) was **around $140** (listing titled "ages 10 and up"). The [CyberPi kit](/go/az-us-b5314845bf/) in that same reading was **around $50**. The listing title is a learning kit, not a bare board sold on its own. Another pack can show a different amount. These figures are the Amazon.com listing on that date. We do not invent a dollar or pound price.
 
 ## 1. What the mBot2 does particularly well
 
-- **Visible straight away**: the robot moves, avoids and follows. That is a strong way to **get a group or a family started**.
+- Visible straight away: the robot moves, avoids and follows. That is a strong way to get a group or a family started.
 - **Scratch, then Python**, in a path that is often well documented for the mBot2 generation. See the [mBot2 article](/en/mbot2-makeblock-what-it-teaches/).
-- **A story you can tell**: "our robot finished the path" is a goal you can **film** and that people who do not code can **understand**.
+- A story you can tell: "our robot finished the path" is a goal you can film and that people who do not code can understand.
 
 ## 2. What the CyberPi does particularly well
 
-- **Projects that do not need a course on the floor**: an interface, mini-games, sensors, **Wi-Fi**. See [CyberPi](/en/makeblock-cyberpi-overview/).
-- A **maker** direction: a teenager who wants to **build** past a robot that only rolls.
-- A **bridge** toward other **Makeblock** builds, or toward ideas that sit **closer to electronics** than to a game on its own.
+- Projects that do not need a course on the floor: an interface, mini-games, sensors, Wi-Fi. See [CyberPi](/en/makeblock-cyberpi-overview/).
+- A maker direction: a teenager who wants to build past a robot that only rolls.
+- A bridge toward other Makeblock builds, or toward ideas that sit closer to electronics than to a game on its own.
 
 ## 3. Both in the same school year?
 
@@ -77,12 +77,12 @@ If a teenager mainly wants **Linux**, a **server**, or **Python away from a robo
 <tr><td>Codey Rocky</td><td>See listing</td><td><a href="/go/az-us-33100d4517/">→</a></td></tr>
 </tbody></table></div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Choose **mBot2** for **mobile robotics** on the floor; choose **CyberPi** for **desk projects** and maker experiments. Ask what the learner wants to show first — a moving robot or a screen project.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Choose mBot2 for mobile robotics on the floor; choose CyberPi for desk projects and maker experiments. Ask what the learner wants to show first: a moving robot or a screen project.</p></section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Difference mBot2 vs CyberPi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBot2 is a rolling robot; CyberPi is the board alone for non-mobile builds.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prices on 19 December 2026?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Indicative ≈ $140 mBot2 and ≈ $50 CyberPi kit — confirm on the listing.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Both in one year?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Some classes use CyberPi on the desk first, then mBot2 — at home, budget usually picks one.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prices on 19 December 2026?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Indicative ≈ $140 mBot2 and ≈ $50 CyberPi kit. Confirm on the listing.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Both in one year?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Some classes use CyberPi on the desk first, then mBot2; at home, budget usually picks one.</p></div></details>
 </div></section>
 
 **See also**: [which mBlock software to choose](/en/mblock-software-which-to-choose/).

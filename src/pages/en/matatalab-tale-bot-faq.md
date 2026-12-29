@@ -10,7 +10,7 @@ faqSchema:
   - question: "Does the Tale-Bot firmware update work on Android?"
     answer: "As of 1 May 2023, the procedure does not work on Android. Charge the robot fully before you try an update."
   - question: "Where can you find the Tale-Bot Pro?"
-    answer: "On Matatalab's own shop and on the official Matatalab site, or on the Amazon listing for the Tale-Bot Pro (ASIN B0CZ6R182M). Check today's price there. We do not invent a dollar or pound price."
+    answer: "On Matatalab's own shop and on the official Matatalab site, or on our Amazon product card for the Tale-Bot Pro. Check today's price there. We do not invent a dollar or pound price."
 ---
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · <a href="/en/matatalab-brand/">Matatalab</a> · Tale-Bot FAQ</nav>
 
@@ -22,7 +22,7 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/illustrations/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Matatalab Tale-Bot Pro educational robot" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>
 <section class="gt-points">
-<h2 id="zu-pruefen">Things to check</h2>
+<h2 id="things-to-check">Things to check</h2>
 <ul>
 <li>Firmware update not on Android (May 2023)</li>
 <li>Charge before update</li>
@@ -31,7 +31,7 @@ faqSchema:
 </section>
 
 <article class="cmp-c">
-<div class="price">Check today's price · listing ASIN B0CZ6R182M · May 2023</div>
+<div class="price">Check today's price on Amazon · firmware note May 2023</div>
 <h3>Matatalab Tale-Bot Pro</h3>
 <p><a href="/go/az-us-dd9445a9ea/" rel="sponsored nofollow noopener">Tale-Bot Pro on Amazon.com</a></p>
 </article>
@@ -40,7 +40,7 @@ faqSchema:
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-**Tale-Bot Pro** (ASIN B0CZ6R182M) is Matatalab’s screen-free robot for **ages 3–5**: children tap commands on the robot or use activity cards, with **no tablet app** for everyday play. The double-sided **flag board** picks among **11 languages** at power-on. Full tour: [Tale-Bot educational robot](/en/matatalab-tale-bot-educational-robot/) · [unboxing (FR)](/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/). Searches for “tale bot” mean this preschool robot, not Makeblock **mBot** (from about age 8).
+**Tale-Bot Pro** is Matatalab’s screen-free robot for **ages 3–5**: children tap commands on the robot or use activity cards, with **no tablet app** for everyday play. The double-sided **flag board** picks among **11 languages** at power-on. Full tour: [Tale-Bot educational robot](/en/matatalab-tale-bot-educational-robot/) · [unboxing (FR)](/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/). Searches for “tale bot” mean this preschool robot, not Makeblock **mBot** (from about age 8).
 
 ## How do you change the Tale-Bot's language?
 
@@ -71,7 +71,7 @@ To read more: the [official Matatalab site](https://www.matatalab.com/).
 
 Matatalab online shop, Tale-Bot Pro
 
-Or on Amazon: <a href="/go/az-us-dd9445a9ea/" rel="sponsored nofollow noopener">Check today's price on Amazon</a> (Tale-Bot Pro, ASIN B0CZ6R182M).
+Or on Amazon: <a href="/go/az-us-dd9445a9ea/" rel="sponsored nofollow noopener">Check today's price on Amazon</a> (Tale-Bot Pro).
 
 <h2 id="see-also">See also</h2>
 <ul>

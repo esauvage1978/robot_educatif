@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import DomotiqueHubLayout from '../../layouts/DomotiqueHubLayout.astro';
 import { buildDomotiqueHubPage } from '../../data/domotiqueHubs/buildDomotiqueHubGuide.mjs';
 import { isDebuterGuideLoserContentId } from '../../lib/debuterGuideRedirectPaths.mjs';
+import { hubGuideCardsForLang } from '../../data/domotiqueHubs/hubGuides.mjs';
 
 interface Props {
 	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -10,31 +11,50 @@ interface Props {
 
 const { lang } = Astro.props;
 
-let latestGuidesAppend = '';
-if (lang === 'fr') {
-	const posts = (await getCollection('domotique'))
-		.filter((post) => !isDebuterGuideLoserContentId(post.id))
-		.sort((a, b) => (a.data.priority ?? 99) - (b.data.priority ?? 99) || a.data.title.localeCompare(b.data.title, 'fr'));
-	const featured = posts.slice(0, 6);
-	if (featured.length) {
-		const lis = featured
-			.map((post) => {
-				const slug = post.id.replace(/\.mdx?$/, '');
-				const href = `/domotique/${slug}/`;
-				const desc = post.data.description ? `<p class="dom-hub-link-desc">${post.data.description}</p>` : '';
-				return `<li><a href="${href}">${post.data.title}</a>${desc}</li>`;
-			})
-			.join('');
-		latestGuidesAppend = `<h3 class="dom-hub-h3">Guides récemment mis en avant</h3><ul class="dom-hub-links">${lis}</ul>`;
-	}
+const posts = (await getCollection('domotique')).filter((post) => !isDebuterGuideLoserContentId(post.id));
+
+const page = buildDomotiqueHubPage(lang);
+
+function normHref(h: string) {
+	let s = h.trim();
+	if (!s.startsWith('/')) s = `/${s}`;
+	if (!s.endsWith('/')) s = `${s}/`;
+	return s;
 }
 
-const page = buildDomotiqueHubPage(lang, { latestGuidesAppend });
+const occupied = new Set([
+	...page.extras.toolCards.map((c) => normHref(c.href)),
+	...page.extras.rubricCards.map((c) => normHref(c.href)),
+]);
+
+const guideCards = hubGuideCardsForLang(posts, lang, occupied);
+
+const linked = new Set([...occupied, ...guideCards.map((c) => normHref(c.href))]);
+let readAlso = page.guide.readAlso.filter((r) => !linked.has(normHref(r.href)));
+
+const poolLinked = new Set([...linked, ...readAlso.map((r) => normHref(r.href))]);
+for (const g of hubGuideCardsForLang(posts, lang, poolLinked, 12)) {
+	if (readAlso.length >= 3) break;
+	const gh = normHref(g.href);
+	if (poolLinked.has(gh)) continue;
+	readAlso.push({
+		title: g.label,
+		text: g.desc ?? '',
+		href: g.href,
+		image: g.image ?? '/images/products/home-assistant-green.webp',
+	});
+	poolLinked.add(gh);
+}
+
+if (lang !== 'fr' && readAlso.length < 3) readAlso = [];
+
+const extras = { ...page.extras, guideCards };
+const guide = { ...page.guide, readAlso };
 ---
 
 <DomotiqueHubLayout
-	guide={page.guide}
-	extras={page.extras}
+	guide={guide}
+	extras={extras}
 	title={page.title}
 	description={page.description}
 	pubDate={page.pubDate}

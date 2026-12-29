@@ -12,15 +12,15 @@ faqSchema:
   - question: "¿Rover sustituye mBot3?"
     answer: "Amplía mBot2 todoterreno."
   - question: "¿mBot Ranger?"
-    answer: "Línea 3-en-1 anterior — distinta de mBot2."
+    answer: "Línea 3-en-1 anterior, distinta de mBot2."
 ---
 
-*Aviso: los enlaces de Amazon pueden generar una comisión sin coste extra. Los precios cambian a menudo—compruebe antes de comprar.*
+*Aviso: los enlaces de Amazon pueden generar una comisión sin coste extra. Los precios cambian a menudo: compruebe antes de comprar.*
 
-> **Respuesta directa (octubre 2026)** — **A 28 de octubre de 2026**, Makeblock **no ha anunciado un mBot3** con fecha confirmada—compre **mBot2** o **mBot2 Rover** si ya usa CyberPi, o nuestra [guía](/es/mejor-robot-programable-para-ninos/).
+> **Respuesta directa (octubre 2026)**: **A 28 de octubre de 2026**, Makeblock **no ha anunciado un mBot3** con fecha confirmada. Compre **mBot2** o **mBot2 Rover** si ya usa CyberPi, o consulte nuestra [guía](/es/mejor-robot-programable-para-ninos/).
 
 <section class="gt-answer">
-<div class="gt-answer__body"><h2 id="cat-answer">La respuesta en 30 segundos</h2><p>**Sin mBot3 confirmado** (19/12/2026). Compre **mBot2** o **Rover** en lugar de esperar rumores.</p></div>
+<div class="gt-answer__body"><h2 id="cat-answer">La respuesta en 30 segundos</h2><p><strong>Sin mBot3 confirmado</strong> (19/12/2026). Compre <strong>mBot2</strong> o el pack <strong>Rover</strong> en lugar de esperar rumores.</p></div>
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
 <section class="gt-points"><h2 id="points">Qué comprobar</h2><p class="gt-section-intro">Antes de perseguir filtraciones mBot3.</p>
@@ -102,17 +102,17 @@ Foros y tiendas hablan de un « mBot3 » para **2027**, sin ficha Makeblock ni p
 
 ## Alternativas en 2026
 
-1. **mBot2** — Python, Wi-Fi, [mBot vs mBot2](/en/mbot-vs-mbot2/).
-2. **mBot Ranger** — tres formas.
-3. **Thymio 3** (237 €) — VPL.
+1. **mBot2**: Python, Wi-Fi, [mBot vs mBot2](/en/mbot-vs-mbot2/).
+2. **mBot Ranger**: tres formas.
+3. **Thymio 3** (237 €): VPL.
 
 [Guía robot programable](/es/mejor-robot-programable-para-ninos/) por edad.
 
 
-**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Conclusión</h2><p>No retrasar la compra por rumores — **mBot2** es la plataforma documentada.</p></section>
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha de Amazon.es del día: modelo, pilas incluidas y compatibilidad con el software que ya usáis.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Conclusión</h2><p>No retrasar la compra por rumores: **mBot2** es la plataforma documentada.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Fecha de mBot3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No hay fecha oficial (diciembre 2026).</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Rover sustituye mBot3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Amplía mBot2 todoterreno.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿mBot Ranger?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Línea 3-en-1 anterior — distinta de mBot2.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿mBot Ranger?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Línea 3-en-1 anterior, distinta de mBot2.</p></div></details>
 </div></section>
