@@ -6,10 +6,10 @@ export const homeyProVsMiniNl: GuideTemplate = {
 		{ label: 'Smart home', href: '/nl/smart-home/' },
 		{ label: 'Homey Pro vs mini' },
 	],
-	h1: 'Homey Pro 2026 en Homey Pro mini: welke Athom-hub past bij uw woning?',
+	h1: 'Homey Pro 2026 vs Homey Pro mini: welke Athom-hub past bij uw woning?',
 	lede:
-		'De Homey Pro 2026 blijft Athoms referentie voor meerdere protocollen; de Homey Pro mini bundelt Zigbee, Thread en wifi in een discrete box voor de woonkamer. Deze vergelijking zet radio’s, prijs en gebruikssituaties naast elkaar, zodat u niet te veel — of te weinig — hub koopt.',
-	authorRole: 'Test smart-home-apparatuur thuis, met het gezin',
+		'De Homey Pro 2026 is Athoms volledige hub voor meerdere protocollen; de Homey Pro mini bundelt Zigbee, Thread en wifi in een box die in de woonkamer past. Deze vergelijking zet radio’s, prijs en gebruik naast elkaar, zodat u niet te veel of te weinig koopt.',
+	authorRole: 'Test smart-homeapparatuur thuis, met het gezin',
 	illustration: {
 		src: '/images/models/homey-pro-2026.webp',
 		srcSmall: '/images/models/homey-mini.webp',
@@ -20,39 +20,22 @@ export const homeyProVsMiniNl: GuideTemplate = {
 	answer: {
 		title: 'Het antwoord in 30 seconden',
 		html:
-			'<strong>Kies de Homey Pro 2026</strong> als u <strong>Z-Wave</strong>, <strong>433 MHz en infrarood</strong>, <strong>meer apparaten</strong> en <strong>zware Flows</strong> in een groot huis nodig hebt. <strong>Kies de Homey Pro mini</strong> als uw installatie vooral <strong>Zigbee, Matter en wifi</strong> is, u een <strong>discrete box</strong> wilt en een <strong>lager budget</strong> zonder zeldzame radio’s.',
+			'<strong>Kies Homey Pro 2026</strong> als u <strong>Z-Wave</strong>, <strong>433 MHz / infrarood</strong>, een <strong>groot aantal apparaten</strong> en <strong>zware Flows</strong> in een groot huis nodig hebt. <strong>Kies Homey Pro mini</strong> als u vooral <strong>Zigbee / Matter / wifi</strong> gebruikt, een <strong>compacte box</strong> wilt en een <strong>lager budget</strong> zonder zeldzame radio’s.',
 		ctaLabel: 'Modellen vergelijken',
 		ctaHref: '#modeles',
 		ctaProductLabel: 'Homey Pro mini bekijken',
 		ctaProductHref: '/go/az-nl-dac533d058/',
 	},
-	pointsTitle: 'De 4 punten om te controleren',
-	pointsIntro: 'Voordat u de grote of kleine box kiest, controleer deze vier criteria.',
+	pointsTitle: '4 punten om te controleren',
+	pointsIntro: 'Voordat u de grote of de kleine kiest, controleert u deze vier criteria.',
 	points: [
-		{
-			icon: 'puzzle',
-			title: 'Protocollen in huis',
-			text: '<strong>Z-Wave</strong>-sensoren of <strong>RTS 433 MHz</strong>-zonwering? Alleen de <strong>grote Pro</strong> dekt het volledige Athom-radioaanbod.',
-		},
-		{
-			icon: 'clock',
-			title: 'Omvang van het park',
-			text: 'Voorbij enkele tientallen apparaten en zware scènes houdt de Pro 2026 meer marge over.',
-		},
-		{
-			icon: 'shield',
-			title: 'Ethernet',
-			text: 'De grote Pro vereist vaak een <strong>optionele Ethernet-adapter</strong>; de mini heeft ingebouwde <strong>wifi</strong> voor een flexibele plek.',
-		},
-		{
-			icon: 'family',
-			title: 'Uitbreidbaarheid',
-			text: 'Twijfelt u tussen Home Assistant en Homey? Lees eerst <a href="/nl/home-assistant-vs-homey-pro/">Home Assistant vs Homey Pro</a>.',
-		},
+		{ icon: 'puzzle', title: 'Protocollen in huis', text: '<strong>Z-Wave</strong>-sensoren of <strong>433 MHz</strong>-zonwering? Alleen de <strong>volledige Pro</strong> dekt Athoms brede radioset.' },
+		{ icon: 'clock', title: 'Omvang van de installatie', text: 'Voorbij enkele tientallen apparaten en complexe scènes laat de Pro 2026 meer ruimte.' },
+		{ icon: 'shield', title: 'Ethernet', text: 'De grote Pro heeft vaak een aparte <strong>Ethernet-adapter</strong> nodig; de mini gebruikt <strong>wifi</strong> voor een flexibele plek.' },
+		{ icon: 'family', title: 'Keuze van ecosysteem', text: 'Twijfelt u tussen HA en Homey? Lees eerst <a href="/nl/home-assistant-vs-homey-pro/">Home Assistant vs Homey Pro</a>.' },
 	],
-	productsTitle: 'Homey Pro en mini in het kort',
-	productsIntro:
-		'Prijzen op Amazon.nl volgens onze productkaarten (Homey Pro 2026 en mini).',
+	productsTitle: 'Pro en mini naast elkaar',
+	productsIntro: 'Catalogusprijzen op Amazon.nl voor beide modellen, volgens ons productoverzicht.',
 	products: [
 		{
 			id: 'homey-pro-2026',
@@ -63,78 +46,36 @@ export const homeyProVsMiniNl: GuideTemplate = {
 			imageAlt: 'Homey Pro 2026',
 			imageWidth: 800,
 			imageHeight: 600,
-			forWho:
-				'Woningen met Z-Wave, Zigbee, infrarood en Matter die één Athom-app willen.',
-			strengths:
-				'Flows, Advanced Flows, brede radiodekking, lokale en cloudintegraties.',
-			toKnow:
-				'Hogere prijs en groter formaat dan de mini; Ethernet-adapter vaak apart nodig.',
+			forWho: 'Woningen met Z-Wave, Zigbee, infrarood en Matter die één Athom-app willen.',
+			strengths: 'Flows, Advanced Flows, brede radiodekking, lokale en cloudintegraties.',
+			toKnow: 'Hogere prijs en groter formaat dan de mini; Ethernet-adapter vaak extra.',
 		},
 		{
 			id: 'homey-pro-mini',
 			name: 'Homey Pro mini',
-			kicker: 'Athom · compact formaat',
+			kicker: 'Athom · compacte hub',
 			asin: 'B0G1ZKHX1W',
 			image: '/images/models/homey-mini.webp',
 			imageAlt: 'Homey Pro mini',
 			imageWidth: 800,
 			imageHeight: 600,
-			forWho:
-				'Appartementen en kleinere woningen vooral Zigbee en Matter, zonder historisch Z-Wave-park.',
-			strengths:
-				'Discreet, goedkoper instap, dezelfde basis-Flows voor lampen en sensoren.',
-			toKnow:
-				'Geen ingebouwde Z-Wave of 433 MHz — verkeerde keuze als u die modules al hebt.',
+			forWho: 'Appartementen en kleinere woningen op Zigbee/Matter zonder ouder Z-Wave.',
+			strengths: 'Onopvallend, goedkopere instap, dezelfde basis-Flows voor lampen en sensoren.',
+			toKnow: 'Geen ingebouwde Z-Wave of 433 MHz — de verkeerde keuze als u die apparaten al hebt.',
 		},
 	],
-	faqTitle: 'Veelgestelde vragen — Pro of mini?',
+	faqTitle: 'FAQ — Pro of mini?',
 	faq: [
-		{
-			question: 'Vervangt de mini de Pro 2026?',
-			answerHtml:
-				'Nee bij <strong>Z-Wave of infrarood op 433 MHz</strong>; ja voor een <strong>compact Zigbee- en Matter-park</strong>.',
-		},
-		{
-			question: 'Dezelfde mobiele app?',
-			answerHtml:
-				'Ja — beide werken met de <strong>Homey-app</strong> en Flows.',
-		},
-		{
-			question: 'Van mini naar Pro overstappen?',
-			answerHtml:
-				'Mogelijk, maar reken op <strong>opnieuw koppelen</strong> van een deel van de apparaten per protocol.',
-		},
-		{
-			question: 'Vergelijking met Home Assistant?',
-			answerHtml:
-				'Zie <a href="/nl/home-assistant-vs-homey-pro/">Home Assistant Green vs Homey Pro</a> voor de keuze tussen ecosystemen.',
-		},
+		{ question: 'Vervangt de mini de Pro 2026?', answerHtml: 'Niet als u <strong>Z-Wave of 433 MHz-infrarood</strong> gebruikt; wel voor een <strong>compacte Zigbee/Matter</strong>-installatie.' },
+		{ question: 'Dezelfde mobiele app?', answerHtml: 'Ja — beide gebruiken de <strong>Homey-app</strong> en Flows.' },
+		{ question: 'Van mini naar Pro overstappen?', answerHtml: 'Dat kan, maar reken op <strong>opnieuw koppelen</strong> van sommige apparaten.' },
+		{ question: 'Vergelijken met Home Assistant?', answerHtml: 'Zie <a href="/nl/home-assistant-vs-homey-pro/">HA Green vs Homey Pro</a>.' },
 	],
 	readAlsoTitle: 'Lees ook',
 	readAlso: [
-		{
-			title: 'Homey Pro mini uitpakken',
-			href: '/en/smart-home/homey-pro-mini-unboxing-setup/',
-			text: 'Onze notities bij het compacte model.',
-			image: '/images/models/homey-mini.webp',
-		},
-		{
-			title: 'Homey Pro uitpakken',
-			href: '/en/smart-home/homey-pro-unboxing-setup/',
-			text: 'Installatie van de grote Pro.',
-			image: '/images/models/homey-pro-2026.webp',
-		},
-		{
-			title: 'Home Assistant vs Homey',
-			href: '/nl/home-assistant-vs-homey-pro/',
-			text: 'Keuze tussen de twee ecosystemen.',
-			image: '/images/products/home-assistant-green.webp',
-		},
-		{
-			title: 'Smart home starten',
-			href: '/nl/smart-home/',
-			text: 'Eerste sensoren en protocollen.',
-			image: '/images/domotique/homey/homey-pro-boite.webp',
-		},
+		{ title: 'Homey Pro mini in huis', href: '/nl/homey-pro-vs-homey-pro-mini/', text: 'Onze notities bij de mini.', image: '/images/models/homey-mini.webp' },
+		{ title: 'Homey Pro in de praktijk', href: '/nl/home-assistant-vs-homey-pro/', text: 'Installatie van de grote Pro.', image: '/images/models/homey-pro-2026.webp' },
+		{ title: 'Home Assistant of Homey', href: '/nl/home-assistant-vs-homey-pro/', text: 'Keuze tussen ecosystemen.', image: '/images/products/home-assistant-green.webp' },
+		{ title: 'Aan de slag', href: '/nl/smart-home/', text: 'Eerste sensoren.', image: '/images/domotique/homey/homey-pro-boite.webp' },
 	],
 };

@@ -6,135 +6,76 @@ export const haVsHomeyProDe: GuideTemplate = {
 		{ label: 'Smart Home', href: '/de/smart-home/' },
 		{ label: 'Home Assistant vs Homey Pro' },
 	],
-	h1: 'Home Assistant Green vs Homey Pro (2026): welche Smart-Home-Zentrale wählen?',
+	h1: 'Home Assistant Green vs Homey Pro (2026): Welche Smart-Home-Zentrale passt zu Ihnen?',
 	lede:
-		'Home Assistant auf dem Green-Appliance setzt auf lokale Kontrolle und Open Source; die Homey Pro 2026 von Athom vereinfacht Zigbee, Matter und Flows in einer App. Dieser Vergleich ordnet Budget, Lernkurve und Integrationen ein — für Ihre Hub-Wahl 2026.',
-	authorRole: 'Testet Smart-Home-Technik zu Hause mit der Familie',
+		'Home Assistant auf dem Green-Gerät setzt auf lokale Steuerung und Open Source. Die Homey Pro 2026 von Athom bündelt Zigbee, Matter und visuelle Flows in einer App. Dieser Vergleich stellt Budget, Lernkurve und Integrationen für 2026 gegenüber.',
+	authorRole: 'Testet Smart-Home-Geräte zu Hause mit der Familie',
 	illustration: {
 		src: '/images/products/home-assistant-green.webp',
 		srcSmall: '/images/models/homey-pro-2026.webp',
 		width: 1200,
 		height: 800,
-		alt: 'Home Assistant Green und Homey Pro 2026, zwei Smart-Home-Boxen.',
+		alt: 'Home Assistant Green und Homey Pro 2026 als Smart-Home-Zentralen.',
 	},
 	answer: {
 		title: 'Die Antwort in 30 Sekunden',
 		html:
-			'<strong>Wählen Sie Home Assistant Green</strong>, wenn Sie bereit sind, <strong>selbst zu konfigurieren</strong> (Integrationen, YAML oder UI, USB-Zigbee) für ein <strong>lokales Zuhause</strong> ohne Abo und eine <strong>große Community</strong>. <strong>Wählen Sie die Homey Pro 2026</strong>, wenn Sie <strong>Geräte in wenigen Klicks</strong> hinzufügen, <strong>Flows und Advanced Flows</strong> visuell nutzen und <strong>integrierte Multiprotokoll-Funk</strong> (Z-Wave, Zigbee, Matter, IR …) ohne Linux-Kenntnisse wollen.',
-		ctaLabel: 'Beide Hubs ansehen',
+			'<strong>Nehmen Sie Home Assistant Green</strong>, wenn Sie <strong>selbst einstellen</strong> möchten (Integrationen, Oberfläche oder YAML, USB-Zigbee) und ein <strong>lokal gesteuertes Zuhause</strong> mit einer <strong>sehr großen Community</strong> wollen. <strong>Nehmen Sie die Homey Pro 2026</strong>, wenn Sie Geräte <strong>schnell koppeln</strong>, <strong>Flows und Advanced Flows</strong> nutzen und <strong>eingebaute Funkmodule</strong> (Z-Wave, Zigbee, Matter, Infrarot …) ohne Linux-Administration möchten.',
+		ctaLabel: 'Beide Zentralen ansehen',
 		ctaHref: '#modeles',
 		ctaProductLabel: 'Home Assistant Green ansehen',
 		ctaProductHref: '/go/az-de-3341464c7e/',
 	},
-	pointsTitle: 'Die 4 Punkte zum Prüfen',
-	pointsIntro: 'Bevor Sie in einen der beiden Hubs investieren, rahmen diese vier Fragen das Projekt ein.',
+	pointsTitle: '4 Punkte vor dem Kauf',
+	pointsIntro: 'Bevor Sie sich für eine der beiden Zentralen entscheiden, klären diese vier Fragen das Projekt.',
 	points: [
-		{
-			icon: 'learn',
-			title: 'Verfügbare Zeit',
-			text: 'Home Assistant belohnt <strong>Stunden Feinarbeit</strong>; Homey zielt auf einen <strong>Einstieg am Wochenende</strong>.',
-		},
-		{
-			icon: 'shield',
-			title: 'Daten und Cloud',
-			text: 'HA kann <strong>100 % lokal</strong> bleiben; Homey nutzt die <strong>Athom-Cloud</strong> für den Fernzugriff in der App (siehe Homey-Richtlinien).',
-		},
-		{
-			icon: 'puzzle',
-			title: 'Protokolle',
-			text: 'Green = Software-Hub plus oft USB-Zigbee-Stick; Homey Pro integriert <strong>Funk</strong> und unterstützt Z-Wave, Thread, Matter laut Athom-Datenblatt.',
-		},
-		{
-			icon: 'family',
-			title: 'Wer die App nutzt',
-			text: 'Homey ist <strong>familienfreundlicher</strong>; HA braucht oft einen <strong>Haus-Admin</strong> für Integrationen.',
-		},
+		{ icon: 'learn', title: 'Zeitbudget', text: 'Home Assistant belohnt <strong>Stunden Feinarbeit</strong>; Homey zielt auf eine <strong>Einrichtung am Wochenende</strong>.' },
+		{ icon: 'shield', title: 'Daten und Cloud', text: 'HA kann <strong>vollständig lokal</strong> bleiben; Homey nutzt die <strong>Athom-Cloud</strong> für den Fernzugriff per App.' },
+		{ icon: 'puzzle', title: 'Protokolle', text: 'Green läuft als Software und oft mit einem USB-Zigbee-Stick; die Homey Pro bringt <strong>Funkmodule</strong> mit, darunter Z-Wave und Matter laut Athom.' },
+		{ icon: 'family', title: 'Wer die App nutzt', text: 'Homey ist <strong>familienfreundlicher</strong>; bei HA braucht es oft eine <strong>Person, die Integrationen pflegt</strong>.' },
 	],
-	productsTitle: 'Die beiden Zentralen im Vergleich',
-	productsIntro:
-		'Orientierungspreise Amazon.de: Home Assistant Green und Homey Pro 2026 (Produktfiches auf dieser Website).',
+	productsTitle: 'Beide Zentralen im Vergleich',
+	productsIntro: 'Listenpreise bei Amazon.de für Green und Homey Pro 2026, Stand unserer Produktübersicht.',
 	products: [
 		{
 			id: 'home-assistant-green',
 			name: 'Home Assistant Green',
-			kicker: 'Nabu Casa · HA-OS-Appliance',
+			kicker: 'Nabu Casa · HA-OS-Gerät',
 			asin: 'B0CXVKSG19',
 			image: '/images/products/home-assistant-green.webp',
-			imageAlt: 'Home Assistant Green Box',
+			imageAlt: 'Home Assistant Green Gehäuse',
 			imageWidth: 600,
 			imageHeight: 400,
-			forWho:
-				'Makers und technische Haushalte, die HA OS ohne Raspberry-Pi-Zusammenbau wollen.',
-			strengths:
-				'Home-Assistant-Ökosystem, lokale Automatisierungen, keine Lizenzgebühr für die Kernsoftware.',
-			toKnow:
-				'Zigbee/Z-Wave per USB zusätzlich; steilere Lernkurve als eine All-in-one-App.',
+			forWho: 'Technisch interessierte Haushalte, die HA OS ohne eigenen Raspberry Pi wollen.',
+			strengths: 'Home-Assistant-Ökosystem, lokale Automationen, keine Lizenzgebühr für die Kernsoftware.',
+			toKnow: 'USB-Sticks für Zigbee/Z-Wave kommen dazu; die Lernkurve ist steiler als bei einer All-in-one-App.',
 		},
 		{
 			id: 'homey-pro-2026',
 			name: 'Homey Pro (2026)',
-			kicker: 'Athom · Flows, Multiprotokoll',
+			kicker: 'Athom · Flows, mehrere Protokolle',
 			asin: 'B0G1ZJHG9Y',
 			image: '/images/models/homey-pro-2026.webp',
-			imageAlt: 'Homey Pro 2026 Box',
+			imageAlt: 'Homey Pro 2026 Zentrale',
 			imageWidth: 800,
 			imageHeight: 600,
-			forWho:
-				'Wer Sensoren, Rollläden und Heizung ohne YAML-Editor zentralisieren will.',
-			strengths:
-				'Zigbee, Z-Wave, Matter, Thread, Wi-Fi, IR — Flows und Advanced Flows, ausgereifte Mobile-Apps.',
-			toKnow:
-				'Höheres Hub-Budget als Green allein; einige Cloud-Integrationen hängen vom Athom-Modell ab.',
+			forWho: 'Alle, die Sensoren, Rollläden und Heizung in einer visuellen App bündeln wollen.',
+			strengths: 'Zigbee, Z-Wave, Matter, Thread, WLAN, Infrarot — Flows und Advanced Flows, ausgearbeitete Mobile-Apps.',
+			toKnow: 'Höheres Budget als Green allein; einige Cloud-Integrationen hängen von Athom ab.',
 		},
 	],
 	faqTitle: 'FAQ — Home Assistant oder Homey Pro?',
 	faq: [
-		{
-			question: 'Kann man später von Homey zu HA wechseln?',
-			answerHtml:
-				'Ja, oft Gerät für Gerät; rechnen Sie mit <strong>Neu-Pairing-Zeit</strong> bei Zigbee/Z-Wave.',
-		},
-		{
-			question: 'Reicht Green ohne Raspberry Pi?',
-			answerHtml:
-				'Ja: es ist eine <strong>HA-OS-Appliance</strong>. Siehe auch <a href="/de/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a>.',
-		},
-		{
-			question: 'Braucht Homey Pro ein Abo?',
-			answerHtml:
-				'Die <strong>Basis-Flows</strong> laufen ohne Abo; erweiterte Cloud-Funktionen können sich bei Athom ändern.',
-		},
-		{
-			question: 'Und die Homey Pro mini?',
-			answerHtml:
-				'Kompakter und weniger Funkarten; siehe unseren Vergleich <a href="/de/smart-home/homey-pro-vs-homey-pro-mini/">Homey Pro vs mini</a>, wenn das Budget knapp ist.',
-		},
+		{ question: 'Kann man später von Homey zu HA wechseln?', answerHtml: 'Ja, oft Gerät für Gerät; rechnen Sie mit <strong>Zeit zum erneuten Koppeln</strong> bei Zigbee/Z-Wave.' },
+		{ question: 'Reicht Green ohne Raspberry Pi?', answerHtml: 'Ja: Es ist ein <strong>HA-OS-Gerät</strong>. Siehe <a href="/de/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a>.' },
+		{ question: 'Braucht die Homey Pro ein Abo?', answerHtml: '<strong>Basis-Flows</strong> laufen ohne Abo; Cloud-Extras können sich bei Athom ändern.' },
+		{ question: 'Und die Homey Pro mini?', answerHtml: 'Kleiner und mit weniger Funkmodulen — siehe <a href="/de/smart-home/homey-pro-vs-homey-pro-mini/">Homey Pro vs mini</a>, wenn das Budget knapp ist.' },
 	],
 	readAlsoTitle: 'Weiterlesen',
 	readAlso: [
-		{
-			title: 'HA, Jeedom oder Homey',
-			href: '/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/',
-			text: 'Überblick über die Hubs.',
-			image: '/images/domotique/homey/homey-pro-boite.webp',
-		},
-		{
-			title: 'Smart Home starten',
-			href: '/de/smart-home/einstieg/',
-			text: 'Erste Sensoren und Protokolle.',
-			image: '/images/products/home-assistant-green.webp',
-		},
-		{
-			title: 'Test Homey Pro',
-			href: '/de/smart-home/homey-pro-auspacken-einrichtung/',
-			text: 'Auspacken und Einrichtung bei uns.',
-			image: '/images/models/homey-pro-2026.webp',
-		},
-		{
-			title: 'Green vs Raspberry Pi 5',
-			href: '/de/smart-home/home-assistant-green-vs-raspberry-pi-5/',
-			text: 'Hardware für Home Assistant.',
-			image: '/images/products/home-assistant-green.webp',
-		},
+		{ title: 'HA, Jeedom oder Homey', href: '/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/', text: 'Überblick über die Zentralen.', image: '/images/domotique/homey/homey-pro-boite.webp' },
+		{ title: 'Erste Schritte', href: '/de/smart-home/einstieg/', text: 'Erste Sensoren und Protokolle.', image: '/images/products/home-assistant-green.webp' },
+		{ title: 'Homey Pro auspacken', href: '/de/smart-home/homey-pro-auspacken-einrichtung/', text: 'Unser Einrichtungsbericht.', image: '/images/models/homey-pro-2026.webp' },
+		{ title: 'Green vs Pi 5', href: '/de/smart-home/home-assistant-green-vs-raspberry-pi-5/', text: 'Hardware für Home Assistant.', image: '/images/products/home-assistant-green.webp' },
 	],
 };

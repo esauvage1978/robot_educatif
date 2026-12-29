@@ -31,11 +31,11 @@ export const haVsHomeyProFr: GuideTemplate = {
 	points: [
 		{ icon: 'learn', title: 'Temps disponible', text: 'Home Assistant récompense les <strong>heures de réglage</strong> ; Homey vise une <strong>mise en route le week-end</strong>.' },
 		{ icon: 'shield', title: 'Données et cloud', text: 'HA peut rester <strong>100 % local</strong> ; Homey passe par le <strong>cloud Athom</strong> pour l’appli distante (voir politique Homey).' },
-		{ icon: 'puzzle', title: 'Protocoles', text: 'Green = hub logiciel + dongle Zigbee souvent ; Homey Pro intègre <strong>radio</strong> et supporte Z-Wave, Thread, Matter selon fiche Athom.' },
+		{ icon: 'puzzle', title: 'Protocoles', text: 'Green = hub logiciel + dongle Zigbee souvent ; Homey Pro intègre <strong>radio</strong> et supporte Z-Wave, Thread, Matter selon Athom.' },
 		{ icon: 'family', title: 'Qui utilise l’appli', text: 'Homey est plus <strong>famille-friendly</strong> ; HA demande souvent un <strong>admin maison</strong> pour maintenir les intégrations.' },
 	],
 	productsTitle: 'Les deux centrales comparées',
-	productsIntro: 'Repères Amazon.fr : Home Assistant Green et Homey Pro 2026 (fiches produit vérifiées sur ce site).',
+	productsIntro: 'Prix Amazon.fr de Home Assistant Green et Homey Pro 2026, d’après nos pages produit.',
 	products: [
 		{
 			id: 'home-assistant-green',

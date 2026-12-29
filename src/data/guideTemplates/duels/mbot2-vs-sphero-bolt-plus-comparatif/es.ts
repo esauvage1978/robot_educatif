@@ -6,10 +6,10 @@ export const mbot2VsSpheroEs: GuideTemplate = {
 		{ label: 'Comparativas', href: '/es/mejor-robot-programable-para-ninos/' },
 		{ label: 'mBot2 vs Sphero BOLT+' },
 	],
-	h1: 'mBot2 vs Sphero BOLT+: ¿qué robot programable elegir en 2026?',
+	h1: 'mBot2 vs Sphero BOLT+: ¿qué robot programable comprar en 2026?',
 	lede:
-		'Dos filosofías: el mBot2 de Makeblock, robot que se monta con placa CyberPi y Python, frente al Sphero BOLT+, esfera resistente al agua que se programa con bloques y sensores integrados. Presupuesto, edad y objetivos pedagógicos no son los mismos: este duelo te ayuda a decidir antes de Navidad o del nuevo curso.',
-	authorRole: 'Redactor especializado en robots educativos y programación infantil',
+		'El mBot2 de Makeblock es un robot para montar, con CyberPi y camino hacia Python; el BOLT+ de Sphero es una esfera resistente que se programa por bloques nada más sacarla de la caja. Edad, presupuesto y objetivos de aprendizaje no coinciden: esta guía te ayuda a elegir antes de las vacaciones o del nuevo curso.',
+	authorRole: 'Escribe sobre robots educativos y programación infantil',
 	illustration: {
 		src: '/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg',
 		srcSmall: '/images/products/mbot2.webp',
@@ -20,42 +20,42 @@ export const mbot2VsSpheroEs: GuideTemplate = {
 	answer: {
 		title: 'La respuesta en 30 segundos',
 		html:
-			"<strong>Elige el mBot2</strong> si quieres un <strong>chasis que montar</strong>, <strong>sensores en el robot</strong>, el paso progresivo <strong>Scratch → Python</strong> con la <strong>CyberPi</strong> y un presupuesto en torno a <strong>168&nbsp;€</strong> en Amazon. <strong>Elige el Sphero BOLT+</strong> si priorizas una <strong>esfera lista para rodar</strong>, <strong>talleres lúdicos sin montaje</strong>, <strong>resistencia al agua</strong> y actividades de <strong>carrera y laberinto</strong> nada más sacarlo de la caja — asumiendo un precio de entrada más alto y menos extensiones mecánicas.",
+			'<strong>Elige el mBot2</strong> si quieres un <strong>kit para montar</strong>, <strong>sensores en el chasis</strong>, un camino claro <strong>Scratch → Python</strong> con la <strong>CyberPi</strong> y un precio en torno a <strong>175&nbsp;€</strong> en Amazon.es. <strong>Elige el Sphero BOLT+</strong> si prefieres una <strong>esfera lista para rodar</strong>, <strong>talleres cortos sin tornillos</strong>, <strong>resistencia al agua</strong> y juego de <strong>carreras y laberintos</strong> desde el primer momento — aceptando un precio de entrada más alto y menos ampliaciones mecánicas.',
 		ctaLabel: 'Ver los dos modelos',
 		ctaHref: '#modeles',
 		ctaProductLabel: 'Ver el mBot2 en Amazon',
 		ctaProductHref: '/go/az-es-05d92338de/',
 	},
-	pointsTitle: 'Los 4 puntos a comprobar',
-	pointsIntro: 'Antes de comprar uno u otro, estos cuatro criterios evitan el robot equivocado en la estantería.',
+	pointsTitle: '4 puntos que conviene revisar',
+	pointsIntro: 'Antes de comprar cualquiera de los dos robots, estas cuatro comprobaciones evitan el regalo equivocado.',
 	points: [
 		{
 			icon: 'learn',
-			title: 'Edad y autonomía',
+			title: 'Edad e independencia',
 			text:
-				'El mBot2 encaja mejor a partir de <strong>9–10 años</strong> (montaje, cables, proyectos más largos). El BOLT+ funciona desde <strong>8 años</strong> con bloques visuales y pilotaje inmediato en mesa o suelo.',
+				'El mBot2 encaja mejor a partir de unos <strong>9–10 años</strong> (montaje, cables, proyectos más largos). El BOLT+ funciona desde los <strong>8 años</strong> con bloques visuales y conducción inmediata.',
 		},
 		{
 			icon: 'puzzle',
-			title: 'Montaje o cero herramientas',
+			title: 'Montar o cero herramientas',
 			text:
-				'El mBot2 pide unos <strong>veinte minutos de montaje</strong>: interés pedagógico para entender motores y sensores. El Sphero va <strong>listo para usar</strong>: ideal para un taller corto o un regalo el mismo día.',
+				'El mBot2 pide <strong>unos 20 minutos de montaje</strong>: útil para entender motores y sensores. Sphero está <strong>listo para emparejar</strong> en un taller de un día o como regalo sorpresa.',
 		},
 		{
 			icon: 'screen',
 			title: 'Ecosistema de software',
 			text:
-				'Ambos usan <strong>bloques</strong>, pero el mBot2 se integra en <strong>mBlock 5</strong> (firmware, Python, IoT). Sphero usa la <strong>app Sphero Edu</strong> centrada en la esfera — consulta también nuestra guía <a href="/es/software-mblock-cual-elegir/">qué software mBlock elegir</a>.',
+				'Ambos usan <strong>bloques</strong>, pero el mBot2 vive en <strong>mBlock 5</strong> (firmware, Python, IoT). Sphero usa <strong>Sphero Edu</strong> alrededor de la esfera — ver <a href="/es/software-mblock-cual-elegir/">qué software mBlock elegir</a> para Makeblock.',
 		},
 		{
 			icon: 'battery',
-			title: 'Presupuesto y vida útil',
+			title: 'Presupuesto y duración',
 			text:
-				'El mBot2 sigue siendo la <strong>mejor relación extensiones / precio</strong> para un recorrido de ESO (mBuild, Python). El BOLT+ apuesta por la <strong>diversión inmediata</strong>; prevé pilas o carga y menos piezas mecánicas que personalizar.',
+				'El mBot2 ofrece la <strong>mejor relación ampliación/precio</strong> para secundaria (mBuild, Python). El BOLT+ compra <strong>diversión inmediata</strong> con menos mejoras mecánicas.',
 		},
 	],
-	productsTitle: 'Los dos robots comparados',
-	productsIntro: 'Precios relevados en Amazon.es el 04/11/2026 para el mBot2; Sphero: familia BOLT en la ficha del sitio.',
+	productsTitle: 'Los dos robots, lado a lado',
+	productsIntro: 'Precios de lista en Amazon.es comprobados en noviembre de 2026 para el mBot2 (unos 175 €); Sphero: familia BOLT en nuestra comparativa de producto.',
 	products: [
 		{
 			id: 'mbot2',
@@ -69,9 +69,9 @@ export const mbot2VsSpheroEs: GuideTemplate = {
 			forWho:
 				'Niños y adolescentes que quieren montar un robot, conectar sensores y avanzar hacia Python y proyectos IoT.',
 			strengths:
-				'Placa CyberPi con pantalla, ultrasonidos y seguidor de línea, ecosistema mBuild, programación Scratch y luego Python en mBlock 5.',
+				'Placa CyberPi con pantalla, ultrasonidos y seguidor de línea, ecosistema mBuild, Scratch y luego Python en mBlock 5.',
 			toKnow:
-				'El montaje y la primera conexión USB/Bluetooth requieren un adulto al principio; presupuesto más ajustado que el mBot v1 pero menos «juguete instantáneo» que una esfera.',
+				'El primer montaje y el USB/Bluetooth piden un adulto; menos juguete instantáneo que una esfera que rueda.',
 		},
 		{
 			id: 'sphero-bolt-plus',
@@ -79,15 +79,15 @@ export const mbot2VsSpheroEs: GuideTemplate = {
 			kicker: 'Sphero · esfera programable resistente al agua',
 			asin: 'B07R7L98K1',
 			image: '/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg',
-			imageAlt: 'Esfera Sphero BOLT+ sobre tapete de código de colores',
+			imageAlt: 'Sphero BOLT+ sobre un tapete de código de colores',
 			imageWidth: 800,
 			imageHeight: 600,
 			forWho:
-				'Familias y clases que quieren programar el movimiento de una esfera robusta, sin tornillos ni chasis, con retos de velocidad y sensores.',
+				'Familias y clases que quieren programar el movimiento de una esfera robusta sin montar un chasis.',
 			strengths:
-				'Matriz LED, sensores de movimiento, actividades Sphero Edu, forma redonda que motiva a los más pequeños.',
+				'Matriz LED, sensores de movimiento, actividades Sphero Edu, forma rodante que motiva a los más pequeños.',
 			toKnow:
-				'Pocas extensiones mecánicas; precio de entrada alto para un solo cuerpo de robot, y la continuidad pasa sobre todo por actividades digitales.',
+				'Pocas ampliaciones mecánicas; precio de entrada alto para un solo cuerpo rodante y actividades posteriores sobre todo digitales.',
 		},
 	],
 	faqTitle: 'FAQ — ¿mBot2 o Sphero BOLT+?',
@@ -95,42 +95,42 @@ export const mbot2VsSpheroEs: GuideTemplate = {
 		{
 			question: '¿Cuál es mejor para aprender Python?',
 			answerHtml:
-				'El <strong>mBot2</strong> con mBlock 5: modo Python en la CyberPi, sensores reales y proyectos del sitio Makeblock. El BOLT+ se queda sobre todo en bloques y actividades Sphero Edu.',
+				'El <strong>mBot2</strong> con mBlock 5: Python en la CyberPi con sensores reales. El BOLT+ se queda sobre todo en bloques y lecciones Sphero Edu.',
 		},
 		{
-			question: '¿Hay que montar el robot uno mismo?',
+			question: '¿Hay que montar el robot?',
 			answerHtml:
-				'Sí para el <strong>mBot2</strong> (chasis de aluminio, algunos tornillos). No para el <strong>Sphero BOLT+</strong>, cargado y listo para emparejar.',
+				'Sí con el <strong>mBot2</strong> (chasis de aluminio). No con el <strong>Sphero BOLT+</strong>: cargar y emparejar.',
 		},
 		{
-			question: '¿Qué modelo para una clase de primaria?',
+			question: '¿Cuál para un aula de primaria?',
 			answerHtml:
-				'El <strong>BOLT+</strong> si te falta tiempo y quieres rodar al momento. El <strong>mBot2</strong> si tienes un proyecto de varias semanas con montaje y sensores.',
+				'El <strong>BOLT+</strong> cuando el tiempo es corto. El <strong>mBot2</strong> para un proyecto de varias semanas con montaje y sensores.',
 		},
 		{
-			question: '¿Los dos funcionan en tablet?',
+			question: '¿Los dos funcionan en tableta?',
 			answerHtml:
-				'Sphero Edu y mBlock ofrecen apps móviles; para el firmware del mBot2, la <strong>aplicación de escritorio</strong> sigue siendo la más fiable — ver <a href="/es/software-mblock-cual-elegir/">nuestro comparativo de software</a>.',
+				'Hay apps móviles para ambos; para el firmware del mBot2, la <strong>app de escritorio</strong> es la más fiable — ver <a href="/es/software-mblock-cual-elegir/">nuestra guía de software</a>.',
 		},
 	],
-	readAlsoTitle: 'Sigue leyendo',
+	readAlsoTitle: 'También te puede interesar',
 	readAlso: [
 		{
 			title: 'mBot vs mBot2',
 			href: '/es/mbot-vs-mbot2/',
-			text: 'Si aún dudas entre generaciones Makeblock.',
+			text: 'Si aún eliges entre generaciones Makeblock.',
 			image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp',
 		},
 		{
-			title: 'Robot programable a los 10 años',
+			title: 'Mejor robot a los 10 años',
 			href: '/es/robot-programable-10-anos/',
-			text: 'Más ideas de edad en torno al mBot2.',
+			text: 'Más ideas por edad en torno al mBot2.',
 			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-10-ans-guide-achat.webp',
 		},
 		{
 			title: '¿Qué software mBlock?',
 			href: '/es/software-mblock-cual-elegir/',
-			text: 'App, web o Python para conectar el mBot2.',
+			text: 'App, navegador o Python para conectar el mBot2.',
 			image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp',
 		},
 		{

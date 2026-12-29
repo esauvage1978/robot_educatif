@@ -34,8 +34,8 @@ export const homeyProVsMiniFr: GuideTemplate = {
 		{ icon: 'shield', title: 'Ethernet', text: 'La grande Pro nécessite souvent l’<strong>adaptateur Ethernet en option</strong> ; le mini intègre <strong>Wi-Fi</strong> pour un emplacement flexible.' },
 		{ icon: 'family', title: 'Évolutivité', text: 'Si vous hésitez entre HA et Homey, lisez d’abord <a href="/domotique/home-assistant-vs-homey-pro-comparatif/">Home Assistant vs Homey Pro</a>.' },
 	],
-	productsTitle: 'Homey Pro et mini en fiche',
-	productsIntro: 'ASIN Amazon.fr utilisés sur ce site (Homey Pro 2026 et mini).',
+	productsTitle: 'Homey Pro et mini côte à côte',
+	productsIntro: 'Prix Amazon.fr des deux modèles, d’après nos pages produit (Homey Pro 2026 et mini).',
 	products: [
 		{
 			id: 'homey-pro-2026',
