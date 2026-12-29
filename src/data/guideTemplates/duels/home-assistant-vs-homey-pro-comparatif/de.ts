@@ -35,7 +35,7 @@ export const haVsHomeyProDe: GuideTemplate = {
 		{ icon: 'family', title: 'Wer die App nutzt', text: 'Homey ist <strong>familienfreundlicher</strong>; bei HA braucht es oft eine <strong>Person, die Integrationen pflegt</strong>.' },
 	],
 	productsTitle: 'Beide Zentralen im Vergleich',
-	productsIntro: 'Listenpreise bei Amazon.de für Green und Homey Pro 2026, November 2026.',
+	productsIntro: 'Unsere Übersicht zu Home Assistant Green und Homey Pro 2026.',
 	products: [
 		{
 			id: 'home-assistant-green',

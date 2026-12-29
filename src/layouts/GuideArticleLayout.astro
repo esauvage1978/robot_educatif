@@ -306,7 +306,7 @@ const compareIntroFr =
 						quickOnly
 					/>
 				) : null}
-				{showGuideBlocks && gscIntent && guide.products.length === 0 && (
+				{showGuideBlocks && gscIntent && (
 					<section class="gt-compare rxm-compare" aria-labelledby="gt-compare-title">
 						<RxmSectionTitle id="gt-compare-title" title={isFr ? 'Comparer les prix du jour et les boutiques' : 'Compare today’s prices and shops'} icon="ti-cart" variant="y" />
 						<p class="gt-section-intro">{isFr ? compareIntroFr : 'This comparison lists guide models with the latest Amazon price and partner shops.'}</p>
@@ -342,19 +342,18 @@ const compareIntroFr =
 					{showCulturaBanners && <CulturaBannerArticle />}
 					<PartenaireNoelEncarts />
 					<slot />
-					{gscIntent && guide.products.length === 0 && (
+					{gscIntent && (
 						<GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
 					)}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
-				{(showGuideBlocks || showRubriqueShell) && guide.faq.length > 0 && (
-					<GuideRxmFaq title={guide.faqTitle} items={guide.faq} />
-				)}
+				{showRubriqueShell && guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
 				{showGuideBlocks && guide.warningBandHtml && (
 					<div class="gt-prose prose rx-prose rxm-card">
 						<p set:html={guide.warningBandHtml} />
 					</div>
 				)}
+				{showGuideBlocks && guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
 				<GtReadAlsoRxm
 					title={guide.readAlsoTitle}
 					cards={guide.readAlso.map((r) => ({

@@ -53,7 +53,7 @@ export const mbot2VsSpheroEn: GuideTemplate = {
 		},
 	],
 	productsTitle: 'The two robots side by side',
-	productsIntro: 'Prices checked on Amazon.fr in November 2026 for mBot2; Sphero BOLT family linked below.',
+	productsIntro: 'The mBot2 price was checked on Amazon in France in November 2026. For Sphero, the link covers the BOLT family.',
 	products: [
 		{
 			id: 'mbot2',

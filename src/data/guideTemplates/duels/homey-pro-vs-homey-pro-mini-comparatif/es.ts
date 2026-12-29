@@ -35,7 +35,7 @@ export const homeyProVsMiniEs: GuideTemplate = {
 		{ icon: 'family', title: 'Elección de ecosistema', text: '¿Dudas entre HA y Homey? Lee primero <a href="/es/domotica/home-assistant-vs-homey-pro/">Home Assistant vs Homey Pro</a>.' },
 	],
 	productsTitle: 'Pro y mini, lado a lado',
-	productsIntro: 'Precios de lista en Amazon.es de ambos modelos, según Amazon.es.',
+	productsIntro: 'Lo esencial de cada modelo: Homey Pro 2026 y Homey Pro mini.',
 	products: [
 		{
 			id: 'homey-pro-2026',

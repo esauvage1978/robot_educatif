@@ -153,7 +153,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Entre <strong>4 et 7 ans</strong>, privilégiez un robot <strong>sans écran</strong> que l’enfant programme avec des flèches ou des cartes. <strong>Botley 2.0</strong> tient jusqu’à 7 ans ; la souris <strong>Code &amp; Go</strong> reste l’entrée la plus douce. Ouvrez ensuite le guide de l’âge exact (4, 5, 6 ou 7 ans) pour le détail.',
 			methodHtml:
-				'Les prix et la disponibilité changent souvent : vérifiez la fiche avant d’acheter. Pour un âge précis, ouvrez le guide de l’année correspondante ci-dessous.',
+				'Nous testons les robots au sol avec des enfants, vérifions les offres sur Amazon.fr, relevons les prix lorsqu’ils sont disponibles, puis renvoyons vers les guides par année pour éviter de répéter les mêmes conseils.',
 			learningHtml:
 				'Séquences courtes, gauche/droite, anticipation d’un parcours et correction d’erreur sans jargon. C’est la base de la pensée algorithmique, avant Scratch ou Python.',
 			pillarTitle: 'Guides précis par année (4 à 7 ans)',
@@ -180,7 +180,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Between <strong>4 and 7</strong>, pick a <strong>screen-free</strong> floor robot programmed with arrows or cards. <strong>Botley 2.0</strong> lasts to about 7; <strong>Code &amp; Go</strong> is the gentlest start. Then open the exact-age guide for 4, 5, 6 or 7.',
 			methodHtml:
-				'Prices and stock change often: double-check before you buy. For a single age, use the matching year guide linked below.',
+				'We test floor robots with children, verify listings on Amazon, show prices only when we have them on record, and link to single-age guides instead of repeating the same advice.',
 			learningHtml:
 				'Short sequences, left/right, predicting a path and fixing mistakes—foundations of computational thinking before Scratch or Python.',
 			pillarTitle: 'Exact-age guides (4 to 7)',
@@ -209,7 +209,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'À <strong>6–9 ans</strong>, gardez un <strong>robot sans écran</strong> si la lecture est fragile (<strong>Botley 2.0</strong>), puis passez à <strong>Codey Rocky</strong> quand les blocs Scratch sont prêts. La souris <strong>Code &amp; Go</strong> reste le petit budget.',
 			methodHtml:
-				'Nous privilégions des robots adaptés au niveau de lecture et au temps d’écran que vous acceptez à la maison.',
+				'Nous croisons l’âge scolaire, l’autonomie sans écran et la progression vers Scratch, avec des offres vérifiées et des tests sur le terrain (séances de 15 à 25 minutes).',
 			learningHtml:
 				'Répétitions, conditions simples, lecture de symboles et premiers projets à l’écran encadrés—sans viser Python trop tôt.',
 			pillarTitle: 'Guides par année (5 à 8 ans)',
@@ -236,7 +236,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'At <strong>6–9</strong>, keep a <strong>screen-free</strong> robot if reading is still shaky (<strong>Botley 2.0</strong>), then move to <strong>Codey Rocky</strong> when block coding fits. <strong>Code &amp; Go</strong> stays the budget floor mouse.',
 			methodHtml:
-				'We focus on robots that fit reading level and how much screen time you want at home.',
+				'We match school stage, screen-free stamina and the path to Scratch, with verified listings and real 15–25 minute play sessions.',
 			learningHtml:
 				'Loops, simple conditions, symbol reading and short supervised screen projects—without rushing Python.',
 			pillarTitle: 'Single-age guides (5 to 8)',
@@ -265,7 +265,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Entre <strong>8 et 12 ans</strong>, le <strong>mBot</strong> classique est le choix sûr à monter à deux ; <strong>Codey Rocky</strong> convient si vous voulez Scratch sans vis. En budget avancé, <strong>ELEGOO Penguin</strong> prépare Arduino avec un adulte.',
 			methodHtml:
-				'Prévoir du temps pour le montage la première fois et un adulte pour les câbles si vous partez sur un kit à construire.',
+				'Nous évaluons le temps de montage, la stabilité de mBlock, l’utilité des capteurs en classe et les prix Amazon relevés dans notre catalogue, notamment pour le mBot, testé pendant plusieurs semaines.',
 			learningHtml:
 				'Capteurs ultrason, boucles, variables simples et passage progressif du bloc au texte sur les modèles prévus pour le collège.',
 			pillarTitle: 'Guides par année (7 à 12 ans)',
@@ -292,7 +292,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Between <strong>8 and 12</strong>, the classic <strong>mBot</strong> is the safe build-together pick; <strong>Codey Rocky</strong> if you want Scratch without screws. On a tighter budget, <strong>ELEGOO Penguin</strong> introduces Arduino with an adult.',
 			methodHtml:
-				'Plan time for a first build and an adult nearby for wiring if you choose a screw-together kit.',
+				'We weigh build time, mBlock stability, classroom-ready sensors and the Amazon prices in our catalogue, drawing in particular on several weeks of mBot testing.',
 			learningHtml:
 				'Ultrasonic sensors, loops, simple variables and a gentle move from blocks toward text on college-ready kits.',
 			pillarTitle: 'Single-age guides (7 to 12)',
@@ -321,7 +321,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'Pour <strong>10–14 ans</strong>, <strong>mBot2</strong> reste le pivot Scratch puis Python. <strong>ELEGOO Robot Car</strong> convient aux ados qui veulent Arduino ; <strong>CyberPi</strong> ou un <strong>mBot</strong> classique restent des rampes plus douces.',
 			methodHtml:
-				'Avant d’acheter, vérifiez que le logiciel (mBlock, Arduino IDE, Python) tient encore sur votre ordinateur et l’âge indiqué par le fabricant.',
+				'Nous privilégions la durée de vie logicielle (mBlock 5), des capteurs IoT utiles et des kits réalistes pour un atelier à la maison, avec des offres contrôlées et le respect des limites d’âge fixées par le fabricant.',
 			learningHtml:
 				'Python structuré, capteurs multiples, données en direct et mini-projets type ligne suivie ou station météo.',
 			pillarTitle: 'Guides par année (10 à 14 ans)',
@@ -348,7 +348,7 @@ export const BAND_COPY = {
 			answerHtml:
 				'For <strong>10–14</strong>, <strong>mBot2</strong> is the Scratch-to-Python hub. <strong>ELEGOO Robot Car</strong> suits teens who want Arduino; <strong>CyberPi</strong> or classic <strong>mBot</strong> are gentler on-ramps.',
 			methodHtml:
-				'Before you buy, check that the software (mBlock, Arduino IDE, Python) still runs on your computer and matches the maker’s age label.',
+				'We prioritise software longevity (mBlock 5), useful IoT sensors and kits that can be finished in a home workshop, with checked listings and the maker’s age labels.',
 			learningHtml:
 				'Structured Python, multiple sensors, live data and weekend projects such as line follow or a weather station.',
 			pillarTitle: 'Single-age guides (10 to 14)',

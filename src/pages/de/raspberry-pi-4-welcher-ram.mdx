@@ -23,7 +23,7 @@ faqSchema:
 </div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="Raspberry Pi" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <section class="gt-points" aria-labelledby="gt-points-title"><h2 id="gt-points-title" class="gt-h2">Drei Checks vor dem Kauf</h2><div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RAM</h3><p class="gt-point__text">Verlötet, bei Unsicherheit 4&nbsp;GB oder 8&nbsp;GB wählen.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RAM</h3><p class="gt-point__text">Verlötet: bei Unsicherheit 4&nbsp;GB oder 8&nbsp;GB wählen.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Netzteil</h3><p class="gt-point__text">USB-C, mindestens ~3&nbsp;A empfohlen.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Kühlung</h3><p class="gt-point__text">Belüftetes Gehäuse bei langen Compile-Sessions.</p></div></div></section>
 <section class="gt-products"><div class="rx"><div class="cmp"><article class="cmp-c v"><div class="brand"><b>Raspberry Pi</b></div><div><h3 class="pname">Pi 4 Model B — 4GB</h3></div><div class="cmp-body"><a href="/go/az-de-eac07b1bad/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="Pi 4" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>Hauptnachteil:</strong> RAM-Variante in der Angebotszeile bestätigen.</p></div></div><div class="cmp-foot"><span class="when">Stand 19. Dezember 2026</span><a class="cta v" href="/go/az-de-eac07b1bad/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div></article></div></div></section>
@@ -33,7 +33,7 @@ import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 
 <AffiliateDisclosure variant="compact" lang="de" />
 
-> **Kurzantwort (Oktober 2026)**, Für einen **ersten Pi 4** zu Hause, in der Schule oder für **Python**-Robotik: meist **4 GB**. **8 GB**, wenn Sie mehrere **Dienste** parallel betreiben, z. B. **Docker** (Software, die Apps in isolierten „Containern“ startet), oft kompilieren oder viele Browser-Tabs offen haben. **2 GB** vor allem für **Headless**-Netzwerk. **1 GB** neu 2026 selten sinnvoll, vergleichen Sie einen [Pi 5](/de/raspberry-pi-5-welcher-ram/) oder **gebrauchten** 2/4-GB-Pi.
+> **Kurzantwort (Oktober 2026)**: Für einen **ersten Pi 4** zu Hause, in der Schule oder für **Python**-Robotik: meist **4 GB**. **8 GB**, wenn Sie mehrere **Dienste** parallel betreiben, z. B. **Docker** (Software, die Apps in isolierten „Containern“ startet), oft kompilieren oder viele Browser-Tabs offen haben. **2 GB** vor allem für **Headless**-Netzwerk. **1 GB** neu 2026 selten sinnvoll: vergleichen Sie einen [Pi 5](/de/raspberry-pi-5-welcher-ram/) oder **gebrauchten** 2/4-GB-Pi.
 
 **Auf einen Blick:**
 
@@ -43,7 +43,7 @@ import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 | **Pi 4 4 GB** | Linux-Desktop, Python, Robotik, Alltag |
 | **Pi 4 8 GB** | Docker, Kompilieren, große IDE, viele Tabs |
 
-**Preisorientierung (Amazon.de, Oktober 2026, indikativ)**, **4 GB** oft **~50–70 €**; **8 GB** meist **+10–20 €**. Immer Angebot prüfen. Generationen vergleichen: [Vergleich Pi 3 / 4 / 5](/de/raspberry-pi-3-vs-4-vs-5/), Hub der Raspberry-Pi-Rubrik auf Robot Éducatif.
+**Preisorientierung (Amazon.de, Oktober 2026, indikativ)**: **4 GB** oft **~50–70 €**; **8 GB** meist **+10–20 €**. Immer Angebot prüfen. Generationen vergleichen: [Vergleich Pi 3 / 4 / 5](/de/raspberry-pi-3-vs-4-vs-5/), Hub der Raspberry-Pi-Rubrik auf Robot Éducatif.
 
 Der **[Raspberry Pi](/de/marke-raspberry-pi/) 4 Model B** (2019, spätere Revisionen) ist ein **Einplatinencomputer** in Kreditkartengröße. Er unterscheidet sich vom Pi 3 durch **zwei USB-3.0-Ports**, unabhängiges **Gigabit-Ethernet**, **bis 8 GB RAM** in **LPDDR4-3200** (verlöteter Arbeitsspeicher) und **zwei micro-HDMI-Ausgänge**. Dieser Guide beschreibt die **vier Speicher-SKUs**, **Wahl**, **Zubehör**, **Software** und **Fehlerbehebung**.
 
@@ -62,24 +62,24 @@ Auf derselben **Pi-4-Model-B**-Platine ändert sich nur die **Speichermenge**; d
 | **4 GB** | 4 GB | **Sweet Spot**: Raspberry Pi OS Desktop, **Python**, sinnvoller Alltag. |
 | **8 GB** | 8 GB | **Docker**, Kompilieren, große Remote-**IDE** (integrierte Entwicklungsumgebung), bescheidene Datenbanken. |
 
-Alle Varianten bieten **40-Pin-GPIO** (General Purpose Input/Output, Pins für Sensoren), **CSI / DSI** (Camera / Display Serial Interface), **Wi‑Fi ac**, **Bluetooth 5.0**, **microSD** als Hauptspeicher.
+Alle Varianten bieten **40-Pin-GPIO** (General Purpose Input/Output: Pins für Sensoren), **CSI / DSI** (Camera / Display Serial Interface), **Wi‑Fi ac**, **Bluetooth 5.0**, **microSD** als Hauptspeicher.
 
 ## 2. Specs, die falsche Projekte verhindern
 
-- Video: zwei micro-HDMI, Kabel oder Adapter einplanen.
+- Video: zwei micro-HDMI (Kabel oder Adapter einplanen).
 - USB: 2 × USB 3 + 2 × USB 2.
 - Strom: USB-C 5 V, gutes 3-A- (15-W-) Netzteil bei hungrigen USB-Geräten.
 - Kühlung: ohne Lüftergehäuse drosselt die CPU (Prozessor) bei Dauerlast.
 
 ## 3. Welcher Speicher für welchen Einsatz?
 
-**1 GB**, **systemd**, **MQTT** (Message Queuing Telemetry Transport, leichtes Nachrichtenprotokoll für Sensoren / **IoT** = Internet der Dinge), kleines **Python** ohne GUI. Kein Desktop mit modernem Browser. Neukauf: [Pi 5 RAM-Wahl](/de/raspberry-pi-5-welcher-ram/).
+**1 GB**: **systemd**, **MQTT** (Message Queuing Telemetry Transport: leichtes Nachrichtenprotokoll für Sensoren / **IoT** = Internet der Dinge), kleines **Python** ohne GUI. Kein Desktop mit modernem Browser. Neukauf: [Pi 5 RAM-Wahl](/de/raspberry-pi-5-welcher-ram/).
 
-**2 GB**, **Pi-hole**, **AdGuard**, leichter **Reverse-Proxy**, Home-**Git**, kleine APIs. Für einen **fertigen Lernroboter** statt nackter Platine: [Arduino-Roboter-Bausatz](/de/arduino-roboter-bausatz-fuer-kinder/).
+**2 GB**: **Pi-hole**, **AdGuard**, leichter **Reverse-Proxy**, Home-**Git**, kleine APIs. Für einen **fertigen Lernroboter** statt nackter Platine: [Arduino-Roboter-Bausatz](/de/arduino-roboter-bausatz-fuer-kinder/).
 
-**4 GB**, **Standardempfehlung** für vielseitigen **Linux**-Arbeitsplatz, Robotik, Lernen.
+**4 GB**: **Standardempfehlung** für vielseitigen **Linux**-Arbeitsplatz, Robotik, Lernen.
 
-**8 GB**, **Rust** / **C++**, **Docker**-Container, **SQLite** / **PostgreSQL**-Homelab, viele Tabs.
+**8 GB**: **Rust** / **C++**, **Docker**-Container, **SQLite** / **PostgreSQL**-Homelab, viele Tabs.
 
 ## 4. Schnelle Entscheidung
 
@@ -90,7 +90,7 @@ Alle Varianten bieten **40-Pin-GPIO** (General Purpose Input/Output, Pins für S
 
 ## 5. Pi 4 oder Pi 5?
 
-Budget für **Pi 5** mit **aktiver Kühlung** und **5-A- (27-W-)** Netzteil? Schnellere **CPU**, **RAM bis 16 GB**, **PCIe** (Schnellbus zu NVMe-SSD). Sonst bleibt **Pi 4 4 GB** / **8 GB** sehr relevant, [Vergleich Pi 3 / 4 / 5](/de/raspberry-pi-3-vs-4-vs-5/).
+Budget für **Pi 5** mit **aktiver Kühlung** und **5-A- (27-W-)** Netzteil? Schnellere **CPU**, **RAM bis 16 GB**, **PCIe** (Schnellbus zu NVMe-SSD). Sonst bleibt **Pi 4 4 GB** / **8 GB** sehr relevant ([Vergleich Pi 3 / 4 / 5](/de/raspberry-pi-3-vs-4-vs-5/)).
 
 ## 6. Zubehör im Warenkorb
 
@@ -105,7 +105,7 @@ Der **Pi-4**-Preis hängt von Speicher (2, 4 oder 8 GB), Händler und Lager ab. 
 
 ## 8. Software-Installation
 
-**Raspberry Pi Imager** am PC, **Raspberry Pi OS** (Desktop oder Lite), Optionen **SSH / Wi‑Fi / Benutzer** im Zahnrad, Schritt für Schritt: [Raspberry Pi 3 Erste Schritte](/de/raspberry-pi-3-erste-schritte/) (identisch auf Pi 4).
+**Raspberry Pi Imager** am PC, **Raspberry Pi OS** (Desktop oder Lite), Optionen **SSH / Wi‑Fi / Benutzer** im Zahnrad. Schritt für Schritt: [Raspberry Pi 3 Erste Schritte](/de/raspberry-pi-3-erste-schritte/) (identisch auf Pi 4).
 
 ## 9. Fehlerbehebung
 
@@ -117,15 +117,15 @@ Der **Pi-4**-Preis hängt von Speicher (2, 4 oder 8 GB), Händler und Lager ab. 
 | „Out of memory“ | Variante zu klein | Weniger Container; **8 GB** wählen |
 | Bootet nicht | microSD abgenutzt | Mit **Imager** neu flashen; **A2**-Karte testen |
 
-Terminal: `free -h`, Spalte **available** zeigt freie **RAM**.
+Terminal: `free -h`: Spalte **available** zeigt freie **RAM**.
 
 ## Häufige Fragen
 
-**2 GB oder 4 GB zum Start?**, **4 GB** für Desktop/Lernen; **2 GB** für leichtes Headless.
+**2 GB oder 4 GB zum Start?** **4 GB** für Desktop/Lernen; **2 GB** für leichtes Headless.
 
-**Lüfter Pflicht?**, Bei Dauerlast praktisch **ja**.
+**Lüfter Pflicht?** Bei Dauerlast praktisch **ja**.
 
-**RAM später erweitern?**, **Nein**, verlötet.
+**RAM später erweitern?** **Nein**, verlötet.
 
 ## Amazon-Links (Affiliate)
 
@@ -137,13 +137,13 @@ Speichermenge in der Angebotsliste prüfen:
 - <a href="/go/az-de-3a246106ea/" rel="sponsored nofollow noopener">USB-C-Netzteil 15 W Pi 4</a>
 - <a href="/go/az-de-e2f66b1c1f/" rel="sponsored nofollow noopener">microSD A2</a>
 
-*Amazon-Partner, Provision bei berechtigten Käufen möglich. Preisfenster zuletzt geprüft: Oktober 2026.*
+*Amazon-Partner: Provision bei berechtigten Käufen möglich. Preisfenster zuletzt geprüft: Oktober 2026.*
 
 ---
 
 **Kurz**: zum **Start** oder **Mischbetrieb** **4 GB**; **8 GB** bei mehreren Apps / Kompilieren; **2 GB** für **Netzwerk / Headless**; **1 GB** nur bei minimalem Bedarf.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Erster Pi&nbsp;4: <strong>4&nbsp;GB</strong> für Desktop und Python; <strong>8&nbsp;GB</strong> bei Docker oder vielen Tabs; <strong>2&nbsp;GB</strong> nur headless. RAM ist verlötet, Variante vor dem Kauf festlegen, Gehäuse mit Lüfter bei Dauerlast einplanen.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">2&nbsp;GB oder 4&nbsp;GB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>4&nbsp;GB</strong> für Raspberry-Pi-OS-Desktop; <strong>2&nbsp;GB</strong> für Server ohne GUI.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">RAM später aufrüsten?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein, beim Pi&nbsp;4 verlötet.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lüftergehäuse nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Bei Kompilieren oder Serverlast ja; kurze Demos oft passiv.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Erster Pi&nbsp;4: <strong>4&nbsp;GB</strong> für Desktop und Python; <strong>8&nbsp;GB</strong> bei Docker oder vielen Tabs; <strong>2&nbsp;GB</strong> nur headless. RAM ist verlötet: Variante vor dem Kauf festlegen, Gehäuse mit Lüfter bei Dauerlast einplanen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">2&nbsp;GB oder 4&nbsp;GB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>4&nbsp;GB</strong> für Raspberry-Pi-OS-Desktop; <strong>2&nbsp;GB</strong> für Server ohne GUI.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">RAM später aufrüsten?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein: beim Pi&nbsp;4 verlötet.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lüftergehäuse nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Bei Kompilieren oder Serverlast ja; kurze Demos oft passiv.</p></div></details></div></section>
 
 *Emmanuel Sauvage*

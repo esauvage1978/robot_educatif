@@ -59,7 +59,7 @@ Vers **12–15 ans**, deux chemins se croisent souvent : la **carte programmable
 <tr>
 <td data-label="Critère"><span class="td-val"><strong>Python</strong></span></td>
 <td data-label="Raspberry Pi"><span class="td-val">Natif, énorme communauté</span></td>
-<td data-label="Kit robot (mBot2, etc.)"><span class="td-val">Selon modèle (ex. mBot2, CyberPi, voir comparatifs)</span></td>
+<td data-label="Kit robot (mBot2, etc.)"><span class="td-val">Selon modèle (ex. mBot2, CyberPi ; voir comparatifs)</span></td>
 </tr>
 <tr>
 <td data-label="Critère"><span class="td-val"><strong>Linux / ligne de commande</strong></span></td>
@@ -73,12 +73,12 @@ Vers **12–15 ans**, deux chemins se croisent souvent : la **carte programmable
 ## 2. Choisir Raspberry Pi quand…
 
 - L’ado veut héberger des services, creuser le réseau, la caméra, le shell, ou faire du Python sans se limiter au robot.
-- Vous acceptez les étapes **système** (carte SD, mises à jour), notre [mise en route Raspberry Pi 3](/mise-en-route-raspberry-pi-3-modele-b/) reste une base utile même si les modèles ont évolué.
+- Vous acceptez les étapes **système** (carte SD, mises à jour) (notre [mise en route Raspberry Pi 3](/mise-en-route-raspberry-pi-3-modele-b/) reste une base utile même si les modèles ont évolué).
 
 ## 3. Choisir un kit robot quand…
 
 - L’objectif affiché est « faire rouler quelque chose » et filmer ou montrer un projet à la famille.
-- Vous visez Scratch → Python dans un environnement guidé : [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/), ou une carte Makeblock [CyberPi](/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/) pour un entre-deux, voir aussi [mBot2 vs CyberPi](/mbot2-vs-cyberpi-comparatif/).
+- Vous visez Scratch → Python dans un environnement guidé : [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/), ou une carte Makeblock [CyberPi](/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/) pour un entre-deux (voir aussi [mBot2 vs CyberPi](/mbot2-vs-cyberpi-comparatif/)).
 
 ## 4. Le mix « Raspberry dans un châssis »
 
@@ -98,7 +98,7 @@ Non : la CyberPi est une **carte Makeblock** avec écosystème mBlock, proche du
 - [Robot kit programmable Python ado](/go/az-be-07d440958e/)
 - [Carte micro SD Raspberry Pi](/go/az-fr-03bbe7f3f8/)
 
-*Partenaire Amazon, commission possible sur achats éligibles.*
+*Partenaire Amazon : commission possible sur achats éligibles.*
 
 ---
 
