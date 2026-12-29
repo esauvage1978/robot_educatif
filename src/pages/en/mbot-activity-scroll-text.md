@@ -70,7 +70,7 @@ To see what happens “for real”, here is a photo/capture on the robot with a 
 
 And the matching program capture (activity 2.1):
 
-![Image of the first text-display activity](/capture/activite-mbot-faire-defiler-un-texte/2.1/premiere-activite-affichage-texte.png)
+![mBlock program: when the mBot starts, show the text hello on the port 1 LED matrix](/capture/activite-mbot-faire-defiler-un-texte/2.1/premiere-activite-affichage-texte.png)
 
 mBlock program: [`afficher_1_mot.mblock`](/capture/activite-mbot-faire-defiler-un-texte/2.1/afficher_1_mot.mblock) (“show one word”).
 
@@ -114,13 +114,9 @@ After **upload**, you often see that **only the first letters** appear (the rest
 
 - By pushing **`X`** (e.g. toward **10** or **15**), you can **hide** the start of the word or make it **enter** from the right.
 
-Here is the same word with a different `X` offset (example `X = 10`):
-
-![Photo: a single character when X is 10](/capture/activite-mbot-faire-defiler-un-texte/2.2/photo_affichage_h.jpeg)
-
 Program capture (activity 2.2):
 
-![Image of the text-display activity when X is 10](/capture/activite-mbot-faire-defiler-un-texte/2.2/activite-affichage-texte-x-vaut-10.png)
+![mBlock program: show hello on the LED matrix at x = 10 and y = 0](/capture/activite-mbot-faire-defiler-un-texte/2.2/activite-affichage-texte-x-vaut-10.png)
 
 mBlock program: [`afficher_1_mot_x_vaut_10.mblock`](/capture/activite-mbot-faire-defiler-un-texte/2.2/afficher_1_mot_x_vaut_10.mblock) (“show one word, X = 10”).
 
@@ -288,7 +284,7 @@ banner_text = "My new message";
 
 while `banner_text` is still declared as `float`, the upload can fail (capture below):
 
-![Upload error: float variable used as text](/capture/activite-mbot-faire-defiler-un-texte/5.2/erreur_televersement.png)
+![Upload error: float variable used as text](/images/blog/tutoriels-mblock/texte-defilant-erreur-compilation.webp)
 
 Example of code that causes the error. The variable names come from the mBlock project shown in the captures (`texte` = text, `longueur_texte` = text length, `taille_ecran` = screen size, `nombre_de_repetition` = number of repetitions); you can name yours as you like.
 
@@ -354,6 +350,14 @@ The fix is to declare `texte` as a **string**.
 2. **Copy** the code.
 3. Open the **Arduino C** tab (this one is meant to be edited).
 4. **Paste** the code, then replace the declaration of `texte`.
+
+![Arduino C preview in mBlock, where texte is declared as float](/images/blog/tutoriels-mblock/texte-defilant-apercu-arduino-en.webp)
+
+*The read-only preview, with the line float texte = 0.*
+
+![Arduino C code pasted into the mBlock editor, with texte declared as const char*](/images/blog/tutoriels-mblock/texte-defilant-code-corrige-en.webp)
+
+*The corrected code in the editable Arduino C tab.*
 
 Corrected version:
 

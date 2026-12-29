@@ -13,9 +13,9 @@ minutesRead: 9
 
 Sommige links zijn affiliate-links. Bekijk de dagprijs op de productkaart.
 
-![mBlock online: podium, blokken en scriptgebied](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Interface van mBlock online: podium met de panda, apparatentabblad met de mBot geselecteerd en blokcategorieën](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-nl.webp)
 
-*Echte screenshot ([ide.mblock.cc](https://ide.mblock.cc/)) — Matteo Ruffoni, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MblockOnline.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl).*
+*mBlock online met een nieuw project en de mBot toegevoegd.*
 
 **Snel starten**
 

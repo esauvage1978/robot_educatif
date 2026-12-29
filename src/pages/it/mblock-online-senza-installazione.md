@@ -44,7 +44,9 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi li
 
 <strong>mBlock online</strong> (gratuito su <strong>[ide.mblock.cc](https://ide.mblock.cc/)</strong>) permette di programmare con <strong>blocchi in stile Scratch 3</strong> e <strong>Python</strong> (sui dispositivi supportati) <strong>direttamente nel browser</strong>, senza installare il software desktop completo (~1 GB). È la soluzione ideale su un <strong>Chromebook</strong>, su un <strong>PC scolastico senza diritti amministratore</strong>, o per avviare un laboratorio in meno di 30 secondi.
 
-![Interfaccia di mBlock online (ide.mblock.cc): scena Panda, blocchi Scratch e area script](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Interfaccia di mBlock online: scena con il panda, scheda dei dispositivi con il mBot selezionato e categorie di blocchi](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-it.webp)
+
+*mBlock online con un nuovo progetto e il mBot aggiunto.*
 
 <h2 id="passo-passo">1. Guida passo passo: aprire ide.mblock.cc in Chrome o Edge</h2>
 
@@ -85,6 +87,10 @@ In classe o a casa <strong>non è obbligatorio creare un account Makeblock</stro
 - <strong>Per salvare il lavoro</strong>: clicca <strong>File</strong> (in alto a sinistra) → <strong>Salva sul computer</strong>. Il browser scarica un file `.mblock` in *Download* o su una chiavetta USB.
 - <strong>Per riprendere un progetto</strong>: su `ide.mblock.cc`, clicca <strong>File → Apri dal computer</strong> e seleziona il file `.mblock`.
 - <strong>Compatibilità totale</strong>: un file `.mblock` creato su `ide.mblock.cc` si apre allo stesso modo nell’app desktop [mBlock 5](/it/scaricare-mblock-5-gratis/), e viceversa.
+
+![Menu File di mBlock online aperto, con i comandi per aprire e salvare sul computer](/images/blog/tutoriels-mblock/mblock-en-ligne-menu-fichier-it.webp)
+
+*Dal menu File salvi e riapri un progetto senza account.*
 
 <h2 id="confronto">4. Confronto: mBlock online vs mBlock 5 desktop</h2>
 

@@ -10,13 +10,13 @@ faqSchema:
     answer: "Nein — testen Sie jeden Schritt einzeln, bevor Sie weitermachen."
   - question: "Wo Hilfe finden?"
     answer: "Verlinkte Lektionen lesen oder unten auf der Seite eine Frage stellen."
-heroImage: "/images/blog/lot11/scratch-3-interface.webp"
+heroImage: "/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
 <p><strong>Scratch: einen Hintergrund mit den Pfeiltasten verschieben</strong> — Teil 1: einen Boden zeichnen, der breiter ist als die Bühne, und ihn mit den Pfeiltasten um 5 Pixel verschieben.</p>
-</div><div class="ans-i"><img src="/images/blog/lot11/scratch-3-interface.webp" alt="Scratch: einen Hintergrund mit den Pfeiltasten verschieben" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp" alt="Illustration eines Kindes vor einem Jump-and-Run-Spiel" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
@@ -37,6 +37,10 @@ Das ist der erste Teil einer Reihe. Er baut den Boden eines Spiels und lässt ih
 
 Mehrere Skripte können auf derselben Figur liegen und gleichzeitig laufen. Der Skriptbereich zeigt das ausgewählte Objekt.
 
+![mBlock-Oberfläche: Bühne mit Panda, Figurenliste, Blockkategorien und Skriptbereich](/images/blog/tutoriels-mblock/jeu-video-interface-mblock-de.webp)
+
+*Die mBlock-Oberfläche mit Bühne, Figuren und Blockkategorien.*
+
 ## 2. Einen Boden zeichnen, der breiter ist als die Bühne
 
 Der Boden ist eine **Figur**, kein Bühnenbild. Das Bühnenbild hat keine Kategorie **Bewegung**, also kein x.
@@ -47,6 +51,10 @@ Der Boden ist eine **Figur**, kein Bühnenbild. Das Bühnenbild hat keine Katego
 4. Die Platte duplizieren (Strg+C, Strg+V), fünf Kopien ausrichten, alles markieren (Strg+A) und wieder zusammenfassen.
 5. Diesen Block an den rechten Rand der Zeichenfläche schieben und eine Platte ansetzen. In der ursprünglichen Übung stand die Breite dann auf 841 Pixel. Lesen Sie die Zahl auf Ihrem Bildschirm.
 6. Wiederholen, bis das Kostüm mindestens 7 000 Pixel breit ist. Die Scratch-Bühne ist 480 Pixel breit.
+
+![Kostümeditor von mBlock mit einem Teil des Bodens, der auf beiden Seiten über den Bühnenbereich hinausragt](/images/blog/tutoriels-mblock/jeu-video-sol-editeur-costumes-de.webp)
+
+*Der Beispielboden im Kostümeditor: Nur ein Teil ist sichtbar, weil er 7 000 Pixel breit ist.*
 
 ## 3. Das Programm
 
@@ -63,12 +71,22 @@ Wenn die grüne Flagge angeklickt wird:
 
 Bei 7 000 ist der Start 3 260 und das Ende −3 260. Der linke Rand des Kostüms liegt dann am linken Bühnenrand. Diese Rechnung wurde für diese Aktualisierung nicht in Scratch nachgespielt. Wenn der Boden nicht links startet, passen Vorzeichen oder gelesene Breite nicht zum Kostüm.
 
+![mBlock-Skript zur grünen Flagge: decor_largeur auf 7000, Berechnung von decor_debut und decor_fin, dann gehe zu x decor_debut y 0](/images/blog/tutoriels-mblock/jeu-video-variables-initialisation-de.webp)
+
+*Das Startskript der Figur Decor.*
+
 In **wiederhole fortlaufend**:
 
 - wenn **Pfeil rechts gedrückt** und **x-Position > decor_fin**, **ändere x um −5**;
 - wenn **Pfeil links gedrückt** und **x-Position < decor_debut**, **ändere x um 5**.
 
 Kontrolle: grüne Flagge, der Boden steht links. Pfeil rechts verschiebt ihn und stoppt bei `decor_fin`. Pfeil links bringt ihn zurück und stoppt bei `decor_debut`.
+
+![Die beiden Skripte für Pfeil rechts und links in mBlock, neben der Bühne mit dem Boden bei x 3260](/images/blog/tutoriels-mblock/jeu-video-fleches-bornes-de.webp)
+
+*Nach der grünen Flagge steht der Boden in der Startposition. Jeder Pfeil hat ein eigenes Skript.*
+
+Dieses mBlock-Programm herunterladen: [decor-defilement.mblock](/capture/jeu-video-partie1/decor-defilement.mblock)
 
 ## 4. Weiter
 

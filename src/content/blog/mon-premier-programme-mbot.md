@@ -16,7 +16,7 @@ categories:
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
 <p>Le premier programme utile attend un appui sur le bouton du mCore, joue une note, et prouve que mBlock voit le robot. Branchez en USB, ajoutez l’appareil mBot dans mBlock, empilez les blocs événement / attente / son, enregistrez puis téléversez après chaque test.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/illustrations/mon-premier-programme-mbot.webp" alt="Premier programme mBot dans mBlock — blocs et connexion USB" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/illustrations/mon-premier-programme-mbot.webp" alt="Illustration d’un enfant et d’un adulte devant un ordinateur et un petit robot" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 > **Réponse directe** — Ajoutez l’appareil **mBot**, branchez l’**USB**, empilez <em>démarrage mCore</em> → <em>attendre jusqu’à</em> bouton carte → <em>jouer note</em>, puis **téléversez** (mode Upload si besoin — voir [premiers pas mBlock](/premier-pas-avec-mblock-5/)).
@@ -76,7 +76,7 @@ Enregistrez souvent votre travail : **Fichier → Enregistrer sous…**, choisis
 
 ![Barre d’outils — enregistrer](/capture/premier_programme/05-enregistrement-barre.png)
 
-![Boîte de dialogue — nom et emplacement du fichier](/capture/premier_programme/06-save-destination.png)
+![Champ du nom de projet premier_programme à côté du bouton Enregistrer](/capture/premier_programme/06-save-destination.png)
 
 Les enregistrements suivants sont plus rapides avec le **bouton disque** (enregistrement rapide) dans la barre d’outils.
 
@@ -86,17 +86,13 @@ Branchez le robot en **USB** (câble fourni) ou préparez le **jumelage Bluetoot
 
 Dans mBlock, cliquez sur **Connecter** : une fenêtre liste les appareils disponibles.
 
-![Bouton Connecter — fenêtre de choix du robot](/capture/premier_programme/07-connexion-dialogue.png)
+![Bouton Connecter de mBlock](/capture/premier_programme/07-connexion-dialogue.png)
 
 Vous pouvez choisir la **connexion USB** ou **Bluetooth** (libellés selon version et pilotes).
 
 ![Choix USB ou Bluetooth](/capture/premier_programme/08-choix-connexion-usb-bluetooth.png)
 
-Quand la connexion est établie, l’interface l’indique (exemples ci-dessous : Bluetooth puis USB).
-
-![Connexion Bluetooth établie](/capture/premier_programme/09-bluetooth-connecte.png)
-
-![Connexion USB établie](/capture/premier_programme/10-usb-connecte.png)
+Quand la connexion est établie, l’interface l’indique.
 
 Le **Bluetooth** est pratique pour **essayer** le programme en direct (mode **Live**) sans câble ; pour une **mise à jour du firmware** ou un **téléversement** fiable, le **USB** est en général recommandé.
 
@@ -104,7 +100,7 @@ Le **Bluetooth** est pratique pour **essayer** le programme en direct (mode **Li
 
 Si mBlock le propose, acceptez une **mise à jour du firmware** de la carte — **uniquement en USB**, robot branché et **piles chargées**. **Ne pas débrancher** le robot pendant l’opération.
 
-![Firmware à jour](/capture/premier_programme/11-firmware-a-jour.png)
+![Fenêtre de mise à jour du firmware du mBot dans mBlock](/images/blog/tutoriels-mblock/premier-programme-mise-a-jour-firmware.webp)
 
 ## Tester avant d’envoyer dans le robot
 
@@ -113,8 +109,6 @@ Une fois connecté, vous pouvez **cliquer sur les blocs** dans la zone de script
 ## Téléverser le programme dans le mBot
 
 Quand le test vous convient, utilisez **Téléverser** / **Télécharger vers l’appareil** (libellé variable selon la version) pour **écrire le programme dans la mémoire** du robot. Après coupure ou sortie de portée, le mBot pourra **rejouer** le script **sans** l’ordinateur.
-
-![Téléversement du programme](/capture/premier_programme/12-televersement.png)
 
 Si le téléversement **échoue**, un message d’erreur s’affiche : vérifiez la connexion, que le bon appareil est choisi, puis **repassez le script bloc par bloc** (blocs bien imbriqués, bloc de démarrage présent). Corrigez et réessayez.
 

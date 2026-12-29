@@ -11,7 +11,7 @@ Algunos enlaces de esta página son de afiliados. Si compras a través de ellos,
 <h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
 <p>mBlock 5 es un entorno parecido a Scratch (programación con bloques de colores) más los bloques para robots Makeblock. Tras la [instalación](/es/instalar-mblock-5-windows/), añade tu dispositivo (por ejemplo un mBot), conéctalo por USB o Bluetooth (conexión inalámbrica) y elige después el modo en vivo (Live) (prueba inmediata mientras el cable o el Bluetooth estén activos) o Cargar (el programa se guarda en el robot). Bloqueos frecuentes: el modo equivocado o el puerto COM equivocado (el nombre que Windows da al cable USB serie); consulta la [solución de problemas Bluetooth](/es/mblock-bluetooth-solucion/).</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="primeros pasos mblock 5" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="Ventana de mBlock 5 con el escenario, las categorías de bloques y la zona de scripts" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 > **Respuesta directa (octubre 2026)** — **mBlock 5** es un entorno parecido a **Scratch** (programación con bloques de colores) más los bloques para robots Makeblock. Tras la [instalación](/es/instalar-mblock-5-windows/), añade tu dispositivo (por ejemplo un **mBot**), conéctalo por **USB** o **Bluetooth** (conexión inalámbrica) y elige después el **modo en vivo (Live)** (prueba inmediata mientras el cable o el Bluetooth estén activos) o **Cargar** (el programa se guarda en el robot). Bloqueos frecuentes: el modo equivocado o el **puerto COM** equivocado (el nombre que Windows da al cable USB serie); consulta la [solución de problemas Bluetooth](/es/mblock-bluetooth-solucion/).
@@ -91,7 +91,7 @@ Los **colores** ayudan a encontrar rápidamente una familia de comandos. No son 
 
 ## 7. La zona de scripts
 
-![Zona de scripts con bloques encajados](/images/blog/premier-pas-mblock/mblock-zone-script.png)
+![Zona de scripts vacía de mBlock 5](/images/blog/premier-pas-mblock/mblock-zone-script.png)
 
 Aquí es donde **construyes** el programa:
 

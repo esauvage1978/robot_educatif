@@ -89,6 +89,10 @@ In class or at home, **you do not need a Makeblock account** (which also avoids 
 - **To resume a project**: on `ide.mblock.cc`, click **File → Open from your computer** and select your `.mblock` file.
 - **Full compatibility**: a `.mblock` file created on `ide.mblock.cc` opens the same way in the desktop [mBlock 5 app](/en/download-mblock-5-free/), and the other way around.
 
+![mBlock online File menu open, with the commands to open from and save to your computer](/images/blog/tutoriels-mblock/mblock-en-ligne-menu-fichier-en.webp)
+
+*The File menu lets you save and reopen a project without an account.*
+
 <h2 id="comparison">4. Comparison: mBlock online vs mBlock 5 desktop</h2>
 
 | Criterion | **mBlock online (`ide.mblock.cc`)** | **mBlock 5 desktop (Windows / Mac)** |

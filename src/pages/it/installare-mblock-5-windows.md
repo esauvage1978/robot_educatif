@@ -170,7 +170,7 @@ Alla fine, compare una schermata del tipo <strong>«Install Finished»</strong> 
 
 Dopo l’installazione, la cartella <strong>mBlock</strong> (spesso <strong>`Program Files\mBlock5`</strong>) mostra circa <strong>1,05 GB</strong> nelle <strong>proprietà</strong> Windows (<strong>Dimensioni</strong> / <strong>Dimensioni su disco</strong>) — la cifra esatta può variare un po’ secondo la <strong>versione</strong> di mBlock e il <strong>file system</strong>.
 
-![Cattura schermo: proprietà della cartella mBlock — dimensione sul disco dopo l’installazione](/capture/installer-mblock-5-sous-windows-10/taille-dossier-mblock-apres-install.png)
+![Cattura schermo: mBlock 5 nell’elenco delle applicazioni di Windows, con la dimensione di 1,05 GB](/capture/installer-mblock-5-sous-windows-10/taille-dossier-mblock-apres-install.png)
 
 ### 2.7 Aprire mBlock dopo l’installazione
 
@@ -195,10 +195,6 @@ Se Windows non crea una porta <strong>COM</strong> quando colleghi il cavo:
 4. In mBlock → <strong>Connetti</strong> → scegli la porta <strong>COMx</strong> elencata.
 
 <strong>Test riuscito</strong>: mBlock mostra il robot connesso e puoi usare <strong>Carica</strong>. Se fallisce: [problemi Bluetooth/USB mBlock](/it/mblock-bluetooth-problemi/), [primo programma mBot](/it/primo-programma-mbot/), cavo <strong>dati</strong>.
-
-![Screenshot: installazione mBlock 5 completata su Windows](/images/blog/installer-mblock/ecran-10-termine.png)
-
-*Fine installazione desktop. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.*
 
 ---
 

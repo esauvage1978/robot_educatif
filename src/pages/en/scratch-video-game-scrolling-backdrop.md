@@ -10,13 +10,13 @@ faqSchema:
     answer: "No — validate each step before moving on."
   - question: "Where to get help?"
     answer: "Read the linked lessons below or use the question form at the end of the article."
-heroImage: "/images/blog/lot11/scratch-3-interface.webp"
+heroImage: "/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>Scratch: scroll a backdrop with the arrow keys</strong> — Part 1: draw a floor wider than the stage, then move it by 5 pixels with the arrow keys, three variables and a stop at each end.</p>
-</div><div class="ans-i"><img src="/images/blog/lot11/scratch-3-interface.webp" alt="Scratch: scroll a backdrop with the arrow keys" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp" alt="Illustration of a child in front of a platform game" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 
@@ -28,6 +28,10 @@ This is the first part of a series. It builds the floor of a game and scrolls it
 
 Several scripts can live on the same sprite, and they run at the same time. The script area shows the object you have selected.
 
+![mBlock interface: stage with the panda, sprite list, block categories and script area](/images/blog/tutoriels-mblock/jeu-video-interface-mblock-en.webp)
+
+*The mBlock interface, with the stage, the sprites and the block categories.*
+
 ## 2. Draw a floor wider than the stage
 
 The floor is a **sprite**, not a backdrop. The backdrop has no **Motion** category, so it cannot change x.
@@ -38,6 +42,10 @@ The floor is a **sprite**, not a backdrop. The backdrop has no **Motion** catego
 4. Duplicate the tile (Ctrl+C, Ctrl+V), line up five copies, select all (Ctrl+A) and merge again.
 5. Shift that block to the right edge of the paint area and add another tile. In the original walk-through the width then read 841 pixels. Read the number on your screen: that is yours.
 6. Repeat until the costume is at least 7,000 pixels wide. The Scratch stage is 480 pixels wide. A shorter floor has almost nothing to scroll.
+
+![mBlock costume editor showing part of a floor that extends past both sides of the stage area](/images/blog/tutoriels-mblock/jeu-video-sol-editeur-costumes-en.webp)
+
+*The example floor in the costume editor: only part of it is visible, because it is 7,000 pixels wide.*
 
 ## 3. The program
 
@@ -60,6 +68,10 @@ When the green flag is clicked:
 
 With 7,000, the start is 3,260 and the end is −3,260. The left edge of the costume then lines up with the left edge of the stage. This sum was not replayed in Scratch for this update. If the floor does not start on the left, the sign or the width you read does not match the costume.
 
+![mBlock green flag script: set decor_largeur to 7000, calculate decor_debut and decor_fin, then go to x decor_debut y 0](/images/blog/tutoriels-mblock/jeu-video-variables-initialisation-en.webp)
+
+*The start-up script of the Decor sprite.*
+
 ### Arrows and limits
 
 The **and** block runs the move only when both tests are true. Inside **forever**:
@@ -68,6 +80,12 @@ The **and** block runs the move only when both tests are true. Inside **forever*
 - if **left arrow pressed** and **x position < decor_debut**, **change x by 5**.
 
 Check: green flag, the floor is on the left. Right arrow shifts it, then it stops when x reaches `decor_fin`. Left arrow brings it back and stops at `decor_debut`.
+
+![The two right and left arrow scripts in mBlock, next to the stage with the floor at x 3260](/images/blog/tutoriels-mblock/jeu-video-fleches-bornes-en.webp)
+
+*After the green flag, the floor is at its starting position. Each arrow has its own script.*
+
+Download this mBlock program: [decor-defilement.mblock](/capture/jeu-video-partie1/decor-defilement.mblock)
 
 ## 4. Next
 

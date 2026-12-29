@@ -167,6 +167,10 @@ repetir 4 veces
 subir lápiz
 ```
 
+![Programa mBlock con el lápiz y un bucle repetir 4, junto al escenario donde se ha trazado el cuadrado](/images/blog/tutoriels-mblock/carre-stylo-boucle-es.webp)
+
+*La línea del lápiz sigue el cuadrado guía del fondo, con un ligero desfase.*
+
 Las tres primeras líneas después del evento devuelven el objeto a su estado inicial: así puedes volver a lanzar el programa tantas veces como quieras, sin que los rastros anteriores ni la posición final estorben. Merece la pena adquirir este hábito.
 
 </details>

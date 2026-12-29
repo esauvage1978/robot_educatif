@@ -21,7 +21,7 @@ Einige Links auf dieser Seite sind Affiliate-Links (Amazon.de). Bei einem Kauf k
 <h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
 <p>Einige Links auf dieser Seite sind Affiliate-Links (Amazon.de). Bei einem Kauf können wir eine Provision erhalten, ohne Mehrkosten für Sie.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="mbot aktivitaet leds blinken" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="Klassischer Makeblock mBot Lernroboter von vorne, zwei RGB-LEDs auf der mCore-Platine." width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 > **Direkte Antwort (Oktober 2026)**: In **mBlock 5** (Makeblock-Blocksoftware, nah an **Scratch**): **Start**-Ereignis, **Schleife**, **RGB-LED**-Blöcke und **warten** zum Farbwechsel am **klassischen mBot**; **hochladen** im Modus **Upload**, wenn der Roboter **ohne USB-Kabel** blinken soll.
@@ -70,8 +70,8 @@ Der [Makeblock mBot Lernroboter](/de/mbot-mein-erster-lernroboter/) hat **zwei R
 - [mBot-Übersicht](/de/mbot-mein-erster-lernroboter/) · [mBlock 5 installieren](/de/mblock-5-installieren-windows/) · [Erste Schritte](/de/erste-schritte-mblock-5/) · [mBot-Blöcke](/de/mbot-bloecke-installieren/) · [mBlock vs Scratch](/de/mblock-vs-scratch/)
 
 <figure class="article-figure">
-  <img src="/images/blog/installer-blocs-mbot/etape-04-palette-blocs-mbot.webp" alt="Screenshot mBlock 5: orange mBot-Blockpalette mit LED-Kategorie." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>LED-Blöcke erscheinen in der orangefarbenen mBot-Palette, sobald das Gerät mBot gewählt ist. Screenshot mBlock 5: Emmanuel Sauvage, Robot Éducatif, Oktober 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-palette-blocs-de.webp" alt="mBlock-Palette des mBot mit den drei Blöcken für die RGB-LEDs" width="616" height="190" loading="lazy" decoding="async" />
+  <figcaption>Die LED-Blöcke des mBot. Der dritte stellt Rot, Grün und Blau einzeln ein.</figcaption>
 </figure>
 
 Jede Komponente **R**, **G**, **B** von **0 bis 255**; **0, 0, 0** = **aus**. Unterscheiden Sie diese **seitlichen RGB-LEDs** von der **LED-Matrix** in der Mitte (laufender Text): siehe [Text scrollen lassen](/de/mbot-aktivitaet-text-scrollen/).
@@ -89,8 +89,8 @@ Mehr als **16 Millionen** Farben, genau **16.777.216**.
 **Ziel:** LEDs **abwechselnd links und rechts rot**, **10-mal**, je **1 Sekunde** an. Eine LED geht **nicht** von selbst aus: **0-0-0** setzen.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite1-clignotement.webp" alt="Pädagogisches Diagramm der mBlock-Blöcke für abwechselndes rotes LED-Blinken am mBot" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Blockfolge Aktivität 1 (in mBlock 5 nachbauen). Diagramm: Emmanuel Sauvage, Robot Éducatif, Oktober 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-clignotement-alterne-de.webp" alt="mBlock-Programm, das zehnmal erst die linke, dann die rechte LED je eine Sekunde rot leuchten lässt" width="558" height="380" loading="lazy" decoding="async" />
+  <figcaption>Das Programm zu Aktivität 1 in mBlock.</figcaption>
 </figure>
 
 **Pseudo-Code:**
@@ -108,18 +108,13 @@ wiederhole 10 mal
 
 Speichern als `leds_blinken_1.mblock`.
 
-<figure class="article-figure">
-  <img src="/capture/premier_programme/12-televersement.png" alt="Screenshot mBlock 5: Fortschritt oder Bestätigung nach dem Hochladen zum mBot." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Nach erfolgreichem Upload USB abziehen: der Roboter blinkt allein. Screenshot mBlock 5: Emmanuel Sauvage, Robot Éducatif, Oktober 2026.</figcaption>
-</figure>
-
 ## 3. Aktivität 2: Rot, Grün, Blau
 
 **Ziel:** **Rot, Grün, Blau** auf **beiden** LEDs, **10 Zyklen**.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite2-rgb.webp" alt="Pädagogisches Diagramm der mBlock-Blöcke für einen Rot-Grün-Blau-LED-Zyklus" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Blockfolge Aktivität 2. Diagramm: Emmanuel Sauvage, Robot Éducatif, Oktober 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-cycle-rouge-vert-bleu-de.webp" alt="mBlock-Programm, das alle LEDs zehnmal rot, grün und blau leuchten lässt, je eine Sekunde" width="541" height="380" loading="lazy" decoding="async" />
+  <figcaption>Das Programm zu Aktivität 2 in mBlock.</figcaption>
 </figure>
 
 **Pseudo-Code:**
@@ -141,8 +136,8 @@ Speichern als `leds_rgb.mblock`. Anschluss: [Entfernung messen](/de/mbot-aktivit
 **Ziel:** Rot, Grün, Blau **progressiv** von **0 bis 255** hochfahren. Variable (z. B. `intensitaet`), Start **0**, um **1** erhöhen, je **0,01 s** anzeigen.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite3-progressif.webp" alt="Pädagogisches Diagramm zum progressiven LED-Fade mit Intensitätsvariable" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Aktivität 3: Variable steigert die Farbintensität. Diagramm: Emmanuel Sauvage, Robot Éducatif, Oktober 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-fondu-progressif-de.webp" alt="mBlock-Programm zum Einblenden: Die Variable intensité steigt für Rot, Grün und Blau von 0 auf 255" width="573" height="739" loading="lazy" decoding="async" />
+  <figcaption>Das vollständige Programm zu Aktivität 3. Die Variable heißt hier intensité und beginnt vor jeder Farbe wieder bei 0.</figcaption>
 </figure>
 
 **Pseudo-Code (Rot-Fade; für Grün und Blau wiederholen):**

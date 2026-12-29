@@ -60,7 +60,7 @@ Para ver qué ocurre «de verdad», aquí hay una foto/captura en el robot con u
 
 Y la captura del programa correspondiente (actividad 2.1):
 
-![Imagen de la primera actividad de visualización de texto](/capture/activite-mbot-faire-defiler-un-texte/2.1/premiere-activite-affichage-texte.png)
+![Programa mBlock: al arrancar el mBot, mostrar el texto hello en la matriz LED del puerto 1](/capture/activite-mbot-faire-defiler-un-texte/2.1/premiere-activite-affichage-texte.png)
 
 Programa mBlock: [`afficher_1_mot.mblock`](/capture/activite-mbot-faire-defiler-un-texte/2.1/afficher_1_mot.mblock) («mostrar una palabra»).
 
@@ -104,13 +104,9 @@ Tras la **carga**, a menudo constatas que **solo aparecen las primeras letras** 
 
 - Al empujar **`X`** (p. ej. hacia **10** o **15**), puedes **ocultar** el inicio de la palabra o hacerla **entrar** por la derecha.
 
-Aquí la misma palabra, pero con un desfase `X` distinto (ejemplo `X = 10`):
-
-![Foto: un solo carácter cuando X vale 10](/capture/activite-mbot-faire-defiler-un-texte/2.2/photo_affichage_h.jpeg)
-
 Captura del programa (actividad 2.2):
 
-![Imagen de la actividad de visualización cuando X vale 10](/capture/activite-mbot-faire-defiler-un-texte/2.2/activite-affichage-texte-x-vaut-10.png)
+![Programa mBlock: mostrar hello en la matriz LED en x = 10 e y = 0](/capture/activite-mbot-faire-defiler-un-texte/2.2/activite-affichage-texte-x-vaut-10.png)
 
 Programa mBlock: [`afficher_1_mot_x_vaut_10.mblock`](/capture/activite-mbot-faire-defiler-un-texte/2.2/afficher_1_mot_x_vaut_10.mblock) («mostrar una palabra, X = 10»).
 
@@ -271,7 +267,7 @@ texte = "Mi nuevo mensaje";
 
 mientras `texte` está declarado en `float`, la carga puede fallar (captura abajo):
 
-![Error de carga: variable float usada como texto](/capture/activite-mbot-faire-defiler-un-texte/5.2/erreur_televersement.png)
+![Error de carga: variable float usada como texto](/images/blog/tutoriels-mblock/texte-defilant-erreur-compilation.webp)
 
 Ejemplo de código que provoca el error. Los nombres de las variables vienen del proyecto mBlock de las capturas (`texte` = texto, `longueur_texte` = longitud del texto, `taille_ecran` = ancho de pantalla, `nombre_de_repetition` = número de repeticiones); puedes llamar a las tuyas como prefieras.
 
@@ -337,6 +333,14 @@ La corrección consiste en declarar `texte` como **cadena**.
 2. **Copiar** el código.
 3. Ir a la pestaña **Arduino C** (esta está hecha para editarse).
 4. **Pegar** el código y luego reemplazar la declaración de `texte`.
+
+![Vista previa del código Arduino C en mBlock, donde texte está declarado como float](/images/blog/tutoriels-mblock/texte-defilant-apercu-arduino-es.webp)
+
+*La vista previa de solo lectura, con la línea float texte = 0.*
+
+![Código Arduino C pegado en el editor de mBlock, con texte declarado como const char*](/images/blog/tutoriels-mblock/texte-defilant-code-corrige-es.webp)
+
+*El código corregido en la pestaña Arduino C editable.*
 
 Versión corregida:
 

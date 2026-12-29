@@ -3,7 +3,7 @@ layout: ../../layouts/DePost.astro
 title: "Ein mBlock-5-Konto anlegen"
 description: "Sprache einstellen, dann Konto anlegen: Profilmenü, E-Mail, Alter, Passwort und Bestätigung. Die Aufnahmen zeigen die französische Oberfläche."
 updated: "12. November 2026"
-heroImage: "/images/blog/sinscrire-mblock-compte/02-menu-compte.png"
+heroImage: "/images/blog-heroes/hero-scratch-mblock.webp"
 faqSchema:
   - question: "Brauche ich ein mBlock-Konto für den mBot?"
     answer: "Nein für lokale Programme und Geräteanbindung. Ein Konto hilft für Cloud-Projekte und denselben Stand auf einem zweiten PC."
@@ -21,7 +21,7 @@ faqSchema:
 <h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
 <p><strong>mBlock-5-Konto</strong>: zuerst Sprache wählen, dann Profilsymbol → E-Mail → Alter (16+) → Passwort → <strong>E-Mail bestätigen</strong>. Ohne Konto geht lokales Programmieren oft weiter. Voraussetzung: <a href="/de/mblock-5-installieren-windows/">mBlock installiert</a>.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/blog/sinscrire-mblock-compte/03-formulaire-email.png" alt="mBlock 5: E-Mail-Schritt im Kontoformular" width="960" height="540" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Illustration von Kindern, die mit Blöcken programmieren" width="1129" height="630" loading="lazy" decoding="async" /></figure>
 </section>
 <section class="gt-points">
 <h2 id="zu-pruefen">Zu prüfen</h2>
@@ -44,7 +44,9 @@ mBlock öffnet sich oft auf Englisch. Stellen Sie die Sprache ein, bevor Sie den
 2. Wählen Sie die Sprache und bestätigen Sie, falls die App fragt.
 3. Starten Sie mBlock neu, wenn ein Neustart verlangt wird.
 
-![mBlock 5, französische Oberfläche: Sprachliste](/images/blog/sinscrire-mblock-compte/01-langue-francais.png)
+![Geöffnetes Sprachmenü von mBlock, Deutsch ist ausgewählt](/images/blog/tutoriels-mblock/compte-mblock-choix-langue-de.webp)
+
+*Das Globus-Symbol oben links öffnet das Sprachmenü.*
 
 ## 2. Wo das Konto entsteht
 
@@ -54,13 +56,17 @@ In der installierten App gelten die nächsten Fenster. Im Browser lautete die ä
 
 Rechts in der oberen Leiste das Profilsymbol anklicken.
 
-![mBlock 5, französische Oberfläche: Profilsymbol](/images/blog/sinscrire-mblock-compte/02-menu-compte.png)
+![Obere Leiste von mBlock mit dem Profilsymbol ganz rechts](/images/blog/tutoriels-mblock/compte-mblock-icone-profil-de.webp)
+
+*Das Profilsymbol sitzt am rechten Ende der Leiste.*
 
 ## 4. E-Mail
 
-Eine Adresse eintragen, die Sie wirklich lesen, dann die Schaltfläche zum Weitergehen (auf dem französischen Bild: Suivant).
+Klicken Sie auf **Registrieren**, um ein Konto anzulegen. Verwenden Sie eine Adresse, die Sie wirklich lesen.
 
-![mBlock 5, französische Oberfläche: E-Mail](/images/blog/sinscrire-mblock-compte/03-formulaire-email.png)
+![Makeblock-Anmeldefenster mit Feldern für E-Mail und Passwort und dem Link Registrieren](/images/blog/tutoriels-mblock/compte-mblock-fenetre-connexion-de.webp)
+
+*Der Link Registrieren unten im Fenster startet die Kontoerstellung.*
 
 ## 5. Alter
 
@@ -71,8 +77,6 @@ Makeblock fragt, ob Sie 16 Jahre oder älter sind. Davon hängen die Hinweise f�
 Bei Nein können weitere Hinweise folgen.
 
 ![mBlock 5, französische Oberfläche: Hinweis unter 16](/images/blog/sinscrire-mblock-compte/05-moins-de-16-ans.png)
-
-![mBlock 5, französische Oberfläche: Hinweis für Eltern](/images/blog/sinscrire-mblock-compte/06-mention-parents.png)
 
 Ein Elternteil oder eine Lehrkraft kann das Konto anlegen, wenn Schule oder Familie das so wollen. Der Text auf dem Bildschirm und die Regeln am Wohnort gelten.
 

@@ -27,7 +27,7 @@ relatedLinks:
 <h2 id="cat-answer">La réponse en 30 secondes</h2>
 <p>Épisode 3/4 : un <strong>radar de recul continu</strong> — la cadence du bip suit la distance mesurée par ultrason dans mBlock.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Robot Makeblock mBot avec son capteur ultrason à l’avant" width="800" height="600" loading="lazy" decoding="async" /></figure>
 </section>
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/mbot/">Activités mBot</a> · Série capteur ultrason (3/4)</nav>
@@ -106,8 +106,6 @@ Si tu trouves cette formule trop “maths”, commence par l’Option A.
 
 ## 3) Construire le programme (solution simple)
 
-![Capture mBlock : blocs pour lire la distance ultrason et calculer un délai (Option A)](/capture/capteur/mblock-capteur-ultrason-variable-lutin.png)
-
 Variables conseillées :
 
 - `distance_cm`
@@ -130,6 +128,12 @@ au démarrage
       jouer une note (ex. C4) pendant 0,25 pulsation
       attendre delai_s
 ```
+
+![Programme mBlock de l’option A : distance_cm limitée à 10 cm minimum, delai_s égal à 0,05 fois distance_cm, puis une note et l’attente](/images/blog/tutoriels-mblock/ultrason3-delai-calcule-fr.webp)
+
+*L’option A en blocs. « distance_cm < 70 » remplace « >= 70 », avec les branches inversées.*
+
+Télécharger ce programme mBlock : [ultrason3_delai_calcule.mblock](/capture/capteur/ultrason3_delai_calcule.mblock)
 
 Pourquoi on “force” la distance à 10 ?
 

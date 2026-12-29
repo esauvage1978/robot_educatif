@@ -110,11 +110,9 @@ Si cambia mucho, grita «¡intrusión!».
 
 ### Ilustraciones (capturas)
 
-![Imagen del robot mBot en espera de detección](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-attente-detection.png)
+![Programa mBlock del detector de intrusión: reference al inicio, mesure leída en bucle y dos condiciones para una diferencia de más de 3 cm](/images/blog/tutoriels-mblock/intrusion-programme-base-es.webp)
 
-![Imagen del robot mBot detectando una intrusión](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png)
-
-![Imagen del programa de detección básico](/capture/activite-mbot-detecteur-dintrusion/programme-detection-basique.png)
+*El umbral de 3 cm usa dos bloques «si» anidados: mesure > reference + 3, si no mesure + 3 < reference.*
 
 #### ¿Por qué esperar 3 segundos al principio?
 
@@ -126,10 +124,10 @@ Para darte tiempo de:
 
 #### Las variables (palabras sencillas)
 
-> En mBlock, el **nombre visible** puede estar en español; el identificador en el código generado sigue el idioma de la interfaz. Aquí: `referencia` y `medida`.
+> En mBlock, el **nombre visible** puede estar en español; el identificador en el código generado sigue el idioma de la interfaz. Aquí: `reference` y `mesure`.
 
-- `referencia`: la distancia «normal» al inicio.
-- `medida`: la distancia medida ahora.
+- `reference`: la distancia «normal» al inicio.
+- `mesure`: la distancia medida ahora.
 
 ### 3.1 bis Redacción del programa (mBlock 5) — versión muy guiada
 
@@ -137,18 +135,18 @@ Para darte tiempo de:
 
 | Variable (en el programa) | Etiqueta ES | Para qué sirve |
 |---|---|---|
-| `referencia` | Referencia | Distancia de partida (cm) |
-| `medida` | Medida / lectura | Distancia actual (cm) |
-| `intrusiones` | Intrusiones | Contador (para la versión 3.2) |
+| `reference` | Referencia | Distancia de partida (cm) |
+| `mesure` | Medida / lectura | Distancia actual (cm) |
+| `intrusions` | Intrusiones | Contador (para la versión 3.2) |
 
 **Programa básico (detección simple)**:
 
 1. **Cuando se hace clic en la bandera verde** *(o «cuando el mBot arranca» si cargas)*  
 2. **Esperar 3 segundos**  
-3. **Poner `referencia` a** la `distancia ultrasónica (cm)`  
+3. **Poner `reference` a** la `distancia ultrasónica (cm)`  
 4. **Para siempre**:
-   - poner `medida` a la `distancia ultrasónica (cm)`
-   - **si** `medida` es muy distinta de `referencia` **entonces**:
+   - poner `mesure` a la `distancia ultrasónica (cm)`
+   - **si** `mesure` es muy distinta de `reference` **entonces**:
      - LED **rojos**
      - cara «enfadada»
      - tocar una nota (bip) **0,25 pulsación**
@@ -162,13 +160,13 @@ El sensor puede variar un poco aunque nadie pase.
 Así que en lugar de «≠», usa un **umbral**, por ejemplo **3 cm**:
 
 ```text
-si |medida - referencia| > 3 entonces intrusión
+si |mesure - reference| > 3 entonces intrusión
 ```
 
 Así, un pequeño «temblor» de medida no dispara la alarma.
 
 > Si no tienes el bloque «valor absoluto», puedes hacer un test más simple:  
-> «intrusión si `medida > referencia + 3` O `medida < referencia - 3`».
+> «intrusión si `mesure > reference + 3` O `mesure < reference - 3`».
 
 ## 3.2 Añadir una funcionalidad
 
@@ -177,18 +175,20 @@ El programa básico funciona, pero falta una cosa:
 
 Así que vamos a:
 
-- crear (o usar) la variable `intrusiones`,
+- crear (o usar) la variable `intrusions`,
 - incrementarla en cada intrusión,
 - mostrar el número en la matriz LED (o hacerlo desfilar).
 
-![Imagen del programa de detección con contador de intrusiones](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion.png)
+![Programa mBlock con contador: intrusions a 0 al inicio, aumentado en 1 en cada alerta y mostrado en la matriz LED](/images/blog/tutoriels-mblock/intrusion-programme-compteur-es.webp)
+
+*Cada alerta suma 1 a intrusions. En espera se muestra la cara calmada mientras el contador vale 0.*
 
 #### Qué añadir en los bloques (versión simple)
 
-- Al inicio: **poner `intrusiones` a 0**
+- Al inicio: **poner `intrusions` a 0**
 - En la rama «intrusión»:
-  - **añadir 1 a `intrusiones`**
-  - mostrar `intrusiones` en la matriz LED
+  - **añadir 1 a `intrusions`**
+  - mostrar `intrusions` en la matriz LED
 
 > Truco: para no contar 20 veces la misma intrusión (cuando alguien se queda delante), añade `esperar 1 segundo` después de la alerta.
 
@@ -200,40 +200,42 @@ Así que organizamos las acciones en «pequeñas funciones» (en mBlock: **Mis b
 
 **Objetivo**: que el programa principal siga corto y claro.
 
-![Imagen del programa con contador e subprogramas](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion-sous-programme.png)
+![Programa mBlock con los bloques personalizados EtatVeille y AlerteIntrusion, sus definiciones y el programa principal](/images/blog/tutoriels-mblock/intrusion-blocs-personnalises-es.webp)
+
+*A la izquierda las definiciones de EtatVeille y AlerteIntrusion, a la derecha el programa principal. El contador se muestra en espera.*
 
 #### Idea de desglose (muy simple)
 
-- **Bloque personalizado «Estado en espera»**:
+- **Bloque personalizado «EtatVeille» (estado en espera)**:
   - LED verdes
   - cara calmada
   - *(opción pedagógica)* un parámetro `nbr_intrusion` para mostrar el contador incluso en espera — ver el recuadro abajo
-- **Bloque personalizado «Alerta intrusión»**:
+- **Bloque personalizado «AlerteIntrusion» (alerta de intrusión)**:
   - LED rojos
   - cara enfadada
   - bip
-  - `intrusiones = intrusions + 1`
+  - `intrusions = intrusions + 1`
   - mostrar el contador
 
 Luego, en el bucle, solo haces:
 
-- si intrusión → llamar **Alerta intrusión**
-- si no → llamar **Estado en espera**
+- si intrusión → llamar **AlerteIntrusion**
+- si no → llamar **EtatVeille**
 
-#### ¿Por qué añadí `nbr_intrusion` al bloque «Estado en espera»? (pedagogía)
+#### ¿Por qué añadí `nbr_intrusion` al bloque «EtatVeille»? (pedagogía)
 
-Para la enseñanza, di deliberadamente al bloque personalizado **«Estado en espera»** un **parámetro** del tipo `nbr_intrusion`, aunque **no era estrictamente necesario**.
+Para la enseñanza, di deliberadamente al bloque personalizado **«EtatVeille»** un **parámetro** del tipo `nbr_intrusion`, aunque **no era estrictamente necesario**.
 
-En mBlock / Scratch, la variable `intrusiones` suele ser una variable **global**: una vez creada en la pestaña *Variables*, **todo el programa** (incluido el interior de un bloque personalizado) puede **leerla** y **modificarla** sin necesidad de «pasarla como argumento».
+En mBlock / Scratch, la variable `intrusions` suele ser una variable **global**: una vez creada en la pestaña *Variables*, **todo el programa** (incluido el interior de un bloque personalizado) puede **leerla** y **modificarla** sin necesidad de «pasarla como argumento».
 
 **¿Qué es el *alcance* (scope) de una variable?**
 
 En informática, el **alcance** es **el lugar del programa donde una variable existe y es visible**.
 
-- **Variable global**: conocida **en todas partes** del proyecto (el script principal, los bloques personalizados, etc.). Suele ser el caso de `intrusiones`.
+- **Variable global**: conocida **en todas partes** del proyecto (el script principal, los bloques personalizados, etc.). Suele ser el caso de `intrusions`.
 - **Variable local**: visible **solo** en un trozo pequeño de código (por ejemplo **dentro** de una función, o un parámetro que solo existe para ese bloque). Cuando la función termina, esa variable a menudo «desaparece» desde el punto de vista del programa.
 
-Así, para **Estado en espera**, *podríamos* usar directamente `intrusiones` dentro del bloque: el contador seguiría siendo el correcto gracias al alcance **global**.
+Así, para **EtatVeille**, *podríamos* usar directamente `intrusions` dentro del bloque: el contador seguiría siendo el correcto gracias al alcance **global**.
 
 **Entonces, ¿por qué añadir `nbr_intrusion` igualmente?**
 
@@ -242,7 +244,9 @@ Así, para **Estado en espera**, *podríamos* usar directamente `intrusiones` de
 
 Cuando mBlock **genera** el programa en **C** (Arduino), a menudo se ve en forma de **funciones** con **parámetros**. La captura de abajo ilustra esa idea de alcance y cómo el bloque personalizado recibe `nbr_intrusion`:
 
-![Extracto de código C: alcance de la variable intrusions y parámetro nbr_intrusion](/capture/activite-mbot-detecteur-dintrusion/code-c-portee-variable.png)
+![Código Arduino C generado por mBlock: variable global intrusions y función EtatVeille_N con el parámetro nbr_intrusion](/images/blog/tutoriels-mblock/intrusion-code-c-parametre-es.webp)
+
+*mBlock convierte el bloque EtatVeille en la función EtatVeille_N, que recibe nbr_intrusion.*
 
 ## 3.4 Optimización de la visualización
 
@@ -251,7 +255,7 @@ Para un contador de intrusiones queremos un **número entero**: `1`, `2`, `3`…
 
 ### Opción 1 (recomendada para los más jóvenes): quedarse en bloques
 
-En muchas versiones de mBlock, si usas «añadir 1 a `intrusiones`» y lo muestras tal cual, ya se ve bien.
+En muchas versiones de mBlock, si usas «añadir 1 a `intrusions`» y lo muestras tal cual, ya se ve bien.
 
 ### Opción 2 (avanzada): pasar por el código Arduino (si hace falta)
 
@@ -261,7 +265,7 @@ Si en tu caso muestra decimales, puedes corregirlo en el código.
 2. Copiar el código fuente mostrado (CTRL + A luego CTRL + C)  
 3. Pulsar la pestaña Arduino C  
 4. Pegar el código  
-5. Cambiar el tipo de la variable `intrusiones` de `float` a `int`
+5. Cambiar el tipo de la variable `intrusions` de `float` a `int`
 
 > Hazlo con un adulto / un profesor si eres joven: se toca el código «texto».
 
@@ -270,7 +274,7 @@ Si en tu caso muestra decimales, puedes corregirlo en el código.
 Puedes descargar los programas mBlock de la actividad:
 
 - Programa básico: [`programme_detection_basique.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_basique.mblock)
-- Versión contador: [`programme_detection_compteur intrusion.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur%20intrusion.mblock)
+- Versión contador: [`programme_detection_compteur_intrusion.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion.mblock)
 - Versión «subprogramas»: [`programme_detection_compteur_intrusion_sous_programme.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion_sous_programme.mblock)
 
 Si prefieres reconstruirlo a mano, también puedes seguir:

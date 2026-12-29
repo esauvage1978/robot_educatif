@@ -38,10 +38,6 @@ Cette leçon fait partie du hub [activités mBot](/categorie/mbot/) et de la [s�
 
 *Photo produit : le capteur ultrason se branche sur le connecteur ultrason du châssis mBot (câble fourni dans le kit).*
 
-![Interface mBlock — blocs capteur ultrason et conditions](/images/products/mbot2.webp)
-
-*Repère dans mBlock 5 les blocs « distance (capteur ultrason) en cm », « si … alors » et « jouer la note » dans la catégorie mBot.*
-
 <aside class="article-callout" role="note">
 <p><strong>Objectif pédagogique</strong></p>
 <p>Passer de « je mesure » à « je décide » : transformer une distance en <strong>comportement</strong> grâce à des <strong>conditions</strong> et du <strong>temps</strong> (attendre).</p>
@@ -75,6 +71,12 @@ Tu dois programmer le mBot pour qu’il se comporte comme un **radar de recul** 
                                    bip toutes      bip toutes
                                      1 s            0,25 s
 ```
+
+![Programme mBlock du radar à trois zones : bip rapide sous 35 cm, bip lent sous 70 cm, silence au-delà](/images/blog/tutoriels-mblock/ultrason2-radar-trois-zones-fr.webp)
+
+*mBlock n’a pas de bloc « >= » : cette version teste « < 70 » et inverse les branches. La logique reste la même.*
+
+Télécharger ce programme mBlock : [ultrason2_radar_paliers.mblock](/capture/capteur/ultrason2_radar_paliers.mblock)
 
 ---
 

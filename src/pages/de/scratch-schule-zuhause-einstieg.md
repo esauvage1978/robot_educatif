@@ -49,7 +49,7 @@ Für **Kostüme und Poster** lohnt sich ein druckempfindliches **Grafiktablett**
 
 <p><a href="https://www.awin1.com/cread.php?awinmid=44051&amp;awinaffid=3126073&amp;ued=https%3A%2F%2Fwww.storexppen.de%2F" rel="sponsored nofollow noopener" target="_blank" data-awin-link data-awin-mid="44051">XPPen DE →</a> <em>(Affiliate Awin)</em></p>
 
-![Scratch-3-Oberfläche](/images/blog/lot11/scratch-3-interface.webp)
+![Illustration eines Kindes, das auf einem Tablet mit Blöcken programmiert](/images/illustrations/scratch-ecole-maison-par-ou-commencer.webp)
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Das Wichtigste</h2>

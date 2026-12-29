@@ -31,7 +31,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
-<p>Cet épisode ajoute une vitesse qui diminue quand l’ultrason lit moins de vingt centimètres, puis un arrêt net sous dix centimètres avec un bip. La boucle « pour toujours » lit la distance, recalcule la vitesse, et pilote les deux moteurs à la même valeur.</p>
+<p>Cet épisode ajoute une vitesse qui diminue quand l’ultrason lit moins de 50 cm, puis un arrêt net à 15 cm avec un bip. La boucle « pour toujours » lit la distance, recalcule la vitesse, et pilote les deux moteurs à la même valeur.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle.webp" alt="Série ultrason mBot — ralentir puis s’arrêter devant un obstacle" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
@@ -137,11 +137,15 @@ au démarrage
       si distance_cm >= 50
         mettre vitesse à 80
       sinon
-        calculer vitesse intermédiaire (formule)
+        mettre vitesse à 30 + (distance_cm - 15) * (80 - 30) / 35
 
       avancer (moteur gauche = vitesse, moteur droit = vitesse)
       jouer une note courte (ou un bip) puis attendre un délai court
 ```
+
+![Programme mBlock : arrêt jusqu’à 15 cm, vitesse 80 dès 50 cm et vitesse calculée entre 30 et 80 entre les deux](/images/blog/tutoriels-mblock/ultrason4-ralentir-arreter-fr.webp)
+
+*« pas (distance_cm > 15) » équivaut à « <= 15 » et « pas (distance_cm < 50) » à « >= 50 ». La note grave remplace l’attente à l’arrêt.*
 
 ### 3.1 Sons : une règle simple
 

@@ -15,9 +15,9 @@ updated: "19 dicembre 2026"
 Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
 
-![Interfaccia mBlock online](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Interfaccia di mBlock online: scena con il panda, scheda dei dispositivi con il mBot selezionato e categorie di blocchi](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-it.webp)
 
-*Screenshot reale ([ide.mblock.cc](https://ide.mblock.cc/)) — Matteo Ruffoni, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MblockOnline.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it).*
+*mBlock online con un nuovo progetto e il mBot aggiunto.*
 
 <strong>Accesso rapido:</strong> [ide.mblock.cc](https://ide.mblock.cc/) · [download](https://www.mblock.cc/en-us/download/) · [Windows](/it/installare-mblock-5-windows/)
 

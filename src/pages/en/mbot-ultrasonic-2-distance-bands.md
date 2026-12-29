@@ -59,6 +59,12 @@ Program the mBot so it behaves like a **parking radar**:
                                      1 s            0.25 s
 ```
 
+![mBlock three-zone radar program: fast beeps below 35 cm, slow beeps below 70 cm, silence beyond](/images/blog/tutoriels-mblock/ultrason2-radar-trois-zones-en.webp)
+
+*mBlock has no “>=” block, so this version tests “< 70” and swaps the branches. The logic is the same.*
+
+Download this mBlock program: [ultrason2_radar_paliers.mblock](/capture/capteur/ultrason2_radar_paliers.mblock)
+
 ---
 
 ## 2) Build the program step by step

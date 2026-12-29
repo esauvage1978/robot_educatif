@@ -13,9 +13,9 @@ minutesRead: 9
 
 Einige Links auf dieser Seite sind Affiliate-Links. Prüfen Sie den Tagespreis auf der Produktkarte vor dem Kauf.
 
-![mBlock online: Bühne, Blöcke und Skriptbereich.](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Oberfläche von mBlock online: Bühne mit Panda, Register Geräte mit ausgewähltem mBot und Blockkategorien](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-de.webp)
 
-*Screenshot der Online-IDE ([ide.mblock.cc](https://ide.mblock.cc/)) — Matteo Ruffoni, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MblockOnline.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).*
+*mBlock online mit einem neuen Projekt und hinzugefügtem mBot.*
 
 **Kurzzugriff:** [ide.mblock.cc](https://ide.mblock.cc/) · [Download](https://www.mblock.cc/en-us/download/) · [Windows-Anleitung](/de/mblock-5-installieren-windows/)
 

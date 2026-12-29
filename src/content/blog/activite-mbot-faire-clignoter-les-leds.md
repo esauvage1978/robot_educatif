@@ -36,7 +36,7 @@ faqSchema:
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
 <p>Dans mBlock 5 (logiciel Makeblock en blocs, proche de Scratch), empilez un démarrage, une boucle, des blocs LED RGB et attendre pour alterner les couleurs sur le mBot classique ; téléversez en mode Upload si le robot doit clignoter sans câble USB.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="activite mbot faire clignoter les leds" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="Robot éducatif Makeblock mBot classique vu de face, avec deux LED RGB sur la carte mCore." width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 Le [robot éducatif mBot (Makeblock)](/mbot-mon-premier-robot-educatif/) possède **deux LED RGB** sur la carte **mCore** — la **carte électronique principale** du robot, qui héberge le microcontrôleur, l’alimentation et les connecteurs moteurs/capteurs. Chaque LED est une **diode** (**DEL** : composant qui émet de la lumière) capable de mélanger **rouge, vert et bleu** (système **RGB** : *Red, Green, Blue*). Cette séance propose **trois programmes courts** : clignotement rouge alterné, cycle rouge / vert / bleu, puis **fondu progressif** avec une **variable** (valeur mémorisée dans le programme). Idéal après [mon premier programme mBot](/mon-premier-programme-mbot/) ou en complément des [idées de projets en une heure](/idees-projets-mbot-rapides-une-heure/).
@@ -83,8 +83,8 @@ Le [robot éducatif mBot (Makeblock)](/mbot-mon-premier-robot-educatif/) possèd
 - [Présentation du mBot](/mbot-mon-premier-robot-educatif/) · [Installer mBlock 5](/installer-mblock-5-sous-windows-10/) · [Premiers pas](/premier-pas-avec-mblock-5/) · [Blocs mBot](/installer-les-blocs-du-mbot/) · [Choisir mBlock ou Scratch](/mblock-vs-scratch-lequel-choisir/)
 
 <figure class="article-figure">
-  <img src="/images/blog/installer-blocs-mbot/etape-04-palette-blocs-mbot.webp" alt="Capture d’écran mBlock 5 : palette orange des blocs mBot, catégorie LED visible." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Les blocs LED se trouvent dans la palette orange « mBot » une fois l’appareil mBot sélectionné. Capture mBlock 5 — Emmanuel Sauvage, Robot Éducatif — octobre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-palette-blocs-fr.webp" alt="Palette mBlock du mBot avec les trois blocs qui allument les LED RGB" width="663" height="190" loading="lazy" decoding="async" />
+  <figcaption>Les blocs LED du mBot. Le troisième règle séparément le rouge, le vert et le bleu.</figcaption>
 </figure>
 
 Chaque composante **R**, **G**, **B** va de **0 à 255** ; **0, 0, 0** signifie **éteint**. Ne confondez pas ces **deux LED latérales** avec la **matrice LED** centrale (messages qui défilent) : voir l’activité [faire défiler un texte](/activite-mbot-faire-defiler-un-texte/) si vous voulez afficher du texte.
@@ -102,8 +102,8 @@ Cela donne plus de **16 millions** de combinaisons possibles (**16 777 216**).
 **Objectif** : allumer les LED en rouge **alternativement** à gauche et à droite, **10 fois**. Chaque LED reste allumée **1 seconde**. Une LED allumée ne s’éteint pas toute seule : il faut lui donner `0, 0, 0`.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite1-clignotement.webp" alt="Schéma pédagogique des blocs mBlock pour le clignotement rouge alternatif des LED du mBot" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Enchaînement des blocs pour l’activité 1 (à reproduire dans mBlock 5). Schéma : Emmanuel Sauvage, Robot Éducatif — octobre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-clignotement-alterne-fr.webp" alt="Programme mBlock qui allume en rouge la LED gauche puis la droite, une seconde chacune, dix fois" width="611" height="380" loading="lazy" decoding="async" />
+  <figcaption>Le programme de l’activité 1 dans mBlock.</figcaption>
 </figure>
 
 **Pseudo-code :**
@@ -121,18 +121,13 @@ Lorsque le mBot démarre
 
 Enregistrez sous `leds_clignotement_1.mblock` (**Fichier → Enregistrer sous…**).
 
-<figure class="article-figure">
-  <img src="/capture/premier_programme/12-televersement.png" alt="Capture mBlock 5 : barre de progression ou confirmation après téléversement du programme vers le mBot." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Après un téléversement réussi, débranchez le USB : le robot doit clignoter seul. Capture mBlock 5 — Emmanuel Sauvage, Robot Éducatif — octobre 2026.</figcaption>
-</figure>
-
 ## 3. Activité 2 : rouge, vert, bleu
 
 **Objectif** : afficher rouge, puis vert, puis bleu sur **les deux** diodes pendant **10 cycles**.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite2-rgb.webp" alt="Schéma pédagogique des blocs mBlock pour le cycle rouge-vert-bleu des LED" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Enchaînement des blocs pour l’activité 2. Schéma : Emmanuel Sauvage, Robot Éducatif — octobre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-cycle-rouge-vert-bleu-fr.webp" alt="Programme mBlock qui allume toutes les LED en rouge, vert puis bleu, une seconde par couleur, dix fois" width="588" height="380" loading="lazy" decoding="async" />
+  <figcaption>Le programme de l’activité 2 dans mBlock.</figcaption>
 </figure>
 
 **Pseudo-code :**
@@ -157,8 +152,8 @@ Enregistrez par exemple `leds_rgb.mblock`. Pour une variante créative, enchaîn
 - Incrémenter : bloc **changer intensité par 1**
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite3-progressif.webp" alt="Schéma pédagogique du fondu progressif des LED avec une variable intensité" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Principe de l’activité 3 : une variable fait monter l’intensité couleur. Schéma : Emmanuel Sauvage, Robot Éducatif — octobre 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-fondu-progressif-fr.webp" alt="Programme mBlock de fondu : la variable intensité monte de 0 à 255 pour le rouge, le vert puis le bleu" width="620" height="739" loading="lazy" decoding="async" />
+  <figcaption>Le programme complet de l’activité 3. intensité repart de 0 avant chaque couleur.</figcaption>
 </figure>
 
 **Pseudo-code (fondu rouge, à répéter pour vert et bleu) :**

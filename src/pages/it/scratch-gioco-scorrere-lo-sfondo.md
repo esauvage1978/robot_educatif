@@ -10,13 +10,13 @@ faqSchema:
     answer: "No: verificate ogni passaggio prima di andare avanti."
   - question: "Dove chiedere aiuto?"
     answer: "Leggete i link correlati o usate il modulo in fondo alla pagina."
-heroImage: "/images/blog/lot11/scratch-3-interface.webp"
+heroImage: "/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La risposta in 30 secondi</h2>
 <p><strong>Scratch: far scorrere uno sfondo con le frecce</strong> — Parte 1: disegnare un suolo più largo del palco e spostarlo di 5 pixel con le frecce, tre variabili e un fine corsa.</p>
-</div><div class="ans-i"><img src="/images/blog/lot11/scratch-3-interface.webp" alt="Scratch: far scorrere uno sfondo con le frecce" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp" alt="Illustrazione di un bambino davanti a un gioco a piattaforme" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
@@ -37,6 +37,10 @@ Questa è la prima parte di una serie. Costruisce il suolo di un gioco e lo fa s
 
 Più script possono stare sullo stesso sprite e girare insieme. L’area degli script mostra l’oggetto selezionato.
 
+![Interfaccia di mBlock: palco con il panda, elenco degli oggetti, categorie di blocchi e area degli script](/images/blog/tutoriels-mblock/jeu-video-interface-mblock-it.webp)
+
+*L’interfaccia di mBlock, con il palco, gli oggetti e le categorie di blocchi.*
+
 ## 2. Un suolo più largo del palco
 
 Il suolo è uno <strong>sprite</strong>, non uno sfondo. Lo sfondo non ha la categoria <strong>Movimento</strong>, quindi non cambia x.
@@ -47,6 +51,10 @@ Il suolo è uno <strong>sprite</strong>, non uno sfondo. Lo sfondo non ha la cat
 4. Duplica (Ctrl+C, Ctrl+V), allinea cinque copie, seleziona tutto (Ctrl+A) e fondi di nuovo.
 5. Sposta il blocco sul bordo destro dell’area di disegno e aggiungi una mattonella. Nel percorso originale la larghezza passava allora a 841 pixel. Leggi il numero sul tuo schermo.
 6. Ripeti fino a un costume di almeno 7 000 pixel. Il palco di Scratch è largo 480 pixel.
+
+![Editor dei costumi di mBlock con una parte del suolo che supera su entrambi i lati l’area del palco](/images/blog/tutoriels-mblock/jeu-video-sol-editeur-costumes-it.webp)
+
+*Il suolo dell’esempio nell’editor dei costumi: se ne vede solo una parte, perché è largo 7 000 pixel.*
 
 ## 3. Il programma
 
@@ -63,12 +71,22 @@ Quando si clicca la bandiera verde:
 
 Con 7 000, l’inizio vale 3 260 e la fine −3 260. Il bordo sinistro del costume coincide allora con il bordo sinistro del palco. Questo conto non è stato rifatto in Scratch per questo aggiornamento. Se il suolo non parte a sinistra, il segno o la larghezza letta non corrispondono al costume.
 
+![Script mBlock della bandiera verde: decor_largeur a 7000, calcolo di decor_debut e decor_fin, poi vai a x decor_debut y 0](/images/blog/tutoriels-mblock/jeu-video-variables-initialisation-it.webp)
+
+*Lo script di avvio dello sprite Decor.*
+
 Dentro <strong>ripeti per sempre</strong>:
 
 - se <strong>freccia destra premuta</strong> e <strong>posizione x > decor_fin</strong>, <strong>cambia x di −5</strong>;
 - se <strong>freccia sinistra premuta</strong> e <strong>posizione x < decor_debut</strong>, <strong>cambia x di 5</strong>.
 
 Controllo: bandiera verde, il suolo è a sinistra. La freccia destra lo sposta e si ferma a `decor_fin`. La freccia sinistra lo riporta e si ferma a `decor_debut`.
+
+![I due script delle frecce destra e sinistra in mBlock, accanto al palco con il suolo a x 3260](/images/blog/tutoriels-mblock/jeu-video-fleches-bornes-it.webp)
+
+*Dopo la bandiera verde, il suolo è nella posizione di partenza. Ogni freccia ha il suo script.*
+
+Scarica questo programma mBlock: [decor-defilement.mblock](/capture/jeu-video-partie1/decor-defilement.mblock)
 
 ## 4. Dopo
 

@@ -23,9 +23,9 @@ relatedLinks:
     href: "/mblock-bluetooth-erreurs-frequentes-depannage/"
 ---
 
-![Interface de mBlock en ligne : scène, lutins, blocs et zone de script](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Interface de mBlock en ligne : scène avec le panda, onglet Appareils avec le mBot sélectionné et catégories de blocs](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-fr.webp)
 
-*Capture réelle de l’IDE mBlock en ligne ([ide.mblock.cc](https://ide.mblock.cc/)) — Matteo Ruffoni, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MblockOnline.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).*
+*mBlock en ligne avec un projet neuf et le mBot ajouté.*
 
 **Accès rapide**
 

@@ -53,7 +53,7 @@ A menudo desde los 6-8 años, con un adulto al principio. Más detalles en [¿a 
 
 Scratch basta sin robot. Con un mBot, mBlock retoma los mismos bloques de movimiento y añade el hardware.
 
-![Interfaz Scratch 3](/images/blog/lot11/scratch-3-interface.webp)
+![Ilustración de un niño programando con bloques en una tableta](/images/illustrations/scratch-ecole-maison-par-ou-commencer.webp)
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Puntos clave</h2>

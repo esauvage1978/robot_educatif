@@ -31,7 +31,7 @@ Guida completa in francese: [Scratch école ou maison](/scratch-ecole-maison-par
 2. [Gioco Scratch parte 1](/scratch-creer-un-jeu-video-premiere-partie/)
 3. [Primo programma mBot](/mon-premier-programme-mbot/) · [Python](/programmation/python/)
 
-![Interfaccia Scratch 3](/images/blog/lot11/scratch-3-interface.webp)
+![Illustrazione di un bambino che programma con i blocchi su un tablet](/images/illustrations/scratch-ecole-maison-par-ou-commencer.webp)
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>

@@ -21,7 +21,7 @@ Einige Links auf dieser Seite sind Affiliate-Links (Amazon.de). Bei Käufen übe
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
 <p>In <strong>mBlock 5</strong> lesen Sie den <strong>Ultraschallsensor</strong> im <strong>Live</strong>-Modus in eine <strong>Variable</strong>, verbinden die Zahl mit <code>" cm"</code> und <strong>laden hoch</strong>, damit die <strong>LED-Matrix</strong> die Entfernung ohne USB-Kabel anzeigt.</p>
-</div><div class="ans-i"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Makeblock mBot mit Ultraschallsensor und LED-Matrix" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock-mBot-Roboter mit Ultraschallsensor vorne" width="800" height="600" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-products" aria-labelledby="gt-products-title">
@@ -42,11 +42,6 @@ Diese Aktivität in **zwei Teilen** führt Sie dazu:
 2. Diese Entfernung auf der **LED-Matrix** **ohne Kabel** anzuzeigen (Programm **auf dem Roboter gespeichert**) und den Übergang **Zahl → Text** zu beherrschen.
 
 Die genauen Blockbezeichnungen können je nach **mBlock-Version** und **Oberflächensprache** variieren; die **logische Reihenfolge** bleibt gleich.
-
-<figure class="article-figure">
-  <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Makeblock mBot von vorne: Ultraschallsensor und LED-Matrix auf der mCore-Platine." width="960" height="540" loading="eager" decoding="async" />
-  <figcaption>Beim klassischen mBot sitzt der Ultraschallsensor meist vorne; die LED-Matrix zeigt Text oder Werte. Foto: Emmanuel Sauvage, Robot Éducatif — Oktober 2026.</figcaption>
-</figure>
 
 <aside class="article-callout" role="note">
 <p><strong>Klassischer mBot oder mBot2?</strong></p>
@@ -110,11 +105,11 @@ Die Schallgeschwindigkeit fließt in die Berechnung ein; für die Aktivität zä
 Beim Start des Skripts (grüne Flagge oder Live-Button) aktualisiert sich die Variable in **cm**, solange das Hindernis im gültigen Bereich bleibt.
 
 <figure class="article-figure">
-  <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="mBlock-Screenshot: Schleife liest Ultraschallsensor und schreibt in eine Variable." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Beispielskript: Schleife → Sensor lesen → Variable setzen. mBlock-5-Screenshot — Emmanuel Sauvage, Robot Éducatif — Oktober 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/distances-variable-boucle-de.webp" alt="mBlock-Skript: Nach Klick auf die grüne Flagge schreibt eine Schleife alle 0,1 s den Ultraschallwert in die Variable distance" width="529" height="220" loading="lazy" decoding="async" />
+  <figcaption>Das Skript des ersten Teils für den Live-Modus. Haken Sie die Variable distance an, um sie auf der Bühne zu sehen.</figcaption>
 </figure>
 
-Beispielprojekt: [distance_sans_affichage.mblock](/capture/capteur/distance_sans_affichage.mblock).
+Beispielprojekt: [distance_boucle_live.mblock](/capture/capteur/distance_boucle_live.mblock).
 
 **Kontrolle:** Blatt in **40 cm** Abstand — Variable nahe **40**. Bei **42** laut „zweiundvierzig Zentimeter“ sagen — dieselbe Zeichenkette wie auf der Matrix.
 
@@ -126,6 +121,20 @@ Beispielprojekt: [distance_sans_affichage.mblock](/capture/capteur/distance_sans
   <img src="/capture/activite-mbot-faire-defiler-un-texte/2.1/photo_affichage_hel.webp" alt="Foto: mBot mit Wort auf der LED-Matrix." width="960" height="540" loading="lazy" decoding="async" />
   <figcaption>Dieselbe LED-Matrix wie beim Textscrollen — Anzeige z. B. « 42 cm ». Foto: Emmanuel Sauvage, Robot Éducatif — Oktober 2026.</figcaption>
 </figure>
+
+Für die reine Zahl nimmt der Textblock der LED-Matrix eine Variable direkt an:
+
+1. Mit dem Startblock des mBot beginnen und eine Schleife **für immer** anfügen.
+2. `distance` auf den **gerundeten** Ultraschallwert setzen (Port 3).
+3. `distance` auf der LED-Matrix anzeigen (Port 1).
+4. 0,2 s warten.
+
+<figure class="article-figure">
+  <img src="/images/blog/tutoriels-mblock/distances-affichage-matrice-de.webp" alt="Eigenständiges mBlock-Programm: Eine Schleife rundet die Ultraschall-Entfernung und zeigt sie alle 0,2 s auf der LED-Matrix an Port 1" width="585" height="265" loading="lazy" decoding="async" />
+  <figcaption>Die einfache Version: die gerundete Zahl, ohne Einheit und ohne Scrollen.</figcaption>
+</figure>
+
+Dieses mBlock-Programm herunterladen: [distance_matrice_led.mblock](/capture/capteur/distance_matrice_led.mblock)
 
 ### 4.1 Das Problem: Zahl vs. Text
 

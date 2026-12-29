@@ -171,6 +171,10 @@ wiederhole 4 mal
 schalte Stift aus
 ```
 
+![mBlock-Skript mit Stift und Schleife „wiederhole 4“, daneben die Bühne mit dem gezeichneten Quadrat](/images/blog/tutoriels-mblock/carre-stylo-boucle-de.webp)
+
+*Die Stiftlinie folgt dem Hilfsquadrat im Hintergrund, leicht versetzt.*
+
 Die ersten drei Zeilen nach dem Ereignis versetzen die Figur in ihren Ausgangszustand zurück: So können Sie das Programm beliebig oft neu starten, ohne dass frühere Spuren oder die Endposition stören. Diese Gewohnheit lohnt sich.
 
 </details>

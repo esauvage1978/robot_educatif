@@ -3,7 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "mBot activity: intrusion detector"
 description: "Intrusion detector with mBot: ultrasonic watches a threshold; LEDs and buzzer alert. Variables and conditions."
 updated: "19 December 2026"
-heroImage: "/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png"
+heroImage: "/images/models/makeblock-mbot-mcore.webp"
 faqSchema:
   - question: "What threshold for intrusion?"
     answer: "About 3 cm change from the reference distance — not simple inequality, because readings jitter."
@@ -19,9 +19,9 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
-<p>The mBot stores a <strong>reference distance</strong>, compares in a loop, and alerts when the reading moves more than <strong>3 cm</strong> — red LEDs, matrix face, beep. Variables: <code>reference</code>, <code>current_reading</code>, optional <code>intrusions</code>.</p>
+<p>The mBot stores a <strong>reference distance</strong>, compares in a loop, and alerts when the reading moves more than <strong>3 cm</strong> — red LEDs, matrix face, beep. Variables: <code>reference</code>, <code>mesure</code>, optional <code>intrusions</code>.</p>
 </div>
-<figure class="gt-answer__media"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot triggering intrusion alert with red LEDs" width="960" height="540" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot robot with its front ultrasonic sensor" width="800" height="600" loading="lazy" decoding="async" /></figure>
 </section>
 <section class="gt-points">
 <h2 id="zu-pruefen">Things to check</h2>
@@ -119,11 +119,9 @@ If it changes a lot, it shouts “intrusion!”.
 
 ### Illustrations (screenshots)
 
-![mBot facing a clear zone in standby: green LEDs, calm matrix face, ultrasonic sensor toward the watched area](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-attente-detection.png)
+![mBlock intrusion detector program: reference taken at start, mesure read in a loop and two conditions for a gap of more than 3 cm](/images/blog/tutoriels-mblock/intrusion-programme-base-en.webp)
 
-![mBot reacting to an intrusion: red LEDs, alert face on the LED matrix, person or object in the ultrasonic beam](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png)
-
-![mBlock 5 basic intrusion script: wait 3 s, set reference distance, forever loop comparing current reading to reference](/capture/activite-mbot-detecteur-dintrusion/programme-detection-basique.png)
+*The 3 cm threshold uses two nested “if” blocks: mesure > reference + 3, else mesure + 3 < reference.*
 
 #### Why wait 3 seconds at the start?
 
@@ -136,7 +134,7 @@ To give you time to:
 #### Variables (plain words)
 
 - `reference`: the “normal” distance at the start.
-- `current_reading`: the distance measured now (in older French worksheets you may still see `mesure` — same meaning).
+- `mesure`: the distance measured now (in older French worksheets you may still see `mesure` — same meaning).
 
 ### 3.1 bis Writing the program (mBlock 5) — very guided version
 
@@ -145,7 +143,7 @@ To give you time to:
 | Variable | What it is for |
 |---|---|
 | `reference` | Starting distance (cm) |
-| `current_reading` | Current distance (cm) |
+| `mesure` | Current distance (cm) |
 | `intrusions` | Counter (for version 3.2) |
 
 **Basic program (simple detection)**:
@@ -154,8 +152,8 @@ To give you time to:
 2. **Wait 3 seconds**  
 3. **Set `reference` to** the `ultrasonic distance (cm)`  
 4. **Forever**:
-   - set `current_reading` to the `ultrasonic distance (cm)`
-   - **if** `current_reading` is very different from `reference` **then**:
+   - set `mesure` to the `ultrasonic distance (cm)`
+   - **if** `mesure` is very different from `reference` **then**:
      - **red** LEDs
      - “angry” face
      - play a note (beep) **0.25 beat**
@@ -169,13 +167,13 @@ The sensor can vary a little even when nobody walks by.
 So instead of “≠”, use a **threshold**, for example **3 cm**:
 
 ```text
-if |current_reading - reference| > 3 then intrusion
+if |mesure - reference| > 3 then intrusion
 ```
 
 That way a small measurement “jitter” does not trip the alarm.
 
 > If you do not have an “absolute value” block, you can use a simpler test:  
-> “intrusion if `current_reading > reference + 3` OR `current_reading < reference - 3`”.
+> “intrusion if `mesure > reference + 3` OR `mesure < reference - 3`”.
 
 ## 3.2 Adding a feature
 
@@ -188,7 +186,9 @@ So we will:
 - increment it on each intrusion,
 - show the number on the LED matrix (or scroll it).
 
-![mBlock script with intrusion counter: intrusions variable increments and shows on the LED matrix](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion.png)
+![mBlock program with a counter: intrusions set to 0 at start, increased by 1 on each alert and shown on the LED matrix](/images/blog/tutoriels-mblock/intrusion-programme-compteur-en.webp)
+
+*Each alert adds 1 to intrusions. In standby, the calm face shows while the counter is 0.*
 
 #### What to add in the blocks (simple version)
 
@@ -207,15 +207,17 @@ So we tidy actions into “small functions” (in mBlock: **My Blocks**).
 
 **Goal**: keep the main program short and clear.
 
-![mBlock script refactored with My Blocks: Standby state and Intrusion alert custom blocks](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion-sous-programme.png)
+![mBlock program with the custom blocks EtatVeille and AlerteIntrusion, their definitions and the main script](/images/blog/tutoriels-mblock/intrusion-blocs-personnalises-en.webp)
+
+*The definitions of EtatVeille and AlerteIntrusion on the left, the main script on the right. The counter is shown in standby.*
 
 #### Suggested split (very simple)
 
-- **Custom block “Standby state”**:
+- **Custom block “EtatVeille” (standby state)**:
   - green LEDs
   - calm face
   - *(teaching option)* a `nbr_intrusion` parameter to show the counter even in standby — see the details below
-- **Custom block “Intrusion alert”**:
+- **Custom block “AlerteIntrusion” (intrusion alert)**:
   - red LEDs
   - angry face
   - beep
@@ -224,13 +226,13 @@ So we tidy actions into “small functions” (in mBlock: **My Blocks**).
 
 Then, in the loop, you simply:
 
-- if intrusion → call **Intrusion alert**
-- else → call **Standby state**
+- if intrusion → call **AlerteIntrusion**
+- else → call **EtatVeille**
 
 <details>
 <summary><strong>Optional teaching note: variable scope and <code>nbr_intrusion</code></strong> (secondary / Arduino bridge)</summary>
 
-For teaching, the custom block **“Standby state”** can take a **parameter** like `nbr_intrusion`, even though it is **not strictly required**.
+For teaching, the custom block **“EtatVeille”** can take a **parameter** like `nbr_intrusion`, even though it is **not strictly required**.
 
 In mBlock / Scratch, `intrusions` is usually a **global** variable: once created under *Variables*, the whole program (including inside a custom block) can read and change it without passing it as an argument.
 
@@ -239,9 +241,11 @@ In mBlock / Scratch, `intrusions` is usually a **global** variable: once created
 - **Global variable**: known everywhere in the project. That is often the case for `intrusions`.
 - **Local variable / parameter**: visible only inside a function or custom block.
 
-So **Standby state** *could* use `intrusions` directly. Adding `nbr_intrusion` shows the idea of a **function that receives information** (like \(f(x)\)) and prepares languages where we pass values explicitly instead of relying on globals. In generated **C** (Arduino), that appears as functions with parameters — see also [Arduino C functions](/en/arduino-c-functions-best-practices/).
+So **EtatVeille** *could* use `intrusions` directly. Adding `nbr_intrusion` shows the idea of a **function that receives information** (like \(f(x)\)) and prepares languages where we pass values explicitly instead of relying on globals. In generated **C** (Arduino), that appears as functions with parameters — see also [Arduino C functions](/en/arduino-c-functions-best-practices/).
 
-![C code excerpt: global intrusions variable and nbr_intrusion parameter of the Standby custom block](/capture/activite-mbot-detecteur-dintrusion/code-c-portee-variable.png)
+![Arduino C code generated by mBlock: global variable intrusions and function EtatVeille_N with the nbr_intrusion parameter](/images/blog/tutoriels-mblock/intrusion-code-c-parametre-en.webp)
+
+*mBlock turns the EtatVeille block into the function EtatVeille_N, which receives nbr_intrusion.*
 
 </details>
 
@@ -268,10 +272,10 @@ If yours shows decimals, you can fix it on the code side.
 
 ### 3.5 mBlock programs (reference, version 3.2 style)
 
-You can download the activity’s mBlock programs (open in **mBlock 5**; rename variables to `current_reading` if you prefer English identifiers):
+You can download the activity’s mBlock programs (open in **mBlock 5**; rename variables to `mesure` if you prefer English identifiers):
 
 - Basic program: [`programme_detection_basique.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_basique.mblock)
-- Counter version (3.2): [`programme_detection_compteur intrusion.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur%20intrusion.mblock)
+- Counter version (3.2): [`programme_detection_compteur_intrusion.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion.mblock)
 - “Subroutines” version: [`programme_detection_compteur_intrusion_sous_programme.mblock`](/capture/activite-mbot-detecteur-dintrusion/programme_detection_compteur_intrusion_sous_programme.mblock)
 
 If you prefer to rebuild by hand, follow:

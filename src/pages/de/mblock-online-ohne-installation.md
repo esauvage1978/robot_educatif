@@ -45,7 +45,9 @@ Einige Links auf dieser Seite sind Affiliate-Links. Bei einem Kauf können wir e
 
 **mBlock online** (kostenlos unter **[ide.mblock.cc](https://ide.mblock.cc/)**) ermöglicht Programmieren mit **Scratch-3-ähnlichen Blöcken** und **Python** (auf unterstützten Geräten) **direkt im Browser**, ohne die vollständige Desktop-Software (~1 GB) zu installieren. Ideal auf einem **Chromebook**, auf einem **Schul-PC ohne Administratorrechte** oder wenn ein Workshop in unter 30 Sekunden starten soll.
 
-![Oberfläche von mBlock online (ide.mblock.cc): Panda-Bühne, Scratch-Blöcke und Skriptbereich](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Oberfläche von mBlock online: Bühne mit Panda, Register Geräte mit ausgewähltem mBot und Blockkategorien](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-de.webp)
+
+*mBlock online mit einem neuen Projekt und hinzugefügtem mBot.*
 
 <h2 id="schritt-fuer-schritt">1. Schritt für Schritt: ide.mblock.cc in Chrome oder Edge öffnen</h2>
 
@@ -86,6 +88,10 @@ In der Klasse oder zu Hause ist **kein Makeblock-Konto nötig** (vermeidet auch 
 - **Arbeit speichern**: **Datei** (oben links) → **Auf dem Computer speichern**. Der Browser lädt eine `.mblock`-Datei in *Downloads* oder auf einen USB-Stick.
 - **Projekt fortsetzen**: auf `ide.mblock.cc` **Datei → Vom Computer öffnen** und die `.mblock`-Datei wählen.
 - **Volle Kompatibilität**: eine auf `ide.mblock.cc` erstellte `.mblock`-Datei öffnet sich genauso in der Desktop-App [mBlock 5](/de/mblock-5-kostenlos-herunterladen/) — und umgekehrt.
+
+![Geöffnetes Datei-Menü von mBlock online mit den Befehlen zum Öffnen und Speichern auf dem Computer](/images/blog/tutoriels-mblock/mblock-en-ligne-menu-fichier-de.webp)
+
+*Über das Datei-Menü speichern und öffnen Sie ein Projekt ohne Konto.*
 
 <h2 id="vergleich">4. Vergleich: mBlock online vs. mBlock 5 Desktop</h2>
 

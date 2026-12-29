@@ -109,8 +109,6 @@ And show it on the stage (the variable’s checkbox).
 
 ### 2.2 Read the sensor in a loop
 
-![mBlock Live mode: the distance_cm variable changing](/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp)
-
 The idea: continuously, you set `distance_cm` to the value returned by the sensor.
 
 Pseudo-logic:
@@ -121,6 +119,12 @@ when green flag clicked (or in Live mode)
     set distance_cm to (ultrasonic sensor distance in cm)
     wait 0.1 s
 ```
+
+![mBlock script: when the green flag is clicked, a loop stores the ultrasonic distance in distance_cm and waits 0.1 s](/images/blog/tutoriels-mblock/ultrason1-distance-boucle-en.webp)
+
+*The script to run in Live mode, with the mBot connected.*
+
+Download this mBlock program: [ultrason1_distance_cm_boucle.mblock](/capture/capteur/ultrason1_distance_cm_boucle.mblock)
 
 ### 2.3 Live vs upload: which one here?
 

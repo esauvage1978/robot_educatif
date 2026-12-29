@@ -11,7 +11,7 @@ Einige Links auf dieser Seite sind Affiliate-Links. Wenn Sie darüber kaufen, er
 <h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
 <p><strong>mBlock 5</strong> nach der Installation: Gerät hinzufügen (z. B. <strong>mBot</strong>), per <strong>USB</strong> verbinden, dann <strong>Live-Modus</strong> zum Testen oder <strong>Hochladen</strong> für Betrieb ohne PC. Häufigster Fehler: falscher <strong>COM-Port</strong> — siehe <a href="/de/mblock-bluetooth-probleme/">Bluetooth-Hilfe</a>.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="erste schritte mblock 5" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="Fenster von mBlock 5 mit Bühne, Blockkategorien und Skriptbereich" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 > **Direkte Antwort (Oktober 2026)** — **mBlock 5** ist eine Umgebung, die **Scratch** ähnelt (Programmieren mit farbigen Blöcken), plus Blöcke für Makeblock-Roboter. Nach der [Installation](/de/mblock-5-installieren-windows/) fügen Sie Ihr Gerät hinzu (zum Beispiel einen **mBot**), verbinden es per **USB** oder **Bluetooth** (Funkverbindung) und wählen dann den **Live-Modus** (sofortiges Testen, solange das Kabel oder die Bluetooth-Verbindung aktiv ist) oder **Hochladen** (das Programm wird im Roboter gespeichert). Häufige Stolpersteine: der falsche Modus oder der falsche **COM-Port** (der Name, den Windows dem USB-Seriellkabel gibt); siehe [Bluetooth-Fehlerbehebung](/de/mblock-bluetooth-probleme/).
@@ -91,7 +91,7 @@ Die **Farben** helfen, eine Befehlsfamilie schnell wiederzufinden. Sie sind nich
 
 ## 7. Der Skriptbereich
 
-![Skriptbereich mit zusammengesteckten Blöcken](/images/blog/premier-pas-mblock/mblock-zone-script.png)
+![Leerer Skriptbereich in mBlock 5](/images/blog/premier-pas-mblock/mblock-zone-script.png)
 
 Hier **bauen** Sie das Programm:
 

@@ -129,6 +129,10 @@ répéter 4 fois
 relever le stylo
 ```
 
+![Script mBlock avec le stylo et une boucle répéter 4, à côté de la scène où le carré est tracé](/images/blog/tutoriels-mblock/carre-stylo-boucle-fr.webp)
+
+*Le trait tracé par le stylo suit le carré repère de l’arrière-plan, avec un léger décalage.*
+
 Les trois lignes après l’événement remettent le lutin au départ : on peut relancer le programme sans que l’ancien trait gêne.
 
 ## 6\. Aller plus loin

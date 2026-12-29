@@ -21,7 +21,7 @@ faqSchema:
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
 <p><strong>Créer un jeu sur Scratch : faire défiler un décor</strong> — Créer un jeu sur Scratch, partie 1 : dessiner un sol plus large que la scène et le faire défiler de 5 pixels avec les flèches, des variables et une borne.</p>
-</div><div class="ans-i"><img src="/images/blog/lot11/scratch-3-interface.webp" alt="Créer un jeu sur Scratch : faire défiler un décor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/scratch-creer-un-jeu-video-premiere-partie.webp" alt="Illustration d’un enfant devant un jeu de plateformes" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
@@ -42,6 +42,10 @@ Cette page est la première d’une série. Elle construit le sol d’un jeu, pu
 
 Plusieurs scripts peuvent vivre sur le même lutin, et ils tournent en parallèle. Le script affiché est celui de l’objet sélectionné (lutin ou arrière-plan).
 
+![Interface de mBlock : scène avec le panda, liste des objets, catégories de blocs et zone de script](/images/blog/tutoriels-mblock/jeu-video-interface-mblock-fr.webp)
+
+*L’interface de mBlock, avec la scène, les objets et les catégories de blocs.*
+
 ## 2. Dessiner un sol plus large que la scène
 
 Le sol est un **lutin**, pas un arrière-plan. L’arrière-plan n’a pas la catégorie **Mouvement**, donc il ne peut pas changer de x.
@@ -52,6 +56,10 @@ Le sol est un **lutin**, pas un arrière-plan. L’arrière-plan n’a pas la ca
 4. Dupliquez cette dalle (**Ctrl+C**, **Ctrl+V**), alignez cinq copies, sélectionnez tout (**Ctrl+A**) et fusionnez de nouveau.
 5. Décalez ce bloc vers le bord droit de la zone de dessin et ajoutez une dalle. Dans la marche d’origine, la largeur passait alors à 841 pixels. Lisez le nombre affiché chez vous : c’est le vôtre.
 6. Répétez jusqu’à un costume d’au moins 7 000 pixels de large. La scène Scratch fait 480 pixels : un sol plus court ne laisse presque rien à faire défiler.
+
+![Éditeur de costumes de mBlock montrant une partie d’un sol qui dépasse des deux côtés de la zone de la scène](/images/blog/tutoriels-mblock/jeu-video-sol-editeur-costumes-fr.webp)
+
+*Le sol de l’exemple dans l’éditeur de costumes : on n’en voit qu’une partie, car il fait 7 000 pixels de large.*
 
 ## 3. Le programme
 
@@ -74,6 +82,10 @@ Quand le drapeau vert est cliqué :
 
 Avec 7 000, le début vaut 3 260 et la fin vaut −3 260. Le bord gauche du costume coïncide alors avec le bord gauche de la scène. Ce calcul n’a pas été rejoué dans Scratch pour cette mise à jour : si le sol ne démarre pas à gauche, le signe ou la largeur lue ne correspond pas à votre costume.
 
+![Script mBlock du drapeau vert : decor_largeur à 7000, calcul de decor_debut et decor_fin, puis aller à x decor_debut y 0](/images/blog/tutoriels-mblock/jeu-video-variables-initialisation-fr.webp)
+
+*Le script d’initialisation du lutin Decor.*
+
 ### Flèches et bornes
 
 Le bloc **et** n’exécute le mouvement que si les deux tests sont vrais. Dans **répéter indéfiniment** :
@@ -82,6 +94,12 @@ Le bloc **et** n’exécute le mouvement que si les deux tests sont vrais. Dans 
 - si **flèche gauche pressée** et **abscisse x < decor_debut**, **ajouter 5 à x**.
 
 Contrôle : drapeau vert, le sol est à gauche. La flèche droite le décale, puis s’arrête quand x atteint `decor_fin`. La flèche gauche le ramène et s’arrête à `decor_debut`.
+
+![Les deux scripts des flèches droite et gauche dans mBlock, à côté de la scène où le sol est en x 3260](/images/blog/tutoriels-mblock/jeu-video-fleches-bornes-fr.webp)
+
+*Après le drapeau vert, le sol est en position de départ. Chaque flèche a son propre script.*
+
+Télécharger ce programme mBlock : [decor-defilement.mblock](/capture/jeu-video-partie1/decor-defilement.mblock)
 
 ## 4. Continuer
 

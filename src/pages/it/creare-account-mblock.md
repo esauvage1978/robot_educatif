@@ -3,7 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: "Creare un account mBlock 5"
 description: "Creare account mBlock 5: lingua, profilo, e-mail, età, password e conferma. Schermate in francese, passi in italiano — novembre 2026."
 updated: "19 dicembre 2026"
-heroImage: "/images/blog-thumbnails/sinscrire-sur-mblock.webp"
+heroImage: "/images/blog-heroes/hero-scratch-mblock.webp"
 schemaUpdated: "2026-11-12"
 faqSchema:
   - question: "Serve un account mBlock per programmare?"
@@ -21,7 +21,7 @@ faqSchema:
 <h2 id="risposta-30-secondi">La risposta in 30 secondi</h2>
 <p>Prima <a href="/it/installare-mblock-5-windows/">installa mBlock 5</a>, poi apri il menu <strong>profilo</strong> (in alto a destra): e-mail → età → password → <strong>conferma via e-mail</strong>. Le schermate sono in francese; le etichette seguono la lingua scelta nell'app.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/blog-thumbnails/sinscrire-sur-mblock.webp" alt="Account mBlock 5" width="960" height="540" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Illustrazione di bambini che programmano con i blocchi" width="1129" height="630" loading="eager" decoding="async" /></figure>
 </section>
 
 
@@ -42,7 +42,9 @@ mBlock si apre spesso in inglese. Imposta la lingua prima di seguire le finestre
 2. Scegli la lingua e conferma se l’app lo chiede.
 3. Riavvia mBlock se lo richiede.
 
-![mBlock 5, interfaccia in francese: elenco delle lingue](/images/blog/sinscrire-mblock-compte/01-langue-francais.png)
+![Menu della lingua di mBlock aperto, con Italiano selezionato](/images/blog/tutoriels-mblock/compte-mblock-choix-langue-it.webp)
+
+*L’icona del globo in alto a sinistra apre il menu della lingua.*
 
 ## 2. Dove nasce l’account
 
@@ -52,13 +54,17 @@ Nell’app installata valgono le finestre qui sotto. Nel browser, l’indirizzo 
 
 A destra nella barra in alto, clicca l’icona del profilo.
 
-![mBlock 5, interfaccia in francese: icona del profilo](/images/blog/sinscrire-mblock-compte/02-menu-compte.png)
+![Barra superiore di mBlock con l’icona del profilo all’estrema destra](/images/blog/tutoriels-mblock/compte-mblock-icone-profil-it.webp)
+
+*L’icona del profilo si trova all’estremità destra della barra.*
 
 ## 4. E-mail
 
-Scrivi una casella che leggi davvero, poi il pulsante per continuare (Suivant nella schermata francese).
+Clicca **Registrati** per creare un account. Usa una casella che leggi davvero.
 
-![mBlock 5, interfaccia in francese: e-mail](/images/blog/sinscrire-mblock-compte/03-formulaire-email.png)
+![Finestra di accesso Makeblock con i campi e-mail e password e il link Registrati](/images/blog/tutoriels-mblock/compte-mblock-fenetre-connexion-it.webp)
+
+*Il link Registrati, in fondo alla finestra, avvia la creazione dell’account.*
 
 ## 5. Età
 
@@ -69,8 +75,6 @@ Makeblock chiede se hai 16 anni o più. Da lì dipendono gli avvisi per minori e
 Se la risposta è no, possono comparire altri avvisi.
 
 ![mBlock 5, interfaccia in francese: avviso sotto i 16 anni](/images/blog/sinscrire-mblock-compte/05-moins-de-16-ans.png)
-
-![mBlock 5, interfaccia in francese: nota per un genitore](/images/blog/sinscrire-mblock-compte/06-mention-parents.png)
 
 Un genitore o un insegnante può creare l’account se la scuola o la famiglia lo preferisce. Vale il testo sullo schermo e la regola del paese.
 

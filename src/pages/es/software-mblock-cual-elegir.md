@@ -13,9 +13,9 @@ minutesRead: 9
 
 Algunos enlaces son de afiliados. Consulta el precio del día en la ficha del producto.
 
-![Interfaz de mBlock online](/images/blog/guides-2026/mblock-online-wikimedia.png)
+![Interfaz de mBlock online: escenario con el panda, pestaña de dispositivos con el mBot seleccionado y categorías de bloques](/images/blog/tutoriels-mblock/mblock-en-ligne-vue-generale-es.webp)
 
-*Captura real ([ide.mblock.cc](https://ide.mblock.cc/)) — Matteo Ruffoni, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MblockOnline.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+*mBlock online con un proyecto nuevo y el mBot añadido.*
 
 **Acceso rápido:** [ide.mblock.cc](https://ide.mblock.cc/) · [descarga](https://www.mblock.cc/en-us/download/) · [Windows](/es/instalar-mblock-5-windows/)
 

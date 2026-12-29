@@ -11,7 +11,7 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, pot
 <h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
 <p>mBlock 5 è un ambiente simile a Scratch (programmazione con blocchi colorati) più i blocchi per i robot Makeblock. Dopo l’[installazione](/it/installare-mblock-5-windows/), aggiungi il tuo dispositivo (per esempio un mBot), collegalo via USB o Bluetooth (collegamento senza fili), poi scegli la modalità Live (prova immediata finché il cavo o il Bluetooth è attivo) oppure Carica (il programma viene salvato nel robot). Problemi frequenti: modalità sbagliata o porta COM sbagliata (il nome che Windows dà al cavo USB seriale); vedi la [risoluzione dei problemi Bluetooth](/it/mblock-bluetooth-problemi/).</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="primi passi mblock 5" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="Finestra di mBlock 5 con scena, categorie di blocchi e area script" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 > <strong>Risposta diretta (ottobre 2026)</strong> — <strong>mBlock 5</strong> è un ambiente simile a <strong>Scratch</strong> (programmazione con blocchi colorati) più i blocchi per i robot Makeblock. Dopo l’[installazione](/it/installare-mblock-5-windows/), aggiungi il tuo dispositivo (per esempio un <strong>mBot</strong>), collegalo via <strong>USB</strong> o <strong>Bluetooth</strong> (collegamento senza fili), poi scegli la <strong>modalità Live</strong> (prova immediata finché il cavo o il Bluetooth è attivo) oppure <strong>Carica</strong> (il programma viene salvato nel robot). Problemi frequenti: modalità sbagliata o <strong>porta COM</strong> sbagliata (il nome che Windows dà al cavo USB seriale); vedi la [risoluzione dei problemi Bluetooth](/it/mblock-bluetooth-problemi/).
@@ -91,7 +91,7 @@ I <strong>colori</strong> aiutano a ritrovare in fretta una famiglia di comandi.
 
 ## 7. L’area script
 
-![Area script con blocchi incastrati](/images/blog/premier-pas-mblock/mblock-zone-script.png)
+![Area script vuota di mBlock 5](/images/blog/premier-pas-mblock/mblock-zone-script.png)
 
 È qui che <strong>costruisci</strong> il programma:
 

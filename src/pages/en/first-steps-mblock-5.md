@@ -89,7 +89,7 @@ The **colours** help you quickly find a family of commands. They are not just de
 
 ## 7. The script area
 
-![Script area with snapped blocks](/images/blog/premier-pas-mblock/mblock-zone-script.png)
+![Empty script area in mBlock 5](/images/blog/premier-pas-mblock/mblock-zone-script.png)
 
 This is where you **build** the program:
 

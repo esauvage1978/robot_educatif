@@ -19,7 +19,7 @@ faqSchema:
 <h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
 <p>In mBlock 5 (Makeblock’s block software, close to Scratch), stack a start event, a loop, RGB LED blocks and wait to alternate colours on the classic mBot; upload in Upload mode if the robot must blink without the USB cable.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="mbot activity blink leds" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="Makeblock classic mBot educational robot, front view, with two RGB LEDs on the mCore board." width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 Some links on this page are affiliate links (Amazon.com for this English edition). If you buy through them, we may earn a commission at no extra cost to you.
@@ -68,8 +68,8 @@ The [Makeblock mBot educational robot](/en/mbot-my-first-educational-robot/) has
 - [mBot overview](/en/mbot-my-first-educational-robot/) · [Install mBlock 5](/en/install-mblock-5-windows/) · [First steps](/en/first-steps-mblock-5/) · [mBot blocks](/en/install-mbot-blocks/) · [mBlock vs Scratch](/en/mblock-vs-scratch/)
 
 <figure class="article-figure">
-  <img src="/images/blog/installer-blocs-mbot/etape-04-palette-blocs-mbot.webp" alt="mBlock 5 screenshot: orange mBot block palette with LED category visible." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>LED blocks live in the orange “mBot” palette once the mBot device is selected. mBlock 5 screenshot — Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-palette-blocs-en.webp" alt="mBlock palette for the mBot with the three blocks that light the RGB LEDs" width="578" height="190" loading="lazy" decoding="async" />
+  <figcaption>The mBot LED blocks. The third one sets red, green and blue separately.</figcaption>
 </figure>
 
 Each **R**, **G**, **B** value runs from **0 to 255**; **0, 0, 0** means **off**. Do not confuse these **side RGB LEDs** with the **centre LED matrix** (scrolling text): see [scroll text on the matrix](/en/mbot-activity-scroll-text/) if you need text display.
@@ -87,8 +87,8 @@ That gives more than **16 million** colours — exactly **16,777,216**.
 **Goal:** light the LEDs **alternately left and right in red**, **10 times**. Each LED stays on for **1 second**. Once on, a LED does **not** turn off alone: set **0, 0, 0**.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite1-clignotement.webp" alt="Pedagogical diagram of mBlock blocks for alternate red LED blinking on mBot" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Block stack for activity 1 (rebuild in mBlock 5). Diagram — Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-clignotement-alterne-en.webp" alt="mBlock program that lights the left LED red, then the right one, for one second each, ten times" width="517" height="380" loading="lazy" decoding="async" />
+  <figcaption>The activity 1 program in mBlock.</figcaption>
 </figure>
 
 **Pseudo-code:**
@@ -106,18 +106,13 @@ repeat 10
 
 Save as `blink_leds_1.mblock` (**File → Save as…**).
 
-<figure class="article-figure">
-  <img src="/capture/premier_programme/12-televersement.png" alt="mBlock 5 screenshot: upload progress or confirmation after sending the program to the mBot." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>After a successful upload, unplug USB: the robot should blink on its own. mBlock 5 screenshot — Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
-</figure>
-
 ## 3. Activity 2: red, green, blue
 
 **Goal:** show red, then green, then blue on **both** LEDs for **10 cycles**.
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite2-rgb.webp" alt="Pedagogical diagram of mBlock blocks for red-green-blue LED cycle" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Block stack for activity 2. Diagram — Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-cycle-rouge-vert-bleu-en.webp" alt="mBlock program that lights all LEDs red, green and then blue, one second per colour, ten times" width="503" height="380" loading="lazy" decoding="async" />
+  <figcaption>The activity 2 program in mBlock.</figcaption>
 </figure>
 
 **Pseudo-code:**
@@ -142,8 +137,8 @@ Save as `blink_leds_rgb.mblock`. Next steps: [measure distances](/en/mbot-activi
 - Increment: **change intensity by 1**
 
 <figure class="article-figure">
-  <img src="/images/lot3/leds-activite3-progressif.webp" alt="Pedagogical diagram of progressive LED fade with an intensity variable" width="800" height="450" loading="lazy" decoding="async" />
-  <figcaption>Activity 3: a variable ramps colour intensity. Diagram — Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
+  <img src="/images/blog/tutoriels-mblock/leds-fondu-progressif-en.webp" alt="mBlock fade program: the intensité variable rises from 0 to 255 for red, green and then blue" width="535" height="739" loading="lazy" decoding="async" />
+  <figcaption>The full activity 3 program. The variable, named intensité here, restarts at 0 before each colour.</figcaption>
 </figure>
 
 **Pseudo-code (red fade — repeat for green and blue):**

@@ -15,7 +15,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
-<p>Oltre venti centimetri piena velocità, tra dieci e venti rallenta, sotto dieci stop e beep. Un ciclo infinito legge il sensore ultrasonico in centimetri e imposta entrambi i motori allo stesso valore.</p>
+<p>Da 50 cm piena velocità, tra 15 e 50 cm rallenta, fino a 15 cm stop e beep. Un ciclo infinito legge il sensore ultrasonico in centimetri e imposta entrambi i motori allo stesso valore.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle.webp" alt="Lezione ultrasuoni — rallentare e fermarsi davanti a un ostacolo" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
@@ -75,11 +75,6 @@ Progressione <strong>morbida</strong> — velocità calcolata dalla distanza.
 | <strong>15–50 cm</strong> | Rallentamento progressivo |
 | <strong>≤ 15 cm</strong> | Stop |
 
-<figure class="article-figure">
-  <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock di fronte a un ostacolo piatto; il sensore a ultrasuoni misura la distanza in centimetri." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Test con ostacolo piatto: puntare il sensore perpendicolarmente. Foto: Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
-</figure>
-
 ---
 
 ## 2) Costruire la logica
@@ -89,11 +84,6 @@ Variabili: `distance_cm`, `velocita` (0–100).
 ### 2.1 Aggiornare la distanza
 
 Come in <a href="/it/attivita-mbot-misurare-distanze/">misurare distanze</a>: sensore in loop <strong>per sempre</strong>, breve attesa.
-
-<figure class="article-figure">
-  <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="Screenshot mBlock: loop che legge il sensore ultrasonico del mBot in una variabile distanza." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>mBlock: salvare la distanza in una variabile. Screenshot: Emmanuel Sauvage, Robot Éducatif — ottobre 2026. I nomi dei blocchi dipendono dalla lingua di mBlock.</figcaption>
-</figure>
 
 ### 2.2 Velocità che scende avvicinandosi
 
@@ -135,12 +125,17 @@ all'avvio
       attendi 0,1 s
     altrimenti
       se distance_cm >= 50 → velocita 80
-      altrimenti → formula o gradini
+      altrimenti → velocita = 30 + (distance_cm - 15) * (80 - 30) / 35
 
       avanti (sinistra = velocita, destra = velocita)
       bip corto
       attendi 0,5 s
 ```
+
+<figure class="article-figure">
+  <img src="/images/blog/tutoriels-mblock/ultrason4-ralentir-arreter-it.webp" alt="Programma mBlock: stop fino a 15 cm, velocità 80 da 50 cm e velocità calcolata tra 30 e 80 nel mezzo" width="621" height="719" loading="lazy" decoding="async" />
+  <figcaption>«non (distance_cm > 15)» equivale a «<= 15» e «non (distance_cm < 50)» a «>= 50». Qui velocita si chiama vitesse e la nota bassa sostituisce l’attesa da fermo.</figcaption>
+</figure>
 
 ### 3.1 Suoni
 
