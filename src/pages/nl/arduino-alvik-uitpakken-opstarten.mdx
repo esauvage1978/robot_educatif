@@ -1,10 +1,10 @@
 ---
 layout: ../../layouts/EnPost.astro
 lang: nl
-title: "Arduino Alvik uitpakken (deel 1): doos, hardware-rondleiding en eerste stappen zonder scherm"
+title: "Arduino Alvik uitpakken (deel 1): doos openen, eigenaarsrondleiding en eerste stappen zonder scherm"
 description: "Unboxing van de Arduino Alvik: verzorgde verpakking, Nano ESP32, oplaadbare 18650-batterij, capacitief touchpad getest als bewegingsreeks, ToF-sensor en aansluitingen — vóór diepgaand programmeren."
-updated: "17 december 2026"
-shareTitle: "Arduino Alvik: uitpakken, chassis-rondleiding en opstarten"
+updated: "19 december 2026"
+shareTitle: "Arduino Alvik: uitpakken, chassis-rondleiding en eerste stappen"
 shareDescription: "Doos openen, capacitieve knoppen (pieptonen en LEDs), geïntegreerde batterij en Qwiic/Grove-poorten: ons deel 1 in echte foto's."
 heroImage: "/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp"
 faqSchema:
@@ -47,16 +47,16 @@ export const Fig = ({ n, alt, cap }) => (
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Het antwoord in 30 seconden</h2>
-<p>De Arduino Alvik is een rijklaar leerplatform met Nano ESP32, oplaadbare 18650 en touchpad voor korte sequenties zonder scherm — ideaal voor middelbare scholieren vóór diepere code.</p>
+<p>De Arduino Alvik (ref. AKX00066) is een rijklaar educatief robotplatform rond een Arduino Nano ESP32 (module u-blox NORA-W106). Bij het eerste openen van de doos oogt de afwerking premium; een oplaadbare 18650 zit ingebouwd; en de capacitieve toetsen bovenop maken een eerste test zonder scherm mogelijk (pieptonen, rode LEDs, daarna een opgeslagen bewegingsreeks). Dit artikel is deel 1 (uitpakken, eigenaarsrondleiding, opstarten). Een vervolgartikel behandelt MicroPython, de Arduino IDE, geavanceerde sensoren en projectideeën.</p>
 </div><div class="ans-i"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Alvik" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Wat te controleren vóór aankoop</h2>
-<p class="gt-section-intro">Vóór u de Alvik uit deze test bestelt of inschakelt, voorkomen deze drie checks verrassingen.</p>
+<p class="gt-section-intro">Vóór u uit deze test bestelt of aansluit, voorkomen deze drie checks verrassingen.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Leeftijd en niveau</h3><p class="gt-point__text">Middelbare school; daarna MicroPython of Arduino IDE.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Batterij</h3><p class="gt-point__text">Laad de 18650 onder het luik of blijf op USB-C.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Leeftijd en niveau</h3><p class="gt-point__text">Middelbare school en ouder; daarna MicroPython of Arduino IDE.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Batterij</h3><p class="gt-point__text">Laad de 18650 onder het luik of voed de robot via USB-C.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Uitbreidingen</h3><p class="gt-point__text">Qwiic, Grove, servo’s en LEGO Technic-gaten.</p></div>
 </div>
 </section>
@@ -68,16 +68,14 @@ export const Fig = ({ n, alt, cap }) => (
 <div><h3 class="pname">Alvik</h3></div>
 <div class="cmp-body">
 <a href="/go/az-nl-a9ac42ec93/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Alvik" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Direct rijklaar</li><li>Accu en touchpad ingebouwd</li><li>ToF- en lijnensensoren</li></ul><p><strong>−</strong></p><ul><li>Hoge prijs</li><li>Software-leercurve volgt</li><li>Geen bouwpakket</li></ul><p><strong>Hoofdnadeel:</strong> De prijs blijft ruim boven een zelfbouw Arduino-kit.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Direct rijklaar</li><li>Accu en touchpad ingebouwd</li><li>ToF- en lijnensensoren</li></ul><p><strong>−</strong></p><ul><li>Hoge prijs</li><li>Software-leercurve volgt</li><li>Geen bouwpakket</li></ul><p><strong>Hoofdnadeel:</strong> de prijs blijft ruim boven een zelfbouw Arduino-kit.</p></div>
 </div>
-<div class="cmp-foot"><span class="price"><b>126,88 €</b></span><span class="when">Gecontroleerd op 17 december 2026</span><a class="cta v" href="/go/az-nl-a9ac42ec93/" rel="sponsored nofollow noopener" target="_blank">Bekijk op Amazon</a> </div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-nl-a9ac42ec93/" rel="sponsored nofollow noopener" target="_blank">Bekijk op Amazon</a> </div>
 </article></div></div>
 </section>
 *Ook beschikbaar in het [Frans](/deballage-arduino-alvik-mise-en-route/), [Engels](/en/arduino-alvik-unboxing-setup/), [Duits](/de/arduino-alvik-auspacken-einrichtung/), [Italiaans](/it/unboxing-arduino-alvik-messa-in-servizio/) en [Spaans](/es/unboxing-arduino-alvik-puesta-en-marcha/).*
 
-> **Direct antwoord** — De **Arduino Alvik** (ref. **AKX00066**) is een kant-en-klaar rijdende educatieve robot rond een **Arduino Nano ESP32** (module **u-blox NORA-W106**). Bij het openen oogt de afwerking verzorgd; een **oplaadbare 18650** zit ingebouwd; en de **capacitieve toetsen** bovenop maken een eerste test **zonder scherm** mogelijk (pieptonen, rode LEDs, daarna een opgeslagen bewegingsreeks). Dit artikel is **deel 1** (uitpakken, eigenaarsrondleiding, opstarten). Een **vervolgartikel** behandelt MicroPython, de Arduino IDE, geavanceerde sensoren en projectideeën.
-
-De **Arduino Alvik** is Arduinos officiële programmeerbare robot voor onderwijs en makerspaces. De oranje welkomstkaart verwijst naar [arduino.cc/alvik](https://www.arduino.cc/alvik) voor documentatie en tutorials — bewaar die link.
+De **Arduino Alvik** is Arduinos officiële programmeerbare robot voor scholen en makerspaces. De oranje welkomstkaart verwijst naar [arduino.cc/alvik](https://www.arduino.cc/alvik) voor documentatie en tutorials.
 
 <ProductBox
   lang="nl"
@@ -86,103 +84,90 @@ De **Arduino Alvik** is Arduinos officiële programmeerbare robot voor onderwijs
   image="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp"
   ages="Middelbare school en ouder"
   languages={['MicroPython', 'Arduino C']}
-  priceRange="126,88 €"
   officialUrl="https://store.arduino.cc/products/alvik"
-  description="Educatieve robot met Nano ESP32, ToF-afstandssensor, lijnvolger, 18650-batterij en LEGO Technic-compatibiliteit."
+  description="Educatieve robot met Nano ESP32, ToF-afstandssensor, lijnvolger, 18650-accu en LEGO Technic-compatibiliteit."
   pros={[
-    'Direct rijklaar: geen basis mechanische bouw',
-    'Geïntegreerde oplaadbare batterij en touchpad om zonder PC te starten',
-    'Veel sensoren plus Qwiic, Grove, servo en LEGO Technic',
+    'Rijklaar: geen basis mechanische bouw',
+    'Geïntegreerde oplaadbare accu en touchpad om zonder pc te starten',
+    'Rijke sensoren plus Qwiic, Grove, servo en LEGO Technic',
   ]}
 />
 
-## Doos openen: premium gevoel bij de eerste blik
+## Doos openen: premium gevoel vanaf de eerste blik
 
 <Grid min="320px">
-<Fig n="arduino-alvik-boite-ouverture" alt="Geopende Arduino-Alvik-doos met oranje START WITH THE LINK-kaart en adres arduino.cc/alvik" cap="Oranje welkomstkaart en link arduino.cc/alvik." />
-<Fig n="arduino-alvik-calage-nano-esp32" alt="Binnenverpakking van de Arduino Alvik met Nano ESP32 in de kijker" cap="De verpakking toont de Nano ESP32 duidelijk." />
+<Fig n="arduino-alvik-boite-ouverture" alt="Geopende Arduino Alvik-doos met oranje START WITH THE LINK-kaart en URL arduino.cc/alvik" cap="Oranje welkomstkaart en link arduino.cc/alvik." />
+<Fig n="arduino-alvik-calage-nano-esp32" alt="Binnenkarton van de Arduino Alvik met zichtbare Nano ESP32-printplaat" cap="Verpakking toont de Nano ESP32 duidelijk." />
 </Grid>
-
-De verpakking is verzorgd — geen indruk van goedkoop speelgoed. De binneninleg houdt het chassis vast en presenteert de **Nano ESP32** centraal op het bovenplateau. Passend bij het educatieve profiel: u ziet meteen dat het brein een moderne Arduino-plaat is (Wi-Fi, Bluetooth LE, MicroPython).
 
 <Grid single>
-<Fig n="arduino-alvik-vue-ensemble" alt="Driekwartzicht van de uitgepakte Arduino Alvik op een lichte ondergrond" cap="Overzicht na het uitpakken." />
+<Fig n="arduino-alvik-vue-ensemble" alt="Driekwartaanzicht van de uitgepakte Arduino Alvik op een lichte ondergrond" cap="Volledige robot na het uitpakken." />
 </Grid>
 
-## Voeding: 18650-batterij en USB-C
-
-Onder het chassis geeft een **geschroefde klep** met **zwarte lip** toegang tot de meegeleverde oplaadbare **18650**. Goede gewoonte bij de eerste sessie: **batterij opladen** of de robot tijdens tests **aan USB-C** laten, vooral als een rode LED lage lading aangeeft.
+## Voeding: 18650-accu en USB-C
 
 <Grid min="320px">
-<Fig n="arduino-alvik-dessous-batterie" alt="Onderkant Arduino Alvik: geschroefde batterijklep met zwarte lip en metalen zwenkwiel" cap="Batterijklep en metalen zwenkwiel." />
+<Fig n="arduino-alvik-dessous-batterie" alt="Onderzijde Arduino Alvik: geschroefd batterijluik met zwarte lip en metalen zwenkwiel" cap="Batterijluik en metalen zwenkwiel." />
 <Fig n="arduino-alvik-eclairage-capteur-sol" alt="Ingeschakelde Arduino Alvik: wit-blauwe LED-verlichting van kleur- en lijnsensor onder het chassis" cap="Verlichting van de bodemsensor." />
 </Grid>
 
-Achter op het chassis schakelt een **OFF/ON**-schakelaar de voeding netjes uit voor opbergen of vervoer.
+Aan de achterkant schakelt een **OFF/ON**-schakelaar de voeding uit voor opslag of transport.
 
-## Eigenaarsrondleiding: plaat, sensoren en uitbreidingen
+## Eigenaarsrondleiding: printplaat, sensoren en uitbreidingen
 
 ### Boven: Nano ESP32 en touchpad
 
-De **Arduino Nano ESP32** (**u-blox NORA-W106**) zit bovenop met **USB-C** voor voeding en programmeren. Het **capacitieve pad** omvat:
+De **Arduino Nano ESP32** (**u-blox NORA-W106**) zit boven met **USB-C** voor voeding en programmeren. Het **capacitieve paneel** heeft een **richtingskruis**, een **ronde middentoets**, plus **bevestigen** en **annuleren**.
 
-- een **richtingskruis** (omhoog, omlaag, links, rechts);
-- een **ronde middentoets**;
-- een **vinkje** en een **kruis** om te annuleren.
-
-### Voorzijde: ToF-afstandssensor
+### Voorkant: ToF-afstandssensor
 
 <Grid single>
-<Fig n="arduino-alvik-face-avant-capteur-tof" alt="Voorkant van de Arduino Alvik en Time-of-Flight-afstandssensor" cap="Time-of-Flight-sensor vooraan." />
+<Fig n="arduino-alvik-face-avant-capteur-tof" alt="Voorkant Arduino Alvik en Time-of-Flight-afstandssensor" cap="Time-of-Flight-sensor vooraan." />
 </Grid>
 
-De **Time-of-Flight (ToF)**-sensor meet afstanden voor obstakelvermijding of geleidelijke benadering — een echte mobiele-robotsensor, geen simpele bumper.
-
-### Achterzijde: Qwiic, Grove, servo's
+### Achterkant: Qwiic, Grove, servo’s
 
 <Grid single>
-<Fig n="arduino-alvik-connectique-arriere" alt="Achteraansluitingen Arduino Alvik: twee Qwiic-poorten, twee I2C Grove, Servo A- en B-uitgangen, OFF/ON-schakelaar" cap="Twee Qwiic, twee Grove I2C, Servo A/B en schakelaar." />
+<Fig n="arduino-alvik-connectique-arriere" alt="Achteraansluitingen Arduino Alvik: twee Qwiic-poorten, twee I2C Grove-poorten, Servo A- en B-uitgangen, OFF/ON-schakelaar" cap="Twee Qwiic, twee Grove I2C, Servo A/B en schakelaar." />
 </Grid>
-
-Achterop: **2 Qwiic-poorten**, **2 I2C Grove-poorten**, **2 Servo Motor-uitgangen (A/B)** en de **OFF/ON**-schakelaar. Stevige basis voor extra sensoren, armen of mechanica zonder ingewikkeld solderen op de hoofdplaat.
 
 ### Zijkanten en onderkant: wielen, LEGO Technic, RESET/BOOT
 
 <Grid min="320px">
-<Fig n="arduino-alvik-roue-fixations-lego-m3" alt="Zijkant Arduino Alvik: tandwiel, messing M3-draadeinden en LEGO Technic-compatibele gaten" cap="Tandwiel, M3-inzetstukken en LEGO Technic-gaten." />
+<Fig n="arduino-alvik-roue-fixations-lego-m3" alt="Zijkant Arduino Alvik: getand wiel, messing M3-draadinserts en LEGO Technic-gaten" cap="Getand wiel, M3-inserts en LEGO Technic-gaten." />
 </Grid>
 
-Zwarte **aandrijfwielen met tandwielen** en een **metalen zwenkwiel** passen bij binnengebruik. **Messing M3-inzetstukken** en **LEGO Technic-gaten** nodigen uit het chassis aan te passen. Onder het chassis bereikt u bij het flashen **RESET** en **BOOT** van de Nano ESP32.
+Zwarte **aandrijfwielen met tandwiel** en een **metalen zwenkwiel** voor binnenvloeren. **Messing M3-inserts** en **LEGO Technic-gaten** voor eigen opbouw. Een opening onder het chassis bereikt **RESET** en **BOOT** van de Nano ESP32 bij het flashen.
 
-## Eerste stappen zonder scherm: touch-test
+## Eerste stappen zonder scherm: sequentietest op het touchpad
 
-Zonder de IDE te openen nam ik een reeks op met de pijlen en startte die met de middentoets. Waargenomen gedrag:
+Zonder een IDE te openen nam ik een reeks op met de pijlen en startte die via de middentoets:
 
 1. **Elke pijltoets**: een **piep** en knipperen van de bijbehorende **rode LED**.
-2. **Ingevoerde reeks**: Omhoog, Omhoog, Rechts, Links, Omlaag.
-3. **Middentoets**: de rode status-LED gaat uit; de robot voert vloeiend uit — **twee keer vooruit**, **op de plaats draaien naar rechts**, **op de plaats draaien naar links**, **achteruit** — stopt daarna en **zet de rode LED weer aan** voor de volgende opname.
+2. **Opgenomen reeks**: Omhoog, Omhoog, Rechts, Links, Omlaag.
+3. **Middentoets**: de rode status-LED gaat uit; de robot voert vloeiend uit — **twee keer vooruit**, **op de plaats naar rechts draaien**, **op de plaats naar links draaien**, **achteruit** — stopt en **zet de rode LED weer aan** voor de volgende opname.
 
 Sterke demo in klas of gezin van **sequentieel programmeren** vóór er code wordt geschreven.
 
-## Voor wie — en vergeleken met een bouwpakket?
+## Voor wie is de Alvik?
 
-De Alvik past bij **leerlingen in het voortgezet onderwijs en volwassen beginners** die een **al gemonteerde** robot met echte sensoren en de officiële **Arduino**-stack (MicroPython, Arduino IDE) willen. Voor een zelfbouw-alternatief, zie onze [Engelse gids Arduino-robotkit voor kinderen](/en/arduino-robot-kit-for-kids/) en de [OSOYOO Sport Car-unboxing](/en/osoyoo-sport-car-v1-unboxing/) in het Engels.
+De Alvik past bij **tieners en volwassen beginners** die een **al gemonteerde** robot met echte sensoren en de officiële **Arduino**-stack (MicroPython, Arduino IDE) willen. Voor een zelfbouw-alternatief, zie onze [Engelse gids Arduino-robotkit voor kinderen](/en/arduino-robot-kit-for-kids/) en de [OSOYOO Sport Car-unboxing](/en/osoyoo-sport-car-v1-unboxing/).
 
-## Deel 2: het vervolg op ROBOT éducatif
+## Deel 2 op ROBOT éducatif
 
-In een **volgend artikel** gaan we verder met **MicroPython**, de **Arduino IDE**, uitlezen van sensoren (ToF, lijn, kleur), eerste programma's en projectideeën (doolhof, obstakelvermijding, Wi-Fi-IoT). Deel 1 levert een **rijdende, testbare** robot; deel 2 pakt **code en geavanceerde sensoren** aan.
+In een **volgend artikel** komen **MicroPython**, de **Arduino IDE**, uitlezen van sensoren (ToF, lijn, kleur), eerste programma’s en projectideeën (doolhof, obstakelvermijding, Wi-Fi-IoT). Deel 1 levert een **rijdende, testbare** robot; deel 2 pakt **code en geavanceerde sensoren** aan.
 
 ## Verder lezen
 
-- [Arduino-robotkit voor kinderen](/en/arduino-robot-kit-for-kids/) (Engels) — vergelijking en koopcriteria.
-- [Arduino C: sketch-structuur en Serial](/en/arduino-c-sketch-structure-serial/) (Engels) — basis vóór u de Alvik aan de IDE koppelt.
-- [OSOYOO Sport Car V1.0-unboxing](/en/osoyoo-sport-car-v1-unboxing/) (Engels) — andere Arduino-instap met montage.
-- [Beste programmeerbare robot voor kinderen](/nl/beste-programmeerbare-robot-voor-kinderen/) — kiezen op leeftijd.
+- [Arduino-robotkit voor kinderen](/en/arduino-robot-kit-for-kids/) (Engels)
+- [Arduino C: sketch-structuur en Serial](/en/arduino-c-sketch-structure-serial/) (Engels)
+- [OSOYOO Sport Car V1.0-unboxing](/en/osoyoo-sport-car-v1-unboxing/) (Engels)
+- [Beste programmeerbare robot voor kinderen](/nl/beste-programmeerbare-robot-voor-kinderen/)
 
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Onze conclusie</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Deel 1 overtuigt: premium afwerking en sterk tactiel wow-effect; de volledige waarde komt in deel 2 met MicroPython en sensoren.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Rijklaar uit de doos</strong> — touchpad-demo’s werken vóór u de IDE opent. Deel 1 behandelt uitpakken en eerste beweging; volg onze komende MicroPython-/Arduino-serie voor meer diepgang en vergelijk [Arduino-robotkits](/en/arduino-robot-kit-for-kids/) als u een lager budget zoekt.</p></div></article></div>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Veelgestelde vragen</h2>
