@@ -1,0 +1,66 @@
+#!/usr/bin/env node
+/**
+ * Empêche la publication silencieuse de fiches /error/ en anglais sur de, es, it, nl :
+ * - champs titre / symptômes / correctif obligatoires par langue
+ * - gabarit éditorial (causes, prévention) non vide et sans repli sur l’anglais générique
+ */
+import {
+	buildCatalogErrors,
+	buildErrorPageModel,
+	BRANDS,
+	PRODUCTS,
+} from '../src/data/unifiedErrorCatalog.mjs';
+import { ERROR_EDITORIAL_LANGS } from '../src/data/errorPageEditorialLocales.mjs';
+
+const REQUIRED_FIELDS = ['title', 'symptoms', 'fix'];
+const LOCALES = ERROR_EDITORIAL_LANGS;
+const EN_TEMPLATE_MARKERS = /\b(Before factory resets|Quarterly housekeeping|Bookmark this article|For wireless gear)\b/;
+
+const brandBySlug = Object.fromEntries(BRANDS.map((b) => [b.slug, b]));
+const productBySlug = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
+
+const failures = [];
+
+for (const entry of buildCatalogErrors()) {
+	for (const lang of LOCALES) {
+		for (const field of REQUIRED_FIELDS) {
+			const v = entry[field];
+			if (typeof v !== 'object' || !String(v[lang] || '').trim()) {
+				failures.push(`${entry.slug} [${lang}] champ manquant: ${field}`);
+			}
+		}
+		const brand = brandBySlug[entry.brand_slug];
+		const primary = entry.product_slug ? productBySlug[entry.product_slug] : null;
+		const productLabel = primary?.name ?? entry.product_slug ?? brand?.name ?? '';
+		const model = buildErrorPageModel(entry, lang, {
+			productLabel,
+			brandName: brand?.name ?? entry.brand_slug,
+			heroImage: '/images/blog-thumbnails/erreurs-debutant-domotique-faq.webp',
+		});
+		const causes = model.sections.find((s) => s.id === 'causes')?.paragraphs ?? [];
+		if (!causes.length || causes.some((p) => !String(p).trim())) {
+			failures.push(`${entry.slug} [${lang}] causes vides`);
+		}
+		const prevention = model.sections.find((s) => s.id === 'prevention')?.paragraphs ?? [];
+		if (!prevention.length) {
+			failures.push(`${entry.slug} [${lang}] prévention vide`);
+		}
+		const editorial = [...causes, ...prevention, model.conclusion, ...model.faq.map((f) => f.answer)].join(
+			' ',
+		);
+		if (EN_TEMPLATE_MARKERS.test(editorial)) {
+			failures.push(`${entry.slug} [${lang}] résidu gabarit anglais`);
+		}
+	}
+}
+
+if (failures.length) {
+	console.error(`[verify-error-page-i18n] ${failures.length} problème(s) :`);
+	for (const f of failures.slice(0, 40)) console.error('  -', f);
+	if (failures.length > 40) console.error(`  … et ${failures.length - 40} autres`);
+	process.exit(1);
+}
+
+console.log(
+	`[verify-error-page-i18n] OK — ${buildCatalogErrors().length} fiches, langues ${LOCALES.join(', ')}.`,
+);

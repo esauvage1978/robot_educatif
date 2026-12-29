@@ -101,7 +101,7 @@ const savText = pickLocalized(entry.savNote, pageLang);
 const category = categoryBySlug[entry.category_slug];
 const categoryLabel =
 	category &&
-	(category[`name_${pageLang === 'nl' ? 'en' : pageLang}`] ||
+	(category[`name_${pageLang}`] ||
 		category.name_fr ||
 		category.name_en);
 
@@ -114,7 +114,19 @@ const howToSteps = (stepsSection?.steps ?? []).map((text, i) => ({
 }));
 
 const dateLocale =
-	pageLang === 'fr' ? 'fr-FR' : pageLang === 'de' ? 'de-DE' : pageLang === 'uk' ? 'en-GB' : 'en-GB';
+	pageLang === 'fr'
+		? 'fr-FR'
+		: pageLang === 'de'
+			? 'de-DE'
+			: pageLang === 'es'
+				? 'es-ES'
+				: pageLang === 'it'
+					? 'it-IT'
+					: pageLang === 'nl'
+						? 'nl-NL'
+						: pageLang === 'uk'
+							? 'en-GB'
+							: 'en-US';
 
 const jsonLd = {
 	'@context': 'https://schema.org',
