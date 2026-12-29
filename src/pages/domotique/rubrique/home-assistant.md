@@ -14,15 +14,11 @@ faqSchema:
     answer: "Les guides sont mis à jour pour les versions récentes du superviseur ; vérifiez la date en tête d'article."
   - question: "Peut-on tout faire sans cloud ?"
     answer: "Oui pour les intégrations locales documentées. Certaines marques cloud restent optionnelles."
+  - question: "Faut-il Nabu Casa ?"
+    answer: "Non pour l'usage local. Utile seulement pour l'accès distant facile sans configurer VPN."
+  - question: "Les projets ESP32 sont-ils dans cette rubrique ?"
+    answer: "Les capteurs sur ESP32 sont dans la rubrique ESP32 ; ici nous restons sur GPIO/I2C branchés au Pi."
 ---
-
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
-<p>Cette rubrique regroupe <strong>tout pour installer et faire vivre Home Assistant</strong> : matériel (Green ou Pi 5), radio Zigbee, secours électrique et projets capteurs sur Raspberry Pi avec code prêt à copier. Choisissez une ligne du tableau selon votre objectif du jour — pas besoin de tout lire d'un coup.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Installation Home Assistant sur Raspberry Pi 5" width="960" height="540" /></figure>
-</section>
 
 Tout ce qu'il faut pour installer Home Assistant, le relier à vos appareils et le faire travailler avec un Raspberry Pi. Les tutoriels contiennent le code complet et les schémas de câblage lorsque le projet est matériel.
 
@@ -104,21 +100,3 @@ Pour aller plus loin : rubriques [Projets ESP32](/domotique/rubrique/esp32/) et 
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
 <p><strong>Installez d'abord, choisissez Zigbee ensuite, ajoutez un seul projet capteur à la fois.</strong> Cette rubrique reste la colonne vertébrale de nos tutoriels domotique : tout y ramène vers HA local, sans abonnement obligatoire.</p>
 </section>
-
-## Questions fréquentes
-
-### Green ou Raspberry Pi 5 pour débuter ?
-
-Green si vous voulez un boîtier silencieux sans monter la carte. Pi 5 si vous avez déjà l'habitude de Raspberry et des projets GPIO.
-
-### Zigbee2MQTT ou ZHA ?
-
-ZHA intégré est plus simple au départ ; Zigbee2MQTT suit parfois les appareils exotiques plus vite. Le comparatif détaille les compromis.
-
-### Faut-il Nabu Casa ?
-
-Non pour l'usage local. Utile seulement pour l'accès distant facile sans configurer VPN.
-
-### Les projets sont-ils compatibles ESPHome ?
-
-Les capteurs sur ESP32 sont dans la rubrique ESP32 ; ici nous restons sur GPIO/I2C branchés au Pi.
