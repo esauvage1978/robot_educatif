@@ -11,14 +11,6 @@ Clé Zigbee, prise connectée, capteur ou caméra : voici nos **comparatifs domo
 
 Avant une commande groupée, croisez vos modèles avec la [matrice de compatibilité Home Assistant / Homey / Zigbee / Matter](/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/).
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="cat-answer">La réponse en 30 secondes</h2>
-<p><strong>Commencez par la clé Zigbee USB</strong> (<a href="/domotique/meilleur-dongle-zigbee-home-assistant/">SONOFF ZBDongle-E</a> pour la plupart des foyers), puis des <strong>prises Zigbee sur secteur</strong> comme répéteurs, puis les capteurs à pile. Hésitation Matter / Zigbee ? Lisez <a href="/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/">Matter, Thread, Zigbee ou Wi-Fi en 2027</a> et filtrez dans la <a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">matrice</a>.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Clé SONOFF ZBDongle-E" width="1200" height="800" loading="eager" decoding="async" /></figure>
-</section>
-
 <nav class="page-toc" aria-label="Sommaire">
 <p><strong>Sommaire</strong></p>
 <ol>

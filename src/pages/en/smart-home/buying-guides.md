@@ -13,14 +13,6 @@ frSlug: "rub:guides-achat"
 
 Cross-check hubs and device models in the [Home Assistant / Homey / Zigbee / Matter compatibility matrix](/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/) before you bulk-buy sensors.
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="cat-answer">The answer in 30 seconds</h2>
-<p><strong>Start with the Zigbee USB coordinator</strong> (<a href="/en/smart-home/best-zigbee-dongle-home-assistant/">SONOFF ZBDongle-E</a> for most homes), then <strong>mains Zigbee plugs</strong> as mesh repeaters, then battery sensors. Hesitating on Matter vs Zigbee? Read <a href="/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/">Matter, Thread, Zigbee or Wi-Fi in 2027</a> and filter purchases in the <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">matrix</a>.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E Zigbee coordinator" width="1200" height="800" loading="eager" decoding="async" /></figure>
-</section>
-
 <nav class="page-toc" aria-label="On this page">
 <p><strong>On this page</strong></p>
 <ol>

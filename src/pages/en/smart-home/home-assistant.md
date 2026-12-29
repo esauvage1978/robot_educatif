@@ -18,14 +18,6 @@ faqSchema:
     answer: "Pi GPIO/I2C builds are here; ESP32 walkthroughs live in the ESP32 section."
 ---
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
-<p>This section lists <strong>everything to run Home Assistant</strong>: hardware (Green or Pi 5), Zigbee integration choice, backup power and Raspberry Pi sensor builds with copy-paste code. Pick one table row per weekend instead of reading every guide at once.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Home Assistant on Raspberry Pi 5 setup" width="960" height="540" /></figure>
-</section>
-
 Install paths, Zigbee choices and Pi sensor builds are grouped below — open **one row per weekend** (Green vs Pi 5, then dongle, then your first sensor).
 
 ## The essentials in a picture

@@ -16,14 +16,6 @@ faqSchema:
     answer: "Oui pour les intégrations locales documentées. Certaines marques cloud restent optionnelles."
 ---
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
-<p>Cette rubrique regroupe <strong>tout pour installer et faire vivre Home Assistant</strong> : matériel (Green ou Pi 5), radio Zigbee, secours électrique et projets capteurs sur Raspberry Pi avec code prêt à copier. Choisissez une ligne du tableau selon votre objectif du jour — pas besoin de tout lire d'un coup.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Installation Home Assistant sur Raspberry Pi 5" width="960" height="540" /></figure>
-</section>
-
 Tout ce qu'il faut pour installer Home Assistant, le relier à vos appareils et le faire travailler avec un Raspberry Pi. Les tutoriels contiennent le code complet et les schémas de câblage lorsque le projet est matériel.
 
 ## L'essentiel en un tableau

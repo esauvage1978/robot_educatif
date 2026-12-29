@@ -19,13 +19,6 @@ faqSchema:
 
 <p><em>Last updated 19 December 2026.</em></p>
 
-<section id="cat-answer">
-<div class="rx"><div class="ans rx-ans"><div class="ans-t">
-<h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Start with <strong>Home Assistant Green</strong> (<a href="/go/az-us-7004ee669b/" rel="sponsored nofollow">Amazon.com</a>) or a <strong>Pi 5</strong>, a <strong>Zigbee dongle</strong> (<a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow">SONOFF ZBDongle-E</a>), then battery sensors — automations stay local. This hub lists protocol, hub and renter guides in order.</p>
-</div><div class="ans-i"><img src="/images/models/home-assistant-green.webp" alt="Home Assistant Green hub" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
-</section>
-
 <div class="article-toc" role="navigation" aria-label="Table of contents">
 <p><strong>On this page</strong></p>
 <ol>

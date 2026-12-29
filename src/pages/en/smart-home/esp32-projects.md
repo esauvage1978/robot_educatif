@@ -17,13 +17,6 @@ faqSchema:
     answer: "A temperature sensor or door contact is enough to learn ESPHome, YAML and adoption before a garage-door build."
 ---
 
-<section id="cat-answer">
-<div class="rx"><div class="ans rx-ans"><div class="ans-t">
-<h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Pick a <strong>DevKit ESP32</strong>, flash one <strong>ESPHome</strong> sensor, adopt it in <strong>Home Assistant</strong>, then browse the <strong>eleven step-by-step builds</strong> below.</p>
-</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 DevKit for smart home projects" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
-</section>
-
 <section class="gt-points">
 <h2 id="points">Key points</h2>
 <ul>
