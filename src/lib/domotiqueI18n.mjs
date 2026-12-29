@@ -101,6 +101,7 @@ export const DOMOTIQUE_SLUGS = {
 		de: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
 		it: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
 		es: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
+		nl: 'raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt',
 	},
 	'home-assistant-raspberry-pi-5-installation': {
 		en: 'install-home-assistant-raspberry-pi-5',
@@ -247,6 +248,7 @@ export const DOMOTIQUE_BASE = {
 	de: '/de/smart-home/',
 	it: '/it/domotica/',
 	es: '/es/domotica/',
+	nl: '/nl/smart-home/',
 };
 
 export function domotiquePath(lang, frSlug) {

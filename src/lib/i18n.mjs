@@ -520,12 +520,12 @@ const EN_RATTACHEES = [
 	{
 		fr: '/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/',
 		en: '/en/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
-		uk: '/en/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
-		ca: '/en/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
+		uk: '/uk/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
+		ca: '/ca/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
 		de: '/de/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
 		it: '/it/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
 		es: '/es/domotica/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
-		nl: '/en/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
+		nl: '/nl/smart-home/raspberry-pi-5-nvme-smart-home-server-home-assistant-zigbee2mqtt/',
 	},
 	{
 		fr: '/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/',

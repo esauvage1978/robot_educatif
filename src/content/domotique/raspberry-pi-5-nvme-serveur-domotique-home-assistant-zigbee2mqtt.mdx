@@ -57,8 +57,6 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <p style="font-size:0.92rem;opacity:0.88;margin-top:0.75rem;">HAT M.2 NVMe officiel : <a href="/go/az-fr-4a24e445d0/" rel="sponsored nofollow noopener">fiche Amazon via /go/</a>. Alimentation officielle 27 W : <a href="/go/az-fr-04f520170b/" rel="sponsored nofollow noopener">lien /go/</a>. L’article a été validé avec un SSD Lexar NM610 PRO 500 Go et un HAT Suptronics X1001 (non listés dans notre catalogue produits).</p>
 </section>
 
-*Premier article de la série consacrée aux usages possibles d'un Raspberry Pi 5 équipé d'un SSD NVMe. Toutes les sources (scripts, fichiers Docker Compose, configurations) sont disponibles en téléchargement en fin d'article.*
-
 ## 1. Introduction : pourquoi un Raspberry Pi 5 + SSD NVMe pour la domotique ?
 
 Un serveur domotique tourne 24 h/24 et écrit en permanence : Home Assistant enregistre l'historique de tous vos capteurs dans une base SQLite (le composant **Recorder**), Zigbee2MQTT journalise les échanges radio, Mosquitto persiste les messages retenus. Sur une **carte microSD**, ces petites écritures répétées finissent souvent par user la mémoire flash, et une coupure de courant au mauvais moment peut corrompre le système de fichiers. C'est l'une des pannes les plus fréquentes des installations domotiques sur Raspberry Pi.
