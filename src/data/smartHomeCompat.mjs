@@ -239,25 +239,52 @@ export const COMPAT_FAQ = {
 	],
 };
 
+/** Liens partenaires ZBDongle-E (ASIN B0B6P22YJC) — pas de repli vers un autre marché. */
 export const COMPAT_AFFILIATE = {
 	fr: { go: '/go/az-fr-06647672a3/', label: 'SONOFF ZBDongle-E sur Amazon.fr' },
 	en: { go: '/go/az-us-bc91ba396f/', label: 'SONOFF ZBDongle-E on Amazon.com' },
+	uk: { go: '/go/az-gb-0c0a7400a2/', label: 'SONOFF ZBDongle-E on Amazon.co.uk' },
+	ca: { go: '/go/az-ca-1f4136447c/', label: 'SONOFF ZBDongle-E on Amazon.ca' },
 	de: { go: '/go/az-de-cb0f773ca9/', label: 'SONOFF ZBDongle-E bei Amazon.de' },
 	it: { go: '/go/az-it-93c0ac1f3b/', label: 'SONOFF ZBDongle-E su Amazon.it' },
 	es: { go: '/go/az-es-a772e10f6e/', label: 'SONOFF ZBDongle-E en Amazon.es' },
-	nl: { go: '/go/az-nl-052b84f2a7/', label: 'SONOFF ZBDongle-E op Amazon.nl' },
+	nl: { go: '/go/az-nl-7843b72a21/', label: 'SONOFF ZBDongle-E op Amazon.nl' },
 };
+
+/** @param {string} lang */
+export function compatMarketAffiliate(lang) {
+	const key =
+		lang === 'uk'
+			? 'uk'
+			: lang === 'ca'
+				? 'ca'
+				: lang === 'fr'
+					? 'fr'
+					: lang === 'de'
+						? 'de'
+						: lang === 'it'
+							? 'it'
+							: lang === 'es'
+								? 'es'
+								: lang === 'nl'
+									? 'nl'
+									: lang === 'en'
+										? 'en'
+										: null;
+	if (!key || !COMPAT_AFFILIATE[key]) return null;
+	return COMPAT_AFFILIATE[key];
+}
 
 export const COMPAT_TOOL_SHELL = {
 	fr: {
 		answerTitle: 'La réponse en 30 secondes',
 		answerHtml:
-			'Cette <strong>matrice interactive</strong> croise <strong>protocole</strong> (Zigbee, Wi-Fi, Matter) et <strong>box</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) pour Shelly, Sonoff, Aqara et Tuya — statut natif, plugin ou non supporté.',
+			'Cette <strong>matrice interactive</strong> indique, pour chaque module Shelly, Sonoff, Aqara ou Tuya, s’il fonctionne en <strong>natif</strong>, via une <strong>extension</strong> ou <strong>pas du tout</strong>, selon le protocole (Zigbee, Wi-Fi, Matter) et la box que vous utilisez déjà (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa ou Apple Home).',
 		answerCta: 'Aller au tableau',
 		answerCtaHash: '#cmx-matrice',
 		conclusionTitle: 'Notre conclusion',
 		conclusionHtml:
-			'Avant d’acheter, filtrez par votre box actuelle et ouvrez la fiche fabricant ; un module Wi-Fi Shelly ne passe pas par Zigbee.',
+			'Avant d’acheter, filtrez la matrice avec votre box actuelle et vérifiez la fiche constructeur : un module Shelly en Wi-Fi ne rejoint pas un réseau Zigbee.',
 		faqTitle: 'FAQ',
 		readAlsoTitle: 'À lire aussi',
 		faqExtra: {
@@ -286,12 +313,12 @@ export const COMPAT_TOOL_SHELL = {
 	en: {
 		answerTitle: 'The answer in 30 seconds',
 		answerHtml:
-			'This <strong>interactive matrix</strong> matches <strong>protocol</strong> (Zigbee, Wi-Fi, Matter) and <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) for Shelly, Sonoff, Aqara and Tuya — native, plugin or unsupported.',
+			'This <strong>interactive matrix</strong> shows, for each Shelly, Sonoff, Aqara or Tuya device, whether it works <strong>natively</strong>, needs a <strong>plugin or dongle</strong>, or is <strong>not supported</strong>, for your protocol (Zigbee, Wi-Fi, Matter) and the hub you already run (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa or Apple Home).',
 		answerCta: 'Open the table',
 		answerCtaHash: '#cmx-matrice',
 		conclusionTitle: 'Our conclusion',
 		conclusionHtml:
-			'Filter by the hub you already run and confirm on the vendor page; a Wi-Fi Shelly module is not a Zigbee device.',
+			'Filter the table by your current hub and read the vendor page before you buy: a Wi-Fi Shelly module does not join a Zigbee mesh.',
 		faqTitle: 'FAQ',
 		readAlsoTitle: 'Read also',
 		faqExtra: {
@@ -320,12 +347,12 @@ export const COMPAT_TOOL_SHELL = {
 	de: {
 		answerTitle: 'Die Antwort in 30 Sekunden',
 		answerHtml:
-			'Diese <strong>interaktive Matrix</strong> verknüpft <strong>Protokoll</strong> (Zigbee, Wi-Fi, Matter) und <strong>Zentrale</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) für Shelly, Sonoff, Aqara und Tuya.',
+			'Diese <strong>interaktive Matrix</strong> zeigt für Shelly, Sonoff, Aqara und Tuya, ob ein Gerät <strong>nativ</strong>, per <strong>Plugin oder Stick</strong> oder <strong>gar nicht</strong> mit Ihrem Protokoll (Zigbee, Wi-Fi, Matter) und Ihrer Zentrale (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa oder Apple Home) zusammenarbeitet.',
 		answerCta: 'Zur Tabelle',
 		answerCtaHash: '#cmx-matrice',
 		conclusionTitle: 'Unser Fazit',
 		conclusionHtml:
-			'Filtern Sie nach Ihrer Zentrale und prüfen Sie die Herstellerseite — ein Wi-Fi-Shelly-Modul ist kein Zigbee-Gerät.',
+			'Filtern Sie nach Ihrer Zentrale und lesen Sie die Herstellerseite, bevor Sie bestellen: ein Shelly-Modul über Wi-Fi wird kein Zigbee-Router im Mesh.',
 		faqTitle: 'FAQ',
 		readAlsoTitle: 'Lesetipp',
 		faqExtra: {
@@ -353,12 +380,12 @@ export const COMPAT_TOOL_SHELL = {
 	it: {
 		answerTitle: 'La risposta in 30 secondi',
 		answerHtml:
-			'Questa <strong>matrice interattiva</strong> incrocia <strong>protocollo</strong> (Zigbee, Wi-Fi, Matter) e <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) per Shelly, Sonoff, Aqara e Tuya.',
+			'Questa <strong>matrice interattiva</strong> indica, per ogni dispositivo Shelly, Sonoff, Aqara o Tuya, se è supportato <strong>in modo nativo</strong>, tramite <strong>plugin o dongle</strong> o <strong>non è compatibile</strong>, in base al protocollo (Zigbee, Wi-Fi, Matter) e all’hub che usate (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa o Apple Home).',
 		answerCta: 'Vai alla tabella',
 		answerCtaHash: '#cmx-matrice',
 		conclusionTitle: 'La nostra conclusione',
 		conclusionHtml:
-			'Filtrate per l’hub che usate e verificate la scheda produttore; un modulo Shelly Wi-Fi non è Zigbee.',
+			'Filtrate per il vostro hub e leggete la scheda produttore prima dell’acquisto: un modulo Shelly Wi-Fi non estende una rete Zigbee.',
 		faqTitle: 'FAQ',
 		readAlsoTitle: 'Da leggere anche',
 		faqExtra: {
@@ -386,12 +413,12 @@ export const COMPAT_TOOL_SHELL = {
 	es: {
 		answerTitle: 'La respuesta en 30 segundos',
 		answerHtml:
-			'Esta <strong>matriz interactiva</strong> cruza <strong>protocolo</strong> (Zigbee, Wi-Fi, Matter) y <strong>central</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) para Shelly, Sonoff, Aqara y Tuya.',
+			'Esta <strong>matriz interactiva</strong> muestra, para cada Shelly, Sonoff, Aqara o Tuya, si funciona de forma <strong>nativa</strong>, con un <strong>complemento o dongle</strong> o <strong>no es compatible</strong>, según el protocolo (Zigbee, Wi-Fi, Matter) y la central que ya utiliza (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa o Apple Home).',
 		answerCta: 'Ir a la tabla',
 		answerCtaHash: '#cmx-matrice',
 		conclusionTitle: 'Nuestra conclusión',
 		conclusionHtml:
-			'Filtrad por vuestra central y comprobad la ficha del fabricante; un Shelly Wi-Fi no es un dispositivo Zigbee.',
+			'Filtrad por vuestra central y consultad la ficha del fabricante antes de comprar: un módulo Shelly Wi-Fi no actúa como router Zigbee en la malla.',
 		faqTitle: 'Preguntas frecuentes',
 		readAlsoTitle: 'Leer también',
 		faqExtra: {
@@ -420,12 +447,12 @@ export const COMPAT_TOOL_SHELL = {
 	uk: {
 		answerTitle: 'The answer in 30 seconds',
 		answerHtml:
-			'This <strong>interactive matrix</strong> matches <strong>protocol</strong> (Zigbee, Wi-Fi, Matter) and <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) for Shelly, Sonoff, Aqara and Tuya — native, plugin or unsupported.',
+			'This <strong>interactive matrix</strong> shows, for each Shelly, Sonoff, Aqara or Tuya device, whether it works <strong>natively</strong>, needs a <strong>plugin or dongle</strong>, or is <strong>not supported</strong>, for your protocol (Zigbee, Wi-Fi, Matter) and the hub you already run (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa or Apple Home).',
 		answerCta: 'Open the table',
 		answerCtaHash: '#cmx-matrice',
 		conclusionTitle: 'Our conclusion',
 		conclusionHtml:
-			'Filter by the hub you already run and confirm on the vendor page; a Wi-Fi Shelly module is not a Zigbee device.',
+			'Filter the table by your current hub and read the vendor page before you buy: a Wi-Fi Shelly module does not join a Zigbee mesh.',
 		faqTitle: 'FAQ',
 		readAlsoTitle: 'Read also',
 		faqExtra: {
@@ -452,12 +479,12 @@ export const COMPAT_TOOL_SHELL = {
 	ca: {
 		answerTitle: 'The answer in 30 seconds',
 		answerHtml:
-			'This <strong>interactive matrix</strong> matches <strong>protocol</strong> (Zigbee, Wi-Fi, Matter) and <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) for Shelly, Sonoff, Aqara and Tuya — native, plugin or unsupported.',
+			'This <strong>interactive matrix</strong> shows, for each Shelly, Sonoff, Aqara or Tuya device, whether it works <strong>natively</strong>, needs a <strong>plugin or dongle</strong>, or is <strong>not supported</strong>, for your protocol (Zigbee, Wi-Fi, Matter) and the hub you already run (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa or Apple Home).',
 		answerCta: 'Open the table',
 		answerCtaHash: '#cmx-matrice',
 		conclusionTitle: 'Our conclusion',
 		conclusionHtml:
-			'Filter by the hub you already run and confirm on the vendor page; a Wi-Fi Shelly module is not a Zigbee device.',
+			'Filter the table by your current hub and read the vendor page before you buy: a Wi-Fi Shelly module does not join a Zigbee mesh.',
 		faqTitle: 'FAQ',
 		readAlsoTitle: 'Read also',
 		faqExtra: {
@@ -484,12 +511,12 @@ export const COMPAT_TOOL_SHELL = {
 	nl: {
 		answerTitle: 'Het antwoord in 30 seconden',
 		answerHtml:
-			'Deze <strong>interactieve matrix</strong> kruist <strong>protocol</strong> (Zigbee, Wi-Fi, Matter) en <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) voor Shelly, Sonoff, Aqara en Tuya.',
+			'Deze <strong>interactieve matrix</strong> laat per Shelly-, Sonoff-, Aqara- of Tuya-apparaat zien of het <strong>native</strong>, via een <strong>plugin of stick</strong> of <strong>helemaal niet</strong> werkt met uw protocol (Zigbee, Wi-Fi, Matter) en hub (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa of Apple Home).',
 		answerCta: 'Open de tabel',
 		answerCtaHash: '#cmx-matrice',
 		conclusionTitle: 'Onze conclusie',
 		conclusionHtml:
-			'Filter op uw hub en controleer de fabrikantpagina; een Shelly Wi-Fi-module is geen Zigbee-apparaat.',
+			'Filter op uw hub en lees de fabrikantpagina vóór u bestelt: een Shelly-module over Wi-Fi wordt geen Zigbee-router in het mesh.',
 		faqTitle: 'FAQ',
 		readAlsoTitle: 'Lees ook',
 		faqExtra: {

@@ -1,4 +1,4 @@
-import { COMPAT_AFFILIATE } from './smartHomeCompat.mjs';
+import { compatMarketAffiliate } from './smartHomeCompat.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 import { requireShellLocales } from '../lib/domotiqueShellI18n.mjs';
 
@@ -67,8 +67,11 @@ const guides = {
 	},
 };
 
-function aff(lang) {
-	return COMPAT_AFFILIATE[lang === 'uk' || lang === 'ca' ? 'en' : lang] || COMPAT_AFFILIATE.en;
+/** @param {keyof typeof guides} marketLang */
+function affiliateProductRow(marketLang) {
+	const row = compatMarketAffiliate(marketLang);
+	if (!row) return [];
+	return [{ href: row.go, label: row.label, external: true }];
 }
 
 const PAGE_FR = {
@@ -101,9 +104,8 @@ const PAGE_FR = {
 		'Une prise Zigbee alimentée en permanence agit comme routeur. Pour le coordinateur, privilégiez un dongle sur rallonge.',
 	productLinks: (lang) => {
 		const g = guides[lang] || guides.fr;
-		const a = aff(lang);
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow(lang),
 			{ href: g.plugs, label: 'Guide prises connectées Zigbee' },
 			{ href: g.dongle, label: 'Comparatif dongles Zigbee' },
 		];
@@ -161,9 +163,8 @@ const PAGE_EN = {
 	productsIntro: 'A permanently powered Zigbee plug works as a router. Use a USB extension for the coordinator.',
 	productLinks: (lang) => {
 		const g = guides[lang] || guides.en;
-		const a = aff(lang);
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow(lang),
 			{ href: g.plugs, label: 'Smart plug guide' },
 			{ href: g.dongle, label: 'Best Zigbee dongles' },
 		];
@@ -214,11 +215,10 @@ const PAGE_DE = {
 	],
 	productsTitle: 'Hardware für ein stabileres Mesh',
 	productsIntro: 'Eine dauerhaft eingeschaltete Zigbee-Steckdose fungiert als Router.',
-	productLinks: (lang) => {
+	productLinks: () => {
 		const g = guides.de;
-		const a = aff('de');
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow('de'),
 			{ href: g.plugs, label: 'Smarte Steckdosen' },
 			{ href: g.dongle, label: 'Zigbee-Sticks im Vergleich' },
 		];
@@ -273,9 +273,8 @@ const PAGE_ES = {
 		'Un enchufe Zigbee alimentado de forma permanente actúa como router. Para el coordinador, use una extensión USB.',
 	productLinks: () => {
 		const g = guides.es;
-		const a = aff('es');
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow('es'),
 			{ href: g.plugs, label: 'Guía de enchufes inteligentes' },
 			{ href: g.dongle, label: 'Comparativa de dongles Zigbee' },
 		];
@@ -334,9 +333,8 @@ const PAGE_IT = {
 		'Una presa Zigbee sempre alimentata funge da router. Per il coordinatore usate una prolunga USB.',
 	productLinks: () => {
 		const g = guides.it;
-		const a = aff('it');
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow('it'),
 			{ href: g.plugs, label: 'Guida alle prese smart' },
 			{ href: g.dongle, label: 'Confronto chiavette Zigbee' },
 		];
@@ -395,9 +393,8 @@ const PAGE_NL = {
 		'Een permanent gevoed Zigbee-stopcontact werkt als router. Gebruik een USB-verlenging voor de coördinator.',
 	productLinks: () => {
 		const g = guides.nl;
-		const a = aff('nl');
 		return [
-			{ href: a.go, label: a.label, external: true },
+			...affiliateProductRow('nl'),
 			{ href: g.plugs, label: 'Smart-home-overzicht' },
 			{ href: g.dongle, label: 'Zigbee-bereik testen (Homey, ESP32-C6)' },
 		];
