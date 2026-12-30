@@ -59,7 +59,7 @@ export function gscIntentForPath(pathname) {
 		intent.skipInjectTable = true;
 	}
 	if (
-		key === 'hub-best-robot' &&
+		(key === 'hub-best-robot' || key === 'hub-best-robot-2027') &&
 		(path.includes('/best-programmable-robot-for-kids') || path.includes('/miglior-robot-programmabile-per-bambini'))
 	) {
 		intent.skipInjectTable = true;
