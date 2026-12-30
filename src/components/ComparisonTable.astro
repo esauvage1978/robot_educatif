@@ -132,12 +132,8 @@ const showPartner = true;
 				ages={product.ages || product.ageRange || ''}
 				languages={langs}
 				layout="stack"
-				partnerUrl={
-					withoutPartnerShops ? '' : showPartner && product.partnerUrl ? product.partnerUrl : undefined
-				}
-				culturaUrl={
-					withoutPartnerShops ? '' : showCultura && product.culturaUrl ? product.culturaUrl : undefined
-				}
+				partnerUrl={showPartner ? product.partnerUrl || '' : ''}
+				culturaUrl={showCultura ? product.culturaUrl || '' : ''}
 			/>
 		);
 	})}
@@ -176,12 +172,8 @@ const showPartner = true;
 					ages={product.ages || product.ageRange || ''}
 					languages={langs}
 					layout="stack"
-					partnerUrl={
-						withoutPartnerShops ? '' : showPartner && product.partnerUrl ? product.partnerUrl : undefined
-					}
-					culturaUrl={
-						withoutPartnerShops ? '' : showCultura && product.culturaUrl ? product.culturaUrl : undefined
-					}
+					partnerUrl={showPartner ? product.partnerUrl || '' : ''}
+					culturaUrl={showCultura ? product.culturaUrl || '' : ''}
 				/>
 			);
 		})}
