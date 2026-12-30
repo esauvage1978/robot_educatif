@@ -249,9 +249,12 @@ const culturaUrl =
 		: '';
 const legacyPartnerUrl =
 	propPartnerUrl !== undefined ? propPartnerUrl : product.partnerUrl || '';
-const partnerLabel = propPartnerLabel || product.partnerLabel || ui.maker;
 const resolvedPartners = offersBundle.partners;
 const partnerUrl = resolvedPartners[0]?.href || (legacyPartnerUrl.startsWith('/go/') ? legacyPartnerUrl : '');
+const resolvedForPartnerUrl = resolvedPartners.find((p) => p.href === partnerUrl);
+const partnerLabel = resolvedForPartnerUrl
+	? resolvedForPartnerUrl.label
+	: propPartnerLabel || product.partnerLabel || ui.maker;
 const partnerIsSponsored =
 	partnerSponsored ?? resolvedPartners[0]?.sponsored ?? sponsoredUrl(partnerUrl);
 

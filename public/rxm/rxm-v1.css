@@ -1307,6 +1307,24 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
 .rx .rxm-prod .rx-pick-img img{height:150px}
 .rx .rxm-prod .cmp-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
 .rx .rxm-prod .cmp-foot .cta{margin-left:auto;text-decoration:none}
+/* CTA marchand secondaire (ex. Cultura) : lisible sur carte blanche, sous le bouton Amazon */
+.rx .cmp-foot a.cta:not(.v):not(.y):not(.m):not(.o){
+	background:#f3f5fa;
+	color:#1a284f;
+	border:1.5px solid #b8c4d8;
+	box-shadow:none;
+	font-weight:700;
+	font-size:.82rem;
+	padding:7px 12px;
+	border-radius:10px;
+	flex-basis:100%;
+	max-width:100%;
+	margin-left:auto;
+}
+.rx .cmp-foot a.cta:not(.v):not(.y):not(.m):not(.o):hover{
+	background:#e6eaf3;
+	filter:none;
+}
 .rx .rxm-prod .checks li{font-size:.88rem}
 @container (max-width:700px){.rx .rxm-prods .cmp{grid-template-columns:1fr}}
 .rx.rxm-prods{container-type:inline-size}
@@ -1338,8 +1356,14 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod .pname{background:none!important;padding:0!important;display:block!important;font:800 1.3rem/1.15 "Baloo 2","Fredoka","Nunito",system-ui,sans-serif!important;margin:4px 0 8px!important;color:#101c32!important}
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod p,.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod li{font-size:.9rem;line-height:1.4}
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod ul.checks{margin:6px 0 4px;padding:0}
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod a.cta{color:#fff;font-weight:800;text-decoration:none}
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod a.cta.y{color:#101c32}
+/* guide prose : texte blanc seulement sur CTA principal (.v), pas sur partenaires sans variante */
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rx a.cta.v{color:#fff;font-weight:800}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod a.cta.v{color:#fff;font-weight:800;text-decoration:none}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod a.cta.y{color:#101c32;font-weight:800;text-decoration:none}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rx .cmp-foot a.cta:not(.v):not(.y):not(.m):not(.o),
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod .cmp-foot a.cta:not(.v):not(.y):not(.m):not(.o){
+	color:#1a284f;font-weight:700
+}
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod .rx-pick-img img{height:150px!important;width:auto!important;margin:6px auto!important;border:0!important;box-shadow:none!important;max-height:none}
 /* ---------- pages hors gabarit guide (hubs, catégories, outils) — tokens : src/styles/catalog-pilot-shell.css ---------- */
 .rxm-layout main{max-width:none!important;width:100%!important;padding-inline:0!important}
