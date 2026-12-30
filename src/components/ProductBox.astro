@@ -251,12 +251,10 @@ const legacyPartnerUrl =
 	propPartnerUrl !== undefined ? propPartnerUrl : product.partnerUrl || '';
 const resolvedPartners = offersBundle.partners;
 const partnerUrl = resolvedPartners[0]?.href || (legacyPartnerUrl.startsWith('/go/') ? legacyPartnerUrl : '');
-const partnerLabel =
-	propPartnerLabel ||
-	product.partnerLabel ||
-	(resolvedPartners[0]?.href === partnerUrl ? resolvedPartners[0].label : undefined) ||
-	resolvedPartners.find((p) => p.href === partnerUrl)?.label ||
-	ui.maker;
+const resolvedForPartnerUrl = resolvedPartners.find((p) => p.href === partnerUrl);
+const partnerLabel = resolvedForPartnerUrl
+	? resolvedForPartnerUrl.label
+	: propPartnerLabel || product.partnerLabel || ui.maker;
 const partnerIsSponsored =
 	partnerSponsored ?? resolvedPartners[0]?.sponsored ?? sponsoredUrl(partnerUrl);
 
