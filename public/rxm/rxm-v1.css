@@ -1308,8 +1308,6 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
 .rx .rxm-prod .cmp-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
 .rx .rxm-prod .cmp-foot .cta{margin-left:auto;text-decoration:none}
 /* CTA marchand secondaire (ex. Cultura) : lisible sur carte blanche, sous le bouton Amazon */
-.rx .cmp-foot a.cta[data-go="partner"],
-.rx .cmp-foot a.cta[data-go="awin"],
 .rx .cmp-foot a.cta:not(.v):not(.y):not(.m):not(.o){
 	background:#f3f5fa;
 	color:#1a284f;
@@ -1320,12 +1318,9 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
 	padding:7px 12px;
 	border-radius:10px;
 	flex-basis:100%;
-	width:fit-content;
 	max-width:100%;
 	margin-left:auto;
 }
-.rx .cmp-foot a.cta[data-go="partner"]:hover,
-.rx .cmp-foot a.cta[data-go="awin"]:hover,
 .rx .cmp-foot a.cta:not(.v):not(.y):not(.m):not(.o):hover{
 	background:#e6eaf3;
 	filter:none;
@@ -1365,10 +1360,6 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rx a.cta.v{color:#fff;font-weight:800}
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod a.cta.v{color:#fff;font-weight:800;text-decoration:none}
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod a.cta.y{color:#101c32;font-weight:800;text-decoration:none}
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rx .cmp-foot a.cta[data-go="partner"],
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rx .cmp-foot a.cta[data-go="awin"],
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod .cmp-foot a.cta[data-go="partner"],
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod .cmp-foot a.cta[data-go="awin"],
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rx .cmp-foot a.cta:not(.v):not(.y):not(.m):not(.o),
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod .cmp-foot a.cta:not(.v):not(.y):not(.m):not(.o){
 	color:#1a284f;font-weight:700

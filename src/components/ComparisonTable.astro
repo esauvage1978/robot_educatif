@@ -132,8 +132,12 @@ const showPartner = true;
 				ages={product.ages || product.ageRange || ''}
 				languages={langs}
 				layout="stack"
-				partnerUrl={showPartner ? product.partnerUrl || '' : ''}
-				culturaUrl={showCultura ? product.culturaUrl || '' : ''}
+				partnerUrl={
+					withoutPartnerShops ? '' : showPartner && product.partnerUrl ? product.partnerUrl : undefined
+				}
+				culturaUrl={
+					withoutPartnerShops ? '' : showCultura && product.culturaUrl ? product.culturaUrl : undefined
+				}
 			/>
 		);
 	})}
@@ -172,8 +176,12 @@ const showPartner = true;
 					ages={product.ages || product.ageRange || ''}
 					languages={langs}
 					layout="stack"
-					partnerUrl={showPartner ? product.partnerUrl || '' : ''}
-					culturaUrl={showCultura ? product.culturaUrl || '' : ''}
+					partnerUrl={
+						withoutPartnerShops ? '' : showPartner && product.partnerUrl ? product.partnerUrl : undefined
+					}
+					culturaUrl={
+						withoutPartnerShops ? '' : showCultura && product.culturaUrl ? product.culturaUrl : undefined
+					}
 				/>
 			);
 		})}

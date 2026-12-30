@@ -4,7 +4,10 @@ import { MARKET_CONFIG, amazonListingUrl, marketFromPathname } from '../lib/amaz
 import { amazonOffer, amazonSnapshot, priceMarket } from '../lib/amazonPriceStore.mjs';
 import { withBase } from '../lib/siteUrl';
 import { productAffiliateHref } from '../lib/productGoUrl.mjs';
-import { resolveProductOffers } from '../lib/productOffersResolver.mjs';
+import {
+	partnerCtaLabelForHref,
+	resolveProductOffers,
+} from '../lib/productOffersResolver.mjs';
 import { productCutoutRel } from '../lib/productCutout.mjs';
 import { hasNumericPriceLabel } from '../lib/productDisplayPrice.mjs';
 import RxmProductPick from './RxmProductPick.astro';
@@ -76,6 +79,7 @@ const UI = {
 		pros: 'Points forts',
 		cons: "Points d'attention",
 		maker: 'Voir chez le fabricant',
+		partnerShop: 'Voir chez le marchand',
 		official: 'Fiche officielle',
 		checked: (d: string) => `Relevé le ${d}`,
 	},
@@ -89,6 +93,7 @@ const UI = {
 		pros: 'Strengths',
 		cons: 'Watch-outs',
 		maker: 'See it at the manufacturer',
+		partnerShop: 'View at retailer',
 		official: 'Official page',
 		checked: (d: string) => `Checked on ${d}`,
 	},
@@ -102,6 +107,7 @@ const UI = {
 		pros: 'Stärken',
 		cons: 'Zu beachten',
 		maker: 'Beim Hersteller ansehen',
+		partnerShop: 'Beim Händler ansehen',
 		official: 'Offizielle Seite',
 		checked: (d: string) => `Stand ${d}`,
 	},
@@ -115,6 +121,7 @@ const UI = {
 		pros: 'Punti di forza',
 		cons: 'Da sapere',
 		maker: 'Vedi dal produttore',
+		partnerShop: 'Vedi dal rivenditore',
 		official: 'Scheda ufficiale',
 		checked: (d: string) => `Rilevato il ${d}`,
 	},
@@ -128,6 +135,7 @@ const UI = {
 		pros: 'Puntos fuertes',
 		cons: 'A tener en cuenta',
 		maker: 'Ver en el fabricante',
+		partnerShop: 'Ver en la tienda',
 		official: 'Ficha oficial',
 		checked: (d: string) => `Consultado el ${d}`,
 	},
@@ -141,6 +149,7 @@ const UI = {
 		pros: 'Pluspunten',
 		cons: 'Let op',
 		maker: 'Bekijk bij de fabrikant',
+		partnerShop: 'Bekijk bij de winkel',
 		official: 'Officiële pagina',
 		checked: (d: string) => `Gecontroleerd op ${d}`,
 	},
@@ -247,11 +256,17 @@ const culturaUrl =
 			? propCulturaUrl
 			: fromCatalog?.culturaUrl || ''
 		: '';
+const suppressPartnerShops = propCulturaUrl === '' && propPartnerUrl === '';
 const legacyPartnerUrl =
 	propPartnerUrl !== undefined ? propPartnerUrl : product.partnerUrl || '';
-const partnerLabel = propPartnerLabel || product.partnerLabel || ui.maker;
-const resolvedPartners = offersBundle.partners;
-const partnerUrl = resolvedPartners[0]?.href || (legacyPartnerUrl.startsWith('/go/') ? legacyPartnerUrl : '');
+const resolvedPartners = suppressPartnerShops ? [] : offersBundle.partners;
+const partnerUrl = suppressPartnerShops
+	? ''
+	: resolvedPartners[0]?.href || (legacyPartnerUrl.startsWith('/go/') ? legacyPartnerUrl : '');
+const partnerLabelBase = propPartnerLabel || product.partnerLabel || '';
+const partnerLabel = partnerUrl
+	? partnerCtaLabelForHref(partnerUrl, partnerLabelBase, ui.partnerShop)
+	: partnerLabelBase || ui.partnerShop;
 const partnerIsSponsored =
 	partnerSponsored ?? resolvedPartners[0]?.sponsored ?? sponsoredUrl(partnerUrl);
 
@@ -334,7 +349,11 @@ type ShopLink = { href: string; label: string; sponsored: boolean };
 const primary: ShopLink | null = amazonUrl
 	? { href: toHref(amazonUrl), label: unavailable ? ui.amazonListing : (ctaText || ui.amazon), sponsored: true }
 	: partnerUrl
-		? { href: partnerUrl, label: partnerLabel || ui.maker, sponsored: partnerIsSponsored }
+		? {
+				href: partnerUrl.startsWith('/') ? toHref(partnerUrl) : partnerUrl,
+				label: partnerLabel,
+				sponsored: partnerIsSponsored,
+			}
 		: officialUrl
 			? { href: officialUrl, label: ui.official, sponsored: false }
 			: culturaUrl
@@ -344,21 +363,22 @@ const primary: ShopLink | null = amazonUrl
 const extras: ShopLink[] = [];
 const amazonHrefNorm = amazonUrl ? toHref(amazonUrl) : '';
 for (const pt of resolvedPartners) {
-	if (propCulturaUrl === '' && /^cultura$/i.test(String(pt.label || '').trim())) continue;
 	const href = pt.href.startsWith('/') ? toHref(pt.href) : pt.href;
 	if (href && href !== amazonHrefNorm && href !== primary?.href) {
-		extras.push({ href, label: pt.label, sponsored: pt.sponsored ?? true });
+		const label = partnerCtaLabelForHref(href, pt.label, ui.partnerShop);
+		extras.push({ href, label, sponsored: pt.sponsored ?? true });
 	}
 }
 if (culturaUrl && primary?.href !== culturaUrl && !extras.some((e) => e.href === culturaUrl)) {
 	extras.push({ href: culturaUrl, label: 'Cultura', sponsored: true });
 }
-if (
-	partnerUrl &&
-	primary?.href !== partnerUrl &&
-	!extras.some((e) => e.href === (partnerUrl.startsWith('/') ? toHref(partnerUrl) : partnerUrl))
-) {
-	extras.push({ href: partnerUrl, label: partnerLabel, sponsored: partnerIsSponsored });
+const partnerHrefNorm = partnerUrl ? (partnerUrl.startsWith('/') ? toHref(partnerUrl) : partnerUrl) : '';
+if (partnerHrefNorm && primary?.href !== partnerHrefNorm && !extras.some((e) => e.href === partnerHrefNorm)) {
+	extras.push({
+		href: partnerHrefNorm,
+		label: partnerCtaLabelForHref(partnerHrefNorm, partnerLabel, ui.partnerShop),
+		sponsored: partnerIsSponsored,
+	});
 }
 if (officialUrl && primary?.href !== officialUrl) extras.push({ href: officialUrl, label: ui.official, sponsored: false });
 
